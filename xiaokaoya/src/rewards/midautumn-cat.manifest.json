@@ -1,0 +1,344 @@
+{
+  "version": 4,
+  "anchorX": 256,
+  "baseline": 472,
+  "sourcePixelsModified": false,
+  "states": {
+    "idle": {
+      "path": "rewards/midautumn/cat-repair-v3/idle.png",
+      "width": 1774,
+      "height": 887,
+      "columns": 4,
+      "rows": 2,
+      "framesPerState": 8,
+      "duration": 3.2,
+      "sha256": "2100b11eeb013624b2a9cca83264729d69c636362599d40e8f0ebafc9b35431a",
+      "frames": [
+        {
+          "sourceClip": [0, 0, 460, 436],
+          "sourceBounds": [100, 29, 374, 404],
+          "anchor": 250.5,
+          "baseline": 402,
+          "scale": 1.06666667,
+          "x": -11.200001,
+          "y": 43.199999
+        },
+        {
+          "sourceClip": [460, 0, 440, 435],
+          "sourceBounds": [544, 29, 809, 401],
+          "anchor": 694.5,
+          "baseline": 401,
+          "scale": 1.06666667,
+          "x": -484.800002,
+          "y": 44.266665
+        },
+        {
+          "sourceClip": [900, 0, 444, 437],
+          "sourceBounds": [987, 25, 1252, 401],
+          "anchor": 1136,
+          "baseline": 401,
+          "scale": 1.06666667,
+          "x": -955.733337,
+          "y": 44.266665
+        },
+        {
+          "sourceClip": [1344, 0, 430, 438],
+          "sourceBounds": [1432, 20, 1707, 401],
+          "anchor": 1569,
+          "baseline": 401,
+          "scale": 1.06666667,
+          "x": -1417.600005,
+          "y": 44.266665
+        },
+        {
+          "sourceClip": [0, 436, 460, 451],
+          "sourceBounds": [101, 468, 377, 845],
+          "anchor": 247.5,
+          "baseline": 845,
+          "scale": 1.06666667,
+          "x": -8.000001,
+          "y": -429.333336
+        },
+        {
+          "sourceClip": [460, 435, 440, 452],
+          "sourceBounds": [544, 469, 814, 845],
+          "anchor": 687,
+          "baseline": 845,
+          "scale": 1.06666667,
+          "x": -476.800002,
+          "y": -429.333336
+        },
+        {
+          "sourceClip": [900, 437, 444, 450],
+          "sourceBounds": [986, 473, 1257, 845],
+          "anchor": 1129.5,
+          "baseline": 845,
+          "scale": 1.06666667,
+          "x": -948.800004,
+          "y": -429.333336
+        },
+        {
+          "sourceClip": [1344, 438, 430, 449],
+          "sourceBounds": [1431, 474, 1703, 855],
+          "anchor": 1575.5,
+          "baseline": 845,
+          "scale": 1.06666667,
+          "x": -1424.533339,
+          "y": -429.333336
+        }
+      ]
+    },
+    "study": {
+      "path": "rewards/midautumn/cat-repair-v3/study-hand-v4.png",
+      "width": 1774,
+      "height": 887,
+      "columns": 4,
+      "rows": 2,
+      "framesPerState": 8,
+      "duration": 3.2,
+      "sha256": "d88630eb3ad349904327f5abb78aaec6d41da789af301ef61231846d0b7afe92",
+      "frames": [
+        {
+          "sourceClip": [0, 0, 459, 449],
+          "sourceBounds": [67, 36, 407, 419],
+          "anchor": 248.5,
+          "baseline": 419,
+          "scale": 1.06666667,
+          "x": -9.066667,
+          "y": 25.066665
+        },
+        {
+          "sourceClip": [459, 0, 443, 450],
+          "sourceBounds": [510, 36, 850, 420],
+          "anchor": 692.5,
+          "baseline": 420,
+          "scale": 1.06666667,
+          "x": -482.666669,
+          "y": 23.999999
+        },
+        {
+          "sourceClip": [902, 0, 444, 449],
+          "sourceBounds": [954, 36, 1294, 419],
+          "anchor": 1136.5,
+          "baseline": 419,
+          "scale": 1.06666667,
+          "x": -956.26667,
+          "y": 25.066665
+        },
+        {
+          "sourceClip": [1346, 0, 428, 450],
+          "sourceBounds": [1397, 36, 1737, 420],
+          "anchor": 1573.5,
+          "baseline": 420,
+          "scale": 1.06666667,
+          "x": -1422.400005,
+          "y": 23.999999
+        },
+        {
+          "sourceClip": [0, 449, 459, 438],
+          "sourceBounds": [67, 480, 406, 864],
+          "anchor": 248,
+          "baseline": 864,
+          "scale": 1.06666667,
+          "x": -8.533334,
+          "y": -449.600003
+        },
+        {
+          "sourceClip": [459, 450, 443, 437],
+          "sourceBounds": [510, 480, 850, 863],
+          "anchor": 692.5,
+          "baseline": 863,
+          "scale": 1.06666667,
+          "x": -482.666669,
+          "y": -448.533336
+        },
+        {
+          "sourceClip": [902, 449, 444, 438],
+          "sourceBounds": [954, 480, 1294, 864],
+          "anchor": 1136.5,
+          "baseline": 864,
+          "scale": 1.06666667,
+          "x": -956.26667,
+          "y": -449.600003
+        },
+        {
+          "sourceClip": [1346, 450, 428, 437],
+          "sourceBounds": [1397, 480, 1737, 864],
+          "anchor": 1573.5,
+          "baseline": 864,
+          "scale": 1.06666667,
+          "x": -1422.400005,
+          "y": -449.600003
+        }
+      ]
+    },
+    "rest": {
+      "path": "rewards/midautumn/cat-repair-v3/rest.png",
+      "width": 1774,
+      "height": 887,
+      "columns": 4,
+      "rows": 2,
+      "framesPerState": 8,
+      "duration": 3.2,
+      "sha256": "290b9bc1047e964ee453ef3fb61c3fbc7ddb37830276587b3647767cea51deca",
+      "frames": [
+        {
+          "sourceClip": [0, 0, 458, 443],
+          "sourceBounds": [63, 30, 410, 414],
+          "anchor": 244.5,
+          "baseline": 414,
+          "scale": 1.06666667,
+          "x": -4.800001,
+          "y": 30.399999
+        },
+        {
+          "sourceClip": [458, 0, 444, 445],
+          "sourceBounds": [506, 30, 854, 414],
+          "anchor": 689.5,
+          "baseline": 414,
+          "scale": 1.06666667,
+          "x": -479.466669,
+          "y": 30.399999
+        },
+        {
+          "sourceClip": [902, 0, 444, 445],
+          "sourceBounds": [951, 27, 1297, 414],
+          "anchor": 1134.5,
+          "baseline": 414,
+          "scale": 1.06666667,
+          "x": -954.133337,
+          "y": 30.399999
+        },
+        {
+          "sourceClip": [1346, 0, 428, 446],
+          "sourceBounds": [1393, 24, 1741, 414],
+          "anchor": 1571,
+          "baseline": 414,
+          "scale": 1.06666667,
+          "x": -1419.733339,
+          "y": 30.399999
+        },
+        {
+          "sourceClip": [0, 443, 458, 444],
+          "sourceBounds": [63, 472, 410, 857],
+          "anchor": 245,
+          "baseline": 857,
+          "scale": 1.06666667,
+          "x": -5.333334,
+          "y": -442.133336
+        },
+        {
+          "sourceClip": [458, 445, 444, 442],
+          "sourceBounds": [507, 476, 854, 857],
+          "anchor": 689.5,
+          "baseline": 857,
+          "scale": 1.06666667,
+          "x": -479.466669,
+          "y": -442.133336
+        },
+        {
+          "sourceClip": [902, 445, 444, 442],
+          "sourceBounds": [950, 477, 1297, 857],
+          "anchor": 1134,
+          "baseline": 857,
+          "scale": 1.06666667,
+          "x": -953.600004,
+          "y": -442.133336
+        },
+        {
+          "sourceClip": [1346, 446, 428, 441],
+          "sourceBounds": [1393, 477, 1741, 858],
+          "anchor": 1570.5,
+          "baseline": 858,
+          "scale": 1.06666667,
+          "x": -1419.200005,
+          "y": -443.200003
+        }
+      ]
+    },
+    "celebrate": {
+      "path": "rewards/midautumn/cat-repair-v3/celebrate.png",
+      "width": 1774,
+      "height": 887,
+      "columns": 4,
+      "rows": 2,
+      "framesPerState": 8,
+      "duration": 3.2,
+      "sha256": "385ffcda563023c80815bd90650d09ed1af0bb4a2565c3b4f6786e129ad923a2",
+      "frames": [
+        {
+          "sourceClip": [0, 0, 460, 436],
+          "sourceBounds": [106, 29, 371, 400],
+          "anchor": 250.5,
+          "baseline": 400,
+          "scale": 1.06666667,
+          "x": -11.200001,
+          "y": 45.333332
+        },
+        {
+          "sourceClip": [460, 0, 444, 436],
+          "sourceBounds": [550, 29, 814, 400],
+          "anchor": 694,
+          "baseline": 400,
+          "scale": 1.06666667,
+          "x": -484.266669,
+          "y": 45.333332
+        },
+        {
+          "sourceClip": [904, 0, 444, 437],
+          "sourceBounds": [994, 29, 1258, 400],
+          "anchor": 1137.5,
+          "baseline": 400,
+          "scale": 1.06666667,
+          "x": -957.333337,
+          "y": 45.333332
+        },
+        {
+          "sourceClip": [1348, 0, 426, 436],
+          "sourceBounds": [1437, 29, 1701, 400],
+          "anchor": 1576.5,
+          "baseline": 400,
+          "scale": 1.06666667,
+          "x": -1425.600005,
+          "y": 45.333332
+        },
+        {
+          "sourceClip": [0, 436, 460, 451],
+          "sourceBounds": [107, 472, 371, 843],
+          "anchor": 250.5,
+          "baseline": 843,
+          "scale": 1.06666667,
+          "x": -11.200001,
+          "y": -427.200003
+        },
+        {
+          "sourceClip": [460, 436, 444, 451],
+          "sourceBounds": [550, 472, 814, 844],
+          "anchor": 694,
+          "baseline": 844,
+          "scale": 1.06666667,
+          "x": -484.266669,
+          "y": -428.266669
+        },
+        {
+          "sourceClip": [904, 437, 444, 450],
+          "sourceBounds": [994, 473, 1258, 844],
+          "anchor": 1137.5,
+          "baseline": 844,
+          "scale": 1.06666667,
+          "x": -957.333337,
+          "y": -428.266669
+        },
+        {
+          "sourceClip": [1348, 436, 426, 451],
+          "sourceBounds": [1437, 472, 1701, 844],
+          "anchor": 1577,
+          "baseline": 844,
+          "scale": 1.06666667,
+          "x": -1426.133339,
+          "y": -428.266669
+        }
+      ]
+    }
+  }
+}

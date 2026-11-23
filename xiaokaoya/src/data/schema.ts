@@ -57,8 +57,26 @@ export const V7_SCHEMA = {
   mockExamQuestions: 'id, mockExamId',
   reportSnapshots: 'id, year, &[year+version]',
 } as const
-export const TABLES = Object.keys(V7_SCHEMA) as (keyof typeof V7_SCHEMA)[]
-export type DataTable = keyof typeof V7_SCHEMA
+export const V7_TABLES = Object.keys(V7_SCHEMA) as (keyof typeof V7_SCHEMA)[]
+export const V8_SCHEMA = {
+  ...V7_SCHEMA,
+  diaryEntries: 'id, entryDate, updatedAt, mood, deletedAt',
+} as const
+export const V8_TABLES = Object.keys(V8_SCHEMA) as (keyof typeof V8_SCHEMA)[]
+export const V9_SCHEMA = {
+  ...V8_SCHEMA,
+  rewardPolicy: 'id',
+  rewardLedger: 'id, date, kind',
+  rewardOwnership: 'id, &itemId',
+  rewardWardrobe: 'id',
+  rewardWishlist: 'id, &itemId',
+  rewardNotes: 'id, kind, date, cycleId',
+  rewardMilestones: 'id, kind, system, year, subjectId',
+  rewardMemories: 'id, sourceId, system, year',
+  rewardCoupons: 'id, status',
+} as const
+export const TABLES = Object.keys(V9_SCHEMA) as (keyof typeof V9_SCHEMA)[]
+export type DataTable = keyof typeof V9_SCHEMA
 export function tablesForVersion(version: number): readonly DataTable[] {
   if (version === 1) return V1_TABLES
   if (version === 2) return V2_TABLES
@@ -66,6 +84,8 @@ export function tablesForVersion(version: number): readonly DataTable[] {
   if (version === 4) return V4_TABLES
   if (version === 5) return V5_TABLES
   if (version === 6) return V6_TABLES
-  if (version === 7) return TABLES
+  if (version === 7) return V7_TABLES
+  if (version === 8) return V8_TABLES
+  if (version === 9) return TABLES
   throw new Error('数据库版本不受支持，未进行升级或重置')
 }

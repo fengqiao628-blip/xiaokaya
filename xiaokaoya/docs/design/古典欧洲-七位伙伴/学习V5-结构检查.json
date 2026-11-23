@@ -1,0 +1,57 @@
+{
+  "reports": [
+    {
+      "id": "bear",
+      "sourceFrames": 16,
+      "playbackFrames": 17,
+      "frameMilliseconds": 188.23529411764707,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.3219946069624573,
+      "maximumLandmarkRms": 8.071900710484922
+    },
+    {
+      "id": "rabbit",
+      "sourceFrames": 16,
+      "playbackFrames": 17,
+      "frameMilliseconds": 188.23529411764707,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.253793841418919,
+      "maximumLandmarkRms": 16.849050079735427
+    },
+    {
+      "id": "dog",
+      "sourceFrames": 16,
+      "playbackFrames": 17,
+      "frameMilliseconds": 188.23529411764707,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.34798948778157,
+      "maximumLandmarkRms": 13.508817273662272
+    },
+    {
+      "id": "pig",
+      "sourceFrames": 16,
+      "playbackFrames": 17,
+      "frameMilliseconds": 188.23529411764707,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.2761801406185567,
+      "maximumLandmarkRms": 17.39260302571909
+    },
+    {
+      "id": "panda",
+      "sourceFrames": 16,
+      "playbackFrames": 17,
+      "frameMilliseconds": 188.23529411764707,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.2104259321328672,
+      "maximumLandmarkRms": 7.483192773948644
+    }
+  ],
+  "unchangedStates": 23,
+  "formalCatalogChanged": false,
+  "artApproved": false
+}

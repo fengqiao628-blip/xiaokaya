@@ -31,6 +31,8 @@ import {
   V5_SCHEMA,
   V6_SCHEMA,
   V7_SCHEMA,
+  V8_SCHEMA,
+  V9_SCHEMA,
 } from './schema'
 import type {
   PracticeSet,
@@ -44,6 +46,19 @@ import type { QuoteDetail, QuoteFavorite, ExperienceSettings } from '../domain/e
 import { v6Extension } from './experience-defaults'
 import type { DatasetMeta, MigrationRecord } from '../shared/backup'
 import { defaultCycleStatus } from '../shared/migration'
+import type { DiaryEntry } from '../domain/diary'
+import {
+  initialPolicy,
+  type RewardPolicy,
+  type RewardLedger,
+  type RewardOwnership,
+  type RewardWardrobe,
+  type RewardWishlist,
+  type RewardNote,
+  type RewardMilestone,
+  type RewardMemory,
+  type RewardCoupon,
+} from '../rewards/models'
 
 export interface MigrationPermit {
   dataset: DatasetMeta
@@ -76,6 +91,13 @@ async function writeV6Migration(transaction: Transaction, permit: MigrationPermi
 }
 async function writeV7Migration(transaction: Transaction, permit: MigrationPermit) {
   if (permit.record.fromVersion >= 6) await transaction.table('migrationHistory').add(permit.record)
+}
+async function writeV8Migration(transaction: Transaction, permit: MigrationPermit) {
+  if (permit.record.fromVersion >= 7) await transaction.table('migrationHistory').add(permit.record)
+}
+async function writeV9Migration(transaction: Transaction, permit: MigrationPermit) {
+  await transaction.table('rewardPolicy').add(initialPolicy(permit.record.appliedAt))
+  if (permit.record.fromVersion >= 8) await transaction.table('migrationHistory').add(permit.record)
 }
 
 export class StudyDatabase extends Dexie {
@@ -110,6 +132,16 @@ export class StudyDatabase extends Dexie {
   mockExams!: Table<MockExam, string>
   mockExamQuestions!: Table<MockExamQuestion, string>
   reportSnapshots!: Table<ReportSnapshot, string>
+  diaryEntries!: Table<DiaryEntry, string>
+  rewardPolicy!: Table<RewardPolicy, string>
+  rewardLedger!: Table<RewardLedger, string>
+  rewardOwnership!: Table<RewardOwnership, string>
+  rewardWardrobe!: Table<RewardWardrobe, string>
+  rewardWishlist!: Table<RewardWishlist, string>
+  rewardNotes!: Table<RewardNote, string>
+  rewardMilestones!: Table<RewardMilestone, string>
+  rewardMemories!: Table<RewardMemory, string>
+  rewardCoupons!: Table<RewardCoupon, string>
   private migrationPermit?: MigrationPermit
   authorizeMigration(permit: MigrationPermit) {
     this.migrationPermit = permit
@@ -122,6 +154,8 @@ export class StudyDatabase extends Dexie {
     v5Writer = writeV5Migration,
     v6Writer = writeV6Migration,
     v7Writer = writeV7Migration,
+    v8Writer = writeV8Migration,
+    v9Writer = writeV9Migration,
   ) {
     super(name)
     this.version(1).stores(V1_SCHEMA)
@@ -167,6 +201,20 @@ export class StudyDatabase extends Dexie {
         if (!permit) throw new Error('升级前安全快照尚未验证，数据库升级已停止，原数据保持不变')
         await v7Writer(transaction, permit)
       })
+    this.version(8)
+      .stores(V8_SCHEMA)
+      .upgrade(async (transaction) => {
+        const permit = this.migrationPermit
+        if (!permit) throw new Error('升级前安全快照尚未验证，数据库升级已停止，原数据保持不变')
+        await v8Writer(transaction, permit)
+      })
+    this.version(9)
+      .stores(V9_SCHEMA)
+      .upgrade(async (transaction) => {
+        const permit = this.migrationPermit
+        if (!permit) throw new Error('升级前安全快照尚未验证，数据库升级已停止，原数据保持不变')
+        await v9Writer(transaction, permit)
+      })
     this.on('populate', async () => {
       await this.subjects.bulkAdd(subjects)
       await this.subjectParts.bulkAdd(subjectParts)
@@ -176,6 +224,7 @@ export class StudyDatabase extends Dexie {
       await this.quoteDetails.bulkAdd(extension.details)
       await this.experienceSettings.add(extension.settings)
       const now = new Date().toISOString()
+      await this.rewardPolicy.add(initialPolicy(now))
       await this.datasetMeta.add({ id: 'dataset', datasetId: crypto.randomUUID(), createdAt: now })
       await this.migrationHistory.add({
         id: crypto.randomUUID(),

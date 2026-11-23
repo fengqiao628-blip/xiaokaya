@@ -28,6 +28,8 @@ import {
   FolderOpen,
   CircleHelp,
   BarChart3,
+  NotebookPen,
+  Gift,
 } from 'lucide-react'
 import { study } from '../../services/study'
 import {
@@ -41,6 +43,7 @@ import {
 import { actualSeconds, encouragement } from '../../domain/statistics'
 import { TASK_LABELS, type Task } from '../../domain/models'
 import { Companion, companions } from '../../companions/Companion'
+import { CompanionPreview } from '../../companions/CompanionPreview'
 import { companionVisualState } from '../../companions/state'
 import { EncouragementCard } from '../../companions/EncouragementCard'
 import { ExperienceProvider } from '../../companions/ExperienceProvider'
@@ -60,14 +63,27 @@ import { FocusPanel } from '../../features/learning/FocusPanel'
 import { LearningPanel } from '../../features/learning/LearningPanel'
 import { StatisticsWorkspace } from '../../features/statistics/StatisticsWorkspace'
 import { PracticeWorkspace } from '../../features/practice/PracticeWorkspace'
+import { DiaryWorkspace } from '../../features/diary/DiaryWorkspace'
 import { companionSummary } from '../../domain/analytics'
 import { clockText, intervalMs, unfinishedFocus } from '../../domain/learning-time'
+import { AppearanceControls, useAppearance } from '../../appearance/AppearanceProvider'
+import { SpringPetals } from '../../appearance/SpringPetals'
+import { SpringLandscape, SpringCanopy, SpringPicnic } from '../../appearance/SpringScenery'
+import { SummerLandscape } from '../../appearance/SummerScenery'
+import { AutumnLandscape, AutumnReadingCorner } from '../../appearance/AutumnScenery'
+import { AutumnLeaves } from '../../appearance/AutumnLeaves'
+import { WinterLandscape } from '../../appearance/WinterScenery'
+import { SPRING_PREVIEW_LABEL, SPRING_PREVIEW_ID } from '../../appearance/preview'
+import { RewardsWorkspace } from '../../rewards/RewardsWorkspace'
+import { useRewardBackground, RewardHomeBackground } from '../../rewards/RewardArt'
 
 const workspacePages = {
   overview: { label: '学习总览', title: '学习总览' },
   curriculum: { label: '我的科目', title: '我的年度科目档案' },
   planner: { label: '学习日历', title: '学习计划与日历' },
   learning: { label: '学习记录与计时', title: '学习记录与计时' },
+  diary: { label: '学习日记', title: '学习日记' },
+  rewards: { label: '奖励与纪念', title: '奖励与纪念' },
   statistics: { label: '学习统计与进度', title: '学习统计与进度' },
   practice: { label: '练习、错题与模拟', title: '练习、错题与历年报告' },
   companions: { label: '学习伙伴', title: '选一位学习伙伴' },
@@ -165,12 +181,15 @@ export function App() {
 }
 
 function Dashboard() {
+  const { season } = useAppearance()
+  const customBackground = useRewardBackground()
   const data = useLiveQuery(readDashboard, [])
   const [today, setToday] = useState(todayKey())
   const [date, setDate] = useState(todayKey())
   const [page, setPage] = useState<WorkspacePage>('overview')
   const [modal, setModal] = useState<'subjects' | 'task' | 'focus' | null>(null)
   const pageTitle = useRef<HTMLHeadingElement>(null)
+  const springBranch = useRef<HTMLImageElement>(null)
   const [restoreEpoch, setRestoreEpoch] = useState(0)
   const [curriculumCycleId, setCurriculumCycleId] = useState<string>()
   const [editing, setEditing] = useState<Task | undefined>()
@@ -328,6 +347,12 @@ function Dashboard() {
   const focusPreview = workingFocus ? focus.preview(workingFocus) : null
   const companionState = companionVisualState(focusPreview, feedback.state)
   const currentPet = companions.find((item) => item.id === preferences.companionId) ?? companions[0]
+  const nextTask = tasks.find(
+    (task) =>
+      task.plannedDate === today &&
+      unfinished(task) &&
+      active.some((cycle) => cycle.id === task.cycleId),
+  )
   const dayTasks = tasks
     .filter((task) => task.plannedDate === date)
     .sort((a, b) => a.createdAt.localeCompare(b.createdAt))
@@ -413,6 +438,8 @@ function Dashboard() {
                 ['curriculum', <BookOpen size={19} />],
                 ['planner', <CalendarDays size={19} />],
                 ['learning', <Clock3 size={19} />],
+                ['diary', <NotebookPen size={19} />],
+                ['rewards', <Gift size={19} />],
                 ['statistics', <BarChart3 size={19} />],
                 ['practice', <Pencil size={19} />],
                 ['companions', <PawPrint size={19} />],
@@ -423,6 +450,7 @@ function Dashboard() {
               <button
                 key={target}
                 className={`nav-item ${page === target ? 'active' : ''}`}
+                data-workspace={target}
                 aria-current={page === target ? 'page' : undefined}
                 aria-label={target === 'planner' ? '学习日历与周计划' : undefined}
                 disabled={busy}
@@ -489,7 +517,17 @@ function Dashboard() {
           <header className="topbar">
             <div className="breadcrumb">
               我的学习空间 <span>/</span> <b>{workspacePages[page].label}</b>
+              {desktop.environment !== 'production' && page !== 'rewards' && (
+                <span
+                  className="preview-version"
+                  aria-label="当前预览版本"
+                  data-revision={SPRING_PREVIEW_ID}
+                >
+                  {SPRING_PREVIEW_LABEL}
+                </span>
+              )}
             </div>
+            <AppearanceControls />
             <div className="saved-state" role="status">
               <ShieldCheck size={15} />
               {busy ? '正在保存…' : '已保存在本机'}
@@ -553,7 +591,28 @@ function Dashboard() {
                 </button>
               </section>
 
-              <section className="hero-card" aria-label="每日陪伴">
+              <section
+                className={`hero-card seasonal-garden ${season}-garden`}
+                aria-label="每日陪伴"
+                data-custom-background={Boolean(customBackground?.image)}
+              >
+                {customBackground?.image ? (
+                  <RewardHomeBackground item={customBackground} />
+                ) : season === 'winter' ? (
+                  <WinterLandscape />
+                ) : season === 'summer' ? (
+                  <SummerLandscape />
+                ) : season === 'autumn' ? (
+                  <AutumnLandscape />
+                ) : (
+                  <SpringLandscape />
+                )}
+                {!customBackground && season === 'spring' && (
+                  <SpringPetals branchRef={springBranch} />
+                )}
+                {!customBackground && season === 'autumn' && (
+                  <AutumnLeaves branchRef={springBranch} />
+                )}
                 <div className="hero-copy">
                   <div className="section-kicker">
                     <Sparkles size={15} />
@@ -580,8 +639,30 @@ function Dashboard() {
                       打开励志语库
                     </button>
                   </div>
+                  {nextTask && !workingFocus && (
+                    <div className="hero-study-entry">
+                      <button
+                        className="button primary"
+                        aria-label="开始今天的学习"
+                        disabled={busy}
+                        onClick={() => openFocus(nextTask)}
+                      >
+                        <Clock3 size={16} />
+                        开始学习
+                      </button>
+                      <span>
+                        <small>接下来</small>
+                        <strong>{nextTask.title}</strong>
+                      </span>
+                    </div>
+                  )}
                 </div>
                 <div className="hero-pet">
+                  {!customBackground && (season === 'spring' || season === 'autumn') && (
+                    <SpringCanopy branchRef={springBranch} />
+                  )}
+                  {!customBackground && season === 'spring' && <SpringPicnic />}
+                  {!customBackground && season === 'autumn' && <AutumnReadingCorner />}
                   <span className="pet-spark s1">✦</span>
                   <span className="pet-spark s2">✧</span>
                   <Companion id={preferences.companionId} state={companionState} interactive />
@@ -957,6 +1038,16 @@ function Dashboard() {
                 </h1>
               </header>
               <div className="workspace-surface">
+                {page === 'diary' && <DiaryWorkspace key={restoreEpoch} />}
+                {page === 'rewards' && (
+                  <RewardsWorkspace
+                    key={restoreEpoch}
+                    data={data}
+                    run={run}
+                    busy={busy}
+                    onOverview={() => navigate('overview')}
+                  />
+                )}
                 {page === 'quotes' && <QuotesWorkspace data={data} run={run} busy={busy} />}
                 {page === 'practice' && (
                   <PracticeWorkspace
@@ -1033,6 +1124,7 @@ function Dashboard() {
                     <p className="modal-description">
                       每一位都愿意陪你慢慢学。更换伙伴不会改变学习数据。
                     </p>
+                    <CompanionPreview id={preferences.companionId} />
                     <div className="companion-grid">
                       {companions.map((animal) => (
                         <button
@@ -1071,7 +1163,7 @@ function Dashboard() {
                     <div className="notice">
                       <ShieldCheck size={18} />
                       <p>
-                        新增练习记录、错题复习、模拟考试与版本化年度冻结报告。模拟计时复用原有确认学习记录，成绩与掌握程度由你记录。保留Serena自然女声、200条每日语句、120条状态鼓励，以及伙伴阅读、小憩和鼓掌动作。数据库V7新增六张表，完整JSON包含所有新旧记录；升级前保留并验证V6保护备份。旧0.7.4不能直接读取V7，回退需要保留的V6备份。请定期导出完整备份。
+                        新增小鸭币、奖励商店、搭配衣橱和备考纪念册，正式通关礼与现实奖励券陪你记录进步。完整JSON备份包含钱包、所有权、搭配、纪念与原有学习资料；旧数据升级前会自动保存并校验保护快照。
                       </p>
                     </div>
                     <dl>

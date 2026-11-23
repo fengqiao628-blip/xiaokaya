@@ -1,0 +1,214 @@
+/* Full illustrated frames keep the approved anatomy, cloth and accessories intact. */
+.companion-art[data-renderer='illustration'][data-wardrobe] .pet-motion {
+  animation: none;
+}
+.companion-art[data-renderer='illustration'][data-wardrobe][data-reaction='click'] .pet-motion {
+  animation: pet-greet 0.65s ease-in-out 2;
+}
+.spring-dog-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+}
+.dog-illustration {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.dog-frame {
+  opacity: 0;
+}
+.dog-frame[data-first='true'] {
+  opacity: 1;
+}
+.dog-sleep-signs {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  color: var(--green);
+}
+.dog-sleep-z {
+  position: absolute;
+  left: calc(7% + var(--z-index) * max(15px, 7.5cqw));
+  top: calc(24% - var(--z-index) * 4%);
+  font-size: clamp(12px, calc(6cqw + var(--z-index) * 0.8px), 22px);
+  font-weight: 650;
+  line-height: 1;
+  opacity: 0.6;
+  animation:
+    dog-sleep-z-float 3s ease-in-out infinite,
+    dog-sleep-z-fade 3s ease-in-out var(--sleep-delay) infinite;
+}
+@keyframes dog-sleep-z-float {
+  0%,
+  100% {
+    transform: translate(0, 2px);
+  }
+  50% {
+    transform: translate(-4px, -10px);
+  }
+}
+@keyframes dog-sleep-z-fade {
+  0%,
+  100% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.8;
+  }
+  70% {
+    opacity: 0.65;
+  }
+}
+.companion-art[data-renderer='illustration']:not([data-state='rest']) .dog-frame {
+  animation: var(--frame-animation) var(--frame-duration) step-end var(--frame-delay) infinite;
+}
+.companion-art[data-renderer='illustration'][data-state='idle'] .dog-illustration,
+.companion-art[data-renderer='illustration'][data-state='study'] .dog-illustration {
+  animation: dog-illustration-breathe 4.8s ease-in-out infinite;
+}
+.companion-art[data-renderer='illustration'][data-state='rest'] .dog-illustration {
+  animation: dog-sleep-breathe 4.2s ease-in-out infinite;
+  transform-origin: 50% 85%;
+}
+@keyframes dog-frame-cycle {
+  0% {
+    opacity: 1;
+  }
+  12.5%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-illustration-breathe {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-0.7px);
+  }
+}
+/* Start a visible page turn promptly, then settle back into reading. */
+@keyframes dog-study-0 {
+  0%,
+  3.999%,
+  28%,
+  100% {
+    opacity: 1;
+  }
+  4%,
+  27.999% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-1 {
+  0%,
+  3.999% {
+    opacity: 0;
+  }
+  4%,
+  7.428% {
+    opacity: 1;
+  }
+  7.429%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-2 {
+  0%,
+  7.428% {
+    opacity: 0;
+  }
+  7.429%,
+  10.857% {
+    opacity: 1;
+  }
+  10.858%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-3 {
+  0%,
+  10.857% {
+    opacity: 0;
+  }
+  10.858%,
+  14.286% {
+    opacity: 1;
+  }
+  14.287%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-4 {
+  0%,
+  14.286% {
+    opacity: 0;
+  }
+  14.287%,
+  17.715% {
+    opacity: 1;
+  }
+  17.716%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-5 {
+  0%,
+  17.715% {
+    opacity: 0;
+  }
+  17.716%,
+  21.144% {
+    opacity: 1;
+  }
+  21.145%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-6 {
+  0%,
+  21.144% {
+    opacity: 0;
+  }
+  21.145%,
+  24.573% {
+    opacity: 1;
+  }
+  24.574%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-study-7 {
+  0%,
+  24.573% {
+    opacity: 0;
+  }
+  24.574%,
+  27.999% {
+    opacity: 1;
+  }
+  28%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes dog-sleep-breathe {
+  0%,
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    transform: translateY(-0.5px) scaleY(1.012);
+  }
+}

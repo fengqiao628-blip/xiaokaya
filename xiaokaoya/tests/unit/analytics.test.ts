@@ -418,7 +418,7 @@ describe('V5 preservation and backup recomputation', () => {
     })
     expect(await fingerprint(await readPayload(d), true)).toBe(before)
     expect(d.verno).toBe(DATABASE_VERSION)
-    expect(DATABASE_VERSION).toBe(7)
+    expect(DATABASE_VERSION).toBe(9)
     const backup = JSON.stringify(await makeBackup(payload, '0.7.0', 'export'))
     await learning.setStatus((await d.studySessions.get(manualId))!, 'voided', '统计回滚测试')
     expect(report(await getData()).summary.actual).toBe(60)

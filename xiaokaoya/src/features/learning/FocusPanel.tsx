@@ -247,7 +247,7 @@ export function FocusPanel({
     )
   const state = companionVisualState(timer, task?.status === 'completed' ? 'celebrate' : 'idle')
   return (
-    <div className="focus-panel">
+    <div className="focus-panel" data-status={timer.status}>
       <div className={`focus-face ${timer.status}`}>
         <Companion id={data.preferences?.companionId ?? 'duck'} state={state} interactive />
         <div>
@@ -262,16 +262,6 @@ export function FocusPanel({
           </p>
         </div>
       </div>
-      <EncouragementCard
-        tasks={data.tasks}
-        timers={data.focusTimers}
-        today={todayKey()}
-        companion={
-          companions.find((pet) => pet.id === data.preferences?.companionId) ?? companions[0]
-        }
-        restoreEpoch={0}
-        label="本次学习的小声鼓励"
-      />
       <div className="focus-clock" aria-label="倒计时剩余时间">
         {clockText(timer.targetSeconds - total)}
       </div>
@@ -316,15 +306,34 @@ export function FocusPanel({
           <p className="learning-hint">
             暂停与等待时间未计入。异常中断保留最后可靠检查点；倒计时结束不会自动完成任务。
           </p>
-          <div className="learning-actions">
-            <button
-              className="button outline"
-              disabled={busy || total >= timer.targetSeconds}
-              onClick={() => run(() => focus.resume(current), '已继续本次学习')}
-            >
-              继续本次
-            </button>
-          </div>
+          <section className="focus-review-controls" aria-label="核对并保存本段">
+            <label className="learning-check">
+              <input
+                type="checkbox"
+                checked={confirmed}
+                onChange={(e) => setConfirmed(e.target.checked)}
+              />
+              我已核对有效学习片段，确认保存实际时长
+            </label>
+            <div className="learning-actions">
+              <button
+                className="button primary"
+                disabled={busy || !confirmed || total < 1}
+                onClick={() =>
+                  run(() => focus.save(current, notes), '实际学习已保存；任务完成情况由你单独设置')
+                }
+              >
+                保存实际时长
+              </button>
+              <button
+                className="button outline"
+                disabled={busy || total >= timer.targetSeconds}
+                onClick={() => run(() => focus.resume(current), '已继续本次学习')}
+              >
+                继续本次
+              </button>
+            </div>
+          </section>
           <label className="field">
             学习备注（选填）
             <textarea
@@ -334,23 +343,6 @@ export function FocusPanel({
               onChange={(e) => setNotes(e.target.value)}
             />
           </label>
-          <label className="learning-check">
-            <input
-              type="checkbox"
-              checked={confirmed}
-              onChange={(e) => setConfirmed(e.target.checked)}
-            />
-            我已核对有效学习片段，确认保存实际时长
-          </label>
-          <button
-            className="button primary"
-            disabled={busy || !confirmed || total < 1}
-            onClick={() =>
-              run(() => focus.save(current, notes), '实际学习已保存；任务完成情况由你单独设置')
-            }
-          >
-            保存实际时长
-          </button>
           <div className="focus-discard">
             <label className="learning-check">
               <input
@@ -407,6 +399,19 @@ export function FocusPanel({
           </button>
         </>
       )}
+      <details className="focus-encouragement">
+        <summary>伙伴的小声鼓励</summary>
+        <EncouragementCard
+          tasks={data.tasks}
+          timers={data.focusTimers}
+          today={todayKey()}
+          companion={
+            companions.find((pet) => pet.id === data.preferences?.companionId) ?? companions[0]
+          }
+          restoreEpoch={0}
+          label="本次学习的小声鼓励"
+        />
+      </details>
       <details className="focus-intervals">
         <summary>查看有效学习片段 · {timer.intervals.length}段</summary>
         {timer.intervals.length ? (

@@ -1,0 +1,93 @@
+{
+  "reports": [
+    {
+      "id": "bear",
+      "maxLengthError": 7.815970093361102e-14,
+      "maxHandStepPerMillisecond": 0.4575060491023145,
+      "maxElbowStepPerMillisecond": 0.49388584340931324,
+      "minReach": 37.456882197972945,
+      "maxReach": 101.3928005333712,
+      "bodyTransform": [
+        13.495495495495504,
+        21.081081081081095,
+        0.38738738738738737
+      ],
+      "book": [
+        256,
+        332.5405405405405
+      ]
+    },
+    {
+      "id": "rabbit",
+      "maxLengthError": 8.526512829121202e-14,
+      "maxHandStepPerMillisecond": 0.4575060491023145,
+      "maxElbowStepPerMillisecond": 0.6271603757244639,
+      "minReach": 29.949296559507008,
+      "maxReach": 99.56153875869938,
+      "bodyTransform": [
+        35.64848484848483,
+        52.65757575757573,
+        0.3747474747474748
+      ],
+      "book": [
+        256,
+        331.46969696969694
+      ]
+    },
+    {
+      "id": "dog",
+      "maxLengthError": 7.815970093361102e-14,
+      "maxHandStepPerMillisecond": 0.4575060491023434,
+      "maxElbowStepPerMillisecond": 0.4938858434093286,
+      "minReach": 37.456882197972945,
+      "maxReach": 101.3928005333712,
+      "bodyTransform": [
+        30.81395348837208,
+        56.56558139534883,
+        0.3572093023255814
+      ],
+      "book": [
+        263,
+        316.2567441860465
+      ]
+    },
+    {
+      "id": "pig",
+      "maxLengthError": 7.815970093361102e-14,
+      "maxHandStepPerMillisecond": 0.4575060491023434,
+      "maxElbowStepPerMillisecond": 1.3876771136823547,
+      "minReach": 13.92838827718412,
+      "maxReach": 102.46864628222359,
+      "bodyTransform": [
+        12.810471204188502,
+        33.01570680628271,
+        0.38848167539267014
+      ],
+      "book": [
+        256,
+        310.3916230366492
+      ]
+    },
+    {
+      "id": "panda",
+      "maxLengthError": 7.815970093361102e-14,
+      "maxHandStepPerMillisecond": 0.45750604910228565,
+      "maxElbowStepPerMillisecond": 0.6069348025697205,
+      "minReach": 31.1052799168534,
+      "maxReach": 99.6518941114518,
+      "bodyTransform": [
+        28.137420718816088,
+        67.1141649048626,
+        0.3657505285412262
+      ],
+      "book": [
+        256,
+        308.50951374207193
+      ]
+    }
+  ],
+  "continuousRigStates": 5,
+  "unchangedOtherStates": 23,
+  "formalCatalogChanged": false,
+  "artApproved": false
+}

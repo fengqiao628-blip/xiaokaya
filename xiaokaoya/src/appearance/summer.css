@@ -1,0 +1,245 @@
+html[data-season='summer'] {
+  --page: #edf6ff;
+  --cream: #fbfdff;
+  --surface-soft: #e7f1fb;
+  --text: #294f6c;
+  --text-strong: #153951;
+  --muted: #486a83;
+  --green: #245f90;
+  --line: #cedeef;
+  --accent-soft: #d5e8fa;
+  --hero: #cceaff;
+  --blush: #deefff;
+  --focus: #438cbe;
+  --sidebar: #e9f4ff;
+}
+html[data-season='summer'][data-color-mode='night'] {
+  --page: #0f1d37;
+  --cream: #1b2e4b;
+  --surface-soft: #223a5a;
+  --text: #dce9fc;
+  --text-strong: #f3f7ff;
+  --muted: #bacde7;
+  --green: #c3dcff;
+  --line: #395475;
+  --accent-soft: #2d4a6a;
+  --hero: #142e5a;
+  --blush: #234974;
+  --focus: #a7ccff;
+  --sidebar: #152640;
+}
+html[data-season='summer'] .sidebar {
+  background: var(--sidebar);
+}
+html[data-season='summer'] .sidebar-note {
+  background: var(--accent-soft);
+  border-color: var(--line);
+}
+html[data-season='summer'] .day-button.selected {
+  background: var(--accent-soft);
+  border-color: var(--line);
+}
+html[data-season='summer'] :is(.day-button.selected > strong, .day-button, .day-button strong) {
+  color: var(--muted);
+}
+html[data-season='summer'] .segmented > button.selected {
+  border-bottom-color: var(--green);
+}
+html[data-season='summer'] .page-heading h1 > span {
+  color: var(--focus);
+}
+html[data-season='summer'] :is(.empty-tasks h3, .empty-subjects strong) {
+  color: var(--text-strong);
+}
+html[data-season='summer'] :is(.empty-tasks p, .empty-subjects p, .date-picker) {
+  color: var(--muted);
+}
+html[data-season='summer'] .toast:not(.error) {
+  color: var(--text-strong);
+  background: var(--cream);
+}
+html[data-season='summer'] .button.primary {
+  background: #347aaf;
+  color: #fff;
+}
+html[data-season='summer'][data-color-mode='night'] .button.primary {
+  background: #d8e7fc;
+  color: #173451;
+}
+html[data-season='summer'] .companion-preview {
+  background:
+    radial-gradient(ellipse at 95% 5%, var(--accent-soft), transparent 70%), var(--surface-soft);
+}
+html[data-season='summer'] .hero-card.summer-garden {
+  background: var(--hero);
+}
+html[data-season='summer'] .hero-card .hero-pet::before {
+  background: #254d7126;
+}
+html[data-season='summer'] .hero-copy {
+  text-shadow: 0 1px 2px #f4faff66;
+}
+html[data-season='summer'][data-color-mode='night'] .hero-copy {
+  text-shadow: 0 1px 3px #07152b80;
+}
+.summer-landscape {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--hero);
+}
+.summer-scene-plane {
+  position: absolute;
+  inset: 0;
+}
+.summer-scenery-image,
+.ocean-waves {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.summer-scenery-image {
+  object-fit: fill;
+}
+.ocean-waves {
+  mask-image: linear-gradient(90deg, #000 68%, transparent 86%);
+}
+.summer-landscape::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #e5f3ff35, transparent 65%);
+}
+html[data-color-mode='night'] .summer-landscape::after {
+  background: linear-gradient(90deg, #071d3d20, transparent 65%);
+}
+.summer-wavefront {
+  transform-box: view-box;
+  transform-origin: 0 433px;
+  animation: summer-surf 9s linear var(--wave-delay) infinite;
+  opacity: 0;
+}
+.wave-wash {
+  fill: #c5efff;
+  opacity: 0.3;
+}
+.wave-foam-soft {
+  fill: none;
+  stroke: #effcff;
+  stroke-width: 25;
+  opacity: 0.48;
+}
+.wave-foam-body {
+  fill: #f5fcff;
+  opacity: 0.58;
+}
+.wave-foam-rear {
+  fill: none;
+  stroke: #edfbff;
+  stroke-width: 2;
+  stroke-dasharray: 11 7 21 10 6 8;
+  stroke-linecap: round;
+  opacity: 0.68;
+}
+.wave-foam {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 5.5;
+  stroke-linecap: round;
+  opacity: 0.97;
+}
+.wave-foam-pockets ellipse {
+  fill: #83bedc;
+  fill-opacity: 0.22;
+  stroke: #fff;
+  stroke-width: 0.8;
+  stroke-opacity: 0.6;
+}
+.wave-foam-spark {
+  fill: #fff;
+  opacity: 0.8;
+}
+html[data-color-mode='night'] .ocean-waves {
+  opacity: 0.78;
+}
+@keyframes summer-surf {
+  0% {
+    transform: translate(-8px, -112px) scaleY(0.45);
+    opacity: 0;
+  }
+  14% {
+    transform: translate(-6px, -92px) scaleY(0.55);
+    opacity: 0.6;
+  }
+  52% {
+    transform: translate(0, -32px) scaleY(0.85);
+    opacity: 1;
+  }
+  74% {
+    transform: translate(6px, 12px) scaleY(1.03);
+    opacity: 0.95;
+  }
+  86% {
+    transform: translate(3px, 5px) scaleY(1.08);
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate(0, -18px) scaleY(1.12);
+    opacity: 0;
+  }
+}
+.ocean-waves[data-enabled='false'] .summer-wavefront,
+.summer-landscape[data-motion='off'] .summer-wavefront {
+  animation: none;
+  opacity: 0;
+}
+.ocean-waves[data-enabled='false'],
+.summer-landscape[data-motion='off'] .ocean-waves {
+  display: none;
+}
+@media (max-width: 650px) {
+  .summer-scene-plane {
+    inset: auto 0 0 auto;
+    width: 1080px;
+    height: 360px;
+    mask-image: linear-gradient(to bottom, transparent, #000 24%);
+  }
+  .summer-landscape {
+    background: linear-gradient(var(--hero), #bce4ff);
+  }
+  html[data-color-mode='night'] .summer-landscape {
+    background: #123368;
+  }
+  .summer-landscape::after {
+    background: linear-gradient(to bottom, var(--hero), transparent 55%);
+  }
+  html[data-color-mode='night'] .summer-landscape::after {
+    background: linear-gradient(to bottom, #123368, transparent 55%);
+  }
+}
+@media (max-width: 380px) {
+  html[data-season='summer'] .page-heading {
+    flex-direction: column;
+  }
+  html[data-season='summer'] .page-heading > .button {
+    align-self: flex-end;
+    margin-top: 0;
+    min-height: 44px;
+  }
+  html[data-season='summer'] .page-heading p {
+    max-width: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .summer-landscape[data-motion='system'] .ocean-waves {
+    display: none;
+  }
+  .summer-landscape[data-motion='system'] .summer-wavefront {
+    animation: none;
+    opacity: 0;
+  }
+}

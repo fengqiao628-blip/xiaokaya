@@ -2,6 +2,8 @@ import type { CycleExamStatus } from '../domain/models'
 import type { BackupData, DatasetMeta, MigrationRecord } from './backup'
 import { v6Extension } from '../data/experience-defaults'
 import type { Quote } from '../domain/models'
+import { DATABASE_VERSION } from './identity'
+import { REWARD_TABLES, initialPolicy } from '../rewards/models'
 
 export function defaultCycleStatus(id: string, timestamp: string): CycleExamStatus {
   return {
@@ -62,7 +64,13 @@ export function upgradePayload(
     data.mockExams = []
     data.mockExamQuestions = []
     data.reportSnapshots = []
-    data.migrationHistory.push(record as unknown as Record<string, unknown>)
   }
+  if (fromVersion < 8) data.diaryEntries = []
+  if (fromVersion < 9) {
+    for (const name of REWARD_TABLES) data[name] = []
+    data.rewardPolicy = [initialPolicy(record.appliedAt) as unknown as Record<string, unknown>]
+  }
+  if (fromVersion < DATABASE_VERSION)
+    data.migrationHistory.push(record as unknown as Record<string, unknown>)
   return data
 }

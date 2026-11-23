@@ -1,0 +1,2239 @@
+{
+  "theme": "冬·新岁",
+  "version": "20261119-r2b",
+  "animals": {
+    "duck": {
+      "name": "阿鸭",
+      "costume": "MALE YELLOW DUCK, Ming-inspired BOY: plain round red cap with simple gold disc, short straight red wrap robe, flat leather belt, TWO VISIBLE DARK TROUSER LEGS, yellow webbed feet. No skirt, pleats, head flowers or waist bow.",
+      "home": "Both wings each hold one red envelope throughout: right wing (viewer left) holds 福 envelope and reaches toward viewer, offered envelope grows slightly with perspective; left wing keeps second floral envelope near chest. Four poses: hold two, begin reaching, fully offer with smile, ease halfway back. No waving.",
+      "path": "assets/duck-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "1fce81a76a548d608596e9d8b22f7e0a84305e9f501ab37cdbab023c6a8c143e",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              284,
+              279
+            ],
+            "viewBox": [
+              -10.286,
+              -7.286,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              284,
+              0,
+              279,
+              279
+            ],
+            "viewBox": [
+              258.214,
+              -8.286,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              563,
+              0,
+              275,
+              279
+            ],
+            "viewBox": [
+              535.714,
+              -7.286,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              838,
+              0,
+              284,
+              279
+            ],
+            "viewBox": [
+              808.714,
+              -7.286,
+              292.571,
+              292.571
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              279,
+              284,
+              283
+            ],
+            "viewBox": [
+              -6.536,
+              268.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              284,
+              279,
+              279,
+              284
+            ],
+            "viewBox": [
+              268.964,
+              269.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              563,
+              279,
+              275,
+              284
+            ],
+            "viewBox": [
+              546.464,
+              270.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              838,
+              279,
+              284,
+              284
+            ],
+            "viewBox": [
+              823.964,
+              269.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              562,
+              284,
+              290
+            ],
+            "viewBox": [
+              -2.536,
+              552.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              284,
+              563,
+              279,
+              291
+            ],
+            "viewBox": [
+              270.464,
+              552.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              563,
+              563,
+              275,
+              290
+            ],
+            "viewBox": [
+              545.964,
+              553.214,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              838,
+              563,
+              284,
+              292
+            ],
+            "viewBox": [
+              824.464,
+              553.214,
+              300.571,
+              300.571
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              852,
+              284,
+              237
+            ],
+            "viewBox": [
+              -8.429,
+              781.071,
+              302.857,
+              302.857
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              284,
+              854,
+              279,
+              236
+            ],
+            "viewBox": [
+              272.571,
+              782.071,
+              302.857,
+              302.857
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              563,
+              853,
+              275,
+              236
+            ],
+            "viewBox": [
+              548.571,
+              782.071,
+              302.857,
+              302.857
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              838,
+              855,
+              284,
+              234
+            ],
+            "viewBox": [
+              825.571,
+              782.071,
+              302.857,
+              302.857
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1089,
+              284,
+              313
+            ],
+            "viewBox": [
+              -8,
+              1093.5,
+              296,
+              296
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              284,
+              1090,
+              279,
+              312
+            ],
+            "viewBox": [
+              272.5,
+              1093.5,
+              296,
+              296
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              563,
+              1089,
+              275,
+              313
+            ],
+            "viewBox": [
+              547,
+              1093.5,
+              296,
+              296
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              838,
+              1089,
+              284,
+              313
+            ],
+            "viewBox": [
+              830,
+              1093.5,
+              296,
+              296
+            ]
+          }
+        ]
+      }
+    },
+    "cat": {
+      "name": "奶糖",
+      "costume": "ORANGE CAT, Tang-inspired red high-waisted flowing skirt, half-sleeve outer layer, pale gold shoulder stole, small golden plum ear ornament, koi brocade pouch. Ears and curled tail visible.",
+      "home": "Eat candied hawthorn: 1 hold a five-fruit red skewer by face; 2 tilt head and bring top fruit to mouth; 3 small nibble with happy eyes and slight tail curl; 4 ease skewer away. Keep the skewer complete.",
+      "path": "assets/cat-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "c694954bbbb4b4686b76c2ce7816e3ffeef843cabe2a7acd55c4478031804ff7",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              283,
+              281
+            ],
+            "viewBox": [
+              -15.036,
+              -12.786,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              283,
+              0,
+              277,
+              283
+            ],
+            "viewBox": [
+              264.964,
+              -12.786,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              560,
+              0,
+              276,
+              282
+            ],
+            "viewBox": [
+              541.464,
+              -12.786,
+              300.571,
+              300.571
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              836,
+              0,
+              286,
+              281
+            ],
+            "viewBox": [
+              822.464,
+              -13.786,
+              300.571,
+              300.571
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              281,
+              283,
+              279
+            ],
+            "viewBox": [
+              7.607,
+              271.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              283,
+              283,
+              277,
+              277
+            ],
+            "viewBox": [
+              282.607,
+              271.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              560,
+              282,
+              276,
+              278
+            ],
+            "viewBox": [
+              558.107,
+              271.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              836,
+              281,
+              286,
+              279
+            ],
+            "viewBox": [
+              839.107,
+              271.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              560,
+              283,
+              288
+            ],
+            "viewBox": [
+              1.607,
+              555.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              283,
+              560,
+              277,
+              289
+            ],
+            "viewBox": [
+              281.607,
+              555.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              560,
+              560,
+              276,
+              290
+            ],
+            "viewBox": [
+              558.107,
+              555.857,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              836,
+              560,
+              286,
+              289
+            ],
+            "viewBox": [
+              839.107,
+              554.857,
+              290.286,
+              290.286
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              848,
+              283,
+              247
+            ],
+            "viewBox": [
+              -1.679,
+              803.821,
+              282.857,
+              282.857
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              283,
+              849,
+              277,
+              247
+            ],
+            "viewBox": [
+              278.321,
+              803.821,
+              282.857,
+              282.857
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              560,
+              850,
+              276,
+              246
+            ],
+            "viewBox": [
+              554.821,
+              803.821,
+              282.857,
+              282.857
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              836,
+              849,
+              286,
+              247
+            ],
+            "viewBox": [
+              835.821,
+              803.821,
+              282.857,
+              282.857
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1095,
+              283,
+              307
+            ],
+            "viewBox": [
+              -1.75,
+              1101,
+              288,
+              288
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              283,
+              1096,
+              277,
+              306
+            ],
+            "viewBox": [
+              281.75,
+              1103,
+              288,
+              288
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              560,
+              1096,
+              276,
+              306
+            ],
+            "viewBox": [
+              556.25,
+              1103,
+              288,
+              288
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              836,
+              1096,
+              286,
+              306
+            ],
+            "viewBox": [
+              835.75,
+              1102,
+              288,
+              288
+            ]
+          }
+        ]
+      }
+    },
+    "bear": {
+      "name": "栗子",
+      "costume": "Warm biscuit/light-caramel BROWN TEDDY BEAR with warm cream muzzle/ear interiors, muted vermilion/brick-red Han straight wrap robe and matching headwrap, matte pale-gold borders, flat belt, book pouch, round gold glasses. Medium lightness between original dark and rejected overly bright versions; no pale yellow/glowing fur or dark chocolate overall cast.",
+      "home": "Lift a red diamond 福 paper: 1 hold at chest; 2 gently raise; 3 pleased little nod/happy eyes; 4 lower slightly to first pose. Hands grasp two lower corners; 福 stays legible.",
+      "path": "assets/bear-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "9e89922216a3e25d2e7357ee0fd33e8119ff61039be3f01147ce3c8346ac9b95",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              289,
+              281
+            ],
+            "viewBox": [
+              -6.536,
+              -5.286,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              289,
+              0,
+              272,
+              281
+            ],
+            "viewBox": [
+              273.964,
+              -4.286,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              561,
+              0,
+              273,
+              281
+            ],
+            "viewBox": [
+              546.464,
+              -4.286,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              834,
+              0,
+              288,
+              281
+            ],
+            "viewBox": [
+              825.464,
+              -5.286,
+              292.571,
+              292.571
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              281,
+              289,
+              278
+            ],
+            "viewBox": [
+              -9.679,
+              270.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              289,
+              281,
+              272,
+              279
+            ],
+            "viewBox": [
+              270.821,
+              271.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              561,
+              281,
+              273,
+              279
+            ],
+            "viewBox": [
+              543.321,
+              271.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              834,
+              281,
+              288,
+              279
+            ],
+            "viewBox": [
+              823.821,
+              271.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              559,
+              289,
+              292
+            ],
+            "viewBox": [
+              -9.679,
+              551.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              289,
+              560,
+              272,
+              294
+            ],
+            "viewBox": [
+              270.821,
+              551.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              561,
+              560,
+              273,
+              292
+            ],
+            "viewBox": [
+              543.321,
+              551.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              834,
+              560,
+              288,
+              294
+            ],
+            "viewBox": [
+              823.821,
+              551.571,
+              294.857,
+              294.857
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              851,
+              289,
+              244
+            ],
+            "viewBox": [
+              -15.036,
+              770.464,
+              320.571,
+              320.571
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              289,
+              854,
+              272,
+              241
+            ],
+            "viewBox": [
+              265.464,
+              771.464,
+              320.571,
+              320.571
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              561,
+              852,
+              273,
+              242
+            ],
+            "viewBox": [
+              537.964,
+              770.464,
+              320.571,
+              320.571
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              834,
+              854,
+              288,
+              240
+            ],
+            "viewBox": [
+              818.464,
+              771.464,
+              320.571,
+              320.571
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1095,
+              289,
+              307
+            ],
+            "viewBox": [
+              -11.679,
+              1097.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              289,
+              1095,
+              272,
+              307
+            ],
+            "viewBox": [
+              268.821,
+              1097.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              561,
+              1094,
+              273,
+              308
+            ],
+            "viewBox": [
+              541.321,
+              1097.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              834,
+              1094,
+              288,
+              308
+            ],
+            "viewBox": [
+              821.821,
+              1097.571,
+              294.857,
+              294.857
+            ]
+          }
+        ]
+      }
+    },
+    "rabbit": {
+      "name": "糯糯",
+      "costume": "WHITE RABBIT, Song-inspired narrow-sleeve long straight open-front red beizi, gold vertical floral borders, coral inner top and red skirt, tiny golden plum pin on one long ear.",
+      "home": "Wave one sparkler gently to the side: 1 wand held beside face; 2 small outward arc; 3 delicate golden star sparks open at wand tip and joyful blink; 4 wand eases back. Ears make tiny soft tilt.",
+      "path": "assets/rabbit-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "32c777a5c7b90cc1575412eb4f9041204d01a5e453a2b4f257ceb7ac8c705e40",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              292,
+              273
+            ],
+            "viewBox": [
+              30.75,
+              -7.5,
+              280,
+              280
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              292,
+              0,
+              273,
+              273
+            ],
+            "viewBox": [
+              299.75,
+              -7.5,
+              280,
+              280
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              565,
+              0,
+              273,
+              272
+            ],
+            "viewBox": [
+              572.75,
+              -7.5,
+              280,
+              280
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              838,
+              0,
+              284,
+              272
+            ],
+            "viewBox": [
+              851.25,
+              -7.5,
+              280,
+              280
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              273,
+              292,
+              282
+            ],
+            "viewBox": [
+              7.464,
+              270.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              292,
+              273,
+              273,
+              281
+            ],
+            "viewBox": [
+              281.964,
+              270.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              565,
+              272,
+              273,
+              283
+            ],
+            "viewBox": [
+              555.464,
+              270.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              838,
+              272,
+              284,
+              282
+            ],
+            "viewBox": [
+              827.964,
+              269.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              555,
+              292,
+              289
+            ],
+            "viewBox": [
+              11.464,
+              550.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              292,
+              554,
+              273,
+              288
+            ],
+            "viewBox": [
+              283.464,
+              550.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              565,
+              555,
+              273,
+              289
+            ],
+            "viewBox": [
+              557.464,
+              551.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              838,
+              554,
+              284,
+              291
+            ],
+            "viewBox": [
+              830.464,
+              550.214,
+              284.571,
+              284.571
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              844,
+              292,
+              248
+            ],
+            "viewBox": [
+              1.214,
+              799.714,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              292,
+              842,
+              273,
+              251
+            ],
+            "viewBox": [
+              283.714,
+              799.714,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              565,
+              844,
+              273,
+              249
+            ],
+            "viewBox": [
+              556.714,
+              799.714,
+              292.571,
+              292.571
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              838,
+              845,
+              284,
+              249
+            ],
+            "viewBox": [
+              835.214,
+              800.714,
+              292.571,
+              292.571
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1092,
+              292,
+              310
+            ],
+            "viewBox": [
+              -4.429,
+              1091.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              292,
+              1093,
+              273,
+              309
+            ],
+            "viewBox": [
+              277.071,
+              1091.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              565,
+              1093,
+              273,
+              309
+            ],
+            "viewBox": [
+              549.071,
+              1091.571,
+              294.857,
+              294.857
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              838,
+              1094,
+              284,
+              308
+            ],
+            "viewBox": [
+              829.571,
+              1090.571,
+              294.857,
+              294.857
+            ]
+          }
+        ]
+      }
+    },
+    "dog": {
+      "name": "布丁",
+      "costume": "FLOPPY-EARED GOLDEN BROWN DOG, Tang-inspired round-neck narrow-sleeve vermilion robe with gold medallions, plain dark-red soft futou cap, dark trousers, flat belt with rectangular gold plaques.",
+      "home": "Playful firecracker gesture: one paw holds a short bamboo stick with a small red firecracker string hanging at side, other paw cups floppy ear. 1 look at string; 2 small golden pop at bottom; 3 happy blink, tiny tail wag and a few red confetti flecks; 4 settle back. No large explosion, no smoke.",
+      "path": "assets/dog-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "f8225e7b009fcb702fede278ede01668ca8bc2a82c32c4fb5804d42528fe7c48",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              279,
+              275
+            ],
+            "viewBox": [
+              0.929,
+              -5.571,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              279,
+              0,
+              279,
+              276
+            ],
+            "viewBox": [
+              279.929,
+              -5.571,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              558,
+              0,
+              279,
+              276
+            ],
+            "viewBox": [
+              558.929,
+              -4.571,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              837,
+              0,
+              285,
+              275
+            ],
+            "viewBox": [
+              840.929,
+              -5.571,
+              281.143,
+              281.143
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              275,
+              279,
+              287
+            ],
+            "viewBox": [
+              -6.357,
+              270.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              279,
+              276,
+              279,
+              287
+            ],
+            "viewBox": [
+              272.643,
+              272.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              558,
+              276,
+              279,
+              285
+            ],
+            "viewBox": [
+              551.643,
+              270.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              837,
+              275,
+              285,
+              288
+            ],
+            "viewBox": [
+              833.643,
+              272.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              562,
+              279,
+              301
+            ],
+            "viewBox": [
+              -6.357,
+              555.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              279,
+              563,
+              279,
+              297
+            ],
+            "viewBox": [
+              272.643,
+              555.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              558,
+              561,
+              279,
+              303
+            ],
+            "viewBox": [
+              551.643,
+              555.643,
+              293.714,
+              293.714
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              837,
+              563,
+              285,
+              301
+            ],
+            "viewBox": [
+              833.643,
+              556.643,
+              293.714,
+              293.714
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              863,
+              279,
+              230
+            ],
+            "viewBox": [
+              -10,
+              785.5,
+              296,
+              296
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              279,
+              860,
+              279,
+              233
+            ],
+            "viewBox": [
+              269,
+              785.5,
+              296,
+              296
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              558,
+              864,
+              279,
+              229
+            ],
+            "viewBox": [
+              548,
+              785.5,
+              296,
+              296
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              837,
+              864,
+              285,
+              229
+            ],
+            "viewBox": [
+              830,
+              785.5,
+              296,
+              296
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1093,
+              279,
+              309
+            ],
+            "viewBox": [
+              -9.214,
+              1102.286,
+              299.429,
+              299.429
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              279,
+              1093,
+              279,
+              309
+            ],
+            "viewBox": [
+              269.786,
+              1101.286,
+              299.429,
+              299.429
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              558,
+              1093,
+              279,
+              309
+            ],
+            "viewBox": [
+              548.786,
+              1102.286,
+              299.429,
+              299.429
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              837,
+              1093,
+              285,
+              309
+            ],
+            "viewBox": [
+              830.786,
+              1102.286,
+              299.429,
+              299.429
+            ]
+          }
+        ]
+      }
+    },
+    "pig": {
+      "name": "桃桃",
+      "costume": "PINK PIG, Ming-inspired coral-red standing-collar jacket with narrow ivory cuffs, small gold closures, wine-red MAMIAN skirt with flat central panel and side pleats, paired little red ear knots.",
+      "home": "Cradle one gold ingot: 1 center in both paws; 2 tiny body lean left; 3 tiny lean right and happy blink; 4 return center. Keep ingot one solid complete shape.",
+      "path": "assets/pig-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "a18af6fb2cbd9daf0f97019587c99f63d1eb605c9089bc596afc7350e5d8d27f",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              298,
+              282
+            ],
+            "viewBox": [
+              0.786,
+              -1.714,
+              283.429,
+              283.429
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              298,
+              0,
+              272,
+              282
+            ],
+            "viewBox": [
+              281.786,
+              -1.714,
+              283.429,
+              283.429
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              570,
+              0,
+              270,
+              281
+            ],
+            "viewBox": [
+              556.786,
+              -1.714,
+              283.429,
+              283.429
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              840,
+              0,
+              282,
+              282
+            ],
+            "viewBox": [
+              830.786,
+              -1.714,
+              283.429,
+              283.429
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              282,
+              298,
+              279
+            ],
+            "viewBox": [
+              1.429,
+              278.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              298,
+              282,
+              272,
+              279
+            ],
+            "viewBox": [
+              286.429,
+              279.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              570,
+              281,
+              270,
+              281
+            ],
+            "viewBox": [
+              557.429,
+              279.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              840,
+              282,
+              282,
+              280
+            ],
+            "viewBox": [
+              833.429,
+              279.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              561,
+              298,
+              282
+            ],
+            "viewBox": [
+              1.429,
+              557.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              298,
+              561,
+              272,
+              281
+            ],
+            "viewBox": [
+              286.429,
+              557.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              570,
+              562,
+              270,
+              284
+            ],
+            "viewBox": [
+              557.429,
+              557.429,
+              281.143,
+              281.143
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              840,
+              562,
+              282,
+              281
+            ],
+            "viewBox": [
+              833.429,
+              557.429,
+              281.143,
+              281.143
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              843,
+              298,
+              243
+            ],
+            "viewBox": [
+              10.714,
+              791.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              298,
+              842,
+              272,
+              243
+            ],
+            "viewBox": [
+              295.714,
+              791.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              570,
+              846,
+              270,
+              240
+            ],
+            "viewBox": [
+              566.714,
+              791.214,
+              284.571,
+              284.571
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              840,
+              843,
+              282,
+              243
+            ],
+            "viewBox": [
+              842.714,
+              791.214,
+              284.571,
+              284.571
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1086,
+              298,
+              316
+            ],
+            "viewBox": [
+              1.429,
+              1092.929,
+              289.143,
+              289.143
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              298,
+              1085,
+              272,
+              317
+            ],
+            "viewBox": [
+              286.429,
+              1092.929,
+              289.143,
+              289.143
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              570,
+              1086,
+              270,
+              316
+            ],
+            "viewBox": [
+              557.429,
+              1092.929,
+              289.143,
+              289.143
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              840,
+              1086,
+              282,
+              316
+            ],
+            "viewBox": [
+              833.429,
+              1092.929,
+              289.143,
+              289.143
+            ]
+          }
+        ]
+      }
+    },
+    "panda": {
+      "name": "竹竹",
+      "costume": "BLACK-AND-WHITE GIANT PANDA BABY, Wei-Jin-inspired loose wine-red broad-sleeve robe with golden bamboo border and broad ivory waist sash, small scroll pouch; bare head, black ears visible.",
+      "home": "Lift one round red lantern with gold bamboo motif: 1 lantern at side; 2 lift a little and tilt head; 3 lantern gently swings outward while free paw waves; 4 lantern eases inward. Complete handle and bottom tassel.",
+      "path": "assets/panda-atlas.png?v=20261119-r2b",
+      "width": 1122,
+      "height": 1402,
+      "sha256": "e0ad54058d7f13a645e1619fea6ca2e82621bafc95e4373a08367a1d1e1fbf2f",
+      "states": {
+        "idle": [
+          {
+            "sourceCell": 0,
+            "clip": [
+              0,
+              0,
+              281,
+              288
+            ],
+            "viewBox": [
+              0.857,
+              -3.143,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 1,
+            "clip": [
+              281,
+              0,
+              280,
+              285
+            ],
+            "viewBox": [
+              281.357,
+              -3.143,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 2,
+            "clip": [
+              561,
+              0,
+              286,
+              286
+            ],
+            "viewBox": [
+              564.357,
+              -4.143,
+              290.286,
+              290.286
+            ]
+          },
+          {
+            "sourceCell": 3,
+            "clip": [
+              847,
+              0,
+              275,
+              286
+            ],
+            "viewBox": [
+              844.857,
+              -4.143,
+              290.286,
+              290.286
+            ]
+          }
+        ],
+        "study": [
+          {
+            "sourceCell": 4,
+            "clip": [
+              0,
+              288,
+              281,
+              278
+            ],
+            "viewBox": [
+              -5.607,
+              281.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 5,
+            "clip": [
+              281,
+              285,
+              280,
+              280
+            ],
+            "viewBox": [
+              274.893,
+              281.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 6,
+            "clip": [
+              561,
+              286,
+              286,
+              280
+            ],
+            "viewBox": [
+              557.893,
+              281.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 7,
+            "clip": [
+              847,
+              286,
+              275,
+              282
+            ],
+            "viewBox": [
+              838.393,
+              281.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 8,
+            "clip": [
+              0,
+              566,
+              281,
+              291
+            ],
+            "viewBox": [
+              -5.607,
+              563.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 9,
+            "clip": [
+              281,
+              565,
+              280,
+              295
+            ],
+            "viewBox": [
+              274.893,
+              562.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 10,
+            "clip": [
+              561,
+              566,
+              286,
+              289
+            ],
+            "viewBox": [
+              556.893,
+              561.143,
+              285.714,
+              285.714
+            ]
+          },
+          {
+            "sourceCell": 11,
+            "clip": [
+              847,
+              568,
+              275,
+              291
+            ],
+            "viewBox": [
+              838.393,
+              562.143,
+              285.714,
+              285.714
+            ]
+          }
+        ],
+        "rest": [
+          {
+            "sourceCell": 12,
+            "clip": [
+              0,
+              857,
+              281,
+              249
+            ],
+            "viewBox": [
+              -2,
+              812.5,
+              280,
+              280
+            ]
+          },
+          {
+            "sourceCell": 13,
+            "clip": [
+              281,
+              860,
+              280,
+              244
+            ],
+            "viewBox": [
+              278.5,
+              812.5,
+              280,
+              280
+            ]
+          },
+          {
+            "sourceCell": 14,
+            "clip": [
+              561,
+              855,
+              286,
+              249
+            ],
+            "viewBox": [
+              561.5,
+              811.5,
+              280,
+              280
+            ]
+          },
+          {
+            "sourceCell": 15,
+            "clip": [
+              847,
+              859,
+              275,
+              244
+            ],
+            "viewBox": [
+              842,
+              811.5,
+              280,
+              280
+            ]
+          }
+        ],
+        "celebrate": [
+          {
+            "sourceCell": 16,
+            "clip": [
+              0,
+              1106,
+              281,
+              296
+            ],
+            "viewBox": [
+              -11.571,
+              1112.929,
+              289.143,
+              289.143
+            ]
+          },
+          {
+            "sourceCell": 17,
+            "clip": [
+              281,
+              1104,
+              280,
+              298
+            ],
+            "viewBox": [
+              268.429,
+              1112.929,
+              289.143,
+              289.143
+            ]
+          },
+          {
+            "sourceCell": 18,
+            "clip": [
+              561,
+              1104,
+              286,
+              298
+            ],
+            "viewBox": [
+              551.929,
+              1112.929,
+              289.143,
+              289.143
+            ]
+          },
+          {
+            "sourceCell": 19,
+            "clip": [
+              847,
+              1103,
+              275,
+              299
+            ],
+            "viewBox": [
+              832.429,
+              1112.929,
+              289.143,
+              289.143
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

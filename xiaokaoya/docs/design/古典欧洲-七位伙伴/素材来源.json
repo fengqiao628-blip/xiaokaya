@@ -1,0 +1,44 @@
+[
+  {
+    "id": "duck",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-841247db-81d8-499e-b4f9-e1ddf4d55e8e.png",
+    "target": "assets/duck/idle.png"
+  },
+  {
+    "id": "cat",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-a437eb89-540c-445d-9141-0945da5c0418.png",
+    "target": "assets/cat/idle.png"
+  },
+  {
+    "id": "bear",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-ca18049f-94df-4643-8f27-428b821783c2.png",
+    "target": "assets/bear/idle.png"
+  },
+  {
+    "id": "rabbit",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-3598111c-51f7-4eb9-9d69-ee121c0e7a6a.png",
+    "target": "assets/rabbit/idle.png"
+  },
+  {
+    "id": "dog",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-3e3486b2-8714-4650-9c7e-2dd3fc56e67f.png",
+    "target": "assets/dog/idle.png"
+  },
+  {
+    "id": "pig",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-4f61c38e-fd87-4e99-9ce0-0f4563a2ef75.png",
+    "target": "assets/pig/idle.png"
+  },
+  {
+    "id": "panda",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-c5d2cadd-88dc-489b-8ecb-4dd3304dbee8.png",
+    "target": "assets/panda/idle.png"
+  }
+]

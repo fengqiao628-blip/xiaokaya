@@ -1,0 +1,876 @@
+html[data-season] {
+  --page: #faf9f3;
+  --cream: #fffef9;
+  --surface-soft: #f1f4eb;
+  --text: #455343;
+  --text-strong: #344b3b;
+  --muted: #5f705e;
+  --green: #476b53;
+  --line: #e3e8db;
+  --accent-soft: #e9f0e3;
+  --hero: #ecf2e5;
+  --blush: #fae9e4;
+  --petal: #f3b69f;
+  --petal-light: #f9d3bc;
+  --petal-shade: #eba18b;
+  --focus: #7fa78b;
+  color: var(--text);
+  background: var(--page);
+}
+html[data-season='spring'][data-color-mode='day'] {
+  --page: #f6f8f1;
+  --cream: #fdfdf8;
+  --surface-soft: #f0f3e9;
+  --accent-soft: #e7eedd;
+  --line: #e1e7da;
+  --petal: #e8b9a8;
+  --petal-light: #f2d1bf;
+  --petal-shade: #dfaa99;
+}
+html[data-color-mode='night'] {
+  --page: #192923;
+  --cream: #22362d;
+  --surface-soft: #2a4035;
+  --text: #dce4d4;
+  --text-strong: #f2eddb;
+  --muted: #b3c3ad;
+  --green: #c2d7a7;
+  --line: #3b5244;
+  --accent-soft: #344b3b;
+  --hero: #2e4435;
+  --blush: #493e3b;
+  --focus: #c0d6ac;
+}
+html[data-season] body {
+  background: var(--page);
+  color: var(--text);
+}
+html[data-season] :is(.sidebar, .card, .metric, .workspace-surface, .modal, .companion-option) {
+  background: var(--cream);
+  border-color: var(--line);
+}
+html[data-season]
+  :is(h1, .workspace-heading h1, .card-heading h2, .metric-value, .hero-copy blockquote) {
+  color: var(--text-strong);
+}
+html[data-season]
+  :is(
+    .eyebrow,
+    .breadcrumb,
+    .saved-state,
+    .version-tag,
+    .page-heading p,
+    .metric h3,
+    .metric p,
+    .metric-value > span,
+    .card-heading p,
+    .quote-date,
+    .quote-source,
+    .modal-description,
+    .sidebar-caption,
+    .brand small,
+    .sidebar-note strong,
+    .sidebar-note p,
+    .companion-option small,
+    .experience-settings .field,
+    .local-label,
+    .task-meta,
+    .task-summary,
+    .week-label
+  ) {
+  color: var(--muted);
+}
+html[data-season] :is(.nav-item, .breadcrumb b, .text-button, .icon-button, .pet-name) {
+  color: var(--green);
+}
+html[data-season] .nav-item:is(.active, :hover) {
+  background: var(--accent-soft);
+}
+html[data-season] .topbar {
+  height: auto;
+  min-height: 74px;
+  padding-block: 14px;
+  flex-wrap: wrap;
+}
+html[data-season] .topbar > .breadcrumb {
+  margin-right: auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+html[data-season] .breadcrumb > span {
+  margin: 0;
+}
+html[data-season] .breadcrumb > .preview-version {
+  display: inline-flex;
+  padding: 4px 8px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--accent-soft);
+  color: var(--green);
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+html[data-season] .hero-card {
+  background: radial-gradient(ellipse at 100% 5%, var(--blush), transparent 48%), var(--hero);
+  border-color: var(--line);
+  min-height: 236px;
+}
+html[data-season] .hero-card::after {
+  border-color: var(--line);
+  opacity: 0.6;
+}
+html[data-season] .hero-copy {
+  max-width: calc(100% - 245px);
+}
+html[data-season] .hero-pet {
+  display: flex;
+  isolation: isolate;
+  width: 240px;
+}
+html[data-season] .hero-pet > .companion-art {
+  width: 240px;
+  height: 216px;
+  z-index: 1;
+}
+html[data-season] .hero-pet .pet-name {
+  position: relative;
+  z-index: 1;
+  background: var(--cream);
+  border-color: var(--line);
+  font-size: 11px;
+  min-height: 30px;
+}
+html[data-season] .hero-pet .pet-spark {
+  opacity: 0.5;
+}
+html[data-season] .subject-manage {
+  background: var(--surface-soft);
+  color: var(--green);
+  border-color: var(--line);
+}
+html[data-season] .daily-tag {
+  background: var(--cream);
+  color: var(--green);
+  border-color: var(--line);
+}
+html[data-season] .segmented > button {
+  color: var(--muted);
+}
+html[data-season] .segmented > button.selected {
+  color: var(--green);
+}
+html[data-season] .hero-copy blockquote {
+  font-weight: 600;
+  font-size: clamp(22px, 2.05vw, 28px);
+  line-height: 1.65;
+}
+html[data-season] .hero-copy > .section-kicker {
+  font-size: 14px;
+  line-height: 1.6;
+}
+html[data-season]
+  :is(
+    .home-companion-totals,
+    .home-companion-totals div,
+    .home-companion-totals small,
+    .section-kicker,
+    .companion-card .section-kicker,
+    .companion-card > p,
+    .companion-sign,
+    .estimate-label,
+    .subject-tag,
+    .subject-overview div > span,
+    .learning-state,
+    .gentle-reminder strong,
+    .gentle-reminder span,
+    .test-note strong,
+    .test-note p,
+    .page-footer
+  ) {
+  color: var(--muted);
+}
+html[data-season] .home-companion-totals small {
+  font-size: 11px;
+}
+html[data-season] .button.primary {
+  background: #4f785c;
+}
+html[data-season] .button.outline {
+  background: var(--cream);
+  border-color: var(--line);
+  color: var(--green);
+}
+html[data-season] .button.outline:hover {
+  background: var(--accent-soft);
+}
+html[data-season] :is(button, a, input, select, textarea):focus-visible {
+  outline-color: var(--focus);
+}
+
+.appearance-controls {
+  display: flex;
+  position: relative;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+.hero-study-entry {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-top: 18px;
+}
+.hero-study-entry > .button {
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.hero-study-entry > span {
+  min-width: 0;
+  line-height: 1.65;
+}
+.hero-study-entry small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+.hero-study-entry strong {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text);
+}
+.season-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  color: var(--green);
+  font-size: 12px;
+}
+.season-label > svg {
+  color: #be8e8e;
+}
+.color-mode-switch {
+  display: flex;
+  isolation: isolate;
+  position: relative;
+  padding: 3px;
+  gap: 3px;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+.color-mode-switch button {
+  width: 67px;
+  min-height: 32px;
+  background: transparent;
+  border-radius: 9px;
+  color: var(--muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  font-size: 12px;
+  position: relative;
+}
+.color-mode-switch button[aria-pressed='true'] {
+  color: var(--text-strong);
+  font-weight: 600;
+}
+.color-mode-indicator {
+  position: absolute;
+  z-index: -1;
+  top: 3px;
+  bottom: 3px;
+  left: 3px;
+  width: 67px;
+  border-radius: 9px;
+  background: var(--cream);
+  box-shadow: 0 1px 4px #22352c12;
+  transition: transform 180ms ease-out;
+}
+.color-mode-indicator[data-night='true'] {
+  transform: translateX(70px);
+}
+.petals-toggle {
+  display: inline-flex;
+  gap: 5px;
+  align-items: center;
+  min-height: 38px;
+  border-radius: 10px;
+  padding: 6px 9px;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid transparent;
+}
+.petals-toggle[aria-pressed='true'] {
+  background: var(--blush);
+  color: var(--text);
+  border-color: var(--line);
+}
+.appearance-error {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 6px);
+  min-width: 230px;
+  padding: 8px 12px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  z-index: 10;
+}
+
+/* Wind carries petals from upper right to lower left, behind content and controls. */
+.spring-petals {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  --wind-travel: clamp(290px, 59vw, 880px);
+  --fall-distance: 540px;
+}
+.spring-petal {
+  position: absolute;
+  left: clamp(
+    8px,
+    calc(var(--branch-left, 65%) + var(--bud-x) * var(--branch-width, 360px)),
+    calc(100% - 12px)
+  );
+  top: calc(var(--branch-top, 10px) + var(--bud-y) * var(--branch-height, 180px));
+  width: var(--petal-size);
+  height: var(--petal-size);
+  color: var(--petal);
+  opacity: 0;
+  animation: spring-petal-drift var(--petal-duration) linear var(--petal-delay) infinite;
+}
+.spring-petal:nth-child(3n) {
+  color: var(--petal-light);
+}
+.spring-petal:nth-child(3n + 2) {
+  color: var(--petal-shade);
+}
+.petal-surface {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: spring-petal-flutter 3.4s ease-in-out var(--petal-delay) infinite;
+  transform-origin: 50% 50%;
+}
+html[data-color-mode='night'] .spring-petal {
+  filter: brightness(0.94) saturate(1.05);
+}
+.spring-petals[data-enabled='false'],
+.spring-petals[data-motion='off'] {
+  display: none;
+}
+[data-animation-paused='true'] * {
+  animation-play-state: paused !important;
+}
+@keyframes spring-petal-drift {
+  0% {
+    transform: translate(0, -18px);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.85;
+  }
+  25% {
+    transform: translate(calc(var(--wind-travel) * -0.24), calc(var(--fall-distance) * 0.22));
+  }
+  50% {
+    transform: translate(calc(var(--wind-travel) * -0.51), calc(var(--fall-distance) * 0.48));
+    opacity: 0.76;
+  }
+  75% {
+    transform: translate(calc(var(--wind-travel) * -0.74), calc(var(--fall-distance) * 0.73));
+    opacity: 0.64;
+  }
+  100% {
+    transform: translate(calc(var(--wind-travel) * -1), var(--fall-distance));
+    opacity: 0;
+  }
+}
+@keyframes spring-petal-flutter {
+  0%,
+  100% {
+    transform: perspective(140px) translateX(-5px) rotateZ(var(--petal-turn)) rotateY(-25deg);
+  }
+  25% {
+    transform: perspective(140px) translateX(6px) rotateZ(calc(var(--petal-turn) + 28deg))
+      rotateY(58deg);
+  }
+  55% {
+    transform: perspective(140px) translateX(-4px) rotateZ(calc(var(--petal-turn) + 70deg))
+      rotateY(136deg);
+  }
+  80% {
+    transform: perspective(140px) translateX(5px) rotateZ(calc(var(--petal-turn) + 35deg))
+      rotateY(52deg);
+  }
+}
+
+/* Night surfaces and controls use the same palette throughout the workspace. */
+html[data-color-mode='night']
+  :is(
+    .sidebar-note,
+    .task-summary,
+    .subtle-count,
+    .day-button.selected,
+    .subject-tag,
+    .system-pill,
+    .form-hint,
+    .year-field,
+    .subject-option.chosen,
+    .focus-face,
+    .focus-banner,
+    .focus-numbers > span,
+    .learning-editor,
+    .learning-record,
+    .quote-list article,
+    .quote-editor,
+    .cycle-choice,
+    .cycle-detail,
+    .chapter-card,
+    .resource-card,
+    .curriculum-status,
+    .learning-state,
+    .planner-task,
+    .stats-card,
+    .stats-scope,
+    .backup-status,
+    .snapshot-item,
+    .notice,
+    .empty-icon
+  ) {
+  background: var(--surface-soft);
+  border-color: var(--line);
+  color: var(--text);
+}
+html[data-color-mode='night']
+  :is(
+    h1,
+    h2,
+    h3,
+    h4,
+    strong,
+    dt,
+    dd,
+    summary,
+    .task-title,
+    .metric-value,
+    .focus-clock,
+    .field,
+    .quote-list blockquote
+  ) {
+  color: var(--text-strong);
+}
+html[data-color-mode='night']
+  :is(
+    p,
+    small,
+    .brand small,
+    .sidebar-note strong,
+    .eyebrow,
+    .daily-tag,
+    .quote-date,
+    .learning-eyebrow,
+    .learning-hint,
+    .modal-description,
+    .empty-tasks h3,
+    .section-kicker,
+    .subtle-count,
+    .subject-tag,
+    .week-label,
+    .task-meta,
+    .task-summary,
+    .day-button,
+    .day-button strong,
+    .subject-option,
+    .year-field,
+    .page-footer,
+    .test-note,
+    .test-note strong,
+    .focus-intervals,
+    .focus-numbers > span,
+    .focus-numbers strong,
+    .stats-scope,
+    .curriculum-toolbar .field,
+    .cycle-choice small
+  ) {
+  color: var(--muted);
+}
+html[data-color-mode='night']
+  :is(
+    .sidebar-note > svg,
+    .empty-icon,
+    .subject-group h3,
+    .subject-option.chosen,
+    .section-kicker,
+    .test-note .text-button,
+    .week-actions .text-button
+  ) {
+  color: var(--green);
+}
+html[data-color-mode='night']
+  :is(input:not([type='checkbox']):not([type='radio']), select, textarea) {
+  background: var(--page);
+  color: var(--text-strong);
+  border-color: var(--line);
+}
+html[data-color-mode='night'] :is(input, textarea)::placeholder {
+  color: #9caa97;
+}
+html[data-color-mode='night'] :is(input, select, textarea):focus {
+  border-color: var(--focus) !important;
+  box-shadow: 0 0 0 3px #bfd5ac20;
+}
+html[data-color-mode='night'] :is(.subject-option, .learning-record.voided) {
+  background: var(--cream);
+  color: var(--muted);
+  border-color: var(--line);
+}
+html[data-color-mode='night'] :is(.companion-card, .home-companion-totals, .encouragement-card) {
+  background: #383644;
+  border-color: #4c4859;
+  color: #d2c5db;
+}
+html[data-color-mode='night']
+  :is(.companion-card, .home-companion-totals, .encouragement-card)
+  :is(p, strong, span, small) {
+  color: #d2c5db;
+}
+html[data-color-mode='night'] .pet-name {
+  background: var(--cream);
+}
+html[data-color-mode='night'] .version-tag {
+  border-color: var(--line);
+}
+html[data-color-mode='night'] .button.primary {
+  background: #bfd0a5;
+  color: #213526;
+  box-shadow: 0 4px 10px #0002;
+}
+html[data-color-mode='night'] .button.primary:hover {
+  background: #d1dfba;
+}
+html[data-color-mode='night'] .button.subtle {
+  background: var(--surface-soft);
+  color: var(--text);
+}
+html[data-color-mode='night'] .toast {
+  background: var(--cream);
+  color: var(--text-strong);
+  border-color: var(--line);
+}
+html[data-color-mode='night'] .toast.error {
+  background: #4a3630;
+  color: #f2d4b9;
+  border-color: #795446;
+}
+html[data-color-mode='night'] .modal::backdrop {
+  background: #061610a6;
+}
+html[data-color-mode='night'] .sun-dot {
+  background: #d0b9c8;
+  box-shadow: 0 0 0 3px #493e4a;
+}
+html[data-color-mode='night'] .pet-spark {
+  color: #c8b3a0;
+}
+html[data-color-mode='night'] .metric-icon {
+  background: var(--surface-soft);
+}
+html[data-color-mode='night'] .task-check {
+  background: var(--page);
+  border-color: #91a782;
+}
+html[data-color-mode='night'] .task-check.checked {
+  background: #617b51;
+  color: #fff;
+}
+html[data-color-mode='night'] :is(.task-controls, .task-row, .subject-overview) {
+  border-color: var(--line);
+}
+
+@media (max-width: 1050px) {
+  html[data-season] .topbar > .saved-state {
+    display: none;
+  }
+  html[data-season] .hero-card {
+    padding: 24px;
+  }
+  html[data-season] .hero-copy {
+    max-width: calc(100% - 205px);
+  }
+  html[data-season] .hero-pet {
+    width: 200px;
+  }
+  html[data-season] .hero-pet > .companion-art {
+    width: 215px;
+    height: 200px;
+  }
+}
+@media (max-width: 650px) {
+  html[data-season] .topbar {
+    gap: 10px;
+    padding-block: 12px;
+  }
+  html[data-season] .topbar > .breadcrumb {
+    width: 100%;
+    font-size: 12px;
+  }
+  .appearance-controls {
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .color-mode-switch button {
+    min-height: 38px;
+  }
+  .petals-toggle {
+    min-height: 44px;
+  }
+  html[data-season] .hero-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    padding: 22px;
+  }
+  html[data-season] .hero-copy {
+    max-width: none;
+  }
+  html[data-season] .hero-copy blockquote {
+    max-width: none;
+  }
+  html[data-season] .hero-pet {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    width: 100%;
+    height: 219px;
+    margin: 4px 0 -3px;
+  }
+  html[data-season] .hero-pet > .companion-art {
+    width: 210px;
+    height: 197px;
+  }
+  html[data-season] :is(.field input, .field select, .field textarea) {
+    font-size: 16px;
+  }
+  html[data-season] .date-picker {
+    font-size: 16px;
+    width: 146px;
+  }
+  html[data-season] .task-controls {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .color-mode-indicator {
+    transition: none;
+  }
+  .spring-petals[data-motion='system'] {
+    display: none;
+  }
+}
+
+/* Keep the focus result and its deliberate save action together in the first view. */
+html[data-season] .focus-face {
+  padding: 14px 18px;
+  gap: 16px;
+}
+html[data-season] .focus-face > .companion-art {
+  width: 156px;
+  height: 144px;
+}
+html[data-season] .focus-face > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+html[data-season] .focus-face h3 {
+  font-size: 20px;
+  margin: 6px 0;
+}
+html[data-season] .focus-clock {
+  font-size: 54px;
+  margin: 16px 0;
+}
+html[data-season] .focus-panel:is([data-status='paused'], [data-status='review']) .focus-clock {
+  font-size: 36px;
+  margin: 12px 0;
+}
+html[data-season] .focus-numbers {
+  margin: 16px 0;
+}
+html[data-season] .focus-numbers > span {
+  padding: 12px;
+}
+html[data-season] .focus-numbers strong {
+  margin-top: 8px;
+  font-size: 17px;
+}
+.focus-review-controls {
+  border-block: 1px solid var(--line);
+  margin: 14px 0;
+}
+.focus-review-controls .learning-check {
+  margin: 14px 0;
+}
+.focus-review-controls .learning-actions {
+  margin: 12px 0 16px;
+}
+.focus-encouragement {
+  margin-top: 22px;
+  font-size: 12px;
+  color: var(--muted);
+}
+.focus-encouragement summary {
+  cursor: pointer;
+}
+.focus-encouragement .companion-card {
+  margin-top: 12px;
+}
+@media (max-width: 650px) {
+  html[data-season] .focus-face {
+    padding: 12px;
+    gap: 10px;
+  }
+  html[data-season] .focus-face > .companion-art {
+    width: 118px;
+    height: 114px;
+  }
+  html[data-season] .focus-face h3 {
+    font-size: 17px;
+  }
+  html[data-season] .focus-face p {
+    font-size: 12px;
+  }
+  html[data-season] .focus-numbers {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 6px;
+  }
+  html[data-season] .focus-numbers > span {
+    padding: 8px;
+    display: block;
+    font-size: 11px;
+  }
+  html[data-season] .focus-numbers strong {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+}
+
+/* Existing workspace cards share night surfaces; status colors retain their roles. */
+html[data-color-mode='night']
+  .workspace-surface
+  :is(
+    article,
+    .cycle-status-form,
+    .curriculum-editor,
+    .planner-week-summary,
+    .planning-editor,
+    .weekly-target-option,
+    .week-day-card,
+    .planner-day-title,
+    .calendar-date,
+    .empty-date-cell,
+    .month-weekdays,
+    .stats-metric,
+    .stats-inline-facts,
+    .stats-material,
+    .stats-notice,
+    .stats-suggestions,
+    .practice-accuracy,
+    .practice-editor,
+    .restore-preview
+  ) {
+  background: var(--surface-soft);
+  color: var(--text);
+  border-color: var(--line);
+}
+html[data-color-mode='night']
+  .workspace-surface
+  :is(.week-day-card.selected, .calendar-date.selected, .weekly-target-option.chosen) {
+  background: var(--accent-soft);
+  border-color: var(--green);
+}
+html[data-color-mode='night']
+  .workspace-surface
+  :is(.planner-view-tabs, .view-tabs, .stats-tabs, .stats-periods) {
+  background: var(--page);
+  color: var(--muted);
+}
+html[data-color-mode='night']
+  .workspace-surface
+  :is(.planner-view-tabs, .view-tabs, .stats-tabs, .stats-periods)
+  button {
+  color: var(--muted);
+}
+html[data-color-mode='night']
+  .workspace-surface
+  :is(.planner-view-tabs, .view-tabs, .stats-tabs, .stats-periods)
+  button:is(.active, [aria-pressed='true']) {
+  background: var(--accent-soft);
+  color: var(--text-strong);
+}
+html[data-color-mode='night']
+  .workspace-surface
+  :is(
+    p,
+    small,
+    label,
+    caption,
+    th,
+    td,
+    .section-note,
+    .section-kicker,
+    .archive-toggle,
+    .cycle-heading span,
+    .week-day-card span,
+    .week-day-add,
+    .planner-metrics span,
+    .planner-day-title span,
+    .stats-metric span,
+    .stats-inline-facts span,
+    .stats-inline-facts b,
+    .stats-chart-column span,
+    .stats-source-legend span,
+    .stats-legend span,
+    .stats-scope-note span,
+    .cycle-title span,
+    .stats-include-archived span,
+    .backup-status span
+  ) {
+  color: var(--muted);
+}
+html[data-color-mode='night']
+  .workspace-surface
+  :is(.week-day-add, .week-task, .weekly-target-tags span, .stats-table-scroll thead) {
+  background: var(--page);
+  color: var(--muted);
+  border-color: var(--line);
+}
+html[data-color-mode='night'] .workspace-surface :is(.button.ghost, .archive-button) {
+  color: var(--green);
+}
+html[data-season]
+  .workspace-surface
+  :is(
+    .week-day-heading > span,
+    .week-day-card span,
+    .week-day-card small,
+    .week-day-add,
+    .stats-chart-column > span,
+    .system-pill
+  ) {
+  font-size: 11px;
+}

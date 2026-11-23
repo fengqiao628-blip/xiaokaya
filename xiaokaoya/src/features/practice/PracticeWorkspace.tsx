@@ -24,6 +24,8 @@ import { CHAPTER_LABELS } from '../../domain/models'
 import { cycleLabel } from '../planning/view'
 import { todayKey, durationText } from '../../domain/dates'
 import './practice.css'
+import { MockReview } from '../../rewards/Memories'
+import { Understood } from '../../rewards/Coupons'
 
 type Tab = 'practice' | 'mistakes' | 'exams' | 'reports'
 type Props = { data: Snapshot; run: Runner; busy: boolean }
@@ -459,6 +461,7 @@ function MistakeDetail({
         </fieldset>
       </form>
       <h4>复习历史（保留当时的内容）</h4>
+      {!item.archivedAt && <Understood kind="mistake" id={item.id} run={run} busy={busy} />}
       {!reviews?.length && <p>尚无复习记录</p>}
       {reviews?.slice(page * 20, (page + 1) * 20).map((r) => (
         <details key={r.id} className="practice-history">
@@ -747,6 +750,7 @@ function ExamDetail({
         )}
       </fieldset>
       <h4>模拟试题</h4>
+      <MockReview examId={exam.id} run={run} busy={busy} />
       <p>
         记录 {rows?.length ?? 0} 道；已录入题目得分{' '}
         {rows?.filter((q) => q.score !== null).reduce((n, q) => n + q.score!, 0) ?? 0}

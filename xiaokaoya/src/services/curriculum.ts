@@ -2,6 +2,7 @@ import { z } from 'zod'
 import { db, type StudyDatabase } from '../data/database'
 import { exclusive } from '../data/operation-gate'
 import { validDate } from '../domain/dates'
+import { settleMilestones } from '../rewards/milestones'
 import type {
   Chapter,
   CycleExamStatus,
@@ -71,7 +72,7 @@ export class CurriculumService {
     return exclusive(async () => {
       const value = validate(statusInput, input),
         d = this.database
-      await d.transaction('rw', [d.cycles, d.cycleStatuses], async () => {
+      await d.transaction('rw', d.tables, async () => {
         const current = await this.cycle(cycle.id),
           exam = await d.cycleStatuses.get(cycle.id)
         if (
@@ -86,6 +87,7 @@ export class CurriculumService {
         })
         const { learningStatus: _, ...examValue } = value
         await d.cycleStatuses.update(cycle.id, { ...examValue, ...revision(exam) })
+        await settleMilestones(d)
       })
     })
   }
@@ -170,52 +172,50 @@ export class CurriculumService {
     return exclusive(async () => {
       const value = validate(chapterInput, input),
         d = this.database
-      return d.transaction(
-        'rw',
-        [d.cycles, d.subjectParts, d.chapters, d.materialProgress, d.tasks],
-        async () => {
-          const cycle = await this.cycle(cycleId)
-          await this.part(cycle, value.partId)
-          if (previous) {
-            const current = await d.chapters.get(previous.id)
-            if (
-              !current ||
-              current.cycleId !== cycleId ||
-              current.revision !== previous.revision ||
-              current.archivedAt
-            )
-              throw new Error('章节已变化或已归档，请重新打开后编辑')
-            if (
-              value.partId !== current.partId &&
-              ((await d.materialProgress.where('chapterId').equals(current.id).count()) ||
-                (await d.tasks.filter((task) => task.chapterId === current.id).count()))
-            )
-              throw new Error('章节已有任务或进度，请保留原试卷关联')
-            await d.chapters.update(current.id, { ...value, ...revision(current) })
-            return current.id
-          }
-          const existing = await d.chapters.get(operationId)
-          if (existing) {
-            if (
-              existing.cycleId !== cycleId ||
-              Object.entries(value).some(([key, v]) => existing[key as keyof Chapter] !== v)
-            )
-              throw new Error('操作标识已被其他章节使用')
-            return existing.id
-          }
-          const list = await d.chapters.where('cycleId').equals(cycleId).toArray()
-          const item: Chapter = {
-            ...stamp(),
-            id: operationId,
-            cycleId,
-            ...value,
-            order: list.reduce((max, item) => Math.max(max, item.order), -1) + 1,
-            archivedAt: null,
-          }
-          await d.chapters.add(item)
-          return item.id
-        },
-      )
+      return d.transaction('rw', d.tables, async () => {
+        const cycle = await this.cycle(cycleId)
+        await this.part(cycle, value.partId)
+        if (previous) {
+          const current = await d.chapters.get(previous.id)
+          if (
+            !current ||
+            current.cycleId !== cycleId ||
+            current.revision !== previous.revision ||
+            current.archivedAt
+          )
+            throw new Error('章节已变化或已归档，请重新打开后编辑')
+          if (
+            value.partId !== current.partId &&
+            ((await d.materialProgress.where('chapterId').equals(current.id).count()) ||
+              (await d.tasks.filter((task) => task.chapterId === current.id).count()))
+          )
+            throw new Error('章节已有任务或进度，请保留原试卷关联')
+          await d.chapters.update(current.id, { ...value, ...revision(current) })
+          await settleMilestones(d)
+          return current.id
+        }
+        const existing = await d.chapters.get(operationId)
+        if (existing) {
+          if (
+            existing.cycleId !== cycleId ||
+            Object.entries(value).some(([key, v]) => existing[key as keyof Chapter] !== v)
+          )
+            throw new Error('操作标识已被其他章节使用')
+          return existing.id
+        }
+        const list = await d.chapters.where('cycleId').equals(cycleId).toArray()
+        const item: Chapter = {
+          ...stamp(),
+          id: operationId,
+          cycleId,
+          ...value,
+          order: list.reduce((max, item) => Math.max(max, item.order), -1) + 1,
+          archivedAt: null,
+        }
+        await d.chapters.add(item)
+        await settleMilestones(d)
+        return item.id
+      })
     })
   }
   setProgress(

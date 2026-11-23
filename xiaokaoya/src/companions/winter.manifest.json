@@ -1,0 +1,2908 @@
+{
+  "version": 1,
+  "approvedRevision": "20261119-r2b",
+  "atlas": {
+    "cols": 4,
+    "rows": 5
+  },
+  "animals": {
+    "duck": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/duck/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "1fce81a76a548d608596e9d8b22f7e0a84305e9f501ab37cdbab023c6a8c143e",
+          "duration": 3.25,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                284,
+                279
+              ],
+              "viewBox": [
+                -10.286,
+                -7.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                284,
+                0,
+                279,
+                279
+              ],
+              "viewBox": [
+                258.214,
+                -8.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                563,
+                0,
+                275,
+                279
+              ],
+              "viewBox": [
+                535.714,
+                -7.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                838,
+                0,
+                284,
+                279
+              ],
+              "viewBox": [
+                808.714,
+                -7.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/duck/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "1fce81a76a548d608596e9d8b22f7e0a84305e9f501ab37cdbab023c6a8c143e",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                279,
+                284,
+                283
+              ],
+              "viewBox": [
+                -6.536,
+                268.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                284,
+                279,
+                279,
+                284
+              ],
+              "viewBox": [
+                268.964,
+                269.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                563,
+                279,
+                275,
+                284
+              ],
+              "viewBox": [
+                546.464,
+                270.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                838,
+                279,
+                284,
+                284
+              ],
+              "viewBox": [
+                823.964,
+                269.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                562,
+                284,
+                290
+              ],
+              "viewBox": [
+                -2.536,
+                552.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                284,
+                563,
+                279,
+                291
+              ],
+              "viewBox": [
+                270.464,
+                552.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                563,
+                563,
+                275,
+                290
+              ],
+              "viewBox": [
+                545.964,
+                553.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                838,
+                563,
+                284,
+                292
+              ],
+              "viewBox": [
+                824.464,
+                553.214,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/duck/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "1fce81a76a548d608596e9d8b22f7e0a84305e9f501ab37cdbab023c6a8c143e",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                852,
+                284,
+                237
+              ],
+              "viewBox": [
+                -8.429,
+                781.071,
+                302.857,
+                302.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                284,
+                854,
+                279,
+                236
+              ],
+              "viewBox": [
+                272.571,
+                782.071,
+                302.857,
+                302.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                563,
+                853,
+                275,
+                236
+              ],
+              "viewBox": [
+                548.571,
+                782.071,
+                302.857,
+                302.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                838,
+                855,
+                284,
+                234
+              ],
+              "viewBox": [
+                825.571,
+                782.071,
+                302.857,
+                302.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/duck/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "1fce81a76a548d608596e9d8b22f7e0a84305e9f501ab37cdbab023c6a8c143e",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1089,
+                284,
+                313
+              ],
+              "viewBox": [
+                -8,
+                1093.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                284,
+                1090,
+                279,
+                312
+              ],
+              "viewBox": [
+                272.5,
+                1093.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                563,
+                1089,
+                275,
+                313
+              ],
+              "viewBox": [
+                547,
+                1093.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                838,
+                1089,
+                284,
+                313
+              ],
+              "viewBox": [
+                830,
+                1093.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    },
+    "cat": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/cat/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "c694954bbbb4b4686b76c2ce7816e3ffeef843cabe2a7acd55c4478031804ff7",
+          "duration": 2.7,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                283,
+                281
+              ],
+              "viewBox": [
+                -15.036,
+                -12.786,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                283,
+                0,
+                277,
+                283
+              ],
+              "viewBox": [
+                264.964,
+                -12.786,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                560,
+                0,
+                276,
+                282
+              ],
+              "viewBox": [
+                541.464,
+                -12.786,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                836,
+                0,
+                286,
+                281
+              ],
+              "viewBox": [
+                822.464,
+                -13.786,
+                300.571,
+                300.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/cat/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "c694954bbbb4b4686b76c2ce7816e3ffeef843cabe2a7acd55c4478031804ff7",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                281,
+                283,
+                279
+              ],
+              "viewBox": [
+                7.607,
+                271.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                283,
+                283,
+                277,
+                277
+              ],
+              "viewBox": [
+                282.607,
+                271.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                560,
+                282,
+                276,
+                278
+              ],
+              "viewBox": [
+                558.107,
+                271.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                836,
+                281,
+                286,
+                279
+              ],
+              "viewBox": [
+                839.107,
+                271.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                560,
+                283,
+                288
+              ],
+              "viewBox": [
+                1.607,
+                555.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                283,
+                560,
+                277,
+                289
+              ],
+              "viewBox": [
+                281.607,
+                555.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                560,
+                560,
+                276,
+                290
+              ],
+              "viewBox": [
+                558.107,
+                555.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                836,
+                560,
+                286,
+                289
+              ],
+              "viewBox": [
+                839.107,
+                554.857,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/cat/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "c694954bbbb4b4686b76c2ce7816e3ffeef843cabe2a7acd55c4478031804ff7",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                848,
+                283,
+                247
+              ],
+              "viewBox": [
+                -1.679,
+                803.821,
+                282.857,
+                282.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                283,
+                849,
+                277,
+                247
+              ],
+              "viewBox": [
+                278.321,
+                803.821,
+                282.857,
+                282.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                560,
+                850,
+                276,
+                246
+              ],
+              "viewBox": [
+                554.821,
+                803.821,
+                282.857,
+                282.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                836,
+                849,
+                286,
+                247
+              ],
+              "viewBox": [
+                835.821,
+                803.821,
+                282.857,
+                282.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/cat/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "c694954bbbb4b4686b76c2ce7816e3ffeef843cabe2a7acd55c4478031804ff7",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1095,
+                283,
+                307
+              ],
+              "viewBox": [
+                -1.75,
+                1101,
+                288,
+                288
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                283,
+                1096,
+                277,
+                306
+              ],
+              "viewBox": [
+                281.75,
+                1103,
+                288,
+                288
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                560,
+                1096,
+                276,
+                306
+              ],
+              "viewBox": [
+                556.25,
+                1103,
+                288,
+                288
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                836,
+                1096,
+                286,
+                306
+              ],
+              "viewBox": [
+                835.75,
+                1102,
+                288,
+                288
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    },
+    "bear": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/bear/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "9e89922216a3e25d2e7357ee0fd33e8119ff61039be3f01147ce3c8346ac9b95",
+          "duration": 3.2,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                289,
+                281
+              ],
+              "viewBox": [
+                -6.536,
+                -5.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                289,
+                0,
+                272,
+                281
+              ],
+              "viewBox": [
+                273.964,
+                -4.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                561,
+                0,
+                273,
+                281
+              ],
+              "viewBox": [
+                546.464,
+                -4.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                834,
+                0,
+                288,
+                281
+              ],
+              "viewBox": [
+                825.464,
+                -5.286,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/bear/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "9e89922216a3e25d2e7357ee0fd33e8119ff61039be3f01147ce3c8346ac9b95",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                281,
+                289,
+                278
+              ],
+              "viewBox": [
+                -9.679,
+                270.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                289,
+                281,
+                272,
+                279
+              ],
+              "viewBox": [
+                270.821,
+                271.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                561,
+                281,
+                273,
+                279
+              ],
+              "viewBox": [
+                543.321,
+                271.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                834,
+                281,
+                288,
+                279
+              ],
+              "viewBox": [
+                823.821,
+                271.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                559,
+                289,
+                292
+              ],
+              "viewBox": [
+                -9.679,
+                551.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                289,
+                560,
+                272,
+                294
+              ],
+              "viewBox": [
+                270.821,
+                551.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                561,
+                560,
+                273,
+                292
+              ],
+              "viewBox": [
+                543.321,
+                551.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                834,
+                560,
+                288,
+                294
+              ],
+              "viewBox": [
+                823.821,
+                551.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/bear/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "9e89922216a3e25d2e7357ee0fd33e8119ff61039be3f01147ce3c8346ac9b95",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                851,
+                289,
+                244
+              ],
+              "viewBox": [
+                -15.036,
+                770.464,
+                320.571,
+                320.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                289,
+                854,
+                272,
+                241
+              ],
+              "viewBox": [
+                265.464,
+                771.464,
+                320.571,
+                320.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                561,
+                852,
+                273,
+                242
+              ],
+              "viewBox": [
+                537.964,
+                770.464,
+                320.571,
+                320.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                834,
+                854,
+                288,
+                240
+              ],
+              "viewBox": [
+                818.464,
+                771.464,
+                320.571,
+                320.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/bear/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "9e89922216a3e25d2e7357ee0fd33e8119ff61039be3f01147ce3c8346ac9b95",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1095,
+                289,
+                307
+              ],
+              "viewBox": [
+                -11.679,
+                1097.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                289,
+                1095,
+                272,
+                307
+              ],
+              "viewBox": [
+                268.821,
+                1097.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                561,
+                1094,
+                273,
+                308
+              ],
+              "viewBox": [
+                541.321,
+                1097.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                834,
+                1094,
+                288,
+                308
+              ],
+              "viewBox": [
+                821.821,
+                1097.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    },
+    "rabbit": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/rabbit/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "32c777a5c7b90cc1575412eb4f9041204d01a5e453a2b4f257ceb7ac8c705e40",
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                292,
+                273
+              ],
+              "viewBox": [
+                30.75,
+                -7.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                292,
+                0,
+                273,
+                273
+              ],
+              "viewBox": [
+                299.75,
+                -7.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                565,
+                0,
+                273,
+                272
+              ],
+              "viewBox": [
+                572.75,
+                -7.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                838,
+                0,
+                284,
+                272
+              ],
+              "viewBox": [
+                851.25,
+                -7.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/rabbit/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "32c777a5c7b90cc1575412eb4f9041204d01a5e453a2b4f257ceb7ac8c705e40",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                273,
+                292,
+                282
+              ],
+              "viewBox": [
+                7.464,
+                270.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                292,
+                273,
+                273,
+                281
+              ],
+              "viewBox": [
+                281.964,
+                270.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                565,
+                272,
+                273,
+                283
+              ],
+              "viewBox": [
+                555.464,
+                270.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                838,
+                272,
+                284,
+                282
+              ],
+              "viewBox": [
+                827.964,
+                269.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                555,
+                292,
+                289
+              ],
+              "viewBox": [
+                11.464,
+                550.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                292,
+                554,
+                273,
+                288
+              ],
+              "viewBox": [
+                283.464,
+                550.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                565,
+                555,
+                273,
+                289
+              ],
+              "viewBox": [
+                557.464,
+                551.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                838,
+                554,
+                284,
+                291
+              ],
+              "viewBox": [
+                830.464,
+                550.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/rabbit/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "32c777a5c7b90cc1575412eb4f9041204d01a5e453a2b4f257ceb7ac8c705e40",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                844,
+                292,
+                248
+              ],
+              "viewBox": [
+                1.214,
+                799.714,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                292,
+                842,
+                273,
+                251
+              ],
+              "viewBox": [
+                283.714,
+                799.714,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                565,
+                844,
+                273,
+                249
+              ],
+              "viewBox": [
+                556.714,
+                799.714,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                838,
+                845,
+                284,
+                249
+              ],
+              "viewBox": [
+                835.214,
+                800.714,
+                292.571,
+                292.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/rabbit/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "32c777a5c7b90cc1575412eb4f9041204d01a5e453a2b4f257ceb7ac8c705e40",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1092,
+                292,
+                310
+              ],
+              "viewBox": [
+                -4.429,
+                1091.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                292,
+                1093,
+                273,
+                309
+              ],
+              "viewBox": [
+                277.071,
+                1091.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                565,
+                1093,
+                273,
+                309
+              ],
+              "viewBox": [
+                549.071,
+                1091.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                838,
+                1094,
+                284,
+                308
+              ],
+              "viewBox": [
+                829.571,
+                1090.571,
+                294.857,
+                294.857
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    },
+    "dog": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/dog/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "f8225e7b009fcb702fede278ede01668ca8bc2a82c32c4fb5804d42528fe7c48",
+          "duration": 2.92,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                279,
+                275
+              ],
+              "viewBox": [
+                0.929,
+                -5.571,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                279,
+                0,
+                279,
+                276
+              ],
+              "viewBox": [
+                279.929,
+                -5.571,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                558,
+                0,
+                279,
+                276
+              ],
+              "viewBox": [
+                558.929,
+                -4.571,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                837,
+                0,
+                285,
+                275
+              ],
+              "viewBox": [
+                840.929,
+                -5.571,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/dog/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "f8225e7b009fcb702fede278ede01668ca8bc2a82c32c4fb5804d42528fe7c48",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                275,
+                279,
+                287
+              ],
+              "viewBox": [
+                -6.357,
+                270.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                279,
+                276,
+                279,
+                287
+              ],
+              "viewBox": [
+                272.643,
+                272.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                558,
+                276,
+                279,
+                285
+              ],
+              "viewBox": [
+                551.643,
+                270.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                837,
+                275,
+                285,
+                288
+              ],
+              "viewBox": [
+                833.643,
+                272.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                562,
+                279,
+                301
+              ],
+              "viewBox": [
+                -6.357,
+                555.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                279,
+                563,
+                279,
+                297
+              ],
+              "viewBox": [
+                272.643,
+                555.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                558,
+                561,
+                279,
+                303
+              ],
+              "viewBox": [
+                551.643,
+                555.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                837,
+                563,
+                285,
+                301
+              ],
+              "viewBox": [
+                833.643,
+                556.643,
+                293.714,
+                293.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/dog/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "f8225e7b009fcb702fede278ede01668ca8bc2a82c32c4fb5804d42528fe7c48",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                863,
+                279,
+                230
+              ],
+              "viewBox": [
+                -10,
+                785.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                279,
+                860,
+                279,
+                233
+              ],
+              "viewBox": [
+                269,
+                785.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                558,
+                864,
+                279,
+                229
+              ],
+              "viewBox": [
+                548,
+                785.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                837,
+                864,
+                285,
+                229
+              ],
+              "viewBox": [
+                830,
+                785.5,
+                296,
+                296
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/dog/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "f8225e7b009fcb702fede278ede01668ca8bc2a82c32c4fb5804d42528fe7c48",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1093,
+                279,
+                309
+              ],
+              "viewBox": [
+                -9.214,
+                1102.286,
+                299.429,
+                299.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                279,
+                1093,
+                279,
+                309
+              ],
+              "viewBox": [
+                269.786,
+                1101.286,
+                299.429,
+                299.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                558,
+                1093,
+                279,
+                309
+              ],
+              "viewBox": [
+                548.786,
+                1102.286,
+                299.429,
+                299.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                837,
+                1093,
+                285,
+                309
+              ],
+              "viewBox": [
+                830.786,
+                1102.286,
+                299.429,
+                299.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    },
+    "pig": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/pig/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "a18af6fb2cbd9daf0f97019587c99f63d1eb605c9089bc596afc7350e5d8d27f",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                298,
+                282
+              ],
+              "viewBox": [
+                0.786,
+                -1.714,
+                283.429,
+                283.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                298,
+                0,
+                272,
+                282
+              ],
+              "viewBox": [
+                281.786,
+                -1.714,
+                283.429,
+                283.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                570,
+                0,
+                270,
+                281
+              ],
+              "viewBox": [
+                556.786,
+                -1.714,
+                283.429,
+                283.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                840,
+                0,
+                282,
+                282
+              ],
+              "viewBox": [
+                830.786,
+                -1.714,
+                283.429,
+                283.429
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/pig/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "a18af6fb2cbd9daf0f97019587c99f63d1eb605c9089bc596afc7350e5d8d27f",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                282,
+                298,
+                279
+              ],
+              "viewBox": [
+                1.429,
+                278.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                298,
+                282,
+                272,
+                279
+              ],
+              "viewBox": [
+                286.429,
+                279.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                570,
+                281,
+                270,
+                281
+              ],
+              "viewBox": [
+                557.429,
+                279.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                840,
+                282,
+                282,
+                280
+              ],
+              "viewBox": [
+                833.429,
+                279.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                561,
+                298,
+                282
+              ],
+              "viewBox": [
+                1.429,
+                557.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                298,
+                561,
+                272,
+                281
+              ],
+              "viewBox": [
+                286.429,
+                557.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                570,
+                562,
+                270,
+                284
+              ],
+              "viewBox": [
+                557.429,
+                557.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                840,
+                562,
+                282,
+                281
+              ],
+              "viewBox": [
+                833.429,
+                557.429,
+                281.143,
+                281.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/pig/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "a18af6fb2cbd9daf0f97019587c99f63d1eb605c9089bc596afc7350e5d8d27f",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                843,
+                298,
+                243
+              ],
+              "viewBox": [
+                10.714,
+                791.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                298,
+                842,
+                272,
+                243
+              ],
+              "viewBox": [
+                295.714,
+                791.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                570,
+                846,
+                270,
+                240
+              ],
+              "viewBox": [
+                566.714,
+                791.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                840,
+                843,
+                282,
+                243
+              ],
+              "viewBox": [
+                842.714,
+                791.214,
+                284.571,
+                284.571
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/pig/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "a18af6fb2cbd9daf0f97019587c99f63d1eb605c9089bc596afc7350e5d8d27f",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1086,
+                298,
+                316
+              ],
+              "viewBox": [
+                1.429,
+                1092.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                298,
+                1085,
+                272,
+                317
+              ],
+              "viewBox": [
+                286.429,
+                1092.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                570,
+                1086,
+                270,
+                316
+              ],
+              "viewBox": [
+                557.429,
+                1092.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                840,
+                1086,
+                282,
+                316
+              ],
+              "viewBox": [
+                833.429,
+                1092.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    },
+    "panda": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/panda/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "e0ad54058d7f13a645e1619fea6ca2e82621bafc95e4373a08367a1d1e1fbf2f",
+          "duration": 3.05,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [
+                0,
+                0,
+                281,
+                288
+              ],
+              "viewBox": [
+                0.857,
+                -3.143,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [
+                281,
+                0,
+                280,
+                285
+              ],
+              "viewBox": [
+                281.357,
+                -3.143,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [
+                561,
+                0,
+                286,
+                286
+              ],
+              "viewBox": [
+                564.357,
+                -4.143,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [
+                847,
+                0,
+                275,
+                286
+              ],
+              "viewBox": [
+                844.857,
+                -4.143,
+                290.286,
+                290.286
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/panda/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 8,
+          "sha256": "e0ad54058d7f13a645e1619fea6ca2e82621bafc95e4373a08367a1d1e1fbf2f",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [
+                0,
+                288,
+                281,
+                278
+              ],
+              "viewBox": [
+                -5.607,
+                281.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [
+                281,
+                285,
+                280,
+                280
+              ],
+              "viewBox": [
+                274.893,
+                281.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [
+                561,
+                286,
+                286,
+                280
+              ],
+              "viewBox": [
+                557.893,
+                281.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [
+                847,
+                286,
+                275,
+                282
+              ],
+              "viewBox": [
+                838.393,
+                281.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [
+                0,
+                566,
+                281,
+                291
+              ],
+              "viewBox": [
+                -5.607,
+                563.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [
+                281,
+                565,
+                280,
+                295
+              ],
+              "viewBox": [
+                274.893,
+                562.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [
+                561,
+                566,
+                286,
+                289
+              ],
+              "viewBox": [
+                556.893,
+                561.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [
+                847,
+                568,
+                275,
+                291
+              ],
+              "viewBox": [
+                838.393,
+                562.143,
+                285.714,
+                285.714
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/panda/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "e0ad54058d7f13a645e1619fea6ca2e82621bafc95e4373a08367a1d1e1fbf2f",
+          "duration": 5.4,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [
+                0,
+                857,
+                281,
+                249
+              ],
+              "viewBox": [
+                -2,
+                812.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 13,
+              "sourceClip": [
+                281,
+                860,
+                280,
+                244
+              ],
+              "viewBox": [
+                278.5,
+                812.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 14,
+              "sourceClip": [
+                561,
+                855,
+                286,
+                249
+              ],
+              "viewBox": [
+                561.5,
+                811.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 15,
+              "sourceClip": [
+                847,
+                859,
+                275,
+                244
+              ],
+              "viewBox": [
+                842,
+                811.5,
+                280,
+                280
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/panda/winter/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 4,
+          "rows": 5,
+          "count": 4,
+          "sha256": "e0ad54058d7f13a645e1619fea6ca2e82621bafc95e4373a08367a1d1e1fbf2f",
+          "duration": 3.24,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [
+                0,
+                1106,
+                281,
+                296
+              ],
+              "viewBox": [
+                -11.571,
+                1112.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [
+                281,
+                1104,
+                280,
+                298
+              ],
+              "viewBox": [
+                268.429,
+                1112.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [
+                561,
+                1104,
+                286,
+                298
+              ],
+              "viewBox": [
+                551.929,
+                1112.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [
+                847,
+                1103,
+                275,
+                299
+              ],
+              "viewBox": [
+                832.429,
+                1112.929,
+                289.143,
+                289.143
+              ],
+              "x": 0,
+              "y": 0,
+              "scale": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

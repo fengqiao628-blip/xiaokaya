@@ -1,8 +1,8 @@
 {
   "name": "xiaokaoya",
   "productName": "小考鸭",
-  "version": "0.8.1",
-  "description": "小考鸭 · 双证学习助手 — 第八阶段错题、模拟考试与冻结报告",
+  "version": "0.10.6",
+  "description": "小考鸭 · 双证学习助手 — 小鸭币、搭配衣橱与备考纪念",
   "author": "Xiaokaoya",
   "private": true,
   "packageManager": "pnpm@11.25.0",
@@ -10,7 +10,8 @@
   "scripts": {
     "setup:runtime": "install-electron",
     "dev": "electron-vite dev",
-    "build": "pnpm check:voices && pnpm check:companions && pnpm typecheck && electron-vite build",
+    "build": "pnpm check:voices && pnpm check:companions && pnpm check:rewards && pnpm typecheck && electron-vite build",
+    "check:rewards": "vitest run tests/unit/reward-assets.test.ts",
     "check:voices": "node scripts/check-serena-pack.cjs",
     "check:companions": "node scripts/check-companion-assets.mjs",
     "typecheck": "tsc --noEmit",

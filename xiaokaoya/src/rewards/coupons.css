@@ -1,0 +1,45 @@
+.reward-understood {
+  padding: 12px 0;
+  font-size: 14px;
+  line-height: 1.8;
+}
+.reward-coupons > .reward-settings {
+  border-top: 0;
+  padding-top: 0;
+}
+.reward-understood summary {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 9px 0;
+  color: var(--green);
+}
+.reward-understood textarea {
+  min-height: 100px;
+}
+.reward-understood .field {
+  margin-top: 12px;
+}
+.reward-coupons .field {
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 13px;
+}
+.reward-coupons p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-size: 14px;
+  line-height: 1.8;
+}
+@media (max-width: 650px) {
+  .reward-coupons input,
+  .reward-coupons textarea,
+  .reward-coupons select,
+  .reward-gifts input,
+  .reward-gifts textarea,
+  .reward-gifts select,
+  .reward-memory-editor input,
+  .reward-memory-editor select,
+  .reward-memory-editor textarea {
+    font-size: 16px !important;
+  }
+}

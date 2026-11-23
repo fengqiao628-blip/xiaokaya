@@ -1,0 +1,92 @@
+{
+  "characters": 7,
+  "states": 28,
+  "frames": 224,
+  "formalCatalogChanged": false,
+  "reports": [
+    {
+      "id": "duck",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 1.032258064516129,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 31.982777681668644,
+      "completeSourceWindows": true,
+      "artApproved": false
+    },
+    {
+      "id": "cat",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 1.032258064516129,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 34.40542789237832,
+      "completeSourceWindows": true,
+      "artApproved": false
+    },
+    {
+      "id": "bear",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 0.9881235154394299,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 20.212788350398778,
+      "completeSourceWindows": true,
+      "artApproved": false
+    },
+    {
+      "id": "rabbit",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 0.9102844638949672,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 31.7993051892223,
+      "completeSourceWindows": true,
+      "artApproved": false
+    },
+    {
+      "id": "dog",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 0.9563218390804598,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 21.607001630465923,
+      "completeSourceWindows": true,
+      "artApproved": false
+    },
+    {
+      "id": "pig",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 0.9824561403508771,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 23.49434156643591,
+      "completeSourceWindows": true,
+      "artApproved": false
+    },
+    {
+      "id": "panda",
+      "states": 4,
+      "frames": 32,
+      "uniformScale": 0.8853754940711462,
+      "bodyContactAnchor": false,
+      "stableBodyPatchAnchor": false,
+      "anatomicalLandmarkAnchor": true,
+      "maximumLandmarkRms": 31.28054467006061,
+      "completeSourceWindows": true,
+      "artApproved": false
+    }
+  ]
+}

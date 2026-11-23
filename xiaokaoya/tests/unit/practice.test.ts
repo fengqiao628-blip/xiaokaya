@@ -79,14 +79,14 @@ async function legacy() {
   extra.push(next)
   return { name, data, next }
 }
-it('upgrades V6 after verified protection, leaves every business row unchanged and initializes exactly six empty tables', async () => {
+it('upgrades V6 after verified protection, preserving existing rows and adding practice plus diary tables', async () => {
   const { next, data } = await legacy()
   await initializeDatabase(next, ctx.desktop)
   const current = await readPayload(next)
   for (const name of V6_TABLES)
     if (name !== 'migrationHistory') expect(current[name]).toEqual(data[name])
   expect(current.migrationHistory).toHaveLength(data.migrationHistory.length + 1)
-  expect(Object.keys(current).filter((n) => !V6_TABLES.includes(n as never))).toHaveLength(6)
+  expect(Object.keys(current).filter((n) => !V6_TABLES.includes(n as never))).toHaveLength(16)
   const snapshot = (await ctx.store.listSnapshots()).snapshots.find(
     (s) => s.purpose === 'pre-migration',
   )!

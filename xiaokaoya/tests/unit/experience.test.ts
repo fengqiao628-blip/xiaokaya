@@ -49,6 +49,20 @@ const input = {
   sourceTitle: '个人记录',
   sourceUrl: '',
 }
+it('exports and validates pig and giant-panda preferences without changing learning records', async () => {
+  const study = new StudyService(ctx.database)
+  const before = await readPayload(ctx.database)
+  for (const id of ['pig', 'panda']) {
+    await study.setCompanion(id)
+    const inspected = await inspectBackup(
+      await makeBackup(await readPayload(ctx.database), '0.8.1', 'export'),
+    )
+    expect(inspected.data.preferences[0].companionId).toBe(id)
+    expect(inspected.data.tasks).toEqual(before.tasks)
+    expect(inspected.data.studySessions).toEqual(before.studySessions)
+    expect(inspected.data.timeSegments).toEqual(before.timeSegments)
+  }
+})
 async function legacy() {
   const payload = await readPayload(ctx.database)
   const data = Object.fromEntries(V5_TABLES.map((t) => [t, structuredClone(payload[t])]))

@@ -25,6 +25,8 @@ import type {
 import { practiceAccuracy } from '../domain/practice'
 import { actualSecondsBySession } from '../domain/statistics'
 import { learningContext, stamp } from './learning'
+import { settleDailyRewards } from '../rewards/service'
+import { settleMilestones } from '../rewards/milestones'
 import type { StudySession, TimeSegment, FocusTimer } from '../domain/models'
 
 export type PracticeInput = z.infer<typeof practiceInput>
@@ -121,30 +123,28 @@ export class PracticeService {
   }
   review(previous: MistakeItem, input: ReviewInput, operationId = crypto.randomUUID()) {
     return exclusive(() =>
-      this.database.transaction(
-        'rw',
-        [this.database.mistakeItems, this.database.mistakeReviews],
-        async () => {
-          const value = parse(reviewInput, input),
-            d = this.database
-          const current = await d.mistakeItems.get(previous.id)
-          if (!current || current.revision !== previous.revision)
-            throw new Error('题目已变化，请重新打开后复习')
-          const question = {
-            stem: current.stem,
-            options: current.options,
-            answer: current.answer,
-            explanation: current.explanation,
-          }
-          // Append-only; no review-edit method. Retry with the same operation id is idempotent.
-          return this.save<MistakeReview>(
-            d.mistakeReviews,
-            { ...value, mistakeId: current.id, question },
-            undefined,
-            operationId,
-          )
-        },
-      ),
+      this.database.transaction('rw', this.database.tables, async () => {
+        const value = parse(reviewInput, input),
+          d = this.database
+        const current = await d.mistakeItems.get(previous.id)
+        if (!current || current.revision !== previous.revision)
+          throw new Error('题目已变化，请重新打开后复习')
+        const question = {
+          stem: current.stem,
+          options: current.options,
+          answer: current.answer,
+          explanation: current.explanation,
+        }
+        // Append-only; no review-edit method. Retry with the same operation id is idempotent.
+        const id = await this.save<MistakeReview>(
+          d.mistakeReviews,
+          { ...value, mistakeId: current.id, question },
+          undefined,
+          operationId,
+        )
+        await settleDailyRewards(d)
+        return id
+      }),
     )
   }
   saveExam(input: ExamInput, previous?: MockExam, operationId = crypto.randomUUID()) {
@@ -158,7 +158,7 @@ export class PracticeService {
         const current = previous ? await d.mockExams.get(previous.id) : undefined
         if (current?.timerId && value.targetSeconds !== current.targetSeconds)
           throw new Error('已开始的考试请保留原时限')
-        return this.save<MockExam>(
+        const id = await this.save<MockExam>(
           d.mockExams,
           {
             ...value,
@@ -168,6 +168,8 @@ export class PracticeService {
           previous,
           operationId,
         )
+        await settleMilestones(d)
+        return id
       }),
     )
   }

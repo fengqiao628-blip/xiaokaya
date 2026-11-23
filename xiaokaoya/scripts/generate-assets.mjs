@@ -1,6 +1,8 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { generateCompanions } from './companion-artwork.mjs'
+import './register-spring-companions.mjs'
+import './register-summer-companions.mjs'
 
 // Original layered companion assets; preserve the existing brand and installation icon.
 generateCompanions()
@@ -57,4 +59,6 @@ header.writeUInt32LE(content.length, 14)
 header.writeUInt32LE(22, 18)
 mkdirSync(resolve('build'), { recursive: true })
 writeFileSync(resolve('build/icon.ico'), Buffer.concat([header, content]))
-console.log('Created 30 companion SVGs, brand SVG and Windows icon.')
+console.log(
+  'Created 30 companion SVGs, registered spring illustration sheets, brand SVG and Windows icon.',
+)

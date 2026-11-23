@@ -69,7 +69,7 @@ it('keeps idle eyes open, studies while running, rests only on an explicit pause
   expect(companionVisualState({ status: 'running' })).toBe('study')
   expect(companionVisualState({ status: 'paused' })).toBe('rest')
   expect(companionVisualState({ status: 'review' }, 'celebrate')).toBe('idle')
-  expect(companionVisualState({ status: 'saved' }, 'celebrate')).toBe('celebrate')
+  expect(companionVisualState({ status: 'saved' }, 'celebrate')).toBe('idle')
 })
 it('passes text as JSON only, launches a hidden static helper, and forces local Chinese voices and plain-text synthesis', async () => {
   const h = harness()

@@ -1,0 +1,7224 @@
+{
+  "version": 5,
+  "revision": "学习动作修正 V5",
+  "series": "婚礼花童",
+  "draft": true,
+  "published": false,
+  "price": 300,
+  "currency": "小鸭币",
+  "engine": "whole-painted-frames",
+  "sourcePixelsModified": false,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "戒枕小绅士",
+      "displayName": "阿鸭 · 婚礼花童 · 戒枕小绅士",
+      "itemId": "wedding-flower-duck-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/duck-v1.png",
+      "sha256": "8b9966f86863b69c138463b7496f0d2e65ad09d73819295e134de0ea4fb32090",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/duck-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 28,
+                "top": 11,
+                "right": 200,
+                "bottom": 211,
+                "opaque": 20304,
+                "transparent": 27908
+              },
+              "anchor": 106,
+              "scale": 2.1,
+              "x": 33.39999999999998,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 30,
+                "top": 12,
+                "right": 198,
+                "bottom": 211,
+                "opaque": 20119,
+                "transparent": 28016
+              },
+              "anchor": 103,
+              "scale": 2.1,
+              "x": 39.69999999999999,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 12,
+                "right": 209,
+                "bottom": 211,
+                "opaque": 20516,
+                "transparent": 27457
+              },
+              "anchor": 104,
+              "scale": 2.1,
+              "x": 37.599999999999994,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 33,
+                "top": 12,
+                "right": 209,
+                "bottom": 211,
+                "opaque": 20253,
+                "transparent": 27954
+              },
+              "anchor": 104,
+              "scale": 2.1,
+              "x": 37.599999999999994,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 33,
+                "top": 12,
+                "right": 208,
+                "bottom": 211,
+                "opaque": 20242,
+                "transparent": 27946
+              },
+              "anchor": 104,
+              "scale": 2.1,
+              "x": 37.599999999999994,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 33,
+                "top": 12,
+                "right": 201,
+                "bottom": 211,
+                "opaque": 20056,
+                "transparent": 28078
+              },
+              "anchor": 104,
+              "scale": 2.1,
+              "x": 37.599999999999994,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 12,
+                "right": 199,
+                "bottom": 211,
+                "opaque": 20067,
+                "transparent": 27929
+              },
+              "anchor": 104,
+              "scale": 2.1,
+              "x": 37.599999999999994,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 12,
+                "right": 198,
+                "bottom": 211,
+                "opaque": 19840,
+                "transparent": 28293
+              },
+              "anchor": 106,
+              "scale": 2.1,
+              "x": 33.39999999999998,
+              "y": 22.799999999999955
+            }
+          ]
+        },
+        "study": {
+          "path": "assets/duck-study-v2.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "dae12435638c9dac9c8d9b46e4780576c89b55ef2a7be93c083f7b81ee82af4a",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                363,
+                356
+              ],
+              "bounds": {
+                "left": 21,
+                "top": 11,
+                "right": 342,
+                "bottom": 339,
+                "opaque": 59072,
+                "transparent": 68416
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  200,
+                  132
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": -0.09756097560978105,
+              "y": 33.914634146341456
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                363,
+                0,
+                362,
+                356
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 11,
+                "right": 341,
+                "bottom": 339,
+                "opaque": 59065,
+                "transparent": 68045
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  562,
+                  132
+                ],
+                "offsetX": 0,
+                "rms": 5.656330014788006,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 33.914634146341456
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                725,
+                0,
+                362,
+                356
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 11,
+                "right": 341,
+                "bottom": 339,
+                "opaque": 59371,
+                "transparent": 67750
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  924,
+                  132
+                ],
+                "offsetX": 0,
+                "rms": 4.1885529679641085,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 33.914634146341456
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1087,
+                0,
+                361,
+                356
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 11,
+                "right": 341,
+                "bottom": 339,
+                "opaque": 59596,
+                "transparent": 67266
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1286,
+                  132
+                ],
+                "offsetX": 0,
+                "rms": 5.9105868217811075,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 33.914634146341456
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                356,
+                363,
+                362
+              ],
+              "bounds": {
+                "left": 21,
+                "top": 17,
+                "right": 342,
+                "bottom": 345,
+                "opaque": 58443,
+                "transparent": 71348
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  200,
+                  495
+                ],
+                "offsetX": 0,
+                "rms": 10.586248158869394,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": -0.09756097560978105,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                363,
+                356,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 17,
+                "right": 341,
+                "bottom": 345,
+                "opaque": 57893,
+                "transparent": 71543
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  562,
+                  495
+                ],
+                "offsetX": 0,
+                "rms": 15.626873758894995,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                725,
+                356,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 17,
+                "right": 341,
+                "bottom": 345,
+                "opaque": 57734,
+                "transparent": 71692
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  924,
+                  495
+                ],
+                "offsetX": 0,
+                "rms": 10.792691072306981,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1087,
+                356,
+                361,
+                362
+              ],
+              "bounds": {
+                "left": 21,
+                "top": 17,
+                "right": 342,
+                "bottom": 345,
+                "opaque": 57696,
+                "transparent": 71387
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1286,
+                  495
+                ],
+                "offsetX": 0,
+                "rms": 10.928785848784088,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                718,
+                363,
+                368
+              ],
+              "bounds": {
+                "left": 22,
+                "top": 17,
+                "right": 342,
+                "bottom": 345,
+                "opaque": 57653,
+                "transparent": 74346
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  200,
+                  856
+                ],
+                "offsetX": 0,
+                "rms": 11.963574652197952,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": -0.09756097560978105,
+              "y": 26.23170731707316
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                363,
+                718,
+                362,
+                368
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 17,
+                "right": 341,
+                "bottom": 345,
+                "opaque": 57903,
+                "transparent": 73675
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  562,
+                  857
+                ],
+                "offsetX": 0,
+                "rms": 12.775953070405041,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                725,
+                718,
+                362,
+                368
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 17,
+                "right": 341,
+                "bottom": 345,
+                "opaque": 58780,
+                "transparent": 72741
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  924,
+                  857
+                ],
+                "offsetX": 0,
+                "rms": 11.615397091218952,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 1.1829268292682968,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                363,
+                356
+              ],
+              "bounds": {
+                "left": 21,
+                "top": 11,
+                "right": 342,
+                "bottom": 339,
+                "opaque": 59072,
+                "transparent": 68416
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  200,
+                  132
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": -0.09756097560978105,
+              "y": 33.914634146341456
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/duck-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 4.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 23,
+                "top": 11,
+                "right": 213,
+                "bottom": 214,
+                "opaque": 20986,
+                "transparent": 27158
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 23.17241379310343
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 24,
+                "top": 11,
+                "right": 213,
+                "bottom": 213,
+                "opaque": 20901,
+                "transparent": 27234
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 25.241379310344826
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 24,
+                "top": 11,
+                "right": 213,
+                "bottom": 214,
+                "opaque": 20952,
+                "transparent": 26971
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 23.17241379310343
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 12,
+                "right": 213,
+                "bottom": 213,
+                "opaque": 20704,
+                "transparent": 27477
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 25.241379310344826
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 24,
+                "top": 12,
+                "right": 213,
+                "bottom": 214,
+                "opaque": 20636,
+                "transparent": 27530
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 23.17241379310343
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 24,
+                "top": 12,
+                "right": 213,
+                "bottom": 214,
+                "opaque": 20682,
+                "transparent": 27437
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 23.17241379310343
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 24,
+                "top": 12,
+                "right": 213,
+                "bottom": 213,
+                "opaque": 20784,
+                "transparent": 27122
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 25.241379310344826
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 12,
+                "right": 214,
+                "bottom": 213,
+                "opaque": 20728,
+                "transparent": 27443
+              },
+              "anchor": 112,
+              "scale": 2.0689655172413794,
+              "x": 24.275862068965495,
+              "y": 25.241379310344826
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "assets/duck-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 14,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 20931,
+                "transparent": 26743
+              },
+              "anchor": 107,
+              "scale": 2.1,
+              "x": 31.299999999999983,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 19932,
+                "transparent": 27830
+              },
+              "anchor": 106,
+              "scale": 2.1,
+              "x": 33.39999999999998,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 19553,
+                "transparent": 28059
+              },
+              "anchor": 106,
+              "scale": 2.1,
+              "x": 33.39999999999998,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 19411,
+                "transparent": 28418
+              },
+              "anchor": 106,
+              "scale": 2.1,
+              "x": 33.39999999999998,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 14,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 20428,
+                "transparent": 27328
+              },
+              "anchor": 107,
+              "scale": 2.1,
+              "x": 31.299999999999983,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 19370,
+                "transparent": 28452
+              },
+              "anchor": 107,
+              "scale": 2.1,
+              "x": 31.299999999999983,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 214,
+                "bottom": 212,
+                "opaque": 20611,
+                "transparent": 26851
+              },
+              "anchor": 106,
+              "scale": 2.1,
+              "x": 33.39999999999998,
+              "y": 20.69999999999999
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 215,
+                "bottom": 212,
+                "opaque": 20640,
+                "transparent": 26964
+              },
+              "anchor": 107,
+              "scale": 2.1,
+              "x": 31.299999999999983,
+              "y": 20.69999999999999
+            }
+          ]
+        }
+      },
+      "descriptions": {
+        "idle": "双翅稳稳托住戒枕与花篮，将戒枕轻轻送近，眨眼示意后收回。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "玫瑰花冠",
+      "displayName": "奶糖 · 婚礼花童 · 玫瑰花冠",
+      "itemId": "wedding-flower-cat-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/cat-v1.png",
+      "sha256": "f2ea656cfbfdf6f8accff05ada2071e8995d45766f62be0458cd76847a9c4409",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/cat-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 50,
+                "top": 10,
+                "right": 215,
+                "bottom": 216,
+                "opaque": 23646,
+                "transparent": 23829
+              },
+              "anchor": 122,
+              "scale": 2.028985507246377,
+              "x": 8.463768115942003,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 50,
+                "top": 10,
+                "right": 215,
+                "bottom": 216,
+                "opaque": 23679,
+                "transparent": 23995
+              },
+              "anchor": 123,
+              "scale": 2.028985507246377,
+              "x": 6.4347826086956275,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 50,
+                "top": 10,
+                "right": 215,
+                "bottom": 216,
+                "opaque": 23504,
+                "transparent": 23635
+              },
+              "anchor": 122,
+              "scale": 2.028985507246377,
+              "x": 8.463768115942003,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 51,
+                "top": 10,
+                "right": 215,
+                "bottom": 216,
+                "opaque": 23423,
+                "transparent": 24017
+              },
+              "anchor": 123,
+              "scale": 2.028985507246377,
+              "x": 6.4347826086956275,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 51,
+                "top": 10,
+                "right": 214,
+                "bottom": 216,
+                "opaque": 23425,
+                "transparent": 24291
+              },
+              "anchor": 123,
+              "scale": 2.028985507246377,
+              "x": 6.4347826086956275,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 51,
+                "top": 11,
+                "right": 214,
+                "bottom": 216,
+                "opaque": 23345,
+                "transparent": 24331
+              },
+              "anchor": 123,
+              "scale": 2.028985507246377,
+              "x": 6.4347826086956275,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 50,
+                "top": 11,
+                "right": 215,
+                "bottom": 216,
+                "opaque": 23412,
+                "transparent": 23793
+              },
+              "anchor": 122,
+              "scale": 2.028985507246377,
+              "x": 8.463768115942003,
+              "y": 27.71014492753619
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 51,
+                "top": 11,
+                "right": 216,
+                "bottom": 217,
+                "opaque": 23370,
+                "transparent": 24079
+              },
+              "anchor": 123,
+              "scale": 2.028985507246377,
+              "x": 6.4347826086956275,
+              "y": 25.681159420289816
+            }
+          ]
+        },
+        "study": {
+          "path": "assets/cat-study-v2.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "3a556f999261b6b2ebc03f01894146e75c9417290873415c91f0301c103d31ee",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                362,
+                347
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 8,
+                "right": 343,
+                "bottom": 324,
+                "opaque": 66233,
+                "transparent": 57345
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  185,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 37.40063091482651
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                362,
+                0,
+                362,
+                347
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 8,
+                "right": 344,
+                "bottom": 324,
+                "opaque": 66220,
+                "transparent": 57435
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  547,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 5.70325411931184,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 37.40063091482651
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                724,
+                0,
+                362,
+                347
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 8,
+                "right": 343,
+                "bottom": 324,
+                "opaque": 66175,
+                "transparent": 57420
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  909,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 3.3632975395286255,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 37.40063091482651
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1086,
+                0,
+                362,
+                347
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 8,
+                "right": 344,
+                "bottom": 324,
+                "opaque": 66165,
+                "transparent": 57470
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1271,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 6.278383270875277,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 37.40063091482651
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                347,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 23,
+                "right": 343,
+                "bottom": 340,
+                "opaque": 65888,
+                "transparent": 63270
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  185,
+                  477
+                ],
+                "offsetX": 0,
+                "rms": 9.295869123194644,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                362,
+                347,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 23,
+                "right": 344,
+                "bottom": 340,
+                "opaque": 65670,
+                "transparent": 63431
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  547,
+                  477
+                ],
+                "offsetX": 0,
+                "rms": 9.493278407339657,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                724,
+                347,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 23,
+                "right": 343,
+                "bottom": 339,
+                "opaque": 65628,
+                "transparent": 63481
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  909,
+                  477
+                ],
+                "offsetX": 0,
+                "rms": 9.402147768035277,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1086,
+                347,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 23,
+                "right": 344,
+                "bottom": 339,
+                "opaque": 65601,
+                "transparent": 63525
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1271,
+                  477
+                ],
+                "offsetX": 0,
+                "rms": 9.439912515190942,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                709,
+                362,
+                377
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 22,
+                "right": 343,
+                "bottom": 339,
+                "opaque": 65567,
+                "transparent": 68834
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  185,
+                  839
+                ],
+                "offsetX": 0,
+                "rms": 9.810901246153675,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                362,
+                709,
+                362,
+                377
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 22,
+                "right": 343,
+                "bottom": 339,
+                "opaque": 65550,
+                "transparent": 68834
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  547,
+                  839
+                ],
+                "offsetX": 0,
+                "rms": 8.234586509956687,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                724,
+                709,
+                362,
+                377
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 22,
+                "right": 343,
+                "bottom": 339,
+                "opaque": 65907,
+                "transparent": 68478
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  909,
+                  839
+                ],
+                "offsetX": 0,
+                "rms": 10.918901290864072,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 17.526813880126184
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                362,
+                347
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 8,
+                "right": 343,
+                "bottom": 324,
+                "opaque": 66233,
+                "transparent": 57345
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  185,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3249211356466877,
+              "x": 10.889589905362783,
+              "y": 37.40063091482651
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/cat-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 4.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 9,
+                "right": 214,
+                "bottom": 210,
+                "opaque": 26082,
+                "transparent": 21137
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 27.104477611940354
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 9,
+                "right": 214,
+                "bottom": 210,
+                "opaque": 25995,
+                "transparent": 21418
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 27.104477611940354
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 9,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 26058,
+                "transparent": 21077
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 29.19402985074629
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 12,
+                "top": 9,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 25881,
+                "transparent": 21378
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 29.19402985074629
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 9,
+                "right": 214,
+                "bottom": 209,
+                "opaque": 25902,
+                "transparent": 21500
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 29.19402985074629
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 9,
+                "right": 214,
+                "bottom": 209,
+                "opaque": 25934,
+                "transparent": 21570
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 29.19402985074629
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 9,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 26048,
+                "transparent": 21026
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 29.19402985074629
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 12,
+                "top": 8,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 25975,
+                "transparent": 21223
+              },
+              "anchor": 115,
+              "scale": 2.08955223880597,
+              "x": 15.701492537313442,
+              "y": 29.19402985074629
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "assets/cat-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 9,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 24470,
+                "transparent": 22844
+              },
+              "anchor": 114,
+              "scale": 2.0792079207920793,
+              "x": 18.970297029702976,
+              "y": 31.366336633663366
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 9,
+                "right": 214,
+                "bottom": 210,
+                "opaque": 23743,
+                "transparent": 23716
+              },
+              "anchor": 113,
+              "scale": 2.0792079207920793,
+              "x": 21.04950495049505,
+              "y": 29.287128712871265
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 9,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23554,
+                "transparent": 23518
+              },
+              "anchor": 112,
+              "scale": 2.0792079207920793,
+              "x": 23.12871287128712,
+              "y": 29.287128712871265
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 9,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 24303,
+                "transparent": 23005
+              },
+              "anchor": 113,
+              "scale": 2.0792079207920793,
+              "x": 21.04950495049505,
+              "y": 29.287128712871265
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 9,
+                "right": 214,
+                "bottom": 210,
+                "opaque": 23564,
+                "transparent": 23966
+              },
+              "anchor": 113,
+              "scale": 2.0792079207920793,
+              "x": 21.04950495049505,
+              "y": 29.287128712871265
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 9,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23554,
+                "transparent": 23518
+              },
+              "anchor": 112,
+              "scale": 2.0792079207920793,
+              "x": 23.12871287128712,
+              "y": 29.287128712871265
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 9,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 24379,
+                "transparent": 22638
+              },
+              "anchor": 112,
+              "scale": 2.0792079207920793,
+              "x": 23.12871287128712,
+              "y": 31.366336633663366
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 9,
+                "right": 215,
+                "bottom": 209,
+                "opaque": 24470,
+                "transparent": 22844
+              },
+              "anchor": 114,
+              "scale": 2.0792079207920793,
+              "x": 18.970297029702976,
+              "y": 31.366336633663366
+            }
+          ]
+        }
+      },
+      "descriptions": {
+        "idle": "双爪轻轻捧起玫瑰花束，低头闻一闻花香，再放回胸前。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "香槟司仪",
+      "displayName": "栗子 · 婚礼花童 · 香槟司仪",
+      "itemId": "wedding-flower-bear-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/bear-v1.png",
+      "sha256": "d07b73e40064b4ac03d047deb1d3de600c75fd8770800b79a542f2c84e832570",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/bear-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 63,
+                "top": 13,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20848,
+                "transparent": 27661
+              },
+              "anchor": 125,
+              "scale": 2.08955223880597,
+              "x": -5.194029850746233,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 65,
+                "top": 13,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20751,
+                "transparent": 27769
+              },
+              "anchor": 125,
+              "scale": 2.08955223880597,
+              "x": -5.194029850746233,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 65,
+                "top": 13,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20725,
+                "transparent": 27543
+              },
+              "anchor": 125,
+              "scale": 2.08955223880597,
+              "x": -5.194029850746233,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 66,
+                "top": 13,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20686,
+                "transparent": 27824
+              },
+              "anchor": 126,
+              "scale": 2.08955223880597,
+              "x": -7.283582089552226,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 66,
+                "top": 14,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20228,
+                "transparent": 28281
+              },
+              "anchor": 126,
+              "scale": 2.08955223880597,
+              "x": -7.283582089552226,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 65,
+                "top": 13,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20341,
+                "transparent": 28171
+              },
+              "anchor": 126,
+              "scale": 2.08955223880597,
+              "x": -7.283582089552226,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 65,
+                "top": 13,
+                "right": 205,
+                "bottom": 213,
+                "opaque": 20389,
+                "transparent": 27877
+              },
+              "anchor": 125,
+              "scale": 2.08955223880597,
+              "x": -5.194029850746233,
+              "y": 20.83582089552243
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 66,
+                "top": 13,
+                "right": 206,
+                "bottom": 213,
+                "opaque": 20713,
+                "transparent": 27756
+              },
+              "anchor": 126,
+              "scale": 2.08955223880597,
+              "x": -7.283582089552226,
+              "y": 20.83582089552243
+            }
+          ]
+        },
+        "study": {
+          "path": "assets/bear-study-v2.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "77b8e86c58e2cba08b2e83dc51be13eb0342eb29bfb0a6c7de53119461d5b61e",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                357,
+                355
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 13,
+                "right": 338,
+                "bottom": 335,
+                "opaque": 65413,
+                "transparent": 59426
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  222,
+                  111
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 8.384615384615387,
+              "y": 94.34615384615383
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                357,
+                0,
+                362,
+                355
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 14,
+                "right": 343,
+                "bottom": 335,
+                "opaque": 65475,
+                "transparent": 61153
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  584,
+                  111
+                ],
+                "offsetX": 0,
+                "rms": 6.527262002004593,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 94.34615384615383
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                719,
+                0,
+                362,
+                355
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 13,
+                "right": 343,
+                "bottom": 335,
+                "opaque": 65418,
+                "transparent": 61151
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  946,
+                  111
+                ],
+                "offsetX": 0,
+                "rms": 4.17535705605637,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 94.34615384615383
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1081,
+                0,
+                367,
+                355
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 13,
+                "right": 343,
+                "bottom": 335,
+                "opaque": 65399,
+                "transparent": 63014
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1308,
+                  111
+                ],
+                "offsetX": 0,
+                "rms": 7.171735782849652,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 94.34615384615383
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                355,
+                357,
+                362
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 20,
+                "right": 338,
+                "bottom": 341,
+                "opaque": 65183,
+                "transparent": 62246
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  222,
+                  473
+                ],
+                "offsetX": 0,
+                "rms": 5.478244748452216,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 8.384615384615387,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                357,
+                355,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 20,
+                "right": 343,
+                "bottom": 342,
+                "opaque": 65048,
+                "transparent": 64093
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  584,
+                  473
+                ],
+                "offsetX": 0,
+                "rms": 7.200289445413978,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                719,
+                355,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 21,
+                "right": 343,
+                "bottom": 341,
+                "opaque": 65073,
+                "transparent": 64112
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  946,
+                  473
+                ],
+                "offsetX": 0,
+                "rms": 6.45433720134119,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1081,
+                355,
+                367,
+                362
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 20,
+                "right": 343,
+                "bottom": 341,
+                "opaque": 65009,
+                "transparent": 65961
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1308,
+                  473
+                ],
+                "offsetX": 0,
+                "rms": 8.02670895877992,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                717,
+                357,
+                369
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 20,
+                "right": 338,
+                "bottom": 341,
+                "opaque": 64995,
+                "transparent": 64799
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  222,
+                  835
+                ],
+                "offsetX": 0,
+                "rms": 9.46621577836606,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 8.384615384615387,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                357,
+                717,
+                362,
+                369
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 20,
+                "right": 343,
+                "bottom": 341,
+                "opaque": 65015,
+                "transparent": 66618
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  584,
+                  835
+                ],
+                "offsetX": 0,
+                "rms": 9.660482552882938,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                719,
+                717,
+                362,
+                369
+              ],
+              "bounds": {
+                "left": 20,
+                "top": 20,
+                "right": 343,
+                "bottom": 341,
+                "opaque": 65327,
+                "transparent": 66303
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  946,
+                  835
+                ],
+                "offsetX": 0,
+                "rms": 10.53490911048847,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 2.8076923076922924,
+              "y": 86.53846153846152
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                357,
+                355
+              ],
+              "bounds": {
+                "left": 15,
+                "top": 13,
+                "right": 338,
+                "bottom": 335,
+                "opaque": 65413,
+                "transparent": 59426
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  222,
+                  111
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.1153846153846154,
+              "x": 8.384615384615387,
+              "y": 94.34615384615383
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/bear-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 4.8,
+          "frames": [
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23817,
+                "transparent": 23768
+              },
+              "anchor": 117,
+              "scale": 2.1319796954314723,
+              "x": 6.558375634517745,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23873,
+                "transparent": 23532
+              },
+              "anchor": 116,
+              "scale": 2.1319796954314723,
+              "x": 8.690355329949227,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 11,
+                "right": 212,
+                "bottom": 207,
+                "opaque": 23870,
+                "transparent": 23780
+              },
+              "anchor": 117,
+              "scale": 2.1319796954314723,
+              "x": 6.558375634517745,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23759,
+                "transparent": 23902
+              },
+              "anchor": 117,
+              "scale": 2.1319796954314723,
+              "x": 6.558375634517745,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23740,
+                "transparent": 23946
+              },
+              "anchor": 117,
+              "scale": 2.1319796954314723,
+              "x": 6.558375634517745,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23744,
+                "transparent": 23628
+              },
+              "anchor": 116,
+              "scale": 2.1319796954314723,
+              "x": 8.690355329949227,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23844,
+                "transparent": 23802
+              },
+              "anchor": 116,
+              "scale": 2.1319796954314723,
+              "x": 8.690355329949227,
+              "y": 24.54822335025375
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 14,
+                "top": 11,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23817,
+                "transparent": 23768
+              },
+              "anchor": 117,
+              "scale": 2.1319796954314723,
+              "x": 6.558375634517745,
+              "y": 24.54822335025375
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "assets/bear-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 213,
+                "bottom": 211,
+                "opaque": 23855,
+                "transparent": 23820
+              },
+              "anchor": 122,
+              "scale": 2.1,
+              "x": -0.19999999999998863,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 207,
+                "bottom": 211,
+                "opaque": 22451,
+                "transparent": 25390
+              },
+              "anchor": 123,
+              "scale": 2.1,
+              "x": -2.3000000000000114,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 12,
+                "right": 205,
+                "bottom": 211,
+                "opaque": 21633,
+                "transparent": 25965
+              },
+              "anchor": 125,
+              "scale": 2.1,
+              "x": -6.5,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 210,
+                "bottom": 211,
+                "opaque": 22974,
+                "transparent": 24814
+              },
+              "anchor": 122,
+              "scale": 2.1,
+              "x": -0.19999999999998863,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 207,
+                "bottom": 211,
+                "opaque": 21774,
+                "transparent": 26012
+              },
+              "anchor": 125,
+              "scale": 2.1,
+              "x": -6.5,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 12,
+                "right": 206,
+                "bottom": 211,
+                "opaque": 22488,
+                "transparent": 25205
+              },
+              "anchor": 122,
+              "scale": 2.1,
+              "x": -0.19999999999998863,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 12,
+                "right": 207,
+                "bottom": 211,
+                "opaque": 22784,
+                "transparent": 24818
+              },
+              "anchor": 122,
+              "scale": 2.1,
+              "x": -0.19999999999998863,
+              "y": 22.799999999999955
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 214,
+                "bottom": 211,
+                "opaque": 23822,
+                "transparent": 23960
+              },
+              "anchor": 123,
+              "scale": 2.1,
+              "x": -2.3000000000000114,
+              "y": 22.799999999999955
+            }
+          ]
+        }
+      },
+      "descriptions": {
+        "idle": "轻轻整理领结，扶好胸前玫瑰，再向你点头致意。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "百合轻纱",
+      "displayName": "糯糯 · 婚礼花童 · 百合轻纱",
+      "itemId": "wedding-flower-rabbit-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/rabbit-idle-v7.png",
+      "sha256": "5eeed57f8b885a67605bcf6279d3588ac5307446c84923d91bdefa974cf90437",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/rabbit-idle-v7.png",
+          "width": 1254,
+          "height": 1254,
+          "columns": 4,
+          "rows": 4,
+          "sourceFrames": 16,
+          "registration": "dress-hem-whole-frame",
+          "sha256": "5eeed57f8b885a67605bcf6279d3588ac5307446c84923d91bdefa974cf90437",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                315,
+                321
+              ],
+              "bounds": {
+                "left": 44,
+                "top": 8,
+                "right": 275,
+                "bottom": 301,
+                "opaque": 50537,
+                "transparent": 49343
+              },
+              "scale": 1.4334470989761092,
+              "x": 28.081911262798627,
+              "y": 35.098976109215016
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                315,
+                0,
+                313,
+                324
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 7,
+                "right": 272,
+                "bottom": 301,
+                "opaque": 50604,
+                "transparent": 49536
+              },
+              "scale": 1.4334470989761092,
+              "x": 30.94880546075086,
+              "y": 35.098976109215016
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                628,
+                0,
+                313,
+                317
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 11,
+                "right": 271,
+                "bottom": 302,
+                "opaque": 49993,
+                "transparent": 48035
+              },
+              "scale": 1.4334470989761092,
+              "x": 32.382252559726965,
+              "y": 33.66552901023891
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                941,
+                0,
+                313,
+                313
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 27,
+                "right": 271,
+                "bottom": 302,
+                "opaque": 47194,
+                "transparent": 49606
+              },
+              "scale": 1.4334470989761092,
+              "x": 32.382252559726965,
+              "y": 33.66552901023891
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                321,
+                315,
+                305
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 21,
+                "right": 272,
+                "bottom": 293,
+                "opaque": 46126,
+                "transparent": 48772
+              },
+              "scale": 1.4334470989761092,
+              "x": 30.94880546075086,
+              "y": 46.5665529010239
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                315,
+                324,
+                313,
+                302
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 24,
+                "right": 271,
+                "bottom": 290,
+                "opaque": 45077,
+                "transparent": 48318
+              },
+              "scale": 1.4334470989761092,
+              "x": 32.382252559726965,
+              "y": 50.866894197952206
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                628,
+                317,
+                313,
+                308
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 14,
+                "right": 272,
+                "bottom": 297,
+                "opaque": 49136,
+                "transparent": 46048
+              },
+              "scale": 1.4334470989761092,
+              "x": 30.94880546075086,
+              "y": 40.83276450511943
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                941,
+                313,
+                313,
+                313
+              ],
+              "bounds": {
+                "left": 40,
+                "top": 10,
+                "right": 274,
+                "bottom": 302,
+                "opaque": 51156,
+                "transparent": 45619
+              },
+              "scale": 1.4334470989761092,
+              "x": 30.94880546075086,
+              "y": 33.66552901023891
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                626,
+                315,
+                314
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 11,
+                "right": 275,
+                "bottom": 303,
+                "opaque": 50936,
+                "transparent": 46698
+              },
+              "scale": 1.4334470989761092,
+              "x": 28.081911262798627,
+              "y": 32.23208191126281
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                315,
+                626,
+                313,
+                315
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 12,
+                "right": 271,
+                "bottom": 302,
+                "opaque": 50291,
+                "transparent": 47066
+              },
+              "scale": 1.4334470989761092,
+              "x": 32.382252559726965,
+              "y": 33.66552901023891
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                628,
+                625,
+                313,
+                315
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 11,
+                "right": 272,
+                "bottom": 304,
+                "opaque": 51154,
+                "transparent": 46122
+              },
+              "scale": 1.4334470989761092,
+              "x": 30.94880546075086,
+              "y": 30.798634812286707
+            },
+            {
+              "sourceFrame": 11,
+              "clip": [
+                941,
+                626,
+                313,
+                314
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 10,
+                "right": 274,
+                "bottom": 303,
+                "opaque": 51007,
+                "transparent": 45942
+              },
+              "scale": 1.4334470989761092,
+              "x": 29.51535836177473,
+              "y": 32.23208191126281
+            },
+            {
+              "sourceFrame": 12,
+              "clip": [
+                0,
+                940,
+                315,
+                314
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 10,
+                "right": 274,
+                "bottom": 302,
+                "opaque": 50807,
+                "transparent": 46849
+              },
+              "scale": 1.4334470989761092,
+              "x": 28.081911262798627,
+              "y": 33.66552901023891
+            },
+            {
+              "sourceFrame": 13,
+              "clip": [
+                315,
+                941,
+                313,
+                313
+              ],
+              "bounds": {
+                "left": 40,
+                "top": 13,
+                "right": 272,
+                "bottom": 301,
+                "opaque": 50261,
+                "transparent": 46491
+              },
+              "scale": 1.4334470989761092,
+              "x": 32.382252559726965,
+              "y": 35.098976109215016
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                315,
+                321
+              ],
+              "bounds": {
+                "left": 44,
+                "top": 8,
+                "right": 275,
+                "bottom": 301,
+                "opaque": 50537,
+                "transparent": 49343
+              },
+              "scale": 1.4334470989761092,
+              "x": 28.081911262798627,
+              "y": 35.098976109215016
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                315,
+                321
+              ],
+              "bounds": {
+                "left": 44,
+                "top": 8,
+                "right": 275,
+                "bottom": 301,
+                "opaque": 50537,
+                "transparent": 49343
+              },
+              "scale": 1.4334470989761092,
+              "x": 28.081911262798627,
+              "y": 35.098976109215016
+            }
+          ],
+          "frameDurationsMs": [
+            700,
+            240,
+            240,
+            280,
+            280,
+            600,
+            280,
+            380,
+            260,
+            280,
+            400,
+            650,
+            300,
+            500,
+            300,
+            700
+          ],
+          "duration": 6.39
+        },
+        "study": {
+          "path": "assets/rabbit-study-v5.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "73aa701757052ea637aa78f7632eeed9f5e9b549ef61229aef3f6f0e823abb42",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                357,
+                355
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 6,
+                "right": 327,
+                "bottom": 341,
+                "opaque": 70190,
+                "transparent": 54613
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  126
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 21.55223880597015,
+              "y": 39.22388059701487
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                357,
+                0,
+                362,
+                355
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 6,
+                "right": 331,
+                "bottom": 341,
+                "opaque": 70171,
+                "transparent": 56401
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  549,
+                  126
+                ],
+                "offsetX": 0,
+                "rms": 6.929726219141249,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 39.22388059701487
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                719,
+                0,
+                362,
+                355
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 6,
+                "right": 332,
+                "bottom": 341,
+                "opaque": 70125,
+                "transparent": 56512
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  911,
+                  126
+                ],
+                "offsetX": 0,
+                "rms": 4.359778739284555,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 39.22388059701487
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1081,
+                0,
+                367,
+                355
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 6,
+                "right": 332,
+                "bottom": 341,
+                "opaque": 70162,
+                "transparent": 58168
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1273,
+                  126
+                ],
+                "offsetX": 0,
+                "rms": 7.560721917075287,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 39.22388059701487
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                355,
+                357,
+                363
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 14,
+                "right": 326,
+                "bottom": 348,
+                "opaque": 70043,
+                "transparent": 57688
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  488
+                ],
+                "offsetX": 0,
+                "rms": 9.567340834994505,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 21.55223880597015,
+              "y": 30.447761194029795
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                357,
+                355,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 30,
+                "top": 13,
+                "right": 332,
+                "bottom": 348,
+                "opaque": 69942,
+                "transparent": 59139
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  549,
+                  488
+                ],
+                "offsetX": 0,
+                "rms": 9.645236002277029,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 30.447761194029795
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                719,
+                355,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 30,
+                "top": 14,
+                "right": 332,
+                "bottom": 348,
+                "opaque": 70006,
+                "transparent": 59111
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  911,
+                  488
+                ],
+                "offsetX": 0,
+                "rms": 8.943481492530047,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 30.447761194029795
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1081,
+                355,
+                367,
+                362
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 14,
+                "right": 332,
+                "bottom": 348,
+                "opaque": 69923,
+                "transparent": 61069
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1273,
+                  488
+                ],
+                "offsetX": 0,
+                "rms": 9.285508889871599,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 30.447761194029795
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                718,
+                357,
+                368
+              ],
+              "bounds": {
+                "left": 26,
+                "top": 13,
+                "right": 326,
+                "bottom": 348,
+                "opaque": 70195,
+                "transparent": 59087
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  850
+                ],
+                "offsetX": 0,
+                "rms": 12.057671327156825,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 21.55223880597015,
+              "y": 31.701492537313385
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                357,
+                717,
+                362,
+                369
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 14,
+                "right": 332,
+                "bottom": 349,
+                "opaque": 70128,
+                "transparent": 61356
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  549,
+                  850
+                ],
+                "offsetX": 0,
+                "rms": 13.3064556502433,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 30.447761194029795
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                719,
+                717,
+                362,
+                369
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 13,
+                "right": 332,
+                "bottom": 349,
+                "opaque": 70104,
+                "transparent": 61414
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  911,
+                  851
+                ],
+                "offsetX": 0,
+                "rms": 13.522675029388488,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 15.283582089552226,
+              "y": 29.194029850746233
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                357,
+                355
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 6,
+                "right": 327,
+                "bottom": 341,
+                "opaque": 70190,
+                "transparent": 54613
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  126
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2537313432835822,
+              "x": 21.55223880597015,
+              "y": 39.22388059701487
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/rabbit-rest-v4.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "sourceFrames": 8,
+          "registration": "anatomical-whole-frame",
+          "sha256": "b12874bc6b642b2e2f2572b6ed7765b37186c5a8699d306a9e9febe98484c1b1",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                436,
+                436
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 411,
+                "bottom": 417,
+                "opaque": 108113,
+                "transparent": 79966
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  243,
+                  165
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": 5.439999999999998,
+              "y": 36.99555555555554
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                436,
+                0,
+                444,
+                436
+              ],
+              "bounds": {
+                "left": 26,
+                "top": 12,
+                "right": 419,
+                "bottom": 417,
+                "opaque": 108140,
+                "transparent": 83396
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  686,
+                  165
+                ],
+                "offsetX": 0,
+                "rms": 5.876031178165005,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": -1.7777777777777715,
+              "y": 36.99555555555554
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                880,
+                0,
+                444,
+                437
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 13,
+                "right": 418,
+                "bottom": 417,
+                "opaque": 108142,
+                "transparent": 83918
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1130,
+                  165
+                ],
+                "offsetX": 0,
+                "rms": 5.818582040558263,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": -1.7777777777777715,
+              "y": 36.99555555555554
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1324,
+                0,
+                450,
+                437
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 12,
+                "right": 418,
+                "bottom": 417,
+                "opaque": 108165,
+                "transparent": 86442
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1573,
+                  165
+                ],
+                "offsetX": 0,
+                "rms": 6.048780978368908,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": -0.7466666666666697,
+              "y": 36.99555555555554
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                436,
+                436,
+                451
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 20,
+                "right": 411,
+                "bottom": 425,
+                "opaque": 108056,
+                "transparent": 86556
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  243,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 9.593123169651541,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": 5.439999999999998,
+              "y": 29.77777777777777
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                436,
+                436,
+                444,
+                451
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 19,
+                "right": 419,
+                "bottom": 425,
+                "opaque": 108093,
+                "transparent": 90085
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  686,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 10.40034312055568,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": -1.7777777777777715,
+              "y": 29.77777777777777
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                880,
+                437,
+                444,
+                450
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 19,
+                "right": 418,
+                "bottom": 423,
+                "opaque": 108086,
+                "transparent": 89675
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1130,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 12.260705756192234,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": -1.7777777777777715,
+              "y": 30.808888888888873
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1324,
+                437,
+                450,
+                450
+              ],
+              "bounds": {
+                "left": 25,
+                "top": 19,
+                "right": 418,
+                "bottom": 423,
+                "opaque": 108081,
+                "transparent": 92333
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1573,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 12.643043269895095,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.031111111111111,
+              "x": -0.7466666666666697,
+              "y": 30.808888888888873
+            }
+          ],
+          "frameDurationsMs": [
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600
+          ],
+          "duration": 4.8
+        },
+        "celebrate": {
+          "path": "assets/rabbit-celebrate-v5.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "sourceFrames": 8,
+          "registration": "anatomical-whole-frame",
+          "sha256": "2b9eafa6a80c5a776a13838ffb045004c3763aacf243dab9afb968e9c730064d",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                454,
+                442
+              ],
+              "bounds": {
+                "left": 47,
+                "top": 13,
+                "right": 416,
+                "bottom": 427,
+                "opaque": 108707,
+                "transparent": 89911
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  229,
+                  164
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 24.24096385542171,
+              "y": 35.855421686747036
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                454,
+                0,
+                443,
+                442
+              ],
+              "bounds": {
+                "left": 37,
+                "top": 13,
+                "right": 404,
+                "bottom": 427,
+                "opaque": 108623,
+                "transparent": 85198
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  672,
+                  164
+                ],
+                "offsetX": 0,
+                "rms": 8.0442404702931,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 35.37349397590364,
+              "y": 35.855421686747036
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                897,
+                0,
+                443,
+                442
+              ],
+              "bounds": {
+                "left": 38,
+                "top": 13,
+                "right": 405,
+                "bottom": 427,
+                "opaque": 108596,
+                "transparent": 85151
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1116,
+                  164
+                ],
+                "offsetX": 0,
+                "rms": 5.171368176994823,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 34.36144578313255,
+              "y": 35.855421686747036
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1340,
+                0,
+                434,
+                442
+              ],
+              "bounds": {
+                "left": 38,
+                "top": 13,
+                "right": 406,
+                "bottom": 427,
+                "opaque": 108811,
+                "transparent": 80988
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1559,
+                  164
+                ],
+                "offsetX": 0,
+                "rms": 9.672822721519257,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 34.36144578313255,
+              "y": 35.855421686747036
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                442,
+                454,
+                445
+              ],
+              "bounds": {
+                "left": 48,
+                "top": 14,
+                "right": 415,
+                "bottom": 429,
+                "opaque": 108642,
+                "transparent": 91487
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  229,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 11.341825279828557,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 24.24096385542171,
+              "y": 33.831325301204856
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                454,
+                442,
+                443,
+                445
+              ],
+              "bounds": {
+                "left": 37,
+                "top": 14,
+                "right": 404,
+                "bottom": 429,
+                "opaque": 108701,
+                "transparent": 86339
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  672,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 12.72205343944494,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 35.37349397590364,
+              "y": 33.831325301204856
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                897,
+                442,
+                443,
+                445
+              ],
+              "bounds": {
+                "left": 38,
+                "top": 14,
+                "right": 405,
+                "bottom": 429,
+                "opaque": 108660,
+                "transparent": 86445
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1116,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 9.977000112692464,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 34.36144578313255,
+              "y": 33.831325301204856
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1340,
+                442,
+                434,
+                445
+              ],
+              "bounds": {
+                "left": 38,
+                "top": 14,
+                "right": 405,
+                "bottom": 429,
+                "opaque": 108859,
+                "transparent": 82291
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1559,
+                  608
+                ],
+                "offsetX": 0,
+                "rms": 11.614678874252276,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.0120481927710843,
+              "x": 34.36144578313255,
+              "y": 33.831325301204856
+            }
+          ],
+          "frameDurationsMs": [
+            350,
+            350,
+            350,
+            350,
+            350,
+            350,
+            350,
+            350
+          ],
+          "duration": 2.8
+        }
+      },
+      "descriptions": {
+        "idle": "轻提裙摆，害羞地屈膝致意；起身闻一闻花香，再带着甜甜的笑容看向你。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "花笺信使",
+      "displayName": "布丁 · 婚礼花童 · 花笺信使",
+      "itemId": "wedding-flower-dog-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/dog-v1.png",
+      "sha256": "24895077e6523d00327b20a62be402850cdea219e00e7cce103f5988510e3325",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/dog-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 13,
+                "right": 194,
+                "bottom": 206,
+                "opaque": 18205,
+                "transparent": 30240
+              },
+              "anchor": 121,
+              "scale": 2.1649484536082473,
+              "x": -5.958762886597924,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 43,
+                "top": 12,
+                "right": 193,
+                "bottom": 206,
+                "opaque": 17866,
+                "transparent": 30553
+              },
+              "anchor": 120,
+              "scale": 2.1649484536082473,
+              "x": -3.7938144329896772,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 43,
+                "top": 12,
+                "right": 190,
+                "bottom": 206,
+                "opaque": 18197,
+                "transparent": 29951
+              },
+              "anchor": 120,
+              "scale": 2.1649484536082473,
+              "x": -3.7938144329896772,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 45,
+                "top": 13,
+                "right": 190,
+                "bottom": 206,
+                "opaque": 18070,
+                "transparent": 30360
+              },
+              "anchor": 120,
+              "scale": 2.1649484536082473,
+              "x": -3.7938144329896772,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 17,
+                "right": 189,
+                "bottom": 206,
+                "opaque": 17932,
+                "transparent": 30498
+              },
+              "anchor": 119,
+              "scale": 2.1649484536082473,
+              "x": -1.6288659793814304,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 40,
+                "top": 14,
+                "right": 188,
+                "bottom": 206,
+                "opaque": 18206,
+                "transparent": 30205
+              },
+              "anchor": 119,
+              "scale": 2.1649484536082473,
+              "x": -1.6288659793814304,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 43,
+                "top": 12,
+                "right": 192,
+                "bottom": 206,
+                "opaque": 18037,
+                "transparent": 30179
+              },
+              "anchor": 119,
+              "scale": 2.1649484536082473,
+              "x": -1.6288659793814304,
+              "y": 19.85567010309279
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 13,
+                "right": 193,
+                "bottom": 206,
+                "opaque": 18058,
+                "transparent": 30445
+              },
+              "anchor": 121,
+              "scale": 2.1649484536082473,
+              "x": -5.958762886597924,
+              "y": 19.85567010309279
+            }
+          ]
+        },
+        "study": {
+          "path": "assets/dog-study-v2.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "e66c991adf1fbe3e75ed5dd7ae0449efd35e3566ca951a076b86492db76322d6",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                361,
+                351
+              ],
+              "bounds": {
+                "left": 26,
+                "top": 14,
+                "right": 334,
+                "bottom": 325,
+                "opaque": 58580,
+                "transparent": 66280
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  130
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 3.459807073954977,
+              "y": 27.742765273311846
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                361,
+                0,
+                362,
+                351
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 14,
+                "right": 335,
+                "bottom": 325,
+                "opaque": 58356,
+                "transparent": 66902
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  549,
+                  130
+                ],
+                "offsetX": 0,
+                "rms": 7.222896944497805,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 27.742765273311846
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                723,
+                0,
+                362,
+                351
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 14,
+                "right": 335,
+                "bottom": 325,
+                "opaque": 58285,
+                "transparent": 66923
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  911,
+                  130
+                ],
+                "offsetX": 0,
+                "rms": 4.890684804352676,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 27.742765273311846
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1085,
+                0,
+                363,
+                351
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 14,
+                "right": 335,
+                "bottom": 325,
+                "opaque": 58145,
+                "transparent": 67442
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1273,
+                  130
+                ],
+                "offsetX": 0,
+                "rms": 6.681727608661212,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 27.742765273311846
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                351,
+                361,
+                362
+              ],
+              "bounds": {
+                "left": 26,
+                "top": 25,
+                "right": 334,
+                "bottom": 336,
+                "opaque": 57791,
+                "transparent": 71173
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  492
+                ],
+                "offsetX": 0,
+                "rms": 14.036768299683034,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 3.459807073954977,
+              "y": 12.887459807073924
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                361,
+                351,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 25,
+                "right": 335,
+                "bottom": 336,
+                "opaque": 57288,
+                "transparent": 71957
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  549,
+                  493
+                ],
+                "offsetX": 0,
+                "rms": 13.461508178438457,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 11.53697749196138
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                723,
+                351,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 25,
+                "right": 335,
+                "bottom": 336,
+                "opaque": 57097,
+                "transparent": 72210
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  911,
+                  493
+                ],
+                "offsetX": 0,
+                "rms": 13.06019315142417,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 11.53697749196138
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1085,
+                351,
+                363,
+                362
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 25,
+                "right": 335,
+                "bottom": 336,
+                "opaque": 57030,
+                "transparent": 72525
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1273,
+                  493
+                ],
+                "offsetX": 0,
+                "rms": 13.222064585160087,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 11.53697749196138
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                713,
+                361,
+                373
+              ],
+              "bounds": {
+                "left": 26,
+                "top": 25,
+                "right": 334,
+                "bottom": 336,
+                "opaque": 56907,
+                "transparent": 75890
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  854
+                ],
+                "offsetX": 0,
+                "rms": 10.030316601252641,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 3.459807073954977,
+              "y": 12.887459807073924
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                361,
+                713,
+                362,
+                373
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 25,
+                "right": 335,
+                "bottom": 336,
+                "opaque": 57254,
+                "transparent": 75949
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  549,
+                  854
+                ],
+                "offsetX": 0,
+                "rms": 9.627317298700504,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 12.887459807073924
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                723,
+                713,
+                362,
+                373
+              ],
+              "bounds": {
+                "left": 27,
+                "top": 25,
+                "right": 335,
+                "bottom": 336,
+                "opaque": 58073,
+                "transparent": 75079
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  911,
+                  854
+                ],
+                "offsetX": 0,
+                "rms": 9.720691255577782,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 2.1093247588424333,
+              "y": 12.887459807073924
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                361,
+                351
+              ],
+              "bounds": {
+                "left": 26,
+                "top": 14,
+                "right": 334,
+                "bottom": 325,
+                "opaque": 58580,
+                "transparent": 66280
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  187,
+                  130
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3504823151125402,
+              "x": 3.459807073954977,
+              "y": 27.742765273311846
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/dog-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 4.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 12,
+                "top": 12,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 23250,
+                "transparent": 24520
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 12,
+                "top": 12,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 23162,
+                "transparent": 24606
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 13,
+                "top": 11,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 22948,
+                "transparent": 24575
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 13,
+                "top": 12,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 23097,
+                "transparent": 24586
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 12,
+                "top": 15,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 22817,
+                "transparent": 24945
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 12,
+                "top": 16,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 22692,
+                "transparent": 25054
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 210,
+                "bottom": 209,
+                "opaque": 23138,
+                "transparent": 24447
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 13,
+                "top": 12,
+                "right": 211,
+                "bottom": 209,
+                "opaque": 23122,
+                "transparent": 24600
+              },
+              "anchor": 115,
+              "scale": 2.121212121212121,
+              "x": 12.060606060606062,
+              "y": 22.54545454545456
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "assets/dog-v1.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 204,
+                "bottom": 209,
+                "opaque": 21888,
+                "transparent": 25724
+              },
+              "anchor": 114,
+              "scale": 2.121212121212121,
+              "x": 14.181818181818187,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 12,
+                "right": 204,
+                "bottom": 209,
+                "opaque": 20773,
+                "transparent": 27072
+              },
+              "anchor": 114,
+              "scale": 2.121212121212121,
+              "x": 14.181818181818187,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 204,
+                "bottom": 209,
+                "opaque": 20502,
+                "transparent": 27011
+              },
+              "anchor": 113,
+              "scale": 2.121212121212121,
+              "x": 16.30303030303031,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 204,
+                "bottom": 209,
+                "opaque": 21664,
+                "transparent": 26057
+              },
+              "anchor": 114,
+              "scale": 2.121212121212121,
+              "x": 14.181818181818187,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 204,
+                "bottom": 209,
+                "opaque": 20386,
+                "transparent": 27475
+              },
+              "anchor": 114,
+              "scale": 2.121212121212121,
+              "x": 14.181818181818187,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 17,
+                "top": 12,
+                "right": 203,
+                "bottom": 209,
+                "opaque": 21521,
+                "transparent": 26201
+              },
+              "anchor": 114,
+              "scale": 2.121212121212121,
+              "x": 14.181818181818187,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 17,
+                "top": 12,
+                "right": 203,
+                "bottom": 209,
+                "opaque": 21782,
+                "transparent": 25627
+              },
+              "anchor": 113,
+              "scale": 2.121212121212121,
+              "x": 16.30303030303031,
+              "y": 22.54545454545456
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 204,
+                "bottom": 209,
+                "opaque": 21875,
+                "transparent": 25819
+              },
+              "anchor": 114,
+              "scale": 2.121212121212121,
+              "x": 14.181818181818187,
+              "y": 22.54545454545456
+            }
+          ]
+        }
+      },
+      "descriptions": {
+        "idle": "双爪捧着蜡封请柬，轻轻递向你，点头后收回胸前。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "奶油甜心",
+      "displayName": "桃桃 · 婚礼花童 · 奶油甜心",
+      "itemId": "wedding-flower-pig-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/pig-v2.png",
+      "sha256": "f6e491413eafcaa7f11d61ccdcba599202f3639593a518d008e29fd2ec9383d8",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/pig-v2.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 47,
+                "top": 15,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23310,
+                "transparent": 24996
+              },
+              "anchor": 119,
+              "scale": 2.142857142857143,
+              "x": 1,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 48,
+                "top": 15,
+                "right": 214,
+                "bottom": 210,
+                "opaque": 23090,
+                "transparent": 25224
+              },
+              "anchor": 119,
+              "scale": 2.142857142857143,
+              "x": 1,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 46,
+                "top": 13,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23441,
+                "transparent": 24562
+              },
+              "anchor": 118,
+              "scale": 2.142857142857143,
+              "x": 3.142857142857139,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 46,
+                "top": 10,
+                "right": 216,
+                "bottom": 210,
+                "opaque": 23800,
+                "transparent": 24332
+              },
+              "anchor": 119,
+              "scale": 2.142857142857143,
+              "x": 1,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 43,
+                "top": 13,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23858,
+                "transparent": 24377
+              },
+              "anchor": 118,
+              "scale": 2.142857142857143,
+              "x": 3.142857142857139,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 44,
+                "top": 15,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23399,
+                "transparent": 24867
+              },
+              "anchor": 118,
+              "scale": 2.142857142857143,
+              "x": 3.142857142857139,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 46,
+                "top": 15,
+                "right": 214,
+                "bottom": 210,
+                "opaque": 23183,
+                "transparent": 24902
+              },
+              "anchor": 118,
+              "scale": 2.142857142857143,
+              "x": 3.142857142857139,
+              "y": 15.85714285714289
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 47,
+                "top": 15,
+                "right": 215,
+                "bottom": 210,
+                "opaque": 23081,
+                "transparent": 25272
+              },
+              "anchor": 119,
+              "scale": 2.142857142857143,
+              "x": 1,
+              "y": 15.85714285714289
+            }
+          ]
+        },
+        "study": {
+          "path": "assets/pig-study-v2.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "4152762f12341b2055d064dcdb57f0a83d16c5568d9a6a417f09fa322ed82ba8",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                361,
+                348
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 14,
+                "right": 328,
+                "bottom": 320,
+                "opaque": 58419,
+                "transparent": 65572
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  124
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": 0.7058823529411882,
+              "y": 28.78431372549022
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                361,
+                0,
+                362,
+                348
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 14,
+                "right": 329,
+                "bottom": 320,
+                "opaque": 58357,
+                "transparent": 65999
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  548,
+                  124
+                ],
+                "offsetX": 0,
+                "rms": 6.444795706431516,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 28.78431372549022
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                723,
+                0,
+                362,
+                348
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 14,
+                "right": 329,
+                "bottom": 320,
+                "opaque": 58322,
+                "transparent": 66052
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  910,
+                  124
+                ],
+                "offsetX": 0,
+                "rms": 4.174690104614159,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 28.78431372549022
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1085,
+                0,
+                363,
+                348
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 14,
+                "right": 329,
+                "bottom": 320,
+                "opaque": 58308,
+                "transparent": 66367
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1272,
+                  124
+                ],
+                "offsetX": 0,
+                "rms": 6.292045365105342,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 28.78431372549022
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                348,
+                361,
+                362
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 27,
+                "right": 329,
+                "bottom": 334,
+                "opaque": 57957,
+                "transparent": 71126
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  486
+                ],
+                "offsetX": 0,
+                "rms": 9.17673073004723,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": 0.7058823529411882,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                361,
+                348,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 27,
+                "right": 329,
+                "bottom": 334,
+                "opaque": 57697,
+                "transparent": 71721
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  548,
+                  486
+                ],
+                "offsetX": 0,
+                "rms": 15.059804260364817,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                723,
+                348,
+                362,
+                362
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 27,
+                "right": 329,
+                "bottom": 334,
+                "opaque": 57581,
+                "transparent": 71887
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  910,
+                  486
+                ],
+                "offsetX": 0,
+                "rms": 7.396646606265857,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1085,
+                348,
+                363,
+                362
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 27,
+                "right": 330,
+                "bottom": 334,
+                "opaque": 57520,
+                "transparent": 72257
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1272,
+                  486
+                ],
+                "offsetX": 0,
+                "rms": 8.691305302391,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                710,
+                361,
+                376
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 28,
+                "right": 328,
+                "bottom": 334,
+                "opaque": 57547,
+                "transparent": 76547
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  848
+                ],
+                "offsetX": 0,
+                "rms": 10.119013127449817,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": 0.7058823529411882,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                361,
+                710,
+                362,
+                376
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 28,
+                "right": 330,
+                "bottom": 334,
+                "opaque": 57581,
+                "transparent": 76888
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  548,
+                  848
+                ],
+                "offsetX": 0,
+                "rms": 10.107029979716755,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                723,
+                710,
+                362,
+                376
+              ],
+              "bounds": {
+                "left": 32,
+                "top": 28,
+                "right": 329,
+                "bottom": 334,
+                "opaque": 58312,
+                "transparent": 76157
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  910,
+                  848
+                ],
+                "offsetX": 0,
+                "rms": 9.870991084862604,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": -0.6666666666666856,
+              "y": 9.568627450980415
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                361,
+                348
+              ],
+              "bounds": {
+                "left": 31,
+                "top": 14,
+                "right": 328,
+                "bottom": 320,
+                "opaque": 58419,
+                "transparent": 65572
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  124
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.3725490196078431,
+              "x": 0.7058823529411882,
+              "y": 28.78431372549022
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/pig-v2.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 4.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 212,
+                "bottom": 207,
+                "opaque": 24138,
+                "transparent": 23844
+              },
+              "anchor": 116,
+              "scale": 2.1538461538461537,
+              "x": 6.15384615384616,
+              "y": 20
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 24022,
+                "transparent": 23923
+              },
+              "anchor": 116,
+              "scale": 2.1538461538461537,
+              "x": 6.15384615384616,
+              "y": 20
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 210,
+                "bottom": 207,
+                "opaque": 24092,
+                "transparent": 23715
+              },
+              "anchor": 115,
+              "scale": 2.1538461538461537,
+              "x": 8.30769230769232,
+              "y": 20
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 24066,
+                "transparent": 23932
+              },
+              "anchor": 116,
+              "scale": 2.1538461538461537,
+              "x": 6.15384615384616,
+              "y": 20
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 24007,
+                "transparent": 23968
+              },
+              "anchor": 116,
+              "scale": 2.1538461538461537,
+              "x": 6.15384615384616,
+              "y": 20
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23997,
+                "transparent": 23939
+              },
+              "anchor": 116,
+              "scale": 2.1538461538461537,
+              "x": 6.15384615384616,
+              "y": 20
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 24025,
+                "transparent": 23745
+              },
+              "anchor": 115,
+              "scale": 2.1538461538461537,
+              "x": 8.30769230769232,
+              "y": 20
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 23975,
+                "transparent": 24017
+              },
+              "anchor": 116,
+              "scale": 2.1538461538461537,
+              "x": 6.15384615384616,
+              "y": 20
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "assets/pig-v2.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 210,
+                "bottom": 201,
+                "opaque": 22497,
+                "transparent": 25390
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 12,
+                "right": 210,
+                "bottom": 201,
+                "opaque": 21818,
+                "transparent": 26275
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 12,
+                "right": 209,
+                "bottom": 201,
+                "opaque": 21163,
+                "transparent": 26687
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 211,
+                "bottom": 201,
+                "opaque": 21059,
+                "transparent": 27064
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 12,
+                "right": 210,
+                "bottom": 201,
+                "opaque": 22035,
+                "transparent": 25959
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 13,
+                "right": 210,
+                "bottom": 201,
+                "opaque": 21325,
+                "transparent": 26760
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 12,
+                "right": 210,
+                "bottom": 201,
+                "opaque": 22407,
+                "transparent": 25377
+              },
+              "anchor": 117,
+              "scale": 2.210526315789474,
+              "x": -2.631578947368439,
+              "y": 21.4736842105263
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 13,
+                "right": 211,
+                "bottom": 201,
+                "opaque": 22304,
+                "transparent": 25628
+              },
+              "anchor": 118,
+              "scale": 2.210526315789474,
+              "x": -4.842105263157919,
+              "y": 21.4736842105263
+            }
+          ]
+        }
+      },
+      "descriptions": {
+        "idle": "托稳奶油小蛋糕，轻轻举起与花束一起展示，再笑着放低。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "紫绶礼官",
+      "displayName": "竹竹 · 婚礼花童 · 紫绶礼官",
+      "itemId": "wedding-flower-panda-v1",
+      "price": 300,
+      "currency": "小鸭币",
+      "ready": false,
+      "path": "assets/panda-v4.png",
+      "sha256": "f6a25eeb69622ff68456c78132a71e713259c91e5b091e1059eb4dec04934181",
+      "stateAtlases": {
+        "idle": {
+          "path": "assets/panda-v4.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 40,
+                "top": 15,
+                "right": 189,
+                "bottom": 211,
+                "opaque": 20638,
+                "transparent": 27865
+              },
+              "anchor": 115,
+              "scale": 2.1319796954314723,
+              "x": 10.822335025380681,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 41,
+                "top": 15,
+                "right": 190,
+                "bottom": 211,
+                "opaque": 20725,
+                "transparent": 27742
+              },
+              "anchor": 115,
+              "scale": 2.1319796954314723,
+              "x": 10.822335025380681,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 42,
+                "top": 13,
+                "right": 191,
+                "bottom": 211,
+                "opaque": 21035,
+                "transparent": 27292
+              },
+              "anchor": 114,
+              "scale": 2.1319796954314723,
+              "x": 12.954314720812164,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 37,
+                "top": 13,
+                "right": 195,
+                "bottom": 211,
+                "opaque": 21343,
+                "transparent": 27187
+              },
+              "anchor": 115,
+              "scale": 2.1319796954314723,
+              "x": 10.822335025380681,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 38,
+                "top": 18,
+                "right": 194,
+                "bottom": 211,
+                "opaque": 20610,
+                "transparent": 27910
+              },
+              "anchor": 115,
+              "scale": 2.1319796954314723,
+              "x": 10.822335025380681,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 45,
+                "top": 16,
+                "right": 190,
+                "bottom": 211,
+                "opaque": 20025,
+                "transparent": 28500
+              },
+              "anchor": 115,
+              "scale": 2.1319796954314723,
+              "x": 10.822335025380681,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                0,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 46,
+                "top": 17,
+                "right": 186,
+                "bottom": 211,
+                "opaque": 19717,
+                "transparent": 28613
+              },
+              "anchor": 115,
+              "scale": 2.1319796954314723,
+              "x": 10.822335025380681,
+              "y": 16.020304568527877
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                0,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 48,
+                "top": 17,
+                "right": 188,
+                "bottom": 211,
+                "opaque": 19602,
+                "transparent": 28947
+              },
+              "anchor": 116,
+              "scale": 2.1319796954314723,
+              "x": 8.690355329949227,
+              "y": 16.020304568527877
+            }
+          ]
+        },
+        "study": {
+          "path": "assets/panda-study-v3.png",
+          "width": 1448,
+          "height": 1086,
+          "columns": 4,
+          "rows": 3,
+          "sourceFrames": 12,
+          "registration": "anatomical-whole-frame",
+          "sha256": "dc3ae2e21f08d46abb841e7e4d45c3fa0bffbf0dea9c341d55871471545c305d",
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                358,
+                357
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 13,
+                "right": 340,
+                "bottom": 340,
+                "opaque": 63507,
+                "transparent": 62672
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 17.82926829268291,
+              "y": 32.634146341463406
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                358,
+                0,
+                363,
+                357
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 12,
+                "right": 344,
+                "bottom": 340,
+                "opaque": 63449,
+                "transparent": 64456
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  548,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 9.270138965554139,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 12.707317073170714,
+              "y": 32.634146341463406
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                721,
+                0,
+                362,
+                357
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 12,
+                "right": 343,
+                "bottom": 340,
+                "opaque": 63512,
+                "transparent": 64073
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  910,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 7.718788052396644,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 13.987804878048763,
+              "y": 32.634146341463406
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                1083,
+                0,
+                365,
+                357
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 13,
+                "right": 343,
+                "bottom": 340,
+                "opaque": 63349,
+                "transparent": 65261
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1272,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 7.471604617886416,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 13.987804878048763,
+              "y": 32.634146341463406
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                0,
+                357,
+                358,
+                363
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 17,
+                "right": 340,
+                "bottom": 346,
+                "opaque": 63213,
+                "transparent": 65137
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  478
+                ],
+                "offsetX": 0,
+                "rms": 10.792447398424098,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 17.82926829268291,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                358,
+                357,
+                363,
+                363
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 17,
+                "right": 344,
+                "bottom": 345,
+                "opaque": 62836,
+                "transparent": 67338
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  548,
+                  478
+                ],
+                "offsetX": 0,
+                "rms": 10.816447627560752,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 12.707317073170714,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                721,
+                357,
+                362,
+                363
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 17,
+                "right": 343,
+                "bottom": 346,
+                "opaque": 62978,
+                "transparent": 66859
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  910,
+                  478
+                ],
+                "offsetX": 0,
+                "rms": 11.364864346405602,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 13.987804878048763,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1083,
+                357,
+                365,
+                363
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 17,
+                "right": 343,
+                "bottom": 346,
+                "opaque": 62855,
+                "transparent": 67890
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  1272,
+                  478
+                ],
+                "offsetX": 0,
+                "rms": 11.390484440141726,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 13.987804878048763,
+              "y": 24.95121951219511
+            },
+            {
+              "sourceFrame": 8,
+              "clip": [
+                0,
+                720,
+                358,
+                366
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 17,
+                "right": 340,
+                "bottom": 344,
+                "opaque": 62925,
+                "transparent": 66427
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  840
+                ],
+                "offsetX": 0,
+                "rms": 10.314642225622721,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 17.82926829268291,
+              "y": 26.23170731707316
+            },
+            {
+              "sourceFrame": 9,
+              "clip": [
+                358,
+                720,
+                363,
+                366
+              ],
+              "bounds": {
+                "left": 19,
+                "top": 17,
+                "right": 344,
+                "bottom": 344,
+                "opaque": 63011,
+                "transparent": 68197
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  548,
+                  840
+                ],
+                "offsetX": 0,
+                "rms": 11.976606703548738,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 12.707317073170714,
+              "y": 26.23170731707316
+            },
+            {
+              "sourceFrame": 10,
+              "clip": [
+                721,
+                720,
+                362,
+                366
+              ],
+              "bounds": {
+                "left": 18,
+                "top": 17,
+                "right": 343,
+                "bottom": 345,
+                "opaque": 63267,
+                "transparent": 67555
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  910,
+                  840
+                ],
+                "offsetX": 0,
+                "rms": 10.615665591607472,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 13.987804878048763,
+              "y": 26.23170731707316
+            },
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                0,
+                358,
+                357
+              ],
+              "bounds": {
+                "left": 16,
+                "top": 13,
+                "right": 340,
+                "bottom": 340,
+                "opaque": 63507,
+                "transparent": 62672
+              },
+              "landmark": {
+                "part": "固定面部中心",
+                "point": [
+                  186,
+                  115
+                ],
+                "offsetX": 0,
+                "rms": 0,
+                "half": [
+                  35,
+                  19
+                ]
+              },
+              "scale": 1.2804878048780488,
+              "x": 17.82926829268291,
+              "y": 32.634146341463406
+            }
+          ],
+          "frameDurationsMs": [
+            1400,
+            140,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            180,
+            160,
+            160,
+            480
+          ],
+          "duration": 3.6
+        },
+        "rest": {
+          "path": "assets/panda-v4.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 4.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 16,
+                "right": 212,
+                "bottom": 208,
+                "opaque": 22916,
+                "transparent": 25134
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 16,
+                "right": 212,
+                "bottom": 208,
+                "opaque": 22880,
+                "transparent": 25137
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 16,
+                "right": 213,
+                "bottom": 208,
+                "opaque": 22938,
+                "transparent": 24849
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 16,
+                "right": 213,
+                "bottom": 208,
+                "opaque": 22929,
+                "transparent": 25098
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 17,
+                "right": 213,
+                "bottom": 208,
+                "opaque": 22874,
+                "transparent": 25197
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 17,
+                "right": 212,
+                "bottom": 208,
+                "opaque": 22752,
+                "transparent": 25276
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                444,
+                221,
+                221
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 18,
+                "right": 213,
+                "bottom": 208,
+                "opaque": 22766,
+                "transparent": 25027
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                444,
+                222,
+                221
+              ],
+              "bounds": {
+                "left": 11,
+                "top": 18,
+                "right": 213,
+                "bottom": 208,
+                "opaque": 22741,
+                "transparent": 25266
+              },
+              "anchor": 115,
+              "scale": 2.1761658031088085,
+              "x": 5.740932642487024,
+              "y": 13.181347150259057
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "assets/panda-v4.png",
+          "width": 1774,
+          "height": 887,
+          "duration": 2.8,
+          "frames": [
+            {
+              "sourceFrame": 0,
+              "clip": [
+                0,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 21,
+                "right": 210,
+                "bottom": 207,
+                "opaque": 22729,
+                "transparent": 25400
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": -1.6774193548387757
+            },
+            {
+              "sourceFrame": 1,
+              "clip": [
+                222,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 21,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 21181,
+                "transparent": 26945
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": -1.6774193548387757
+            },
+            {
+              "sourceFrame": 2,
+              "clip": [
+                444,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 22,
+                "right": 210,
+                "bottom": 206,
+                "opaque": 20635,
+                "transparent": 27195
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": 0.5806451612903061
+            },
+            {
+              "sourceFrame": 3,
+              "clip": [
+                665,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 22,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 21859,
+                "transparent": 26239
+              },
+              "anchor": 116,
+              "scale": 2.2580645161290325,
+              "x": -5.935483870967744,
+              "y": -1.6774193548387757
+            },
+            {
+              "sourceFrame": 4,
+              "clip": [
+                887,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 22,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 20811,
+                "transparent": 27294
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": -1.6774193548387757
+            },
+            {
+              "sourceFrame": 5,
+              "clip": [
+                1109,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 21,
+                "right": 210,
+                "bottom": 207,
+                "opaque": 21372,
+                "transparent": 26718
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": -1.6774193548387757
+            },
+            {
+              "sourceFrame": 6,
+              "clip": [
+                1331,
+                665,
+                221,
+                222
+              ],
+              "bounds": {
+                "left": 9,
+                "top": 22,
+                "right": 210,
+                "bottom": 206,
+                "opaque": 21377,
+                "transparent": 26494
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": 0.5806451612903061
+            },
+            {
+              "sourceFrame": 7,
+              "clip": [
+                1552,
+                665,
+                222,
+                222
+              ],
+              "bounds": {
+                "left": 10,
+                "top": 22,
+                "right": 211,
+                "bottom": 207,
+                "opaque": 22665,
+                "transparent": 25452
+              },
+              "anchor": 115,
+              "scale": 2.2580645161290325,
+              "x": -3.677419354838719,
+              "y": -1.6774193548387757
+            }
+          ]
+        }
+      },
+      "descriptions": {
+        "idle": "双爪扶稳金纹誓言册，微微转向你展示封面，点头后抱回胸前。",
+        "study": "一爪扶稳书本，另一爪抓住页角，带过书脊、压平，再收手。",
+        "rest": "放下书本与道具，闭眼小憩，轻轻呼吸。",
+        "celebrate": "道具放在身侧，空出双手，开心地鼓掌庆祝。"
+      }
+    }
+  ],
+  "formalCatalogSha256": "06f8d74a55a36e7d9cdbdc4e0315bbf76a29e0f068f9d94eaf4b3a800f22c382",
+  "repairScope": {
+    "study": 7,
+    "catCelebrateSymmetricEyes": true,
+    "rabbitBridalGreeting": true,
+    "pandaPermanentEyePatches": true,
+    "rabbitCostumeAllFourStates": true,
+    "rabbitActionsApprovedByUser": true,
+    "rabbitStudySingleTorsoConnectedArms": true
+  }
+}

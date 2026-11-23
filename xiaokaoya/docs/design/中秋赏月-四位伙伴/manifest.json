@@ -1,0 +1,2693 @@
+{
+  "version": 2,
+  "draft": false,
+  "approvedAt": "2026-11-22",
+  "sourcePixelsModified": false,
+  "frameMilliseconds": 400,
+  "characters": [
+    {
+      "id": "bear",
+      "name": "栗子",
+      "title": "桂香食盒",
+      "ready": false,
+      "artApproved": true,
+      "stateArtApproved": {
+        "idle": true,
+        "study": true,
+        "rest": true,
+        "celebrate": true
+      },
+      "states": {
+        "idle": {
+          "path": "rewards/midautumn/four-draft-v1/bear/idle.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "d36d85e10ae657c81707f03b7da8955b06e64469be24e96a96812a0139c45ecf",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                457,
+                437
+              ],
+              "sourceBounds": [
+                125,
+                19,
+                374,
+                409
+              ],
+              "anchor": 244,
+              "baseline": 409,
+              "scale": 1.06666667,
+              "x": -4.266667,
+              "y": 35.733332
+            },
+            {
+              "sourceClip": [
+                457,
+                0,
+                434,
+                437
+              ],
+              "sourceBounds": [
+                546,
+                20,
+                790,
+                409
+              ],
+              "anchor": 658,
+              "baseline": 409,
+              "scale": 1.06666667,
+              "x": -445.866669,
+              "y": 35.733332
+            },
+            {
+              "sourceClip": [
+                891,
+                0,
+                431,
+                438
+              ],
+              "sourceBounds": [
+                983,
+                19,
+                1232,
+                409
+              ],
+              "anchor": 1094.5,
+              "baseline": 409,
+              "scale": 1.06666667,
+              "x": -911.46667,
+              "y": 35.733332
+            },
+            {
+              "sourceClip": [
+                1322,
+                0,
+                452,
+                437
+              ],
+              "sourceBounds": [
+                1411,
+                20,
+                1673,
+                409
+              ],
+              "anchor": 1537.5,
+              "baseline": 409,
+              "scale": 1.06666667,
+              "x": -1384.000005,
+              "y": 35.733332
+            },
+            {
+              "sourceClip": [
+                0,
+                437,
+                457,
+                450
+              ],
+              "sourceBounds": [
+                108,
+                464,
+                374,
+                853
+              ],
+              "anchor": 236.00000000000003,
+              "baseline": 853,
+              "scale": 1.06666667,
+              "x": 4.266666,
+              "y": -437.86667
+            },
+            {
+              "sourceClip": [
+                457,
+                437,
+                434,
+                450
+              ],
+              "sourceBounds": [
+                541,
+                464,
+                799,
+                853
+              ],
+              "anchor": 663,
+              "baseline": 853,
+              "scale": 1.06666667,
+              "x": -451.200002,
+              "y": -437.86667
+            },
+            {
+              "sourceClip": [
+                891,
+                438,
+                431,
+                449
+              ],
+              "sourceBounds": [
+                984,
+                466,
+                1228,
+                853
+              ],
+              "anchor": 1089,
+              "baseline": 853,
+              "scale": 1.06666667,
+              "x": -905.600004,
+              "y": -437.86667
+            },
+            {
+              "sourceClip": [
+                1322,
+                437,
+                452,
+                450
+              ],
+              "sourceBounds": [
+                1419,
+                464,
+                1667,
+                853
+              ],
+              "anchor": 1535.5,
+              "baseline": 853,
+              "scale": 1.06666667,
+              "x": -1381.866672,
+              "y": -437.86667
+            }
+          ]
+        },
+        "study": {
+          "path": "rewards/midautumn/four-draft-v1/bear/study.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "4fa53afbb21c95c521c4852c1b8738cfef065dc9dd82448f18e5f53f01b66a75",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                467,
+                446
+              ],
+              "sourceBounds": [
+                65,
+                31,
+                423,
+                418
+              ],
+              "anchor": 214,
+              "baseline": 418,
+              "scale": 1.06666667,
+              "x": 27.733333,
+              "y": 26.133332
+            },
+            {
+              "sourceClip": [
+                467,
+                0,
+                443,
+                446
+              ],
+              "sourceBounds": [
+                508,
+                31,
+                867,
+                418
+              ],
+              "anchor": 660,
+              "baseline": 418,
+              "scale": 1.06666667,
+              "x": -448.000002,
+              "y": 26.133332
+            },
+            {
+              "sourceClip": [
+                910,
+                0,
+                443,
+                446
+              ],
+              "sourceBounds": [
+                952,
+                31,
+                1310,
+                418
+              ],
+              "anchor": 1103.5,
+              "baseline": 418,
+              "scale": 1.06666667,
+              "x": -921.06667,
+              "y": 26.133332
+            },
+            {
+              "sourceClip": [
+                1353,
+                0,
+                421,
+                446
+              ],
+              "sourceBounds": [
+                1395,
+                31,
+                1754,
+                418
+              ],
+              "anchor": 1544.5,
+              "baseline": 418,
+              "scale": 1.06666667,
+              "x": -1391.466672,
+              "y": 26.133332
+            },
+            {
+              "sourceClip": [
+                0,
+                446,
+                467,
+                441
+              ],
+              "sourceBounds": [
+                65,
+                474,
+                424,
+                861
+              ],
+              "anchor": 214.5,
+              "baseline": 861,
+              "scale": 1.06666667,
+              "x": 27.199999,
+              "y": -446.400003
+            },
+            {
+              "sourceClip": [
+                467,
+                446,
+                443,
+                441
+              ],
+              "sourceBounds": [
+                508,
+                474,
+                867,
+                861
+              ],
+              "anchor": 660,
+              "baseline": 861,
+              "scale": 1.06666667,
+              "x": -448.000002,
+              "y": -446.400003
+            },
+            {
+              "sourceClip": [
+                910,
+                446,
+                443,
+                441
+              ],
+              "sourceBounds": [
+                952,
+                474,
+                1310,
+                861
+              ],
+              "anchor": 1103.5,
+              "baseline": 861,
+              "scale": 1.06666667,
+              "x": -921.06667,
+              "y": -446.400003
+            },
+            {
+              "sourceClip": [
+                1353,
+                446,
+                421,
+                441
+              ],
+              "sourceBounds": [
+                1395,
+                474,
+                1754,
+                861
+              ],
+              "anchor": 1544.5,
+              "baseline": 861,
+              "scale": 1.06666667,
+              "x": -1391.466672,
+              "y": -446.400003
+            }
+          ]
+        },
+        "rest": {
+          "path": "rewards/midautumn/four-draft-v1/bear/rest.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "1fe76dd7a9a090ac4ca9796a5216c76e3a31b4dc309f73e8bd82b4e6c3b86a91",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                453,
+                445
+              ],
+              "sourceBounds": [
+                62,
+                40,
+                401,
+                411
+              ],
+              "anchor": 207,
+              "baseline": 411,
+              "scale": 1.06666667,
+              "x": 35.199999,
+              "y": 33.599999
+            },
+            {
+              "sourceClip": [
+                453,
+                0,
+                444,
+                448
+              ],
+              "sourceBounds": [
+                505,
+                39,
+                844,
+                411
+              ],
+              "anchor": 651,
+              "baseline": 411,
+              "scale": 1.06666667,
+              "x": -438.400002,
+              "y": 33.599999
+            },
+            {
+              "sourceClip": [
+                897,
+                0,
+                443,
+                448
+              ],
+              "sourceBounds": [
+                949,
+                35,
+                1288,
+                411
+              ],
+              "anchor": 1095.5,
+              "baseline": 411,
+              "scale": 1.06666667,
+              "x": -912.533337,
+              "y": 33.599999
+            },
+            {
+              "sourceClip": [
+                1340,
+                0,
+                434,
+                448
+              ],
+              "sourceBounds": [
+                1392,
+                33,
+                1731,
+                411
+              ],
+              "anchor": 1539.5,
+              "baseline": 411,
+              "scale": 1.06666667,
+              "x": -1386.133338,
+              "y": 33.599999
+            },
+            {
+              "sourceClip": [
+                0,
+                445,
+                453,
+                442
+              ],
+              "sourceBounds": [
+                62,
+                479,
+                401,
+                855
+              ],
+              "anchor": 208,
+              "baseline": 855,
+              "scale": 1.06666667,
+              "x": 34.133333,
+              "y": -440.000003
+            },
+            {
+              "sourceClip": [
+                453,
+                448,
+                444,
+                439
+              ],
+              "sourceBounds": [
+                505,
+                484,
+                845,
+                855
+              ],
+              "anchor": 651.5,
+              "baseline": 855,
+              "scale": 1.06666667,
+              "x": -438.933336,
+              "y": -440.000003
+            },
+            {
+              "sourceClip": [
+                897,
+                448,
+                443,
+                439
+              ],
+              "sourceBounds": [
+                949,
+                484,
+                1288,
+                855
+              ],
+              "anchor": 1095,
+              "baseline": 855,
+              "scale": 1.06666667,
+              "x": -912.000004,
+              "y": -440.000003
+            },
+            {
+              "sourceClip": [
+                1340,
+                448,
+                434,
+                439
+              ],
+              "sourceBounds": [
+                1392,
+                484,
+                1731,
+                855
+              ],
+              "anchor": 1538,
+              "baseline": 855,
+              "scale": 1.06666667,
+              "x": -1384.533338,
+              "y": -440.000003
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "rewards/midautumn/four-draft-v1/bear/celebrate.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "d0fab7a9a93779ed31ec2fa105119fbcc413cd39e342eae7113a56fdef31f7f7",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                475,
+                439
+              ],
+              "sourceBounds": [
+                100,
+                19,
+                405,
+                414
+              ],
+              "anchor": 215,
+              "baseline": 408,
+              "scale": 1.06666667,
+              "x": 26.666666,
+              "y": 36.799999
+            },
+            {
+              "sourceClip": [
+                475,
+                0,
+                445,
+                439
+              ],
+              "sourceBounds": [
+                545,
+                19,
+                849,
+                414
+              ],
+              "anchor": 663,
+              "baseline": 408,
+              "scale": 1.06666667,
+              "x": -451.200002,
+              "y": 36.799999
+            },
+            {
+              "sourceClip": [
+                920,
+                0,
+                442,
+                439
+              ],
+              "sourceBounds": [
+                991,
+                19,
+                1292,
+                414
+              ],
+              "anchor": 1106.5,
+              "baseline": 408,
+              "scale": 1.06666667,
+              "x": -924.26667,
+              "y": 36.799999
+            },
+            {
+              "sourceClip": [
+                1362,
+                0,
+                412,
+                439
+              ],
+              "sourceBounds": [
+                1435,
+                19,
+                1737,
+                414
+              ],
+              "anchor": 1546,
+              "baseline": 408,
+              "scale": 1.06666667,
+              "x": -1393.066672,
+              "y": 36.799999
+            },
+            {
+              "sourceClip": [
+                0,
+                439,
+                475,
+                448
+              ],
+              "sourceBounds": [
+                104,
+                464,
+                405,
+                858
+              ],
+              "anchor": 213.5,
+              "baseline": 852,
+              "scale": 1.06666667,
+              "x": 28.266666,
+              "y": -436.800003
+            },
+            {
+              "sourceClip": [
+                475,
+                439,
+                445,
+                448
+              ],
+              "sourceBounds": [
+                548,
+                464,
+                849,
+                858
+              ],
+              "anchor": 662,
+              "baseline": 852,
+              "scale": 1.06666667,
+              "x": -450.133336,
+              "y": -436.800003
+            },
+            {
+              "sourceClip": [
+                920,
+                439,
+                442,
+                448
+              ],
+              "sourceBounds": [
+                991,
+                464,
+                1292,
+                857
+              ],
+              "anchor": 1107.5,
+              "baseline": 852,
+              "scale": 1.06666667,
+              "x": -925.333337,
+              "y": -436.800003
+            },
+            {
+              "sourceClip": [
+                1362,
+                439,
+                412,
+                448
+              ],
+              "sourceBounds": [
+                1431,
+                464,
+                1737,
+                858
+              ],
+              "anchor": 1547.5,
+              "baseline": 852,
+              "scale": 1.06666667,
+              "x": -1394.666672,
+              "y": -436.800003
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "title": "玉兔提灯",
+      "ready": false,
+      "artApproved": true,
+      "stateArtApproved": {
+        "idle": true,
+        "study": true,
+        "rest": true,
+        "celebrate": true
+      },
+      "states": {
+        "idle": {
+          "path": "rewards/midautumn/four-draft-v1/dog/idle.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "45ad11205d199164ef7d27c61c7614c983ff6b4986659fc88c79408683d475ec",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                466,
+                435
+              ],
+              "sourceBounds": [
+                92,
+                24,
+                388,
+                402
+              ],
+              "anchor": 226,
+              "baseline": 401,
+              "scale": 1.05852417,
+              "x": 16.773538,
+              "y": 47.531808
+            },
+            {
+              "sourceClip": [
+                466,
+                0,
+                441,
+                435
+              ],
+              "sourceBounds": [
+                536,
+                23,
+                834,
+                401
+              ],
+              "anchor": 680.5,
+              "baseline": 401,
+              "scale": 1.05852417,
+              "x": -464.325698,
+              "y": 47.531808
+            },
+            {
+              "sourceClip": [
+                907,
+                0,
+                444,
+                435
+              ],
+              "sourceBounds": [
+                978,
+                23,
+                1281,
+                401
+              ],
+              "anchor": 1123.5,
+              "baseline": 401,
+              "scale": 1.05852417,
+              "x": -933.251905,
+              "y": 47.531808
+            },
+            {
+              "sourceClip": [
+                1351,
+                0,
+                423,
+                435
+              ],
+              "sourceBounds": [
+                1420,
+                24,
+                1695,
+                401
+              ],
+              "anchor": 1562,
+              "baseline": 401,
+              "scale": 1.05852417,
+              "x": -1397.414754,
+              "y": 47.531808
+            },
+            {
+              "sourceClip": [
+                0,
+                435,
+                466,
+                452
+              ],
+              "sourceBounds": [
+                90,
+                467,
+                398,
+                845
+              ],
+              "anchor": 230,
+              "baseline": 845,
+              "scale": 1.05852417,
+              "x": 12.539441,
+              "y": -422.452924
+            },
+            {
+              "sourceClip": [
+                466,
+                435,
+                441,
+                452
+              ],
+              "sourceBounds": [
+                534,
+                468,
+                837,
+                845
+              ],
+              "anchor": 677.5,
+              "baseline": 845,
+              "scale": 1.05852417,
+              "x": -461.150125,
+              "y": -422.452924
+            },
+            {
+              "sourceClip": [
+                907,
+                435,
+                444,
+                452
+              ],
+              "sourceBounds": [
+                980,
+                468,
+                1273,
+                845
+              ],
+              "anchor": 1120,
+              "baseline": 845,
+              "scale": 1.05852417,
+              "x": -929.54707,
+              "y": -422.452924
+            },
+            {
+              "sourceClip": [
+                1351,
+                435,
+                423,
+                452
+              ],
+              "sourceBounds": [
+                1423,
+                468,
+                1720,
+                848
+              ],
+              "anchor": 1561.5,
+              "baseline": 845,
+              "scale": 1.05852417,
+              "x": -1396.885491,
+              "y": -422.452924
+            }
+          ]
+        },
+        "study": {
+          "path": "rewards/midautumn/four-draft-v1/dog/study.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "ac48aa3fe5c68aa4bf978c9f3a274429c5677e4e4abd25add4fb59e51f6348ea",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                467,
+                446
+              ],
+              "sourceBounds": [
+                73,
+                24,
+                416,
+                423
+              ],
+              "anchor": 231.00000000000003,
+              "baseline": 417,
+              "scale": 1.05852417,
+              "x": 11.480917,
+              "y": 30.595421
+            },
+            {
+              "sourceClip": [
+                467,
+                0,
+                443,
+                446
+              ],
+              "sourceBounds": [
+                516,
+                24,
+                859,
+                423
+              ],
+              "anchor": 684,
+              "baseline": 417,
+              "scale": 1.05852417,
+              "x": -468.030532,
+              "y": 30.595421
+            },
+            {
+              "sourceClip": [
+                910,
+                0,
+                444,
+                446
+              ],
+              "sourceBounds": [
+                960,
+                24,
+                1303,
+                423
+              ],
+              "anchor": 1127,
+              "baseline": 417,
+              "scale": 1.05852417,
+              "x": -936.95674,
+              "y": 30.595421
+            },
+            {
+              "sourceClip": [
+                1354,
+                0,
+                420,
+                446
+              ],
+              "sourceBounds": [
+                1404,
+                24,
+                1746,
+                423
+              ],
+              "anchor": 1563.5,
+              "baseline": 417,
+              "scale": 1.05852417,
+              "x": -1399.00254,
+              "y": 30.595421
+            },
+            {
+              "sourceClip": [
+                0,
+                446,
+                467,
+                441
+              ],
+              "sourceBounds": [
+                73,
+                468,
+                416,
+                867
+              ],
+              "anchor": 231.00000000000003,
+              "baseline": 861,
+              "scale": 1.05852417,
+              "x": 11.480917,
+              "y": -439.38931
+            },
+            {
+              "sourceClip": [
+                467,
+                446,
+                443,
+                441
+              ],
+              "sourceBounds": [
+                516,
+                468,
+                860,
+                867
+              ],
+              "anchor": 684,
+              "baseline": 861,
+              "scale": 1.05852417,
+              "x": -468.030532,
+              "y": -439.38931
+            },
+            {
+              "sourceClip": [
+                910,
+                446,
+                444,
+                441
+              ],
+              "sourceBounds": [
+                960,
+                468,
+                1303,
+                868
+              ],
+              "anchor": 1127,
+              "baseline": 861,
+              "scale": 1.05852417,
+              "x": -936.95674,
+              "y": -439.38931
+            },
+            {
+              "sourceClip": [
+                1354,
+                446,
+                420,
+                441
+              ],
+              "sourceBounds": [
+                1404,
+                468,
+                1746,
+                867
+              ],
+              "anchor": 1563.5,
+              "baseline": 861,
+              "scale": 1.05852417,
+              "x": -1399.00254,
+              "y": -439.38931
+            }
+          ]
+        },
+        "rest": {
+          "path": "rewards/midautumn/four-draft-v1/dog/rest.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "57f6cef6b181b5a949c2acb16849d08093eec0b58b1c1f6a307ddfd912564470",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                453,
+                441
+              ],
+              "sourceBounds": [
+                68,
+                36,
+                393,
+                404
+              ],
+              "anchor": 216.5,
+              "baseline": 404,
+              "scale": 1.05852417,
+              "x": 26.829517,
+              "y": 44.356235
+            },
+            {
+              "sourceClip": [
+                453,
+                0,
+                443,
+                443
+              ],
+              "sourceBounds": [
+                512,
+                35,
+                837,
+                404
+              ],
+              "anchor": 663.5,
+              "baseline": 404,
+              "scale": 1.05852417,
+              "x": -446.330787,
+              "y": 44.356235
+            },
+            {
+              "sourceClip": [
+                896,
+                0,
+                444,
+                443
+              ],
+              "sourceBounds": [
+                955,
+                33,
+                1280,
+                404
+              ],
+              "anchor": 1107,
+              "baseline": 404,
+              "scale": 1.05852417,
+              "x": -915.786256,
+              "y": 44.356235
+            },
+            {
+              "sourceClip": [
+                1340,
+                0,
+                434,
+                443
+              ],
+              "sourceBounds": [
+                1399,
+                32,
+                1724,
+                404
+              ],
+              "anchor": 1550,
+              "baseline": 404,
+              "scale": 1.05852417,
+              "x": -1384.712464,
+              "y": 44.356235
+            },
+            {
+              "sourceClip": [
+                0,
+                441,
+                453,
+                446
+              ],
+              "sourceBounds": [
+                68,
+                478,
+                393,
+                848
+              ],
+              "anchor": 216.5,
+              "baseline": 848,
+              "scale": 1.05852417,
+              "x": 26.829517,
+              "y": -425.628496
+            },
+            {
+              "sourceClip": [
+                453,
+                443,
+                443,
+                444
+              ],
+              "sourceBounds": [
+                511,
+                482,
+                837,
+                848
+              ],
+              "anchor": 664,
+              "baseline": 848,
+              "scale": 1.05852417,
+              "x": -446.860049,
+              "y": -425.628496
+            },
+            {
+              "sourceClip": [
+                896,
+                443,
+                444,
+                444
+              ],
+              "sourceBounds": [
+                955,
+                482,
+                1280,
+                848
+              ],
+              "anchor": 1107,
+              "baseline": 848,
+              "scale": 1.05852417,
+              "x": -915.786256,
+              "y": -425.628496
+            },
+            {
+              "sourceClip": [
+                1340,
+                443,
+                434,
+                444
+              ],
+              "sourceBounds": [
+                1398,
+                481,
+                1724,
+                848
+              ],
+              "anchor": 1550,
+              "baseline": 848,
+              "scale": 1.05852417,
+              "x": -1384.712464,
+              "y": -425.628496
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "rewards/midautumn/four-draft-v1/dog/celebrate.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "1c56c575b39f0a9f23576f833064d0cbc53651c809515e1c4c3b4821abcccb49",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                459,
+                439
+              ],
+              "sourceBounds": [
+                79,
+                17,
+                395,
+                417
+              ],
+              "anchor": 226,
+              "baseline": 404,
+              "scale": 1.05852417,
+              "x": 16.773538,
+              "y": 44.356235
+            },
+            {
+              "sourceClip": [
+                459,
+                0,
+                444,
+                439
+              ],
+              "sourceBounds": [
+                522,
+                17,
+                839,
+                417
+              ],
+              "anchor": 676,
+              "baseline": 405,
+              "scale": 1.05852417,
+              "x": -459.562339,
+              "y": 43.297711
+            },
+            {
+              "sourceClip": [
+                903,
+                0,
+                443,
+                439
+              ],
+              "sourceBounds": [
+                966,
+                17,
+                1283,
+                417
+              ],
+              "anchor": 1119.5,
+              "baseline": 405,
+              "scale": 1.05852417,
+              "x": -929.017808,
+              "y": 43.297711
+            },
+            {
+              "sourceClip": [
+                1346,
+                0,
+                428,
+                439
+              ],
+              "sourceBounds": [
+                1409,
+                17,
+                1726,
+                417
+              ],
+              "anchor": 1559.5,
+              "baseline": 405,
+              "scale": 1.05852417,
+              "x": -1394.768443,
+              "y": 43.297711
+            },
+            {
+              "sourceClip": [
+                0,
+                439,
+                459,
+                448
+              ],
+              "sourceBounds": [
+                79,
+                461,
+                395,
+                861
+              ],
+              "anchor": 226,
+              "baseline": 849,
+              "scale": 1.05852417,
+              "x": 16.773538,
+              "y": -426.68702
+            },
+            {
+              "sourceClip": [
+                459,
+                439,
+                444,
+                448
+              ],
+              "sourceBounds": [
+                522,
+                461,
+                839,
+                861
+              ],
+              "anchor": 676,
+              "baseline": 849,
+              "scale": 1.05852417,
+              "x": -459.562339,
+              "y": -426.68702
+            },
+            {
+              "sourceClip": [
+                903,
+                439,
+                443,
+                448
+              ],
+              "sourceBounds": [
+                966,
+                461,
+                1283,
+                861
+              ],
+              "anchor": 1119.5,
+              "baseline": 849,
+              "scale": 1.05852417,
+              "x": -929.017808,
+              "y": -426.68702
+            },
+            {
+              "sourceClip": [
+                1346,
+                439,
+                428,
+                448
+              ],
+              "sourceBounds": [
+                1409,
+                461,
+                1726,
+                861
+              ],
+              "anchor": 1559.5,
+              "baseline": 849,
+              "scale": 1.05852417,
+              "x": -1394.768443,
+              "y": -426.68702
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "title": "桂花暖茶",
+      "ready": false,
+      "artApproved": true,
+      "stateArtApproved": {
+        "idle": true,
+        "study": true,
+        "rest": true,
+        "celebrate": true
+      },
+      "states": {
+        "idle": {
+          "path": "rewards/midautumn/four-draft-v1/pig/idle-clean.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "9a6925c500df78331c63af72b1ede910d2c3359e410b69d1c7729edb78392d77",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                459,
+                444
+              ],
+              "sourceBounds": [
+                85,
+                35,
+                360,
+                409
+              ],
+              "anchor": 241.5,
+              "baseline": 409,
+              "scale": 1.09473684,
+              "x": -8.378947,
+              "y": 24.252632
+            },
+            {
+              "sourceClip": [
+                459,
+                0,
+                430,
+                444
+              ],
+              "sourceBounds": [
+                530,
+                35,
+                803,
+                409
+              ],
+              "anchor": 686,
+              "baseline": 409,
+              "scale": 1.09473684,
+              "x": -494.989472,
+              "y": 24.252632
+            },
+            {
+              "sourceClip": [
+                889,
+                0,
+                442,
+                445
+              ],
+              "sourceBounds": [
+                973,
+                35,
+                1247,
+                409
+              ],
+              "anchor": 1127.5,
+              "baseline": 409,
+              "scale": 1.09473684,
+              "x": -978.315787,
+              "y": 24.252632
+            },
+            {
+              "sourceClip": [
+                1331,
+                0,
+                443,
+                444
+              ],
+              "sourceBounds": [
+                1419,
+                35,
+                1691,
+                409
+              ],
+              "anchor": 1571.5,
+              "baseline": 409,
+              "scale": 1.09473684,
+              "x": -1464.378944,
+              "y": 24.252632
+            },
+            {
+              "sourceClip": [
+                0,
+                444,
+                459,
+                443
+              ],
+              "sourceBounds": [
+                87,
+                479,
+                388,
+                853
+              ],
+              "anchor": 248,
+              "baseline": 853,
+              "scale": 1.09473684,
+              "x": -15.494736,
+              "y": -461.810525
+            },
+            {
+              "sourceClip": [
+                459,
+                444,
+                430,
+                443
+              ],
+              "sourceBounds": [
+                531,
+                479,
+                806,
+                853
+              ],
+              "anchor": 687,
+              "baseline": 853,
+              "scale": 1.09473684,
+              "x": -496.084209,
+              "y": -461.810525
+            },
+            {
+              "sourceClip": [
+                889,
+                445,
+                442,
+                442
+              ],
+              "sourceBounds": [
+                972,
+                480,
+                1247,
+                854
+              ],
+              "anchor": 1127.5,
+              "baseline": 854,
+              "scale": 1.09473684,
+              "x": -978.315787,
+              "y": -462.905261
+            },
+            {
+              "sourceClip": [
+                1331,
+                444,
+                443,
+                443
+              ],
+              "sourceBounds": [
+                1414,
+                479,
+                1691,
+                854
+              ],
+              "anchor": 1571,
+              "baseline": 854,
+              "scale": 1.09473684,
+              "x": -1463.831576,
+              "y": -462.905261
+            }
+          ]
+        },
+        "study": {
+          "path": "rewards/midautumn/four-draft-v1/pig/study.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "3b6cdfb0fc5dd5514d435a16080a8295fdd25e85b33e2d6ac5fd1c1a7d9a3671",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                445,
+                442
+              ],
+              "sourceBounds": [
+                39,
+                35,
+                406,
+                405
+              ],
+              "anchor": 217,
+              "baseline": 405,
+              "scale": 1.09473684,
+              "x": 18.442106,
+              "y": 28.63158
+            },
+            {
+              "sourceClip": [
+                445,
+                0,
+                443,
+                442
+              ],
+              "sourceBounds": [
+                482,
+                35,
+                850,
+                405
+              ],
+              "anchor": 660.5,
+              "baseline": 405,
+              "scale": 1.09473684,
+              "x": -467.073683,
+              "y": 28.63158
+            },
+            {
+              "sourceClip": [
+                888,
+                0,
+                444,
+                442
+              ],
+              "sourceBounds": [
+                925,
+                35,
+                1294,
+                405
+              ],
+              "anchor": 1104,
+              "baseline": 405,
+              "scale": 1.09473684,
+              "x": -952.589471,
+              "y": 28.63158
+            },
+            {
+              "sourceClip": [
+                1332,
+                0,
+                442,
+                442
+              ],
+              "sourceBounds": [
+                1370,
+                35,
+                1737,
+                405
+              ],
+              "anchor": 1547.5,
+              "baseline": 405,
+              "scale": 1.09473684,
+              "x": -1438.10526,
+              "y": 28.63158
+            },
+            {
+              "sourceClip": [
+                0,
+                442,
+                445,
+                445
+              ],
+              "sourceBounds": [
+                39,
+                478,
+                406,
+                849
+              ],
+              "anchor": 217.5,
+              "baseline": 849,
+              "scale": 1.09473684,
+              "x": 17.894737,
+              "y": -457.431577
+            },
+            {
+              "sourceClip": [
+                445,
+                442,
+                443,
+                445
+              ],
+              "sourceBounds": [
+                482,
+                478,
+                850,
+                849
+              ],
+              "anchor": 660.5,
+              "baseline": 849,
+              "scale": 1.09473684,
+              "x": -467.073683,
+              "y": -457.431577
+            },
+            {
+              "sourceClip": [
+                888,
+                442,
+                444,
+                445
+              ],
+              "sourceBounds": [
+                926,
+                478,
+                1293,
+                849
+              ],
+              "anchor": 1104,
+              "baseline": 849,
+              "scale": 1.09473684,
+              "x": -952.589471,
+              "y": -457.431577
+            },
+            {
+              "sourceClip": [
+                1332,
+                442,
+                442,
+                445
+              ],
+              "sourceBounds": [
+                1369,
+                478,
+                1737,
+                849
+              ],
+              "anchor": 1548,
+              "baseline": 849,
+              "scale": 1.09473684,
+              "x": -1438.652628,
+              "y": -457.431577
+            }
+          ]
+        },
+        "rest": {
+          "path": "rewards/midautumn/four-draft-v1/pig/rest.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "74ee857087a03935b50e0bc1585c47790668a5843bc1afd15fa8484efdcdd89d",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                462,
+                442
+              ],
+              "sourceBounds": [
+                73,
+                34,
+                406,
+                406
+              ],
+              "anchor": 238.50000000000003,
+              "baseline": 406,
+              "scale": 1.09473684,
+              "x": -5.094736,
+              "y": 27.536843
+            },
+            {
+              "sourceClip": [
+                462,
+                0,
+                443,
+                443
+              ],
+              "sourceBounds": [
+                517,
+                33,
+                850,
+                406
+              ],
+              "anchor": 682.5,
+              "baseline": 406,
+              "scale": 1.09473684,
+              "x": -491.157893,
+              "y": 27.536843
+            },
+            {
+              "sourceClip": [
+                905,
+                0,
+                444,
+                444
+              ],
+              "sourceBounds": [
+                960,
+                33,
+                1293,
+                406
+              ],
+              "anchor": 1125.5,
+              "baseline": 406,
+              "scale": 1.09473684,
+              "x": -976.126313,
+              "y": 27.536843
+            },
+            {
+              "sourceClip": [
+                1349,
+                0,
+                425,
+                443
+              ],
+              "sourceBounds": [
+                1404,
+                31,
+                1737,
+                406
+              ],
+              "anchor": 1569.5,
+              "baseline": 406,
+              "scale": 1.09473684,
+              "x": -1462.18947,
+              "y": 27.536843
+            },
+            {
+              "sourceClip": [
+                0,
+                442,
+                462,
+                445
+              ],
+              "sourceBounds": [
+                73,
+                477,
+                406,
+                850
+              ],
+              "anchor": 238.50000000000003,
+              "baseline": 850,
+              "scale": 1.09473684,
+              "x": -5.094736,
+              "y": -458.526314
+            },
+            {
+              "sourceClip": [
+                462,
+                443,
+                443,
+                444
+              ],
+              "sourceBounds": [
+                517,
+                480,
+                850,
+                850
+              ],
+              "anchor": 682.5,
+              "baseline": 850,
+              "scale": 1.09473684,
+              "x": -491.157893,
+              "y": -458.526314
+            },
+            {
+              "sourceClip": [
+                905,
+                444,
+                444,
+                443
+              ],
+              "sourceBounds": [
+                960,
+                481,
+                1293,
+                851
+              ],
+              "anchor": 1125.5,
+              "baseline": 851,
+              "scale": 1.09473684,
+              "x": -976.126313,
+              "y": -459.621051
+            },
+            {
+              "sourceClip": [
+                1349,
+                443,
+                425,
+                444
+              ],
+              "sourceBounds": [
+                1404,
+                481,
+                1737,
+                850
+              ],
+              "anchor": 1569.5,
+              "baseline": 850,
+              "scale": 1.09473684,
+              "x": -1462.18947,
+              "y": -458.526314
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "rewards/midautumn/four-draft-v1/pig/celebrate.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "2a36534851ac269d03897b9402e9df90cf0fb247523aa7516e1f866504d36778",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                456,
+                442
+              ],
+              "sourceBounds": [
+                73,
+                32,
+                392,
+                412
+              ],
+              "anchor": 233.5,
+              "baseline": 412,
+              "scale": 1.09473684,
+              "x": 0.378948,
+              "y": 20.968422
+            },
+            {
+              "sourceClip": [
+                456,
+                0,
+                445,
+                446
+              ],
+              "sourceBounds": [
+                519,
+                32,
+                836,
+                412
+              ],
+              "anchor": 677.5,
+              "baseline": 410,
+              "scale": 1.09473684,
+              "x": -485.684209,
+              "y": 23.157896
+            },
+            {
+              "sourceClip": [
+                901,
+                0,
+                441,
+                445
+              ],
+              "sourceBounds": [
+                969,
+                28,
+                1279,
+                412
+              ],
+              "anchor": 1121,
+              "baseline": 397,
+              "scale": 1.09473684,
+              "x": -971.199998,
+              "y": 37.389475
+            },
+            {
+              "sourceClip": [
+                1342,
+                0,
+                432,
+                446
+              ],
+              "sourceBounds": [
+                1405,
+                37,
+                1723,
+                415
+              ],
+              "anchor": 1563,
+              "baseline": 415,
+              "scale": 1.09473684,
+              "x": -1455.073681,
+              "y": 17.684211
+            },
+            {
+              "sourceClip": [
+                0,
+                442,
+                456,
+                445
+              ],
+              "sourceBounds": [
+                80,
+                472,
+                392,
+                857
+              ],
+              "anchor": 234,
+              "baseline": 841,
+              "scale": 1.09473684,
+              "x": -0.168421,
+              "y": -448.673682
+            },
+            {
+              "sourceClip": [
+                456,
+                446,
+                445,
+                441
+              ],
+              "sourceBounds": [
+                518,
+                479,
+                836,
+                857
+              ],
+              "anchor": 678,
+              "baseline": 857,
+              "scale": 1.09473684,
+              "x": -486.231578,
+              "y": -466.189472
+            },
+            {
+              "sourceClip": [
+                901,
+                445,
+                441,
+                442
+              ],
+              "sourceBounds": [
+                966,
+                477,
+                1279,
+                857
+              ],
+              "anchor": 1120.5,
+              "baseline": 854,
+              "scale": 1.09473684,
+              "x": -970.652629,
+              "y": -462.905261
+            },
+            {
+              "sourceClip": [
+                1342,
+                446,
+                432,
+                441
+              ],
+              "sourceBounds": [
+                1404,
+                477,
+                1723,
+                857
+              ],
+              "anchor": 1564,
+              "baseline": 857,
+              "scale": 1.09473684,
+              "x": -1456.168418,
+              "y": -466.189472
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "title": "竹影团扇",
+      "ready": false,
+      "artApproved": true,
+      "stateArtApproved": {
+        "idle": true,
+        "study": true,
+        "rest": true,
+        "celebrate": true
+      },
+      "states": {
+        "idle": {
+          "path": "rewards/midautumn/four-draft-v1/panda/idle-eye-v2.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "018cb784368d570f2507c1d8dedda01571be1ba27a16dd7000bb804eb6424f63",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                454,
+                441
+              ],
+              "sourceBounds": [
+                104,
+                29,
+                363,
+                417
+              ],
+              "anchor": 241.5,
+              "baseline": 417,
+              "scale": 1.02988506,
+              "x": 7.282758,
+              "y": 42.53793
+            },
+            {
+              "sourceClip": [
+                454,
+                0,
+                434,
+                443
+              ],
+              "sourceBounds": [
+                543,
+                28,
+                806,
+                418
+              ],
+              "anchor": 671.5,
+              "baseline": 418,
+              "scale": 1.02988506,
+              "x": -435.567818,
+              "y": 41.508045
+            },
+            {
+              "sourceClip": [
+                888,
+                0,
+                438,
+                446
+              ],
+              "sourceBounds": [
+                969,
+                26,
+                1250,
+                417
+              ],
+              "anchor": 1106.5,
+              "baseline": 417,
+              "scale": 1.02988506,
+              "x": -883.567819,
+              "y": 42.53793
+            },
+            {
+              "sourceClip": [
+                1326,
+                0,
+                448,
+                447
+              ],
+              "sourceBounds": [
+                1402,
+                19,
+                1708,
+                417
+              ],
+              "anchor": 1549.5,
+              "baseline": 417,
+              "scale": 1.02988506,
+              "x": -1339.8069,
+              "y": 42.53793
+            },
+            {
+              "sourceClip": [
+                0,
+                441,
+                454,
+                446
+              ],
+              "sourceBounds": [
+                77,
+                465,
+                376,
+                861
+              ],
+              "anchor": 226.5,
+              "baseline": 861,
+              "scale": 1.02988506,
+              "x": 22.731034,
+              "y": -414.731037
+            },
+            {
+              "sourceClip": [
+                454,
+                443,
+                434,
+                444
+              ],
+              "sourceBounds": [
+                532,
+                469,
+                806,
+                861
+              ],
+              "anchor": 670.5,
+              "baseline": 861,
+              "scale": 1.02988506,
+              "x": -434.537933,
+              "y": -414.731037
+            },
+            {
+              "sourceClip": [
+                888,
+                446,
+                438,
+                441
+              ],
+              "sourceBounds": [
+                988,
+                476,
+                1250,
+                861
+              ],
+              "anchor": 1112.5,
+              "baseline": 861,
+              "scale": 1.02988506,
+              "x": -889.747129,
+              "y": -414.731037
+            },
+            {
+              "sourceClip": [
+                1326,
+                447,
+                448,
+                440
+              ],
+              "sourceBounds": [
+                1435,
+                476,
+                1694,
+                861
+              ],
+              "anchor": 1565.5,
+              "baseline": 861,
+              "scale": 1.02988506,
+              "x": -1356.285061,
+              "y": -414.731037
+            }
+          ]
+        },
+        "study": {
+          "path": "rewards/midautumn/four-draft-v1/panda/study.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "8f2988b61cddea1148df96b57f6b448b9e3c508035d33f38899ec27515b58542",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                453,
+                459
+              ],
+              "sourceBounds": [
+                60,
+                56,
+                402,
+                418
+              ],
+              "anchor": 230,
+              "baseline": 418,
+              "scale": 1.02988506,
+              "x": 19.126436,
+              "y": 41.508045
+            },
+            {
+              "sourceClip": [
+                453,
+                0,
+                443,
+                459
+              ],
+              "sourceBounds": [
+                504,
+                56,
+                846,
+                418
+              ],
+              "anchor": 674,
+              "baseline": 418,
+              "scale": 1.02988506,
+              "x": -438.14253,
+              "y": 41.508045
+            },
+            {
+              "sourceClip": [
+                896,
+                0,
+                444,
+                459
+              ],
+              "sourceBounds": [
+                948,
+                57,
+                1289,
+                418
+              ],
+              "anchor": 1117,
+              "baseline": 418,
+              "scale": 1.02988506,
+              "x": -894.381612,
+              "y": 41.508045
+            },
+            {
+              "sourceClip": [
+                1340,
+                0,
+                434,
+                459
+              ],
+              "sourceBounds": [
+                1391,
+                56,
+                1733,
+                418
+              ],
+              "anchor": 1561.5,
+              "baseline": 418,
+              "scale": 1.02988506,
+              "x": -1352.165521,
+              "y": 41.508045
+            },
+            {
+              "sourceClip": [
+                0,
+                459,
+                453,
+                428
+              ],
+              "sourceBounds": [
+                60,
+                500,
+                402,
+                862
+              ],
+              "anchor": 230.5,
+              "baseline": 862,
+              "scale": 1.02988506,
+              "x": 18.611494,
+              "y": -415.760922
+            },
+            {
+              "sourceClip": [
+                453,
+                459,
+                443,
+                428
+              ],
+              "sourceBounds": [
+                504,
+                500,
+                846,
+                862
+              ],
+              "anchor": 674,
+              "baseline": 862,
+              "scale": 1.02988506,
+              "x": -438.14253,
+              "y": -415.760922
+            },
+            {
+              "sourceClip": [
+                896,
+                459,
+                444,
+                428
+              ],
+              "sourceBounds": [
+                947,
+                500,
+                1289,
+                862
+              ],
+              "anchor": 1117,
+              "baseline": 862,
+              "scale": 1.02988506,
+              "x": -894.381612,
+              "y": -415.760922
+            },
+            {
+              "sourceClip": [
+                1340,
+                459,
+                434,
+                428
+              ],
+              "sourceBounds": [
+                1391,
+                500,
+                1733,
+                862
+              ],
+              "anchor": 1561,
+              "baseline": 862,
+              "scale": 1.02988506,
+              "x": -1351.650579,
+              "y": -415.760922
+            }
+          ]
+        },
+        "rest": {
+          "path": "rewards/midautumn/four-draft-v1/panda/rest.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "cc257dede2598170984b8844269284c16ec53a8aae362d8b84a74e6b4c833dc4",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                432,
+                449
+              ],
+              "sourceBounds": [
+                30,
+                53,
+                390,
+                406
+              ],
+              "anchor": 238.00000000000003,
+              "baseline": 403,
+              "scale": 1.02988506,
+              "x": 10.887356,
+              "y": 56.956321
+            },
+            {
+              "sourceClip": [
+                432,
+                0,
+                444,
+                451
+              ],
+              "sourceBounds": [
+                473,
+                53,
+                834,
+                405
+              ],
+              "anchor": 682,
+              "baseline": 403,
+              "scale": 1.02988506,
+              "x": -446.381611,
+              "y": 56.956321
+            },
+            {
+              "sourceClip": [
+                876,
+                0,
+                443,
+                452
+              ],
+              "sourceBounds": [
+                917,
+                52,
+                1278,
+                405
+              ],
+              "anchor": 1125.5,
+              "baseline": 403,
+              "scale": 1.02988506,
+              "x": -903.135635,
+              "y": 56.956321
+            },
+            {
+              "sourceClip": [
+                1319,
+                0,
+                455,
+                452
+              ],
+              "sourceBounds": [
+                1360,
+                48,
+                1721,
+                405
+              ],
+              "anchor": 1574,
+              "baseline": 403,
+              "scale": 1.02988506,
+              "x": -1365.039084,
+              "y": 56.956321
+            },
+            {
+              "sourceClip": [
+                0,
+                449,
+                432,
+                438
+              ],
+              "sourceBounds": [
+                30,
+                492,
+                391,
+                849
+              ],
+              "anchor": 239.00000000000003,
+              "baseline": 847,
+              "scale": 1.02988506,
+              "x": 9.857471,
+              "y": -400.312646
+            },
+            {
+              "sourceClip": [
+                432,
+                451,
+                444,
+                436
+              ],
+              "sourceBounds": [
+                473,
+                496,
+                834,
+                850
+              ],
+              "anchor": 681.5,
+              "baseline": 847,
+              "scale": 1.02988506,
+              "x": -445.866668,
+              "y": -400.312646
+            },
+            {
+              "sourceClip": [
+                876,
+                452,
+                443,
+                435
+              ],
+              "sourceBounds": [
+                917,
+                498,
+                1278,
+                850
+              ],
+              "anchor": 1124.5,
+              "baseline": 847,
+              "scale": 1.02988506,
+              "x": -902.10575,
+              "y": -400.312646
+            },
+            {
+              "sourceClip": [
+                1319,
+                452,
+                455,
+                435
+              ],
+              "sourceBounds": [
+                1360,
+                498,
+                1721,
+                850
+              ],
+              "anchor": 1573,
+              "baseline": 847,
+              "scale": 1.02988506,
+              "x": -1364.009199,
+              "y": -400.312646
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "rewards/midautumn/four-draft-v1/panda/celebrate-eye-v2.png",
+          "width": 1774,
+          "height": 887,
+          "columns": 4,
+          "rows": 2,
+          "framesPerState": 8,
+          "duration": 3.2,
+          "sha256": "80a306408cfe0d8a70d1f732b700bb2f6358bf61a0234265548863865cb80311",
+          "frames": [
+            {
+              "sourceClip": [
+                0,
+                0,
+                423,
+                438
+              ],
+              "sourceBounds": [
+                25,
+                17,
+                375,
+                413
+              ],
+              "anchor": 236,
+              "baseline": 409,
+              "scale": 1.02988506,
+              "x": 12.947126,
+              "y": 50.77701
+            },
+            {
+              "sourceClip": [
+                423,
+                0,
+                443,
+                438
+              ],
+              "sourceBounds": [
+                468,
+                16,
+                818,
+                413
+              ],
+              "anchor": 677,
+              "baseline": 410,
+              "scale": 1.02988506,
+              "x": -441.232186,
+              "y": 49.747125
+            },
+            {
+              "sourceClip": [
+                866,
+                0,
+                443,
+                439
+              ],
+              "sourceBounds": [
+                912,
+                18,
+                1262,
+                413
+              ],
+              "anchor": 1121,
+              "baseline": 410,
+              "scale": 1.02988506,
+              "x": -898.501152,
+              "y": 49.747125
+            },
+            {
+              "sourceClip": [
+                1309,
+                0,
+                465,
+                438
+              ],
+              "sourceBounds": [
+                1356,
+                17,
+                1707,
+                413
+              ],
+              "anchor": 1573.5,
+              "baseline": 410,
+              "scale": 1.02988506,
+              "x": -1364.524142,
+              "y": 49.747125
+            },
+            {
+              "sourceClip": [
+                0,
+                438,
+                423,
+                449
+              ],
+              "sourceBounds": [
+                25,
+                463,
+                374,
+                857
+              ],
+              "anchor": 236.5,
+              "baseline": 854,
+              "scale": 1.02988506,
+              "x": 12.432183,
+              "y": -407.521841
+            },
+            {
+              "sourceClip": [
+                423,
+                438,
+                443,
+                449
+              ],
+              "sourceBounds": [
+                469,
+                464,
+                819,
+                856
+              ],
+              "anchor": 677.5,
+              "baseline": 854,
+              "scale": 1.02988506,
+              "x": -441.747128,
+              "y": -407.521841
+            },
+            {
+              "sourceClip": [
+                866,
+                439,
+                443,
+                448
+              ],
+              "sourceBounds": [
+                912,
+                464,
+                1264,
+                856
+              ],
+              "anchor": 1120.5,
+              "baseline": 854,
+              "scale": 1.02988506,
+              "x": -897.98621,
+              "y": -407.521841
+            },
+            {
+              "sourceClip": [
+                1309,
+                438,
+                465,
+                449
+              ],
+              "sourceBounds": [
+                1356,
+                462,
+                1708,
+                856
+              ],
+              "anchor": 1573,
+              "baseline": 854,
+              "scale": 1.02988506,
+              "x": -1364.009199,
+              "y": -407.521841
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1766 @@
+{
+  "version": 1,
+  "atlas": {
+    "cols": 4,
+    "rows": 5
+  },
+  "animals": {
+    "duck": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/duck/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "3fb5f33f42094725e27d245552a0d65d337d05fecc234be009b8e48c65d74646",
+          "duration": 3.2,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 288, 294],
+              "viewBox": [-3, 0, 294, 294],
+              "scale": 0.935455,
+              "x": -25.716,
+              "y": 6.516
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 288, 294],
+              "viewBox": [-3, 0, 294, 294],
+              "scale": 0.935455,
+              "x": -25.716,
+              "y": 6.516
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [288, 0, 276, 294],
+              "viewBox": [279, 0, 294, 294],
+              "scale": 0.942595,
+              "x": -9.419,
+              "y": 4.651
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [288, 0, 276, 294],
+              "viewBox": [279, 0, 294, 294],
+              "scale": 0.942595,
+              "x": -9.419,
+              "y": 4.651
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [564, 0, 276, 294],
+              "viewBox": [555, 0, 294, 294],
+              "scale": 0.953514,
+              "x": -9.41,
+              "y": -2.352
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [564, 0, 276, 294],
+              "viewBox": [555, 0, 294, 294],
+              "scale": 0.953514,
+              "x": -9.41,
+              "y": -2.352
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [840, 0, 282, 294],
+              "viewBox": [834, 0, 294, 294],
+              "scale": 0.953514,
+              "x": -9.41,
+              "y": -2.352
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [840, 0, 282, 294],
+              "viewBox": [834, 0, 294, 294],
+              "scale": 0.953514,
+              "x": -9.41,
+              "y": -2.352
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/duck/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "3fb5f33f42094725e27d245552a0d65d337d05fecc234be009b8e48c65d74646",
+          "duration": 3.2,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 294, 288, 272],
+              "viewBox": [0, 286, 288, 288],
+              "scale": 0.975484,
+              "x": -23.246,
+              "y": 1.156
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [288, 294, 276, 273],
+              "viewBox": [288, 292.5, 276, 276],
+              "scale": 0.934839,
+              "x": -10.24,
+              "y": 12.428
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [564, 294, 276, 273],
+              "viewBox": [564, 292.5, 276, 276],
+              "scale": 0.934839,
+              "x": -8.506,
+              "y": 12.428
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [840, 294, 282, 273],
+              "viewBox": [840, 289.5, 282, 282],
+              "scale": 0.955161,
+              "x": 0.165,
+              "y": 7.226
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 566, 288, 277],
+              "viewBox": [0, 560.5, 288, 288],
+              "scale": 0.963825,
+              "x": -22.234,
+              "y": 4.141
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [288, 567, 276, 279],
+              "viewBox": [286.5, 567, 279, 279],
+              "scale": 0.93744,
+              "x": -9.38,
+              "y": 13.476
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [564, 567, 276, 280],
+              "viewBox": [562, 567, 280, 280],
+              "scale": 0.944578,
+              "x": -8.513,
+              "y": 11.659
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [840, 567, 282, 280],
+              "viewBox": [840, 566, 282, 282],
+              "scale": 0.951325,
+              "x": -12.831,
+              "y": 9.932
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/duck/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "3fb5f33f42094725e27d245552a0d65d337d05fecc234be009b8e48c65d74646",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [0, 843, 288, 216],
+              "viewBox": [12.48, 844.48, 274.04, 210.04]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/duck/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "3fb5f33f42094725e27d245552a0d65d337d05fecc234be009b8e48c65d74646",
+          "duration": 0.9,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1059, 288, 343],
+              "viewBox": [-27.5, 1059, 343, 343],
+              "scale": 1.007413,
+              "x": -9.488,
+              "y": 11.78
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1059, 288, 343],
+              "viewBox": [-27.5, 1059, 343, 343],
+              "scale": 1.007413,
+              "x": -9.488,
+              "y": 11.78
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [288, 1061, 276, 341],
+              "viewBox": [255.5, 1061, 341, 341],
+              "scale": 1.012155,
+              "x": -9.48,
+              "y": 10.005
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [288, 1061, 276, 341],
+              "viewBox": [255.5, 1061, 341, 341],
+              "scale": 1.012155,
+              "x": -9.48,
+              "y": 10.005
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [564, 1061, 276, 341],
+              "viewBox": [531.5, 1061, 341, 341],
+              "scale": 1.012155,
+              "x": -9.48,
+              "y": 10.005
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [564, 1061, 276, 341],
+              "viewBox": [531.5, 1061, 341, 341],
+              "scale": 1.012155,
+              "x": -9.48,
+              "y": 10.005
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [840, 1060, 282, 342],
+              "viewBox": [810, 1060, 342, 342],
+              "scale": 1.008,
+              "x": -9.485,
+              "y": 11.695
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [840, 1060, 282, 342],
+              "viewBox": [810, 1060, 342, 342],
+              "scale": 1.008,
+              "x": -9.485,
+              "y": 11.695
+            }
+          ]
+        }
+      }
+    },
+    "cat": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/cat/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "0a133905b764befe4df651c3c9d4f650cd391096323401c3232bf37afb8da1cb",
+          "duration": 3.8,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 290, 289],
+              "viewBox": [0, -0.5, 290, 290],
+              "scale": 1.002469,
+              "x": -33.248,
+              "y": -16.371
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 290, 289],
+              "viewBox": [0, -0.5, 290, 290],
+              "scale": 1.002469,
+              "x": -33.248,
+              "y": -16.371
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [290, 0, 269, 289],
+              "viewBox": [280, 0, 289, 289],
+              "scale": 0.999012,
+              "x": -12.01,
+              "y": -15.486
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [290, 0, 269, 289],
+              "viewBox": [280, 0, 289, 289],
+              "scale": 0.999012,
+              "x": -12.01,
+              "y": -15.486
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [559, 0, 269, 289],
+              "viewBox": [549, 0, 289, 289],
+              "scale": 0.999012,
+              "x": -11.125,
+              "y": -15.486
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [559, 0, 269, 289],
+              "viewBox": [549, 0, 289, 289],
+              "scale": 0.999012,
+              "x": -11.125,
+              "y": -15.486
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [828, 0, 294, 289],
+              "viewBox": [828, -2.5, 294, 294],
+              "scale": 1.016296,
+              "x": 12.768,
+              "y": -19.911
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [828, 0, 294, 289],
+              "viewBox": [828, -2.5, 294, 294],
+              "scale": 1.016296,
+              "x": 12.768,
+              "y": -19.911
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/cat/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "0a133905b764befe4df651c3c9d4f650cd391096323401c3232bf37afb8da1cb",
+          "duration": 3.1,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 289, 290, 277],
+              "viewBox": [0, 282.5, 290, 290],
+              "scale": 0.998361,
+              "x": -29.629,
+              "y": -2.056
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [290, 289, 269, 277],
+              "viewBox": [286, 289, 277, 277],
+              "scale": 0.953607,
+              "x": -17.29,
+              "y": 9.401
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [559, 289, 269, 277],
+              "viewBox": [555, 289, 277, 277],
+              "scale": 0.953607,
+              "x": -18.172,
+              "y": 9.401
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [828, 289, 294, 277],
+              "viewBox": [828, 280.5, 294, 294],
+              "scale": 1.020496,
+              "x": 3.978,
+              "y": -9.478
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 566, 290, 282],
+              "viewBox": [0, 562, 290, 290],
+              "scale": 0.998361,
+              "x": -33.154,
+              "y": -1.175
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [290, 566, 269, 282],
+              "viewBox": [283.5, 566, 282, 282],
+              "scale": 0.966857,
+              "x": -19.017,
+              "y": 5.998
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [559, 566, 269, 282],
+              "viewBox": [552.5, 566, 282, 282],
+              "scale": 0.97082,
+              "x": -17.29,
+              "y": 5.875
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [828, 566, 294, 283],
+              "viewBox": [828, 560.5, 294, 294],
+              "scale": 1.012131,
+              "x": 2.98,
+              "y": -5.582
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/cat/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "0a133905b764befe4df651c3c9d4f650cd391096323401c3232bf37afb8da1cb",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [0, 848, 290, 249],
+              "viewBox": [25.4, 855.4, 260.2, 228.2]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/cat/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "0a133905b764befe4df651c3c9d4f650cd391096323401c3232bf37afb8da1cb",
+          "duration": 0.8,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1097, 290, 305],
+              "viewBox": [-7.5, 1097, 305, 305],
+              "scale": 1.020717,
+              "x": -30.802,
+              "y": -6.997
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1097, 290, 305],
+              "viewBox": [-7.5, 1097, 305, 305],
+              "scale": 1.020717,
+              "x": -30.802,
+              "y": -6.997
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [290, 1098, 269, 304],
+              "viewBox": [272.5, 1098, 304, 304],
+              "scale": 1.02144,
+              "x": -17.121,
+              "y": -7.168
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [290, 1098, 269, 304],
+              "viewBox": [272.5, 1098, 304, 304],
+              "scale": 1.02144,
+              "x": -17.121,
+              "y": -7.168
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [559, 1098, 269, 304],
+              "viewBox": [541.5, 1098, 304, 304],
+              "scale": 1.02144,
+              "x": -15.401,
+              "y": -7.168
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [559, 1098, 269, 304],
+              "viewBox": [541.5, 1098, 304, 304],
+              "scale": 1.02144,
+              "x": -15.401,
+              "y": -7.168
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [828, 1098, 294, 304],
+              "viewBox": [823, 1098, 304, 304],
+              "scale": 1.02144,
+              "x": 4.383,
+              "y": -7.168
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [828, 1098, 294, 304],
+              "viewBox": [823, 1098, 304, 304],
+              "scale": 1.02144,
+              "x": 4.383,
+              "y": -7.168
+            }
+          ]
+        }
+      }
+    },
+    "bear": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/bear/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "1a858d8c9f4b4dbc6d815e0c23c2c555885958d3599c1eb7b1c5ebfb93512f13",
+          "duration": 4.4,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 288, 286],
+              "viewBox": [0, -1, 288, 288],
+              "scale": 1.025085,
+              "x": -25.73,
+              "y": -18.831
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 288, 286],
+              "viewBox": [0, -1, 288, 288],
+              "scale": 1.025085,
+              "x": -25.73,
+              "y": -18.831
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [288, 0, 274, 285],
+              "viewBox": [282.5, 0, 285, 285],
+              "scale": 1.018723,
+              "x": -15.73,
+              "y": -17.234
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [288, 0, 274, 285],
+              "viewBox": [282.5, 0, 285, 285],
+              "scale": 1.018723,
+              "x": -15.73,
+              "y": -17.234
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [562, 0, 273, 286],
+              "viewBox": [555.5, 0, 286, 286],
+              "scale": 1.009412,
+              "x": -14.758,
+              "y": -11.144
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [562, 0, 273, 286],
+              "viewBox": [555.5, 0, 286, 286],
+              "scale": 1.009412,
+              "x": -14.758,
+              "y": -11.144
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [835, 0, 287, 285],
+              "viewBox": [835, -1, 287, 287],
+              "scale": 1.030256,
+              "x": -4.726,
+              "y": -21.136
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [835, 0, 287, 285],
+              "viewBox": [835, -1, 287, 287],
+              "scale": 1.030256,
+              "x": -4.726,
+              "y": -21.136
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/bear/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "1a858d8c9f4b4dbc6d815e0c23c2c555885958d3599c1eb7b1c5ebfb93512f13",
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 286, 288, 281],
+              "viewBox": [0, 282.5, 288, 288],
+              "scale": 1.008,
+              "x": -21.888,
+              "y": -8.064
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [288, 285, 274, 283],
+              "viewBox": [283.5, 285, 283, 283],
+              "scale": 0.982314,
+              "x": -11.129,
+              "y": 0.296
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [562, 286, 273, 282],
+              "viewBox": [557.5, 286, 282, 282],
+              "scale": 0.987,
+              "x": -12.032,
+              "y": -1.792
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [835, 285, 287, 282],
+              "viewBox": [835, 282.5, 287, 287],
+              "scale": 0.996198,
+              "x": -7.574,
+              "y": -4.147
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 567, 288, 280],
+              "viewBox": [0, 563, 288, 288],
+              "scale": 0.995556,
+              "x": -26.169,
+              "y": -4.867
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [288, 568, 274, 281],
+              "viewBox": [284.5, 568, 281, 281],
+              "scale": 0.987615,
+              "x": -11.14,
+              "y": -1.949
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [562, 568, 273, 281],
+              "viewBox": [558, 568, 281, 281],
+              "scale": 0.975372,
+              "x": -13.794,
+              "y": 2.073
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [835, 567, 287, 283],
+              "viewBox": [835, 565, 287, 287],
+              "scale": 1.0045,
+              "x": -3.968,
+              "y": -5.376
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/bear/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "1a858d8c9f4b4dbc6d815e0c23c2c555885958d3599c1eb7b1c5ebfb93512f13",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [0, 847, 288, 260],
+              "viewBox": [18.48, 853.48, 264.04, 239.04]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/bear/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "1a858d8c9f4b4dbc6d815e0c23c2c555885958d3599c1eb7b1c5ebfb93512f13",
+          "duration": 1.05,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1107, 288, 295],
+              "viewBox": [-3.5, 1107, 295, 295],
+              "scale": 1.023967,
+              "x": -9.351,
+              "y": -8.59
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1107, 288, 295],
+              "viewBox": [-3.5, 1107, 295, 295],
+              "scale": 1.023967,
+              "x": -9.351,
+              "y": -8.59
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [288, 1107, 274, 295],
+              "viewBox": [277.5, 1107, 295, 295],
+              "scale": 1.028216,
+              "x": -12.025,
+              "y": -10.559
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [288, 1107, 274, 295],
+              "viewBox": [277.5, 1107, 295, 295],
+              "scale": 1.028216,
+              "x": -12.025,
+              "y": -10.559
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [562, 1108, 273, 294],
+              "viewBox": [551.5, 1108, 294, 294],
+              "scale": 1.029,
+              "x": -13.824,
+              "y": -10.752
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [562, 1108, 273, 294],
+              "viewBox": [551.5, 1108, 294, 294],
+              "scale": 1.029,
+              "x": -13.824,
+              "y": -10.752
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [835, 1108, 287, 294],
+              "viewBox": [831.5, 1108, 294, 294],
+              "scale": 1.02473,
+              "x": -9.348,
+              "y": -8.774
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [835, 1108, 287, 294],
+              "viewBox": [831.5, 1108, 294, 294],
+              "scale": 1.02473,
+              "x": -9.348,
+              "y": -8.774
+            }
+          ]
+        }
+      }
+    },
+    "rabbit": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/rabbit/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "b2bdaabc83b4b2981a5a678de6943d432d29102073408dd448189bdc9ad51f60",
+          "duration": 3.7,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 295, 283],
+              "viewBox": [0, -6, 295, 295],
+              "scale": 1.007317,
+              "x": -39.087,
+              "y": -14.86
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 295, 283],
+              "viewBox": [0, -6, 295, 295],
+              "scale": 1.007317,
+              "x": -39.087,
+              "y": -14.86
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [295, 0, 265, 282],
+              "viewBox": [286.5, 0, 282, 282],
+              "scale": 0.962927,
+              "x": 8.117,
+              "y": -4.371
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [295, 0, 265, 282],
+              "viewBox": [286.5, 0, 282, 282],
+              "scale": 0.962927,
+              "x": 8.117,
+              "y": -4.371
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [560, 0, 268, 283],
+              "viewBox": [552.5, 0, 283, 283],
+              "scale": 0.966341,
+              "x": -8.492,
+              "y": -4.371
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [560, 0, 268, 283],
+              "viewBox": [552.5, 0, 283, 283],
+              "scale": 0.966341,
+              "x": -8.492,
+              "y": -4.371
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [828, 0, 294, 283],
+              "viewBox": [828, -5.5, 294, 294],
+              "scale": 1.020496,
+              "x": 11.975,
+              "y": -21.919
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [828, 0, 294, 283],
+              "viewBox": [828, -5.5, 294, 294],
+              "scale": 1.020496,
+              "x": 11.975,
+              "y": -21.919
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/rabbit/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "b2bdaabc83b4b2981a5a678de6943d432d29102073408dd448189bdc9ad51f60",
+          "duration": 3.1,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 283, 295, 277],
+              "viewBox": [0, 274, 295, 295],
+              "scale": 0.995181,
+              "x": -34.421,
+              "y": -2.159
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [295, 282, 265, 278],
+              "viewBox": [288.5, 282, 278, 278],
+              "scale": 0.93408,
+              "x": -29.164,
+              "y": 13.476
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [560, 283, 268, 277],
+              "viewBox": [555.5, 283, 277, 277],
+              "scale": 0.93072,
+              "x": -13.681,
+              "y": 15.196
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [828, 283, 294, 277],
+              "viewBox": [828, 274.5, 294, 294],
+              "scale": 0.98784,
+              "x": 9.544,
+              "y": 0.573
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 560, 295, 279],
+              "viewBox": [0, 552, 295, 295],
+              "scale": 0.995181,
+              "x": -38.739,
+              "y": -3.886
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [295, 560, 265, 281],
+              "viewBox": [287, 560, 281, 281],
+              "scale": 0.947952,
+              "x": -14.558,
+              "y": 9.932
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [560, 560, 268, 282],
+              "viewBox": [553, 560, 282, 282],
+              "scale": 0.951325,
+              "x": -1.604,
+              "y": 9.932
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [828, 560, 294, 282],
+              "viewBox": [828, 554, 294, 294],
+              "scale": 0.991807,
+              "x": 12.214,
+              "y": -0.432
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/rabbit/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "b2bdaabc83b4b2981a5a678de6943d432d29102073408dd448189bdc9ad51f60",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 14,
+              "sourceClip": [560, 842, 268, 253],
+              "viewBox": [585.28, 849.28, 216.44, 236.44]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/rabbit/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "b2bdaabc83b4b2981a5a678de6943d432d29102073408dd448189bdc9ad51f60",
+          "duration": 0.88,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1093, 295, 309],
+              "viewBox": [-7, 1093, 309, 309],
+              "scale": 1.04241,
+              "x": -16.285,
+              "y": 4.75
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1093, 295, 309],
+              "viewBox": [-7, 1093, 309, 309],
+              "scale": 1.04241,
+              "x": -16.285,
+              "y": 4.75
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [295, 1094, 265, 308],
+              "viewBox": [273.5, 1094, 308, 308],
+              "scale": 1.043226,
+              "x": -9.373,
+              "y": 4.625
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [295, 1094, 265, 308],
+              "viewBox": [273.5, 1094, 308, 308],
+              "scale": 1.043226,
+              "x": -9.373,
+              "y": 4.625
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [560, 1095, 268, 307],
+              "viewBox": [540.5, 1095, 307, 307],
+              "scale": 1.048293,
+              "x": -9.366,
+              "y": 2.622
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [560, 1095, 268, 307],
+              "viewBox": [540.5, 1095, 307, 307],
+              "scale": 1.048293,
+              "x": -9.366,
+              "y": 2.622
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [828, 1095, 294, 307],
+              "viewBox": [821.5, 1095, 307, 307],
+              "scale": 1.048293,
+              "x": -1.499,
+              "y": 2.622
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [828, 1095, 294, 307],
+              "viewBox": [821.5, 1095, 307, 307],
+              "scale": 1.048293,
+              "x": -1.499,
+              "y": 2.622
+            }
+          ]
+        }
+      }
+    },
+    "dog": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/dog/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "5a98d755ffe16d0805bbbf95e84fe6d779a52960f54b020ecf25629e6163653a",
+          "duration": 3.3,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 288, 292],
+              "viewBox": [-2, 0, 292, 292],
+              "scale": 1.022,
+              "x": -12.032,
+              "y": -32.256
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 288, 292],
+              "viewBox": [-2, 0, 292, 292],
+              "scale": 1.022,
+              "x": -12.032,
+              "y": -32.256
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [288, 0, 272, 292],
+              "viewBox": [278, 0, 292, 292],
+              "scale": 1.022,
+              "x": -9.344,
+              "y": -32.256
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [288, 0, 272, 292],
+              "viewBox": [278, 0, 292, 292],
+              "scale": 1.022,
+              "x": -9.344,
+              "y": -32.256
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [560, 0, 268, 292],
+              "viewBox": [548, 0, 292, 292],
+              "scale": 0.993036,
+              "x": -9.369,
+              "y": -16.396
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [560, 0, 268, 292],
+              "viewBox": [548, 0, 292, 292],
+              "scale": 0.993036,
+              "x": -9.369,
+              "y": -16.396
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [828, 0, 294, 292],
+              "viewBox": [828, -1, 294, 294],
+              "scale": 1.029,
+              "x": -3.072,
+              "y": -34.048
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [828, 0, 294, 292],
+              "viewBox": [828, -1, 294, 294],
+              "scale": 1.029,
+              "x": -3.072,
+              "y": -34.048
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/dog/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "5a98d755ffe16d0805bbbf95e84fe6d779a52960f54b020ecf25629e6163653a",
+          "duration": 3,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 292, 288, 268],
+              "viewBox": [0, 282, 288, 288],
+              "scale": 1.003817,
+              "x": -9.348,
+              "y": -8.774
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [288, 292, 272, 269],
+              "viewBox": [288, 290.5, 272, 272],
+              "scale": 0.944132,
+              "x": -9.351,
+              "y": 8.294
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [560, 292, 268, 269],
+              "viewBox": [559.5, 292, 269, 269],
+              "scale": 0.929877,
+              "x": -9.355,
+              "y": 12.832
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [828, 292, 294, 268],
+              "viewBox": [828, 279, 294, 294],
+              "scale": 1.016296,
+              "x": -6.7,
+              "y": -10.177
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 560, 288, 277],
+              "viewBox": [0, 554.5, 288, 288],
+              "scale": 0.983415,
+              "x": -9.366,
+              "y": 6.993
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [288, 561, 272, 277],
+              "viewBox": [285.5, 561, 277, 277],
+              "scale": 0.953607,
+              "x": -9.359,
+              "y": 14.689
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [560, 561, 268, 276],
+              "viewBox": [556, 561, 276, 276],
+              "scale": 0.950164,
+              "x": -9.359,
+              "y": 14.689
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [828, 560, 294, 277],
+              "viewBox": [828, 551.5, 294, 294],
+              "scale": 1.003902,
+              "x": -5.869,
+              "y": 1.748
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/dog/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "5a98d755ffe16d0805bbbf95e84fe6d779a52960f54b020ecf25629e6163653a",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [0, 837, 288, 225],
+              "viewBox": [21.48, 846.48, 264.04, 209.04]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/dog/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "5a98d755ffe16d0805bbbf95e84fe6d779a52960f54b020ecf25629e6163653a",
+          "duration": 0.74,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1062, 288, 340],
+              "viewBox": [-26, 1062, 340, 340],
+              "scale": 1.12,
+              "x": -9.397,
+              "y": 5.481
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1062, 288, 340],
+              "viewBox": [-26, 1062, 340, 340],
+              "scale": 1.12,
+              "x": -9.397,
+              "y": 5.481
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [288, 1062, 272, 340],
+              "viewBox": [254, 1062, 340, 340],
+              "scale": 1.12,
+              "x": -9.397,
+              "y": 5.481
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [288, 1062, 272, 340],
+              "viewBox": [254, 1062, 340, 340],
+              "scale": 1.12,
+              "x": -9.397,
+              "y": 5.481
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [560, 1061, 268, 341],
+              "viewBox": [523.5, 1061, 341, 341],
+              "scale": 1.114553,
+              "x": -9.403,
+              "y": 5.718
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [560, 1061, 268, 341],
+              "viewBox": [523.5, 1061, 341, 341],
+              "scale": 1.114553,
+              "x": -9.403,
+              "y": 5.718
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [828, 1061, 294, 341],
+              "viewBox": [804.5, 1061, 341, 341],
+              "scale": 1.118906,
+              "x": -9.4,
+              "y": 5.6
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [828, 1061, 294, 341],
+              "viewBox": [804.5, 1061, 341, 341],
+              "scale": 1.118906,
+              "x": -9.4,
+              "y": 5.6
+            }
+          ]
+        }
+      }
+    },
+    "pig": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/pig/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "e2659b47057082933ca906cac48474871ca5009487c44d5f47223ba16b529327",
+          "duration": 4,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 292, 282],
+              "viewBox": [0, -5, 292, 292],
+              "scale": 0.977211,
+              "x": -30.802,
+              "y": -1.856
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 292, 282],
+              "viewBox": [0, -5, 292, 292],
+              "scale": 0.977211,
+              "x": -30.802,
+              "y": -1.856
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [292, 0, 267, 282],
+              "viewBox": [284.5, 0, 282, 282],
+              "scale": 0.943745,
+              "x": -9.383,
+              "y": 6.711
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [292, 0, 267, 282],
+              "viewBox": [284.5, 0, 282, 282],
+              "scale": 0.943745,
+              "x": -9.383,
+              "y": 6.711
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [559, 0, 267, 283],
+              "viewBox": [551, 0, 283, 283],
+              "scale": 0.947092,
+              "x": -8.527,
+              "y": 6.711
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [559, 0, 267, 283],
+              "viewBox": [551, 0, 283, 283],
+              "scale": 0.947092,
+              "x": -8.527,
+              "y": 6.711
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [826, 0, 296, 283],
+              "viewBox": [826, -6.5, 296, 296],
+              "scale": 0.990598,
+              "x": 16.319,
+              "y": -4.426
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [826, 0, 296, 283],
+              "viewBox": [826, -6.5, 296, 296],
+              "scale": 0.990598,
+              "x": 16.319,
+              "y": -4.426
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/pig/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "e2659b47057082933ca906cac48474871ca5009487c44d5f47223ba16b529327",
+          "duration": 3.2,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 282, 292, 281],
+              "viewBox": [0, 276.5, 292, 292],
+              "scale": 0.969486,
+              "x": -30.639,
+              "y": 4.391
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [292, 282, 267, 281],
+              "viewBox": [285, 282, 281, 281],
+              "scale": 0.932964,
+              "x": -10.24,
+              "y": 13.741
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [559, 283, 267, 280],
+              "viewBox": [552.5, 283, 280, 280],
+              "scale": 0.929644,
+              "x": -10.24,
+              "y": 13.741
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [826, 283, 296, 280],
+              "viewBox": [826, 275, 296, 296],
+              "scale": 0.986667,
+              "x": 13.653,
+              "y": 0
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 563, 292, 286],
+              "viewBox": [0, 560, 292, 292],
+              "scale": 0.973333,
+              "x": -32.427,
+              "y": 6.827
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [292, 563, 267, 288],
+              "viewBox": [281.5, 563, 288, 288],
+              "scale": 0.963825,
+              "x": -12.81,
+              "y": 10.138
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [559, 563, 267, 288],
+              "viewBox": [548.5, 563, 288, 288],
+              "scale": 0.963825,
+              "x": -11.097,
+              "y": 10.138
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [826, 563, 296, 290],
+              "viewBox": [826, 560, 296, 296],
+              "scale": 0.990598,
+              "x": 12.892,
+              "y": 4.998
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/pig/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "e2659b47057082933ca906cac48474871ca5009487c44d5f47223ba16b529327",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [0, 849, 292, 249],
+              "viewBox": [31.32, 856.32, 253.36, 228.36]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/pig/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "e2659b47057082933ca906cac48474871ca5009487c44d5f47223ba16b529327",
+          "duration": 0.9,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1098, 292, 304],
+              "viewBox": [-6, 1098, 304, 304],
+              "scale": 1.001412,
+              "x": -10.24,
+              "y": -4.638
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1098, 292, 304],
+              "viewBox": [-6, 1098, 304, 304],
+              "scale": 1.001412,
+              "x": -10.24,
+              "y": -4.638
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [292, 1098, 267, 304],
+              "viewBox": [273.5, 1098, 304, 304],
+              "scale": 1.001412,
+              "x": -9.397,
+              "y": -4.638
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [292, 1098, 267, 304],
+              "viewBox": [273.5, 1098, 304, 304],
+              "scale": 1.001412,
+              "x": -9.397,
+              "y": -4.638
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [559, 1098, 267, 304],
+              "viewBox": [540.5, 1098, 304, 304],
+              "scale": 1.005354,
+              "x": -9.393,
+              "y": -6.491
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [559, 1098, 267, 304],
+              "viewBox": [540.5, 1098, 304, 304],
+              "scale": 1.005354,
+              "x": -9.393,
+              "y": -6.491
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [826, 1099, 296, 303],
+              "viewBox": [822.5, 1099, 303, 303],
+              "scale": 1.006008,
+              "x": -8.54,
+              "y": -6.658
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [826, 1099, 296, 303],
+              "viewBox": [822.5, 1099, 303, 303],
+              "scale": 1.006008,
+              "x": -8.54,
+              "y": -6.658
+            }
+          ]
+        }
+      }
+    },
+    "panda": {
+      "version": 2,
+      "style": "approved-textured-illustration",
+      "states": {
+        "idle": {
+          "path": "companions/panda/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "3f23f0a8ae79da8c3d885ea4afee8189640fb43bb802e7078c8cb7a052c8a117",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 287, 294],
+              "viewBox": [-3.5, 0, 294, 294],
+              "scale": 0.968471,
+              "x": -23.733,
+              "y": -11.384
+            },
+            {
+              "sourceCell": 0,
+              "sourceClip": [0, 0, 287, 294],
+              "viewBox": [-3.5, 0, 294, 294],
+              "scale": 0.968471,
+              "x": -23.733,
+              "y": -11.384
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [287, 0, 275, 295],
+              "viewBox": [277, 0, 295, 295],
+              "scale": 1.03682,
+              "x": 14.053,
+              "y": -45.137
+            },
+            {
+              "sourceCell": 1,
+              "sourceClip": [287, 0, 275, 295],
+              "viewBox": [277, 0, 295, 295],
+              "scale": 1.03682,
+              "x": 14.053,
+              "y": -45.137
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [562, 0, 274, 293],
+              "viewBox": [552.5, 0, 293, 293],
+              "scale": 0.992419,
+              "x": -9.373,
+              "y": -21.388
+            },
+            {
+              "sourceCell": 2,
+              "sourceClip": [562, 0, 274, 293],
+              "viewBox": [552.5, 0, 293, 293],
+              "scale": 0.992419,
+              "x": -9.373,
+              "y": -21.388
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [836, 0, 286, 292],
+              "viewBox": [833, 0, 292, 292],
+              "scale": 0.973333,
+              "x": 7.68,
+              "y": -11.947
+            },
+            {
+              "sourceCell": 3,
+              "sourceClip": [836, 0, 286, 292],
+              "viewBox": [833, 0, 292, 292],
+              "scale": 0.973333,
+              "x": 7.68,
+              "y": -11.947
+            }
+          ]
+        },
+        "study": {
+          "path": "companions/panda/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "3f23f0a8ae79da8c3d885ea4afee8189640fb43bb802e7078c8cb7a052c8a117",
+          "duration": 3.6,
+          "frames": [
+            {
+              "sourceCell": 4,
+              "sourceClip": [0, 294, 287, 274],
+              "viewBox": [0, 287.5, 287, 287],
+              "scale": 0.949134,
+              "x": -13.626,
+              "y": 6.209
+            },
+            {
+              "sourceCell": 5,
+              "sourceClip": [287, 295, 275, 272],
+              "viewBox": [287, 293.5, 275, 275],
+              "scale": 0.905882,
+              "x": -9.397,
+              "y": 16.444
+            },
+            {
+              "sourceCell": 6,
+              "sourceClip": [562, 293, 274, 275],
+              "viewBox": [561.5, 293, 275, 275],
+              "scale": 0.909449,
+              "x": -9.393,
+              "y": 15.521
+            },
+            {
+              "sourceCell": 7,
+              "sourceClip": [836, 292, 286, 276],
+              "viewBox": [836, 287, 286, 286],
+              "scale": 0.938437,
+              "x": -5.2,
+              "y": 8.96
+            },
+            {
+              "sourceCell": 8,
+              "sourceClip": [0, 568, 287, 285],
+              "viewBox": [0, 567, 287, 287],
+              "scale": 0.945412,
+              "x": -12.77,
+              "y": 18.974
+            },
+            {
+              "sourceCell": 9,
+              "sourceClip": [287, 567, 275, 287],
+              "viewBox": [281, 567, 287, 287],
+              "scale": 0.934419,
+              "x": -9.407,
+              "y": 22.504
+            },
+            {
+              "sourceCell": 10,
+              "sourceClip": [562, 568, 274, 285],
+              "viewBox": [556.5, 568, 285, 285],
+              "scale": 0.938824,
+              "x": -9.397,
+              "y": 20.661
+            },
+            {
+              "sourceCell": 11,
+              "sourceClip": [836, 568, 286, 286],
+              "viewBox": [836, 568, 286, 286],
+              "scale": 0.938437,
+              "x": -9.4,
+              "y": 20.72
+            }
+          ]
+        },
+        "rest": {
+          "path": "companions/panda/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 1,
+          "rows": 1,
+          "count": 1,
+          "sha256": "3f23f0a8ae79da8c3d885ea4afee8189640fb43bb802e7078c8cb7a052c8a117",
+          "duration": 4.2,
+          "frames": [
+            {
+              "sourceCell": 12,
+              "sourceClip": [0, 853, 287, 240],
+              "viewBox": [21.52, 861.52, 258.96, 225.96]
+            }
+          ]
+        },
+        "celebrate": {
+          "path": "companions/panda/autumn/atlas.png",
+          "width": 1122,
+          "height": 1402,
+          "cols": 8,
+          "rows": 1,
+          "count": 8,
+          "sha256": "3f23f0a8ae79da8c3d885ea4afee8189640fb43bb802e7078c8cb7a052c8a117",
+          "duration": 1.02,
+          "frames": [
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1093, 287, 309],
+              "viewBox": [-11, 1093, 309, 309],
+              "scale": 0.968507,
+              "x": -9.438,
+              "y": 10.164
+            },
+            {
+              "sourceCell": 16,
+              "sourceClip": [0, 1093, 287, 309],
+              "viewBox": [-11, 1093, 309, 309],
+              "scale": 0.968507,
+              "x": -9.438,
+              "y": 10.164
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [287, 1092, 275, 310],
+              "viewBox": [269.5, 1092, 310, 310],
+              "scale": 0.96803,
+              "x": -3.845,
+              "y": 10.259
+            },
+            {
+              "sourceCell": 17,
+              "sourceClip": [287, 1092, 275, 310],
+              "viewBox": [269.5, 1092, 310, 310],
+              "scale": 0.96803,
+              "x": -3.845,
+              "y": 10.259
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [562, 1092, 274, 310],
+              "viewBox": [544, 1092, 310, 310],
+              "scale": 0.96803,
+              "x": -9.441,
+              "y": 10.259
+            },
+            {
+              "sourceCell": 18,
+              "sourceClip": [562, 1092, 274, 310],
+              "viewBox": [544, 1092, 310, 310],
+              "scale": 0.96803,
+              "x": -9.441,
+              "y": 10.259
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [836, 1091, 286, 311],
+              "viewBox": [823.5, 1091, 311, 311],
+              "scale": 0.971152,
+              "x": -9.441,
+              "y": 8.66
+            },
+            {
+              "sourceCell": 19,
+              "sourceClip": [836, 1091, 286, 311],
+              "viewBox": [823.5, 1091, 311, 311],
+              "scale": 0.971152,
+              "x": -9.441,
+              "y": 8.66
+            }
+          ]
+        }
+      }
+    }
+  }
+}

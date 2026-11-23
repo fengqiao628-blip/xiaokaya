@@ -1,0 +1,363 @@
+html[data-season='autumn'] {
+  --page: #fcf7ef;
+  --cream: #fffcf6;
+  --surface-soft: #f8eddd;
+  --text: #684529;
+  --text-strong: #4f2d18;
+  --muted: #78553c;
+  --green: #99501f;
+  --line: #eadbc8;
+  --accent-soft: #f7e5cf;
+  --hero: #e7eef4;
+  --blush: #f8dcc4;
+  --focus: #a96731;
+  --sidebar: #fff8ec;
+}
+html[data-season='autumn'][data-color-mode='night'] {
+  --page: #1d1511;
+  --cream: #2c1f18;
+  --surface-soft: #35251c;
+  --text: #f1dfc3;
+  --text-strong: #fff1d5;
+  --muted: #d8bc94;
+  --green: #f1c37d;
+  --line: #60432c;
+  --accent-soft: #49301d;
+  --hero: #142947;
+  --blush: #523121;
+  --focus: #f4c27b;
+  --sidebar: #251a13;
+}
+html[data-season='autumn'] .sidebar {
+  background: var(--sidebar);
+}
+html[data-season='autumn'] :is(.sidebar-note, .day-button.selected, .metric-icon) {
+  background: var(--accent-soft);
+  border-color: var(--line);
+  color: var(--green);
+}
+html[data-season='autumn'] :is(.day-button, .day-button.selected > strong, .day-button strong) {
+  color: var(--muted);
+}
+html[data-season='autumn'] .segmented > button.selected {
+  border-bottom-color: var(--green);
+}
+html[data-season='autumn'] .page-heading h1 > span {
+  color: var(--focus);
+}
+html[data-season='autumn'] :is(.empty-tasks h3, .empty-subjects strong) {
+  color: var(--text-strong);
+}
+html[data-season='autumn'] :is(.empty-tasks p, .empty-subjects p, .date-picker) {
+  color: var(--muted);
+}
+html[data-season='autumn'] .toast:not(.error) {
+  background: var(--cream);
+  color: var(--text-strong);
+}
+html[data-season='autumn'] .button.primary {
+  background: #ad5721;
+  color: #fff;
+}
+html[data-season='autumn'] .button.primary:hover {
+  background: #914419;
+}
+html[data-season='autumn'][data-color-mode='night'] .button.primary {
+  background: #f0ac4a;
+  color: #35200f;
+}
+html[data-season='autumn'][data-color-mode='night'] .button.primary:hover {
+  background: #f7be68;
+}
+html[data-season='autumn'] .companion-preview {
+  background:
+    radial-gradient(ellipse at 95% 5%, var(--accent-soft), transparent 70%), var(--surface-soft);
+}
+html[data-season='autumn'] :is(.home-companion-totals, .companion-card, .encouragement-card) {
+  background: var(--surface-soft);
+  border-color: var(--line);
+}
+html[data-season='autumn'][data-color-mode='night']
+  :is(.home-companion-totals, .companion-card, .encouragement-card) {
+  background: var(--surface-soft);
+  border-color: var(--line);
+  color: var(--text);
+}
+html[data-season='autumn'][data-color-mode='night']
+  :is(.home-companion-totals, .companion-card, .encouragement-card)
+  :is(p, strong, span, small) {
+  color: var(--text);
+}
+html[data-season='autumn'] .season-choice > svg {
+  color: var(--green);
+}
+html[data-season='autumn'] .hero-card.seasonal-garden {
+  grid-template-columns: minmax(0, 1fr) 380px;
+  background: var(--hero);
+  border-color: var(--line);
+}
+html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet {
+  width: 380px;
+}
+html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet > .companion-art {
+  align-self: flex-start;
+}
+html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet > .pet-name {
+  align-self: flex-start;
+  margin-left: 56px;
+}
+html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet::before {
+  left: 140px;
+  background: #8d5b2826;
+}
+.autumn-landscape {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--hero);
+}
+.autumn-scenery-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.autumn-landscape::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #fffaf03d, transparent 58%);
+}
+html[data-season='autumn'][data-color-mode='night'] .autumn-landscape::after {
+  background: linear-gradient(90deg, #061b354d, transparent 60%);
+}
+html[data-season='autumn'] .autumn-canopy {
+  top: -58px;
+  right: -74px;
+}
+html[data-season='autumn'] .autumn-canopy > img {
+  filter: none;
+}
+html[data-season='autumn'][data-color-mode='night'] .autumn-canopy > img {
+  filter: saturate(1.08) contrast(1.05) drop-shadow(-2px -3px 4px #ffd49c22);
+}
+.autumn-reading {
+  position: absolute;
+  right: -24px;
+  bottom: 42px;
+  width: 162px;
+  pointer-events: none;
+  user-select: none;
+}
+.autumn-reading > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.autumn-steam {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.autumn-steam path {
+  fill: none;
+  stroke: #fff6dd;
+  stroke-width: 3;
+  stroke-linecap: round;
+  opacity: 0;
+  animation: autumn-warm-steam 5.2s ease-in-out var(--steam-delay) infinite;
+}
+@keyframes autumn-warm-steam {
+  0% {
+    transform: translateY(7px);
+    opacity: 0;
+  }
+  28% {
+    opacity: 0.65;
+  }
+  70% {
+    opacity: 0.3;
+  }
+  100% {
+    transform: translate(-3px, -16px);
+    opacity: 0;
+  }
+}
+html[data-season='autumn'][data-color-mode='night'] .autumn-reading {
+  filter: saturate(1.04) contrast(1.06) drop-shadow(-3px -5px 5px #ffe0a933);
+}
+html[data-season='autumn'][data-color-mode='night']
+  .hero-card.seasonal-garden
+  .hero-pet
+  > .companion-art {
+  filter: saturate(1.04) contrast(1.05) drop-shadow(-5px -7px 6px #ffe3b54d)
+    drop-shadow(0 7px 6px #101b2c55);
+}
+html[data-season='autumn'][data-color-mode='night'] .hero-card.seasonal-garden .hero-pet::before {
+  background: #ffdf9c26;
+  box-shadow: 0 0 16px 8px #ffddaa14;
+}
+.autumn-leaves {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  --wind-travel: clamp(320px, 63vw, 900px);
+  --fall-distance: 540px;
+}
+.autumn-leaf {
+  position: absolute;
+  left: clamp(
+    8px,
+    calc(var(--branch-left, 65%) + var(--bud-x) * var(--branch-width, 360px)),
+    calc(100% - 12px)
+  );
+  top: calc(var(--branch-top, 10px) + var(--bud-y) * var(--branch-height, 180px));
+  width: var(--leaf-size);
+  height: calc(var(--leaf-size) * 1.16);
+  color: #c96832;
+  opacity: 0;
+  animation: autumn-leaf-drift var(--leaf-duration) linear var(--leaf-delay) infinite;
+}
+.autumn-leaf:nth-child(3n) {
+  color: #d8983e;
+}
+.autumn-leaf:nth-child(3n + 2) {
+  color: #b64d32;
+}
+.autumn-leaf-surface {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  transform-origin: 50% 50%;
+  animation: autumn-leaf-flutter 4.1s ease-in-out var(--leaf-delay) infinite;
+}
+html[data-season='autumn'][data-color-mode='night'] .autumn-leaf {
+  filter: brightness(1.16) saturate(1.12);
+}
+@keyframes autumn-leaf-drift {
+  0% {
+    transform: translate(0, -12px);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.8;
+  }
+  25% {
+    transform: translate(calc(var(--wind-travel) * -0.22), calc(var(--fall-distance) * 0.2));
+  }
+  50% {
+    transform: translate(calc(var(--wind-travel) * -0.5), calc(var(--fall-distance) * 0.47));
+    opacity: 0.72;
+  }
+  75% {
+    transform: translate(calc(var(--wind-travel) * -0.72), calc(var(--fall-distance) * 0.72));
+    opacity: 0.6;
+  }
+  100% {
+    transform: translate(calc(var(--wind-travel) * -1), var(--fall-distance));
+    opacity: 0;
+  }
+}
+@keyframes autumn-leaf-flutter {
+  0%,
+  100% {
+    transform: perspective(140px) rotateZ(var(--leaf-turn)) rotateY(-30deg);
+  }
+  32% {
+    transform: perspective(140px) rotateZ(calc(var(--leaf-turn) + 38deg)) rotateY(56deg);
+  }
+  68% {
+    transform: perspective(140px) rotateZ(calc(var(--leaf-turn) - 18deg)) rotateY(-55deg);
+  }
+}
+.autumn-leaves[data-enabled='false'],
+.autumn-leaves[data-motion='off'] {
+  display: none;
+}
+.autumn-reading[data-motion='off'] .autumn-steam {
+  display: none;
+}
+@media (min-width: 651px) and (max-width: 1050px) {
+  html[data-season='autumn'] .hero-card.seasonal-garden {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 14px;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet {
+    width: 300px;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet > .companion-art {
+    width: 240px;
+    height: 238px;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet > .pet-name {
+    margin-left: 34px;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet::before {
+    left: 120px;
+    width: 145px;
+  }
+  .autumn-reading {
+    width: 132px;
+    right: -14px;
+  }
+}
+@media (max-width: 650px) {
+  .autumn-landscape {
+    background: linear-gradient(#e6eff6, #f7e0b1);
+  }
+  .autumn-scenery-image {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    object-position: 80% 100%;
+    mask-image: linear-gradient(transparent, #000 24%);
+  }
+  html[data-season='autumn'] .autumn-canopy {
+    top: -22px;
+    right: -90px;
+  }
+  .autumn-landscape::after {
+    background: linear-gradient(to bottom, #edf2f980, transparent 64%);
+  }
+  html[data-season='autumn'][data-color-mode='night'] .autumn-landscape {
+    background: #122947;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet {
+    width: 100%;
+    max-width: 370px;
+    align-self: center;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet > .companion-art {
+    width: 225px;
+    height: 218px;
+    margin-left: -8px;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet > .pet-name {
+    margin-left: 15px;
+  }
+  html[data-season='autumn'] .hero-card.seasonal-garden .hero-pet::before {
+    left: 105px;
+    width: 135px;
+  }
+  .autumn-reading {
+    width: clamp(110px, 32vw, 146px);
+    right: -12px;
+    bottom: 43px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .autumn-leaves[data-motion='system'],
+  .autumn-reading[data-motion='system'] .autumn-steam {
+    display: none;
+  }
+}

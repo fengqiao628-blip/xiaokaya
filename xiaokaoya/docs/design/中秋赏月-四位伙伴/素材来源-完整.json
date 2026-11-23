@@ -1,0 +1,98 @@
+[
+  {
+    "id": "bear",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-1efc1f0d-05a4-4057-a536-89a26a05630c.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/bear/idle.png"
+  },
+  {
+    "id": "bear",
+    "state": "study",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-325c7aae-7e0c-4fdc-a487-0899b3ff700c.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/bear/study.png"
+  },
+  {
+    "id": "bear",
+    "state": "rest",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-a426dfed-a043-4a07-a626-fda0e16e3aad.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/bear/rest.png"
+  },
+  {
+    "id": "bear",
+    "state": "celebrate",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-5224fbda-d89d-429a-96a0-2a88bced09b6.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/bear/celebrate.png"
+  },
+  {
+    "id": "dog",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-5673f193-dcbc-4d5b-b93e-3ab4bda162f1.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/dog/idle.png"
+  },
+  {
+    "id": "dog",
+    "state": "study",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-99b99c4e-2a45-4bf0-83a5-14683880ae3e.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/dog/study.png"
+  },
+  {
+    "id": "dog",
+    "state": "rest",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-75745a97-f686-4f3d-b136-811302e11800.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/dog/rest.png"
+  },
+  {
+    "id": "dog",
+    "state": "celebrate",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-7e9af7ff-2c40-4b38-b49c-385188f43eac.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/dog/celebrate.png"
+  },
+  {
+    "id": "pig",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-98716d1c-53ae-402f-87e3-83fd5c924233.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/pig/idle.png"
+  },
+  {
+    "id": "pig",
+    "state": "study",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-4c176ff3-2096-416e-b549-ec2ca824f84d.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/pig/study.png"
+  },
+  {
+    "id": "pig",
+    "state": "rest",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-251a614f-bd97-4d95-8c10-9eb3967c640a.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/pig/rest.png"
+  },
+  {
+    "id": "pig",
+    "state": "celebrate",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-f6189c34-e5fd-48c8-b225-c27304980cf4.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/pig/celebrate.png"
+  },
+  {
+    "id": "panda",
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-1f830072-f87b-45a0-9862-b2573f02e1f9.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/panda/idle.png"
+  },
+  {
+    "id": "panda",
+    "state": "study",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-24991e5e-331f-4d65-8cca-dda3e166ea87.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/panda/study.png"
+  },
+  {
+    "id": "panda",
+    "state": "rest",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-6be499e9-3bd8-45e8-9cee-bd02df092925.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/panda/rest.png"
+  },
+  {
+    "id": "panda",
+    "state": "celebrate",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-645cd8c6-d35b-4b37-b99b-2be3ff597996.png",
+    "target": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/public/rewards/midautumn/four-draft-v1/panda/celebrate.png"
+  }
+]

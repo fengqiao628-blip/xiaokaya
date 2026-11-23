@@ -10,6 +10,8 @@ import {
 import type { Snapshot } from '../features/dashboard/readDashboard'
 import type { ExperienceSettings } from '../domain/experience'
 import { SpeechProvider } from './SpeechProvider'
+import { useRewardWardrobe } from '../rewards/RewardArt'
+import { rewardItem } from '../rewards/catalog'
 import {
   configurePartnerAudio,
   clearPartnerMuteGuard,
@@ -52,6 +54,11 @@ export function ExperienceProvider({
   } | null>(null)
   const settings = data.experienceSettings,
     pet = data.preferences?.companionId ?? 'duck'
+  const wardrobe = useRewardWardrobe()
+  const reactionDuration =
+    event && ['complete', 'end', 'due'].includes(event.kind)
+      ? Math.max(2600, (rewardItem(wardrobe?.outfits[event.pet])?.atlas?.duration ?? 0) * 1000)
+      : 2600
   useLayoutEffect(() => {
     clearPartnerMuteGuard()
     configurePartnerAudio(settings)
@@ -110,9 +117,14 @@ export function ExperienceProvider({
   }, [data.tasks, data.focusTimers, epoch, suppressed])
   useEffect(() => {
     if (!event) return
-    const timeout = window.setTimeout(() => setEvent(null), 2600)
+    // A costume's last celebration frame must be visible before returning to idle.
+    // Re-rendering or changing the wardrobe must not restart the reaction clock.
+    const timeout = window.setTimeout(
+      () => setEvent(null),
+      Math.max(0, event.at + reactionDuration - Date.now()),
+    )
     return () => window.clearTimeout(timeout)
-  }, [event])
+  }, [event, reactionDuration])
   return (
     <ExperienceContext.Provider
       value={{

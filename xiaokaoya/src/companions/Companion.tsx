@@ -1,8 +1,14 @@
 import type { CSSProperties } from 'react'
 import catalog from './catalog.json'
 import artwork from './artwork.generated.json'
+import { seasonalArt } from './seasonal-art'
+import { SeasonalCompanion } from './SeasonalCompanion'
+import { useAppearance } from '../appearance/AppearanceProvider'
+import { useAnimationVisibility } from '../appearance/useAnimationVisibility'
 import { useCompanionExperience } from './ExperienceProvider'
 import './motion.css'
+import { useRewardWardrobe, RewardAtlas, useRewardArtResolver } from '../rewards/RewardArt'
+import { rewardItem } from '../rewards/catalog'
 export { catalog as companions }
 export type CompanionState = 'idle' | 'study' | 'rest' | 'celebrate'
 const drawings: Record<string, string> = artwork
@@ -11,31 +17,71 @@ export function Companion({
   state = 'idle',
   className = '',
   interactive = false,
+  preview = false,
+  outfitId,
+  still = false,
 }: {
   id: string
   state?: CompanionState
   className?: string
   interactive?: boolean
+  preview?: boolean
+  outfitId?: string
+  still?: boolean
 }) {
   const animal = catalog.find((item) => item.id === id) ?? catalog[0]
+  const { season: themeSeason } = useAppearance()
+  const wardrobe = useRewardWardrobe()
+  const resolveArt = useRewardArtResolver()
+  const outfit = resolveArt(rewardItem(outfitId ?? wardrobe?.outfits[animal.id]))
+  const season = outfit?.season ?? themeSeason
+  const illustrations = seasonalArt[season]
+  const { ref, active } = useAnimationVisibility<HTMLSpanElement>()
   const { settings, event, interact } = useCompanionExperience()
-  const reaction = event?.pet === animal.id ? event : null
-  const visibleState = reaction?.kind === 'complete' ? 'celebrate' : state
-  const src = animal.assets[visibleState] || animal.assets.rest
+  const reaction = !preview && event?.pet === animal.id ? event : null
+  // Celebration is a short reaction to a new event, never a saved/history pose.
+  const celebrating = reaction && ['complete', 'end', 'due'].includes(reaction.kind)
+  const visibleState = preview
+    ? state
+    : celebrating
+      ? 'celebrate'
+      : state === 'celebrate'
+        ? 'idle'
+        : state
+  const canInteract = interactive && !preview
+  const illustrated = Boolean(illustrations[animal.id])
+  const src = outfit?.stateAtlases?.[visibleState]
+    ? outfit.stateAtlases[visibleState]!.path
+    : visibleState === 'study' && outfit?.studyAtlas
+      ? outfit.studyAtlas.path
+      : outfit?.atlas
+        ? outfit.atlas.path
+        : illustrated
+          ? illustrations[animal.id].states[visibleState].path
+          : animal.assets[visibleState]
   const drawing = drawings[src] ?? drawings[catalog[0].assets.idle]
   return (
     <span
+      ref={ref}
       className={`companion-art ${className} ${reaction ? 'pet-reaction' : ''}`}
       data-motion={settings?.motion ?? 'system'}
       data-state={visibleState}
+      data-companion={animal.id}
+      data-wardrobe={outfit?.id ?? (illustrated ? season : undefined)}
+      data-registered-atlas={
+        outfit?.stateAtlases?.[visibleState]?.frames?.length ? 'true' : undefined
+      }
+      data-renderer={illustrated ? 'illustration' : 'vector'}
+      data-preview={preview || undefined}
+      data-animation-paused={still || !active}
       data-reaction={reaction?.kind ?? ''}
       style={{ '--pet-duration': `${animal.motionDuration}s` } as CSSProperties}
-      role={interactive ? 'button' : undefined}
-      tabIndex={interactive ? 0 : undefined}
-      aria-label={interactive ? `和${animal.name}互动` : undefined}
-      onClick={interactive ? () => interact(animal.id) : undefined}
+      role={canInteract ? 'button' : undefined}
+      tabIndex={canInteract ? 0 : undefined}
+      aria-label={canInteract ? `和${animal.name}互动` : undefined}
+      onClick={canInteract ? () => interact(animal.id) : undefined}
       onKeyDown={
-        interactive
+        canInteract
           ? (e) => {
               if (e.key === 'Enter' || e.key === ' ') {
                 e.preventDefault()
@@ -46,14 +92,35 @@ export function Companion({
       }
     >
       <span className="pet-motion" key={reaction?.key ?? visibleState}>
-        {/* Only generated, bundled SVG is accepted here; never user text or imported content. */}
+        {/* Artwork is bundled locally; user text or imports never enter SVG markup. */}
         <span
-          className="pet-picture pet-vector"
+          className={`pet-picture ${illustrated ? 'pet-illustration' : 'pet-vector'}`}
           data-asset={`./${src}`}
           role="img"
           aria-label={`${animal.name} · ${{ idle: '睁眼陪伴', study: '捧书阅读', rest: '闭眼睡觉', celebrate: '鼓掌庆祝' }[visibleState]}`}
-          dangerouslySetInnerHTML={{ __html: drawing }}
-        />
+          {...(!illustrated ? { dangerouslySetInnerHTML: { __html: drawing } } : {})}
+        >
+          {outfit && (outfit.atlas || outfit.stateAtlases?.[visibleState]) ? (
+            <RewardAtlas
+              item={outfit}
+              state={visibleState}
+              active={
+                !still &&
+                active &&
+                settings?.motion !== 'off' &&
+                (settings?.motion === 'on' ||
+                  !matchMedia('(prefers-reduced-motion: reduce)').matches)
+              }
+            />
+          ) : illustrated ? (
+            <SeasonalCompanion
+              season={season}
+              id={animal.id}
+              state={visibleState}
+              preload={interactive || preview}
+            />
+          ) : undefined}
+        </span>
       </span>
     </span>
   )

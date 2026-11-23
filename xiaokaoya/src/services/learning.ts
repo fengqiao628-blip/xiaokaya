@@ -10,6 +10,7 @@ import {
 } from '../domain/learning-time'
 import { todayKey, validDate } from '../domain/dates'
 import { actualSecondsBySession } from '../domain/statistics'
+import { settleDailyRewards } from '../rewards/service'
 
 export type ManualInput = {
   cycleId: string
@@ -108,106 +109,103 @@ export class LearningService {
         at = this.now(),
         timestamp = new Date(at).toISOString()
       const entryId = `manual-${operationId}`
-      return d.transaction(
-        'rw',
-        [d.studySessions, d.timeSegments, d.focusTimers, d.cycles, d.tasks, d.chapters],
-        async () => {
-          const prior = await d.studySessions.where('entryId').equals(entryId).toArray()
-          if (prior.length) {
-            const expected =
-              value.mode === 'duration'
-                ? new Map([[value.date, [] as FocusInterval[]]])
-                : splitLearningDays([{ startedAt: value.startedAt, endedAt: value.endedAt }])
-            if (
-              prior.length !== expected.size ||
-              prior.some(
-                (s) =>
-                  s.cycleId !== value.cycleId ||
-                  s.taskId !== value.taskId ||
-                  s.chapterId !== value.chapterId ||
-                  s.notes !== value.notes ||
-                  s.timeMode !== (value.mode === 'duration' ? 'duration_only' : 'segments') ||
-                  !expected.has(s.studyDate) ||
-                  (value.mode === 'duration' && s.durationOnlySeconds !== value.seconds),
-              )
+      return d.transaction('rw', d.tables, async () => {
+        const prior = await d.studySessions.where('entryId').equals(entryId).toArray()
+        if (prior.length) {
+          const expected =
+            value.mode === 'duration'
+              ? new Map([[value.date, [] as FocusInterval[]]])
+              : splitLearningDays([{ startedAt: value.startedAt, endedAt: value.endedAt }])
+          if (
+            prior.length !== expected.size ||
+            prior.some(
+              (s) =>
+                s.cycleId !== value.cycleId ||
+                s.taskId !== value.taskId ||
+                s.chapterId !== value.chapterId ||
+                s.notes !== value.notes ||
+                s.timeMode !== (value.mode === 'duration' ? 'duration_only' : 'segments') ||
+                !expected.has(s.studyDate) ||
+                (value.mode === 'duration' && s.durationOnlySeconds !== value.seconds),
             )
-              throw new Error('这次录入已保存，内容发生变化，请重新新建记录')
-            if (value.mode === 'range')
-              for (const s of prior) {
-                const pieces = await d.timeSegments.where('sessionId').equals(s.id).toArray()
-                if (
-                  JSON.stringify(
-                    pieces.map((p) => ({ startedAt: p.startedAt, endedAt: p.endedAt })),
-                  ) !== JSON.stringify(expected.get(s.studyDate))
-                )
-                  throw new Error('这次录入已保存，起止时间发生变化')
-              }
-            return prior.map((s) => s.id)
-          }
-          await learningContext(d, value.cycleId, value.taskId, value.chapterId)
-          let groups = new Map<string, FocusInterval[]>()
-          if (value.mode === 'duration') {
-            if (!validDate(value.date) || value.date > todayKey(new Date(at)))
-              throw new Error('请选择今天或过去的有效学习日期')
-            if (!Number.isInteger(value.seconds) || value.seconds < 1 || value.seconds > 86400)
-              throw new Error('实际时长应在1秒至24小时之间')
-            if (!value.overlapAcknowledged)
-              throw new Error('仅时长无法检查重叠，请勾选知情确认；也可改填起止时间')
-            groups.set(value.date, [])
-          } else {
-            const a = Date.parse(value.startedAt),
-              b = Date.parse(value.endedAt)
-            if (!Number.isFinite(a) || !Number.isFinite(b) || b <= a || b - a > 86400000 || b > at)
-              throw new Error('请填写有效的实际起止时间，最长24小时且不能晚于现在')
-            if ((await d.focusTimers.where('status').equals('running').count()) > 0)
-              throw new Error('请先暂停当前计时，再补录起止时间')
-            groups = splitLearningDays([
-              { startedAt: new Date(a).toISOString(), endedAt: new Date(b).toISOString() },
-            ])
-            await checkLearningOverlap(d, [...groups.values()].flat())
-          }
-          await checkDayCapacity(
-            d,
-            groups,
-            value.mode === 'duration' ? { date: value.date, seconds: value.seconds } : undefined,
           )
-          const ids: string[] = []
-          for (const [day, pieces] of groups) {
-            const id = `${entryId}:${day}`
-            const session: StudySession = {
-              ...stamp(id, timestamp),
-              cycleId: value.cycleId,
-              taskId: value.taskId,
-              chapterId: value.chapterId,
-              studyDate: day,
-              status: 'confirmed',
-              timeMode: value.mode === 'duration' ? 'duration_only' : 'segments',
-              durationOnlySeconds: value.mode === 'duration' ? value.seconds : null,
-              source: 'manual',
-              entryId,
-              timerId: null,
-              notes: value.notes,
-              overlapAcknowledged: value.mode === 'duration' && value.overlapAcknowledged,
-              voidReason: '',
+            throw new Error('这次录入已保存，内容发生变化，请重新新建记录')
+          if (value.mode === 'range')
+            for (const s of prior) {
+              const pieces = await d.timeSegments.where('sessionId').equals(s.id).toArray()
+              if (
+                JSON.stringify(
+                  pieces.map((p) => ({ startedAt: p.startedAt, endedAt: p.endedAt })),
+                ) !== JSON.stringify(expected.get(s.studyDate))
+              )
+                throw new Error('这次录入已保存，起止时间发生变化')
             }
-            await d.studySessions.add(session)
-            for (let i = 0; i < pieces.length; i++)
-              await d.timeSegments.add({
-                ...stamp(`${id}:${i}`, timestamp),
-                sessionId: id,
-                ...pieces[i],
-              })
-            ids.push(id)
+          return prior.map((s) => s.id)
+        }
+        await learningContext(d, value.cycleId, value.taskId, value.chapterId)
+        let groups = new Map<string, FocusInterval[]>()
+        if (value.mode === 'duration') {
+          if (!validDate(value.date) || value.date > todayKey(new Date(at)))
+            throw new Error('请选择今天或过去的有效学习日期')
+          if (!Number.isInteger(value.seconds) || value.seconds < 1 || value.seconds > 86400)
+            throw new Error('实际时长应在1秒至24小时之间')
+          if (!value.overlapAcknowledged)
+            throw new Error('仅时长无法检查重叠，请勾选知情确认；也可改填起止时间')
+          groups.set(value.date, [])
+        } else {
+          const a = Date.parse(value.startedAt),
+            b = Date.parse(value.endedAt)
+          if (!Number.isFinite(a) || !Number.isFinite(b) || b <= a || b - a > 86400000 || b > at)
+            throw new Error('请填写有效的实际起止时间，最长24小时且不能晚于现在')
+          if ((await d.focusTimers.where('status').equals('running').count()) > 0)
+            throw new Error('请先暂停当前计时，再补录起止时间')
+          groups = splitLearningDays([
+            { startedAt: new Date(a).toISOString(), endedAt: new Date(b).toISOString() },
+          ])
+          await checkLearningOverlap(d, [...groups.values()].flat())
+        }
+        await checkDayCapacity(
+          d,
+          groups,
+          value.mode === 'duration' ? { date: value.date, seconds: value.seconds } : undefined,
+        )
+        const ids: string[] = []
+        for (const [day, pieces] of groups) {
+          const id = `${entryId}:${day}`
+          const session: StudySession = {
+            ...stamp(id, timestamp),
+            cycleId: value.cycleId,
+            taskId: value.taskId,
+            chapterId: value.chapterId,
+            studyDate: day,
+            status: 'confirmed',
+            timeMode: value.mode === 'duration' ? 'duration_only' : 'segments',
+            durationOnlySeconds: value.mode === 'duration' ? value.seconds : null,
+            source: 'manual',
+            entryId,
+            timerId: null,
+            notes: value.notes,
+            overlapAcknowledged: value.mode === 'duration' && value.overlapAcknowledged,
+            voidReason: '',
           }
-          return ids
-        },
-      )
+          await d.studySessions.add(session)
+          for (let i = 0; i < pieces.length; i++)
+            await d.timeSegments.add({
+              ...stamp(`${id}:${i}`, timestamp),
+              sessionId: id,
+              ...pieces[i],
+            })
+          ids.push(id)
+        }
+        await settleDailyRewards(d)
+        return ids
+      })
     })
   }
   setStatus(previous: StudySession, status: 'confirmed' | 'voided', reason = '') {
     return exclusive(async () => {
       const d = this.database
-      return d.transaction('rw', [d.studySessions, d.timeSegments, d.focusTimers], async () => {
+      return d.transaction('rw', d.tables, async () => {
         const current = await d.studySessions.get(previous.id)
         if (!current) throw new Error('学习记录不存在')
         if (current.status === status) return current
@@ -246,6 +244,7 @@ export class LearningService {
           revision: current.revision + 1,
         }
         await d.studySessions.put(result)
+        await settleDailyRewards(d)
         return result
       })
     })

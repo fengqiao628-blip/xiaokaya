@@ -1,0 +1,55 @@
+{
+  "purpose": "numeric whole-pose motion analysis only; source PNGs retained",
+  "reports": [
+    {
+      "id": "bear",
+      "size": 256,
+      "phases": 17,
+      "channels": 4,
+      "unitsPerPixel": 64,
+      "type": "signed-int16-le",
+      "bytes": 8912896,
+      "maxDisplacement": 3.953125
+    },
+    {
+      "id": "rabbit",
+      "size": 256,
+      "phases": 17,
+      "channels": 4,
+      "unitsPerPixel": 64,
+      "type": "signed-int16-le",
+      "bytes": 8912896,
+      "maxDisplacement": 2.921875
+    },
+    {
+      "id": "dog",
+      "size": 256,
+      "phases": 17,
+      "channels": 4,
+      "unitsPerPixel": 64,
+      "type": "signed-int16-le",
+      "bytes": 8912896,
+      "maxDisplacement": 5.28125
+    },
+    {
+      "id": "pig",
+      "size": 256,
+      "phases": 17,
+      "channels": 4,
+      "unitsPerPixel": 64,
+      "type": "signed-int16-le",
+      "bytes": 8912896,
+      "maxDisplacement": 6.0625
+    },
+    {
+      "id": "panda",
+      "size": 256,
+      "phases": 17,
+      "channels": 4,
+      "unitsPerPixel": 64,
+      "type": "signed-int16-le",
+      "bytes": 8912896,
+      "maxDisplacement": 9.25
+    }
+  ]
+}

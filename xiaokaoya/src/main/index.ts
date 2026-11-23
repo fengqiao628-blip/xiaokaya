@@ -116,7 +116,17 @@ else {
           appId: APP_ID,
           ...paths,
           databaseName: DATABASE_NAME,
+          rewardArtVariant:
+            !app.isPackaged &&
+            paths.environment === 'test' &&
+            ['stars-v1', 'issued-v1'].includes(process.env.XIAOKAOYA_REWARD_TRYON ?? '')
+              ? (process.env.XIAOKAOYA_REWARD_TRYON as 'stars-v1' | 'issued-v1')
+              : undefined,
         } satisfies DesktopInfo
+      })
+      ipcMain.handle('desktop:visible', (event) => {
+        validateSender(event)
+        return Boolean(mainWindow?.isVisible() && !mainWindow.isMinimized())
       })
       ipcMain.handle('speech:voices', (event) => {
         validateSender(event)
@@ -194,6 +204,17 @@ else {
       mainWindow.webContents.setWindowOpenHandler(() => ({ action: 'deny' }))
       registerLifecycle(mainWindow, validateSender)
       mainWindow.on('blur', cancelSpeech)
+      const notifyVisibility = () => {
+        if (mainWindow && !mainWindow.isDestroyed())
+          mainWindow.webContents.send(
+            'desktop:visibility',
+            mainWindow.isVisible() && !mainWindow.isMinimized(),
+          )
+      }
+      mainWindow.on('show', notifyVisibility)
+      mainWindow.on('hide', notifyVisibility)
+      mainWindow.on('minimize', notifyVisibility)
+      mainWindow.on('restore', notifyVisibility)
       mainWindow.on('close', cancelSpeech)
       mainWindow.webContents.on('will-navigate', (event) => event.preventDefault())
       mainWindow.webContents.on('render-process-gone', (_event, details) =>

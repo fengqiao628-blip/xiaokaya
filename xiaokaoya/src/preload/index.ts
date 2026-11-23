@@ -2,6 +2,16 @@ import { contextBridge, ipcRenderer } from 'electron'
 import type { DesktopBridge } from '../shared/identity'
 
 const bridge: DesktopBridge = Object.freeze({
+  visibility: Object.freeze({
+    isVisible: () => ipcRenderer.invoke('desktop:visible'),
+    listen: (listener: (visible: boolean) => void) => {
+      const handler = (_event: Electron.IpcRendererEvent, visible: unknown) => {
+        if (typeof visible === 'boolean') listener(visible)
+      }
+      ipcRenderer.on('desktop:visibility', handler)
+      return () => ipcRenderer.removeListener('desktop:visibility', handler)
+    },
+  }),
   getInfo: async () => ({
     ...(await ipcRenderer.invoke('desktop:info')),
     security: { contextIsolated: process.contextIsolated, sandboxed: process.sandboxed },

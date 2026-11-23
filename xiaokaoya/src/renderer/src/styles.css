@@ -123,14 +123,14 @@ input[type='checkbox'] {
 }
 .brand small {
   display: block;
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
   font-weight: 400;
   color: #8a9189;
   margin-top: 7px;
 }
 .sidebar-caption {
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 2px;
   color: #8c948d;
   padding: 0 17px 14px;
@@ -165,7 +165,7 @@ input[type='checkbox'] {
 }
 .nav-count {
   margin-left: auto;
-  font-size: 10px;
+  font-size: 11px;
   border: 1px solid #e0e7de;
   border-radius: 5px;
   padding: 1px 5px;
@@ -211,7 +211,7 @@ input[type='checkbox'] {
   align-items: center;
   justify-content: center;
   gap: 7px;
-  font-size: 10px;
+  font-size: 11px;
   color: #929a91;
   margin-top: 17px;
 }
@@ -251,7 +251,7 @@ input[type='checkbox'] {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 10px;
+  font-size: 11px;
   color: #829080;
 }
 .saved-state svg {
@@ -262,7 +262,7 @@ input[type='checkbox'] {
   border: 1px solid #e2e7de;
   border-radius: 5px;
   padding: 3px 6px;
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.3px;
   color: #8e9788;
 }
@@ -366,7 +366,7 @@ h1 > span {
   color: #355e41;
 }
 .text-button.small {
-  font-size: 10px;
+  font-size: 11px;
   padding: 4px 6px;
 }
 .hero-card {
@@ -400,7 +400,7 @@ h1 > span {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 600;
   color: #7c967b;
   letter-spacing: 1px;
@@ -425,10 +425,10 @@ h1 > span {
   border-radius: 5px;
   padding: 3px 7px;
   color: #7c9577;
-  font-size: 9px;
+  font-size: 11px;
 }
 .quote-date {
-  font-size: 10px;
+  font-size: 11px;
   color: #91a188;
 }
 .hero-actions .icon-button {
@@ -463,7 +463,7 @@ h1 > span {
   background: #ffffffa8;
   border: 1px solid #dce6d4;
   color: #718a69;
-  font-size: 9px;
+  font-size: 11px;
   padding: 5px 9px;
   border-radius: 20px;
   display: flex;
@@ -526,7 +526,7 @@ h1 > span {
   color: #9aaec8;
 }
 .metric h3 {
-  font-size: 10px;
+  font-size: 11px;
   color: #91998d;
   font-weight: 400;
   margin: 1px 0 6px;
@@ -540,13 +540,13 @@ h1 > span {
   font-variant-numeric: tabular-nums;
 }
 .metric-value > span {
-  font-size: 10px;
+  font-size: 11px;
   color: #a2a99c;
   margin-left: 7px;
   font-weight: 400;
 }
 .metric p {
-  font-size: 9px;
+  font-size: 11px;
   margin-top: 8px;
   color: #a0a798;
   line-height: 1.5;
@@ -583,12 +583,12 @@ h1 > span {
   align-items: center;
 }
 .card-heading p {
-  font-size: 10px;
+  font-size: 11px;
   color: #9aa290;
   margin-top: 6px;
 }
 .subtle-count {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 400;
   background: #f0f3eb;
   color: #98aa8c;
@@ -610,7 +610,7 @@ h1 > span {
   gap: 6px;
   align-items: center;
   color: #83927d;
-  font-size: 10px;
+  font-size: 11px;
 }
 .week-actions {
   display: flex;
@@ -640,7 +640,7 @@ h1 > span {
   min-height: 69px;
 }
 .day-button > span {
-  font-size: 9px;
+  font-size: 11px;
 }
 .day-button strong {
   font-size: 15px;
@@ -683,7 +683,7 @@ h1 > span {
   align-items: center;
 }
 .segmented > button {
-  font-size: 10px;
+  font-size: 11px;
   color: #9aa191;
   background: transparent;
   padding: 5px 0;
@@ -694,7 +694,7 @@ h1 > span {
   border-bottom-color: #9bb288;
 }
 .date-picker {
-  font-size: 10px;
+  font-size: 11px;
   width: 113px;
   border: 1px solid #e4e9dd;
   background: transparent;
@@ -704,7 +704,7 @@ h1 > span {
   min-width: 0;
 }
 .task-list {
-  min-height: 225px;
+  min-height: 0;
 }
 .task-row {
   display: flex;
@@ -755,7 +755,7 @@ h1 > span {
   align-items: center;
   gap: 9px;
   margin-top: 6px;
-  font-size: 9px;
+  font-size: 11px;
   color: #a2aa9a;
 }
 .task-meta > span {
@@ -766,7 +766,7 @@ h1 > span {
 .subject-tag {
   border-radius: 4px;
   padding: 3px 6px;
-  font-size: 9px;
+  font-size: 11px;
   background: #edf2e7;
   color: #81976e;
 }
@@ -776,10 +776,10 @@ h1 > span {
 }
 .estimate-label {
   color: #adb3a6;
-  font-size: 8px;
+  font-size: 11px;
 }
 .status-tag {
-  font-size: 8px;
+  font-size: 11px;
   color: #9ca590;
 }
 .task-summary {
@@ -788,7 +788,7 @@ h1 > span {
   justify-content: space-between;
   gap: 10px;
   padding: 13px 23px;
-  font-size: 9px;
+  font-size: 11px;
   color: #9ba58f;
   background: #fafbf6;
   border-top: 1px solid #edf0e5;
@@ -838,14 +838,14 @@ h1 > span {
   color: #7c8b70;
 }
 .empty-tasks p {
-  font-size: 10px;
+  font-size: 11px;
   color: #a3ab97;
   margin: 9px 0 15px;
   line-height: 1.8;
 }
 .empty-tasks .button {
   padding: 7px 12px;
-  font-size: 10px;
+  font-size: 11px;
   min-height: 32px;
 }
 .gentle-reminder {
@@ -864,7 +864,7 @@ h1 > span {
 }
 .gentle-reminder span {
   display: block;
-  font-size: 10px;
+  font-size: 11px;
   margin-top: 6px;
   line-height: 1.8;
   color: #a8ad99;
@@ -911,13 +911,13 @@ h1 > span {
   line-height: 1.7;
 }
 .subject-overview div > span {
-  font-size: 9px;
+  font-size: 11px;
   color: #a0aa95;
   display: block;
   margin-top: 3px;
 }
 .learning-state {
-  font-size: 8px;
+  font-size: 11px;
   color: #9aab8c;
   flex-shrink: 0;
 }
@@ -933,7 +933,7 @@ h1 > span {
   color: #8a9c77;
   padding: 9px;
   margin: 13px 20px 20px;
-  font-size: 10px;
+  font-size: 11px;
 }
 .subject-manage:hover {
   background: #edf3e5;
@@ -959,7 +959,7 @@ h1 > span {
   color: #829171;
 }
 .empty-subjects p {
-  font-size: 10px;
+  font-size: 11px;
   color: #a4ad97;
   line-height: 1.9;
   margin-top: 8px;
@@ -973,7 +973,7 @@ h1 > span {
 }
 .companion-card .section-kicker {
   color: #ac98b6;
-  font-size: 10px;
+  font-size: 11px;
   letter-spacing: 0.5px;
 }
 .companion-card > p {
@@ -987,7 +987,7 @@ h1 > span {
   display: flex;
   align-items: center;
   gap: 7px;
-  font-size: 9px;
+  font-size: 11px;
   color: #ad9ab3;
 }
 .avatar-paw {
@@ -1015,18 +1015,18 @@ h1 > span {
   flex-shrink: 0;
 }
 .test-note strong {
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 500;
   color: #8b997f;
 }
 .test-note p {
-  font-size: 10px;
+  font-size: 11px;
   color: #a1ab95;
   line-height: 1.9;
   margin: 7px 0;
 }
 .test-note .text-button {
-  font-size: 9px;
+  font-size: 11px;
   color: #9baa8b;
 }
 .page-footer {
@@ -1034,7 +1034,7 @@ h1 > span {
   justify-content: space-between;
   align-items: center;
   color: #b0b7a7;
-  font-size: 9px;
+  font-size: 11px;
   border-top: 1px solid var(--line);
   padding-top: 20px;
   margin-top: 17px;
@@ -1108,7 +1108,7 @@ h1 > span {
   font-size: 11px;
 }
 .optional {
-  font-size: 10px;
+  font-size: 11px;
   color: #aeb7a3;
   margin-left: 5px;
 }
@@ -1124,7 +1124,7 @@ h1 > span {
   background: #f5f7ef;
   border-radius: 8px;
   padding: 10px 12px;
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.8;
   color: #97a189;
   display: flex;
@@ -1168,7 +1168,7 @@ h1 > span {
   color: #667e58;
 }
 .year-field > span {
-  font-size: 10px;
+  font-size: 11px;
   color: #a0ad91;
   margin-left: auto;
 }
@@ -1185,7 +1185,7 @@ h1 > span {
   color: #748667;
 }
 .system-pill {
-  font-size: 9px;
+  font-size: 11px;
   background: #eaf1e4;
   padding: 4px 7px;
   border-radius: 4px;
@@ -1227,7 +1227,7 @@ h1 > span {
 }
 .subject-option small {
   display: block;
-  font-size: 9px;
+  font-size: 11px;
   color: #a1ad92;
   margin-top: 4px;
 }
@@ -1260,7 +1260,7 @@ h1 > span {
 }
 .companion-option small {
   display: block;
-  font-size: 9px;
+  font-size: 11px;
   color: #a2ad91;
   margin-top: 7px;
   line-height: 1.7;
@@ -1315,7 +1315,7 @@ h1 > span {
   margin: 23px 0;
 }
 .about-content dt {
-  font-size: 10px;
+  font-size: 11px;
   color: #9aa78c;
   margin-top: 16px;
 }
@@ -1358,7 +1358,7 @@ h1 > span {
   padding: 14px 18px;
   max-width: calc(100vw - 40px);
   background: #f9fff5;
-  color: #668455;
+  color: var(--text);
   border: 1px solid #d3e2c4;
   border-radius: 12px;
   box-shadow: 0 8px 30px #33432b16;
@@ -1470,7 +1470,7 @@ h1 > span {
     height: 31px;
   }
   .metric p {
-    font-size: 8px;
+    font-size: 11px;
   }
   .hero-card {
     padding-left: 25px;
@@ -1485,7 +1485,7 @@ h1 > span {
     width: 202px;
   }
   .metric h3 {
-    font-size: 9px;
+    font-size: 11px;
   }
 }
 @media (max-width: 950px) {
@@ -1503,10 +1503,10 @@ h1 > span {
     width: 35px;
   }
   .brand small {
-    font-size: 8px;
+    font-size: 11px;
   }
   .sidebar-caption {
-    font-size: 9px;
+    font-size: 11px;
   }
   .nav-item {
     padding-left: 12px;
@@ -1518,7 +1518,7 @@ h1 > span {
     margin-right: 4px;
   }
   .sidebar-note strong {
-    font-size: 10px;
+    font-size: 11px;
   }
   .main-content {
     margin-left: 170px;
@@ -1570,10 +1570,10 @@ h1 > span {
     font-size: 11px;
   }
   .metric p {
-    font-size: 9px;
+    font-size: 11px;
   }
   .topbar .breadcrumb {
-    font-size: 10px;
+    font-size: 11px;
   }
   .version-tag {
     display: none;
@@ -1610,7 +1610,7 @@ h1 > span {
     width: auto;
     flex-direction: column;
     gap: 5px;
-    font-size: 9px;
+    font-size: 11px;
     padding: 7px 12px;
     margin: 0;
     min-width: 68px;
@@ -1638,10 +1638,10 @@ h1 > span {
     height: 52px;
   }
   .breadcrumb {
-    font-size: 9px !important;
+    font-size: 11px !important;
   }
   .saved-state {
-    font-size: 9px;
+    font-size: 11px;
   }
   .saved-state svg {
     height: 12px;
@@ -1653,7 +1653,7 @@ h1 > span {
     gap: 8px;
   }
   .eyebrow {
-    font-size: 9px;
+    font-size: 11px;
     margin-bottom: 9px;
   }
   .page-heading h1 {
@@ -1661,13 +1661,13 @@ h1 > span {
     letter-spacing: 0;
   }
   .page-heading p {
-    font-size: 10px;
+    font-size: 11px;
     max-width: 205px;
     line-height: 1.8;
   }
   .page-heading > .button {
     padding: 9px 11px;
-    font-size: 10px;
+    font-size: 11px;
     min-height: 35px;
     margin-top: 26px;
     gap: 4px;
@@ -1711,7 +1711,7 @@ h1 > span {
     height: 126px;
   }
   .pet-name {
-    font-size: 8px;
+    font-size: 11px;
     padding: 4px 7px;
   }
   .pet-spark.s1 {
@@ -1724,7 +1724,7 @@ h1 > span {
     font-size: 12px;
   }
   .section-kicker {
-    font-size: 9px;
+    font-size: 11px;
     letter-spacing: 0.4px;
   }
   .metrics {
@@ -1746,17 +1746,17 @@ h1 > span {
     height: 17px;
   }
   .metric h3 {
-    font-size: 9px;
+    font-size: 11px;
   }
   .metric-value {
     font-size: 23px;
   }
   .metric-value > span {
-    font-size: 9px;
+    font-size: 11px;
     margin-left: 4px;
   }
   .metric p {
-    font-size: 8px;
+    font-size: 11px;
     margin-top: 7px;
   }
   .card-heading {
@@ -1766,7 +1766,7 @@ h1 > span {
     font-size: 14px;
   }
   .card-heading .text-button {
-    font-size: 10px;
+    font-size: 11px;
   }
   .week-toolbar {
     margin-left: 16px;
@@ -1793,20 +1793,20 @@ h1 > span {
   }
   .task-meta {
     gap: 6px;
-    font-size: 8px;
+    font-size: 11px;
   }
   .subject-tag {
-    font-size: 8px;
+    font-size: 11px;
   }
   .task-summary {
     padding: 12px 16px;
-    font-size: 8px;
+    font-size: 11px;
   }
   .segmented {
     gap: 13px;
   }
   .empty-tasks p {
-    font-size: 9px;
+    font-size: 11px;
   }
   .empty-tasks h3 {
     font-size: 11px;
@@ -1815,10 +1815,10 @@ h1 > span {
     padding: 16px 5px;
   }
   .gentle-reminder strong {
-    font-size: 10px;
+    font-size: 11px;
   }
   .gentle-reminder span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .right-column {
     grid-template-columns: 1fr;
@@ -1827,7 +1827,7 @@ h1 > span {
     margin: 0;
   }
   .page-footer {
-    font-size: 8px;
+    font-size: 11px;
     gap: 12px;
   }
   .page-footer > span:last-child {
@@ -1854,7 +1854,7 @@ h1 > span {
   }
   .year-field > span {
     margin: 0;
-    font-size: 9px;
+    font-size: 11px;
   }
   .form-columns {
     gap: 10px;
@@ -1877,7 +1877,7 @@ h1 > span {
     gap: 10px;
   }
   .modal-footer > span {
-    font-size: 10px;
+    font-size: 11px;
     max-width: 120px;
     line-height: 1.8;
   }
@@ -1889,7 +1889,7 @@ h1 > span {
     padding: 12px 14px;
   }
   .notice {
-    font-size: 10px;
+    font-size: 11px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
@@ -1926,7 +1926,7 @@ h1 > span {
 }
 .backup-status code {
   display: block;
-  font-size: 10px;
+  font-size: 11px;
   overflow-wrap: anywhere;
   margin-top: 7px;
   color: #8b9a7f;
@@ -1958,7 +1958,7 @@ h1 > span {
   font-weight: 600;
 }
 .csv-export p {
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.8;
   color: #99a58d;
   margin-top: 4px;
@@ -2086,7 +2086,7 @@ h1 > span {
   gap: 10px;
 }
 .snapshot-policy {
-  font-size: 10px;
+  font-size: 11px;
   color: #a0ad92;
   line-height: 1.9;
   margin-top: 9px;
@@ -2112,13 +2112,13 @@ h1 > span {
 }
 .snapshot-row span {
   display: block;
-  font-size: 10px;
+  font-size: 11px;
   color: #a0ac94;
   margin-top: 6px;
 }
 .last-operation {
   margin-top: 20px;
-  font-size: 10px;
+  font-size: 11px;
   color: #a0ab94;
   line-height: 1.9;
 }
@@ -2148,7 +2148,7 @@ h1 > span {
     gap: 8px;
   }
   .backup-actions .button {
-    font-size: 10px;
+    font-size: 11px;
     padding: 10px 7px;
     gap: 5px;
   }
@@ -2169,11 +2169,11 @@ h1 > span {
   }
   .restore-preview th,
   .restore-preview td {
-    font-size: 10px;
+    font-size: 11px;
     padding: 8px;
   }
   .snapshot-row span {
-    font-size: 9px;
+    font-size: 11px;
   }
   .sidebar .nav-item {
     min-width: 58px;

@@ -353,6 +353,9 @@ it('V5 full backup round-trip includes working timers, rejects mismatched saved 
   ])
     expect(() => validateData(corrupt(), DATABASE_VERSION)).toThrow()
   const old = structuredClone(data)
+  for (const table of Object.keys(old).filter((n) => n.startsWith('reward')))
+    delete (old as Record<string, unknown>)[table]
+  delete (old as Record<string, unknown>).diaryEntries
   delete (old as Record<string, unknown>).focusTimers
   delete (old as Record<string, unknown>).quoteDetails
   delete (old as Record<string, unknown>).quoteFavorites

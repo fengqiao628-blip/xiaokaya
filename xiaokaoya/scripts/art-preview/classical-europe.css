@@ -1,0 +1,209 @@
+@import './midautumn-four.css';
+.study-compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.study-compare > :not(section) {
+  grid-column: 1 / -1;
+}
+.study-compare .cards.single {
+  max-width: none;
+}
+@media (max-width: 700px) {
+  .study-compare {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+}
+.frame-controls {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin: 0 0 16px;
+  font-size: 12px;
+}
+.frame-controls button {
+  padding: 4px 9px;
+}
+.frame-controls button[aria-pressed='true'] {
+  background: #72536f;
+  color: white;
+}
+body {
+  background: #f7f3ed;
+  color: #544355;
+}
+nav {
+  display: block;
+  background: #f7f3edf5;
+  border-color: #e2d6df;
+}
+.eyebrow {
+  color: #987247;
+}
+h1 {
+  color: #574258;
+}
+.draft {
+  background: #eee4ec;
+  border-color: #d9c4d5;
+  color: #775373;
+}
+.partner-tabs {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.partner-tabs button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  padding: 7px 15px;
+  font-size: 14px;
+  border-color: #ded0db;
+  background: #fffdf9;
+}
+.partner-tabs small {
+  font-size: 10px;
+  color: #a18b9d;
+}
+.partner-tabs button[aria-pressed='true'],
+button[aria-selected='true'] {
+  background: #72536f;
+  color: #fff;
+  border-color: #72536f;
+}
+.partner-tabs button[aria-pressed='true'] small {
+  color: #efe2ec;
+}
+.preview-controls {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.options {
+  gap: 12px;
+}
+button {
+  border-color: #ded0db;
+}
+.stage {
+  background: radial-gradient(ellipse at 50% 52%, #fffdf9, #f1e8ec);
+}
+article {
+  border-color: #e4d8df;
+  background: #fffdf9;
+}
+.collection-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 10px 0 14px;
+}
+.collection-heading p {
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  color: #ab8d63;
+}
+.collection-heading h2 {
+  margin: 0;
+  font-size: 23px;
+  color: #5d4560;
+}
+.price {
+  font-size: 25px;
+  color: #947049;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.price small {
+  font-size: 11px;
+  font-weight: 400;
+  padding-left: 6px;
+  color: #a08a70;
+}
+.caption h3 {
+  font-size: 17px;
+  color: #674e67;
+}
+.caption p {
+  color: #998395;
+}
+.hint,
+footer {
+  color: #95828e;
+}
+details {
+  border-color: #eadfe7;
+}
+summary {
+  color: #94758e;
+}
+[data-backdrop='rose'] .stage {
+  background: radial-gradient(ellipse at 50% 52%, #fff3f1, #e9d2d5);
+}
+[data-backdrop='night'] .stage {
+  background: radial-gradient(ellipse at 50% 45%, #46445d, #25263c);
+}
+.dog-sleep-z {
+  color: #957491;
+}
+footer {
+  border-color: #e2d6df;
+}
+.cards.single .stage {
+  max-height: 560px;
+}
+.cards.single {
+  max-width: 600px;
+}
+@media (max-width: 700px) {
+  .partner-tabs {
+    gap: 5px;
+  }
+  .partner-tabs button {
+    min-width: 68px;
+    padding: 5px 9px;
+    font-size: 12px;
+  }
+  .partner-tabs small {
+    font-size: 9px;
+  }
+  .collection-heading h2 {
+    font-size: 19px;
+  }
+  .price {
+    font-size: 21px;
+  }
+  .price small {
+    font-size: 10px;
+  }
+  .intro {
+    max-width: 240px;
+  }
+  .preview-controls {
+    gap: 7px;
+  }
+  .options {
+    width: auto;
+  }
+  .draft {
+    font-size: 11px;
+  }
+  nav {
+    position: relative;
+  }
+  .collection-heading {
+    align-items: flex-end;
+  }
+  .cards.single .stage {
+    max-height: 380px;
+  }
+}

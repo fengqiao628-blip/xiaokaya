@@ -1,0 +1,216 @@
+/* Keep the winter composition above the shared seasonal layout rules. */
+html[data-season='winter'] {
+  --page: #f5dddd;
+  --cream: #fff6f4;
+  --surface-soft: #f4d6d5;
+  --text: #5a3534;
+  --text-strong: #472c2c;
+  --muted: #744b49;
+  --green: #96342f;
+  --line: #ddb6b2;
+  --accent-soft: #efc6c4;
+  --hero: #f6e5e1;
+  --blush: #f4c9c4;
+  --focus: #aa4c47;
+  --sidebar: #f9e4e2;
+}
+html[data-season='winter'][data-color-mode='night'] {
+  --page: #321c20;
+  --cream: #41262b;
+  --surface-soft: #4b2b31;
+  --text: #f4ded6;
+  --text-strong: #fff0e5;
+  --muted: #dfb4ad;
+  --green: #f0bc99;
+  --line: #76464a;
+  --accent-soft: #62363a;
+  --hero: #321f2e;
+  --blush: #62343b;
+  --focus: #f0bc99;
+  --sidebar: #3a2025;
+}
+html[data-season='winter'] .sidebar {
+  background: var(--sidebar);
+}
+html[data-season='winter'] :is(.sidebar-note, .day-button.selected, .metric-icon) {
+  background: var(--accent-soft);
+  border-color: var(--line);
+  color: var(--green);
+}
+html[data-season='winter'] :is(.day-button, .day-button.selected > strong, .day-button strong) {
+  color: var(--muted);
+}
+html[data-season='winter'] .segmented > button.selected {
+  border-bottom-color: var(--green);
+}
+html[data-season='winter'] .page-heading h1 > span {
+  color: var(--focus);
+}
+html[data-season='winter'] :is(.empty-tasks h3, .empty-subjects strong) {
+  color: var(--text-strong);
+}
+html[data-season='winter'] :is(.empty-tasks p, .empty-subjects p, .date-picker) {
+  color: var(--muted);
+}
+html[data-season='winter'] .toast:not(.error) {
+  background: var(--cream);
+  color: var(--text-strong);
+}
+html[data-season='winter'] .button.primary {
+  background: #9b4638;
+  color: #fff9ef;
+}
+html[data-season='winter'] .button.primary:hover {
+  background: #80392e;
+}
+html[data-season='winter'][data-color-mode='night'] .button.primary {
+  background: #d5b281;
+  color: #34262a;
+}
+html[data-season='winter'][data-color-mode='night'] .button.primary:hover {
+  background: #e2c394;
+}
+html[data-season='winter']
+  :is(.home-companion-totals, .companion-card, .encouragement-card, .companion-preview) {
+  background: var(--surface-soft);
+  border-color: var(--line);
+}
+html[data-season='winter'][data-color-mode='night']
+  :is(.home-companion-totals, .companion-card, .encouragement-card)
+  :is(p, strong, span, small) {
+  color: var(--text);
+}
+html[data-season='winter'] .season-choice > svg {
+  color: var(--green);
+}
+html[data-season='winter'] .hero-card.seasonal-garden.winter-garden {
+  grid-template-columns: minmax(0, 1fr) clamp(520px, 39%, 650px);
+  container-type: inline-size;
+  min-height: clamp(410px, 28vw, 520px);
+  background: var(--hero);
+  border-color: var(--line);
+}
+html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet {
+  position: relative;
+  right: auto;
+  bottom: auto;
+  width: 300px;
+  height: 344px;
+  justify-self: start;
+}
+html[data-season='winter'] .hero-copy blockquote {
+  max-width: 18em;
+  text-wrap: balance;
+}
+html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet > .companion-art {
+  width: 260px;
+  height: 245px;
+  filter: none;
+}
+html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet::before {
+  width: 150px;
+  bottom: 44px;
+  background: #795c442b;
+}
+html[data-season='winter'][data-color-mode='night']
+  .hero-card.seasonal-garden.winter-garden
+  .hero-pet
+  > .companion-art {
+  filter: drop-shadow(-4px -5px 7px #f4d3a524) drop-shadow(0 6px 5px #16172850);
+}
+html[data-season='winter'][data-color-mode='night']
+  .hero-card.seasonal-garden.winter-garden
+  .hero-pet::before {
+  background: #241b2b80;
+  box-shadow: 0 0 25px 20px #e9b4651f;
+}
+.winter-landscape {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+  background: var(--hero);
+}
+.winter-scenery-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+}
+.winter-reading-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #fff4f224, transparent 63%);
+}
+.winter-weather {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+html[data-season='winter'][data-color-mode='night'] .winter-reading-shade {
+  background: linear-gradient(90deg, #24111b77 0, #24111b3b 33%, transparent 62%);
+}
+@media (max-width: 1050px) {
+  html[data-season='winter'] .hero-card.seasonal-garden.winter-garden {
+    --winter-scene-height: clamp(230px, 65cqw, 330px);
+    --winter-pet-width: clamp(170px, 46cqw, 230px);
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-height: 590px;
+    padding: 24px;
+    gap: 12px;
+  }
+  html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-copy {
+    flex: 1;
+    width: 100%;
+    max-width: none;
+  }
+  html[data-season='winter'] .hero-copy blockquote {
+    max-width: 100%;
+  }
+  html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet {
+    width: 100%;
+    height: 260px;
+    min-height: 260px;
+    margin: 0;
+  }
+  html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet > .companion-art {
+    width: var(--winter-pet-width);
+    height: 210px;
+    align-self: flex-start;
+    margin-left: -8px;
+  }
+  html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet > .pet-name {
+    align-self: flex-start;
+    margin-left: clamp(12px, 8cqw, 42px);
+  }
+  html[data-season='winter'] .hero-card.seasonal-garden.winter-garden .hero-pet::before {
+    left: calc(var(--winter-pet-width) / 2);
+    width: 115px;
+  }
+  .winter-landscape {
+    background: var(--hero);
+  }
+  html[data-season='winter'][data-color-mode='night'] .winter-landscape {
+    background: var(--hero);
+  }
+  .winter-scenery-image {
+    position: absolute;
+    bottom: 0;
+    height: var(--winter-scene-height);
+    object-position: right bottom;
+    mask-image: linear-gradient(transparent, #000 9%);
+  }
+  .winter-reading-shade {
+    background: linear-gradient(180deg, #fff4f2a6 0, #fff4f26b 40%, transparent 73%);
+  }
+  html[data-season='winter'][data-color-mode='night'] .winter-reading-shade {
+    background: linear-gradient(180deg, #24111bbd 0, #24111b80 43%, transparent 78%);
+  }
+}

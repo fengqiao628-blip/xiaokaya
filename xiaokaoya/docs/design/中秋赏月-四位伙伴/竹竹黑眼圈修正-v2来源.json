@@ -1,0 +1,12 @@
+[
+  {
+    "state": "idle",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-bf9e203a-c716-4689-bdb6-a660fe4d0dd6.png",
+    "target": "public/rewards/midautumn/four-draft-v1/panda/idle-eye-v2.png"
+  },
+  {
+    "state": "celebrate",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-96aa8951-f4ef-48c5-8ad5-4baff6bcb575.png",
+    "target": "public/rewards/midautumn/four-draft-v1/panda/celebrate-eye-v2.png"
+  }
+]

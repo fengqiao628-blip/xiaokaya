@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "description": "Manual anatomical reference regions in original PNG coordinates; read-only registration, complete pose rendering.",
+  "characters": {
+    "duck": {
+      "idle": {
+        "part": "双脚脚掌中线",
+        "point": [
+          220,
+          423
+        ],
+        "half": [
+          55,
+          18
+        ]
+      },
+      "study": {
+        "part": "两只脚之间与脚掌",
+        "point": [
+          222,
+          430
+        ],
+        "half": [
+          54,
+          24
+        ]
+      },
+      "rest": {
+        "part": "腰带中央方扣",
+        "point": [
+          251,
+          287
+        ],
+        "half": [
+          16,
+          14
+        ]
+      },
+      "celebrate": {
+        "part": "双脚脚掌中线",
+        "point": [
+          220,
+          423
+        ],
+        "half": [
+          55,
+          18
+        ]
+      }
+    },
+    "cat": {
+      "idle": {
+        "part": "胸前紫色宝石",
+        "point": [
+          220,
+          276
+        ],
+        "half": [
+          15,
+          20
+        ]
+      },
+      "study": {
+        "part": "面部鼻尖及口部",
+        "point": [
+          254,
+          167
+        ],
+        "half": [
+          14,
+          10
+        ]
+      },
+      "rest": {
+        "part": "胸前紫色宝石",
+        "point": [
+          224,
+          226
+        ],
+        "half": [
+          15,
+          20
+        ]
+      },
+      "celebrate": {
+        "part": "面部鼻尖及口部",
+        "point": [
+          194,
+          211
+        ],
+        "half": [
+          14,
+          11
+        ]
+      }
+    },
+    "bear": {
+      "idle": {
+        "part": "双脚鞋底中线",
+        "point": [
+          245,
+          386
+        ],
+        "half": [
+          55,
+          18
+        ]
+      },
+      "study": {
+        "part": "双脚鞋底中线",
+        "point": [
+          250,
+          380
+        ],
+        "half": [
+          62,
+          24
+        ]
+      },
+      "rest": {
+        "part": "软垫前方中央蝴蝶结",
+        "point": [
+          238,
+          397
+        ],
+        "half": [
+          30,
+          18
+        ]
+      },
+      "celebrate": {
+        "part": "双脚鞋底中线",
+        "point": [
+          242,
+          387
+        ],
+        "half": [
+          55,
+          18
+        ]
+      }
+    },
+    "rabbit": {
+      "idle": {
+        "part": "裙摆下双脚中线",
+        "point": [
+          200,
+          460
+        ],
+        "half": [
+          40,
+          15
+        ]
+      },
+      "study": {
+        "part": "坐姿双脚中线",
+        "point": [
+          166,
+          355
+        ],
+        "half": [
+          35,
+          16
+        ]
+      },
+      "rest": {
+        "part": "领口蝴蝶结中结",
+        "point": [
+          177,
+          251
+        ],
+        "half": [
+          20,
+          15
+        ]
+      },
+      "celebrate": {
+        "part": "裙摆下双脚中线",
+        "point": [
+          191,
+          451
+        ],
+        "half": [
+          40,
+          15
+        ]
+      }
+    },
+    "dog": {
+      "idle": {
+        "part": "双脚鞋底中线",
+        "point": [
+          211,
+          435
+        ],
+        "half": [
+          53,
+          19
+        ]
+      },
+      "study": {
+        "part": "坐姿双脚中线",
+        "point": [
+          195,
+          398
+        ],
+        "half": [
+          55,
+          22
+        ]
+      },
+      "rest": {
+        "part": "领口蝴蝶结中结",
+        "point": [
+          224,
+          284
+        ],
+        "half": [
+          23,
+          16
+        ]
+      },
+      "celebrate": {
+        "part": "双脚鞋底中线",
+        "point": [
+          195,
+          420
+        ],
+        "half": [
+          52,
+          19
+        ]
+      }
+    },
+    "pig": {
+      "idle": {
+        "part": "胸前椭圆宝石",
+        "point": [
+          190,
+          238
+        ],
+        "half": [
+          18,
+          22
+        ]
+      },
+      "study": {
+        "part": "腰部椭圆宝石",
+        "point": [
+          202,
+          319
+        ],
+        "half": [
+          15,
+          18
+        ]
+      },
+      "rest": {
+        "part": "软垫前方中央蝴蝶结",
+        "point": [
+          260,
+          360
+        ],
+        "half": [
+          30,
+          20
+        ]
+      },
+      "celebrate": {
+        "part": "面部鼻吻",
+        "point": [
+          212,
+          174
+        ],
+        "half": [
+          26,
+          15
+        ]
+      }
+    },
+    "panda": {
+      "idle": {
+        "part": "双脚鞋底中线",
+        "point": [
+          249,
+          390
+        ],
+        "half": [
+          57,
+          20
+        ]
+      },
+      "study": {
+        "part": "坐姿双脚中线",
+        "point": [
+          250,
+          349
+        ],
+        "half": [
+          59,
+          25
+        ]
+      },
+      "rest": {
+        "part": "怀表圆盘",
+        "point": [
+          210,
+          280
+        ],
+        "half": [
+          20,
+          21
+        ],
+        "offsetX": 40
+      },
+      "celebrate": {
+        "part": "双脚鞋底中线",
+        "point": [
+          288,
+          388
+        ],
+        "half": [
+          58,
+          20
+        ]
+      }
+    }
+  }
+}

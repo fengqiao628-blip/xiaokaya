@@ -79,7 +79,7 @@ test.afterEach(async () => {
   await app?.close().catch(() => {})
 })
 
-test('all five companions hold a book while running, sleep while paused, and bring their two hands together on actual task completion without adding actual time', async () => {
+test('all seven spring companions read, sleep and clap on actual task completion without adding actual time', async () => {
   test.setTimeout(120000)
   for (const [id, name] of [
     ['duck', '小鸭阿鸭'],
@@ -87,6 +87,8 @@ test('all five companions hold a book while running, sleep while paused, and bri
     ['bear', '小熊栗子'],
     ['rabbit', '小兔糯糯'],
     ['dog', '小狗布丁'],
+    ['pig', '小猪桃桃'],
+    ['panda', '熊猫竹竹'],
   ]) {
     const title = `${name}动作测试`
     await launch(`poses-${id}-${Date.now()}`)
@@ -101,15 +103,17 @@ test('all five companions hold a book while running, sleep while paused, and bri
     await f.getByRole('button', { name: '开始学习', exact: true }).click()
     await expect(pet()).toHaveAttribute('data-state', 'study')
     await expect(pet().getByRole('img', { name: `${name} · 捧书阅读`, exact: true })).toBeVisible()
-    expect(
-      await pet()
-        .locator('.pet-head')
-        .evaluate((el) => getComputedStyle(el).animationName),
-    ).toBe('pet-reading')
+    await expect(pet()).toHaveAttribute('data-renderer', 'illustration')
+    await expect(pet().locator('.dog-illustration')).toHaveAttribute('data-action', 'study')
+    await expect(pet().locator('.dog-frame')).toHaveCount(8)
     await f.getByRole('button', { name: '暂停休息', exact: true }).click()
     await expect(pet()).toHaveAttribute('data-state', 'rest')
     await expect(pet().getByRole('img', { name: `${name} · 闭眼睡觉`, exact: true })).toBeVisible()
-    await expect(pet().locator('.pet-pillow')).toBeAttached()
+    await expect(pet().locator('image')).toHaveAttribute(
+      'href',
+      `./companions/${id}/spring/rest.png`,
+    )
+    await expect(pet().locator('.dog-sleep-z')).toHaveCount(4)
     await expect(pet().locator('.pet-eyes-open')).toHaveCount(0)
     await f.getByRole('button', { name: '继续本次', exact: true }).click()
     await expect(pet()).toHaveAttribute('data-state', 'study')
@@ -122,20 +126,18 @@ test('all five companions hold a book while running, sleep while paused, and bri
     await page.getByRole('button', { name: `完成任务：${title}`, exact: true }).click()
     await expect(pet()).toHaveAttribute('data-reaction', 'complete')
     await expect(pet().getByRole('img', { name: `${name} · 鼓掌庆祝`, exact: true })).toBeVisible()
+    await expect(pet().locator('.dog-illustration')).toHaveAttribute('data-action', 'celebrate')
     expect(
       await pet()
-        .locator('.pet-hand-left')
+        .locator('.dog-frame')
+        .first()
         .evaluate((el) => getComputedStyle(el).animationName),
-    ).toBe('pet-clap-left')
-    const open = await clapGap(pet(), 0),
-      contact = await clapGap(pet(), 216)
-    expect(open - contact).toBeGreaterThan(12)
+    ).toBe('dog-frame-cycle')
     const before = await rows()
     await expect(pet()).toHaveAttribute('data-reaction', '')
+    await expect(pet()).toHaveAttribute('data-state', 'idle')
     expect(
-      await pet()
-        .locator('.pet-hand-left')
-        .evaluate((el) => el.getAnimations().length),
+      await pet().evaluate((el) => el.querySelector('.pet-hand-left')?.getAnimations().length ?? 0),
     ).toBe(0)
     expect(await rows()).toEqual(before)
     expect(before.studySessions).toHaveLength(0)

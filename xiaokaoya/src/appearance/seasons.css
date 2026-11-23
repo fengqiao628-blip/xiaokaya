@@ -1,0 +1,68 @@
+.appearance-controls {
+  flex-wrap: wrap;
+}
+.season-choice {
+  position: relative;
+}
+.season-choice > svg {
+  position: absolute;
+  left: 9px;
+  z-index: 1;
+  pointer-events: none;
+}
+.season-choice[data-season='summer'] > svg {
+  color: var(--green);
+}
+.season-choice select {
+  width: 128px;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 22px 8px 29px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--cream);
+  color: var(--green);
+  font-size: 16px;
+  font-weight: 500;
+  appearance: none;
+}
+.season-choice::after {
+  content: '';
+  position: absolute;
+  right: 12px;
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+  pointer-events: none;
+}
+@media (max-width: 380px) {
+  .appearance-controls {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+  .season-choice {
+    grid-column: 1;
+    grid-row: 1;
+    justify-self: start;
+  }
+  .petals-toggle {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .color-mode-switch {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+  .color-mode-switch button {
+    width: auto;
+    flex: 1;
+  }
+  .color-mode-indicator {
+    width: calc((100% - 11px) / 2);
+  }
+  .color-mode-indicator[data-night='true'] {
+    transform: translateX(calc(100% + 3px));
+  }
+}

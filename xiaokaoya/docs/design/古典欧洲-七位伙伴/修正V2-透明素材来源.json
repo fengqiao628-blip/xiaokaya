@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cat",
+    "state": "celebrate-clean",
+    "inputAbsolute": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-1fe57e74-1632-4640-b8ad-2c3d7cdac769.png",
+    "target": "assets/cat/celebrate-v2-clean.png",
+    "prompt": "Use case: background-extraction. This is an EXACT eight-frame 4-column2-row Xiaokaoya sprite sheet, already approved for its drawing and TWO-PAW anatomy. Make ONLY the backdrop truly transparent: alpha0 for ALL empty areas, especially between columns/rows, outside character outlines, and canvas margins. Remove white/gray/color haze and stray speckles outside drawings. Preserve every original animal, face, costume, TWO paws, precise book page poses, props, all8 frame positions and pixel dimensions/proportions. Do not introduce any extra hand/paw or open umbrella. Do NOT redesign, change poses, add background or shadows, overlap cells, crop, enlarge or move characters. Keep all hats/ears/ribbons/feet/closed parasol/flowers and at least a small fully transparent margin. Output a clean RGBA transparent sprite sheet with 8 complete chronological poses, four columns and two rows.",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-3791737b-8898-4be4-b8f7-ddc40701fba1.png"
+  },
+  {
+    "id": "rabbit",
+    "state": "study-clean",
+    "inputAbsolute": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-3e926585-eb05-47a8-88a9-e455728e82ef.png",
+    "target": "assets/rabbit/study-v2-clean.png",
+    "prompt": "Use case: background-extraction. This is an EXACT eight-frame 4-column2-row Xiaokaoya sprite sheet, already approved for its drawing and TWO-PAW anatomy. Make ONLY the backdrop truly transparent: alpha0 for ALL empty areas, especially between columns/rows, outside character outlines, and canvas margins. Remove white/gray/color haze and stray speckles outside drawings. Preserve every original animal, face, costume, TWO paws, precise book page poses, props, all8 frame positions and pixel dimensions/proportions. Do not introduce any extra hand/paw or open umbrella. Do NOT redesign, change poses, add background or shadows, overlap cells, crop, enlarge or move characters. Keep all hats/ears/ribbons/feet/closed parasol/flowers and at least a small fully transparent margin. Output a clean RGBA transparent sprite sheet with 8 complete chronological poses, four columns and two rows.",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-17ab772b-d64f-433f-9e2f-e6b8e75ce548.png"
+  },
+  {
+    "id": "dog",
+    "state": "study-clean",
+    "inputAbsolute": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-596b051f-ffbc-4b10-93ad-898ea460c1f4.png",
+    "target": "assets/dog/study-v2-clean.png",
+    "prompt": "Use case: background-extraction. This is an EXACT eight-frame 4-column2-row Xiaokaoya sprite sheet, already approved for its drawing and TWO-PAW anatomy. Make ONLY the backdrop truly transparent: alpha0 for ALL empty areas, especially between columns/rows, outside character outlines, and canvas margins. Remove white/gray/color haze and stray speckles outside drawings. Preserve every original animal, face, costume, TWO paws, precise book page poses, props, all8 frame positions and pixel dimensions/proportions. Do not introduce any extra hand/paw or open umbrella. Do NOT redesign, change poses, add background or shadows, overlap cells, crop, enlarge or move characters. Keep all hats/ears/ribbons/feet/closed parasol/flowers and at least a small fully transparent margin. Output a clean RGBA transparent sprite sheet with 8 complete chronological poses, four columns and two rows.",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-2a1b5113-43af-4244-8d9b-a8e383d14a0e.png"
+  }
+]

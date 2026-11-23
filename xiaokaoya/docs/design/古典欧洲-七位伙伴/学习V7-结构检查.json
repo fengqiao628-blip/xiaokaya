@@ -1,0 +1,52 @@
+{
+  "reports": [
+    {
+      "id": "bear",
+      "sourceFrames": 12,
+      "playbackFrames": 12,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.25354181,
+      "maximumLandmarkRms": 21.992099714648184
+    },
+    {
+      "id": "rabbit",
+      "sourceFrames": 12,
+      "playbackFrames": 12,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.16705339,
+      "maximumLandmarkRms": 27.918774634748488
+    },
+    {
+      "id": "dog",
+      "sourceFrames": 12,
+      "playbackFrames": 12,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.22658671,
+      "maximumLandmarkRms": 20.545779396968808
+    },
+    {
+      "id": "pig",
+      "sourceFrames": 12,
+      "playbackFrames": 12,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.12195898,
+      "maximumLandmarkRms": 24.31612301108501
+    },
+    {
+      "id": "panda",
+      "sourceFrames": 12,
+      "playbackFrames": 12,
+      "wholeFrameOnly": true,
+      "sourcePixelsModified": false,
+      "scale": 1.1462974,
+      "maximumLandmarkRms": 12.334235038583447
+    }
+  ],
+  "unchangedStates": 23,
+  "formalCatalogChanged": false,
+  "artApproved": false
+}

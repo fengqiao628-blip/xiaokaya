@@ -117,6 +117,7 @@ test('text follows real start/pause/resume/end and task completion while time an
   await panel.getByRole('button', { name: '结束本段', exact: true }).click()
   await expect(card).toHaveAttribute('data-mood', 'ended')
   const focusCard = panel.getByRole('region', { name: '本次学习的小声鼓励', exact: true })
+  await panel.locator('.focus-encouragement > summary').click()
   await expect(focusCard).toHaveAttribute('data-mood', 'ended')
   await expect(focusCard).toBeVisible()
   expect(await panel.evaluate((el) => el.scrollWidth <= el.clientWidth + 2)).toBe(true)

@@ -126,4 +126,20 @@ describe('local data and historical integrity', () => {
     expect(await db.tasks.toArray()).toEqual(before)
     await expect(service.setCompanion('../bad')).rejects.toThrow('不存在')
   })
+  it('retains pig and giant-panda selections after reopening without changing study data', async () => {
+    const c = await cycle()
+    await service.createTask(input(c.id))
+    const tasks = await db.tasks.toArray()
+    for (const id of ['pig', 'panda']) {
+      await service.setCompanion(id)
+      const name = db.name
+      db.close()
+      db = new StudyDatabase(name)
+      await db.open()
+      service = new StudyService(db)
+      expect((await db.preferences.get('preferences'))?.companionId).toBe(id)
+      expect(await db.tasks.toArray()).toEqual(tasks)
+      expect(await db.studySessions.count()).toBe(0)
+    }
+  })
 })

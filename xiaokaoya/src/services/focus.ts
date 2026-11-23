@@ -9,6 +9,7 @@ import {
   unfinishedFocus,
 } from '../domain/learning-time'
 import { stamp, learningContext, checkLearningOverlap, checkDayCapacity } from './learning'
+import { settleDailyRewards } from '../rewards/service'
 
 export interface FocusClock {
   wall(): number
@@ -238,54 +239,51 @@ export class FocusService {
       const d = this.database,
         at = new Date(this.clock.wall()).toISOString()
       if (notes.trim().length > 2000) throw new Error('学习备注最多2000字')
-      return d.transaction(
-        'rw',
-        [d.focusTimers, d.studySessions, d.timeSegments, d.cycles, d.tasks, d.chapters],
-        async () => {
-          const row = await d.focusTimers.get(previous.id)
-          if (!row) throw new Error('本次计时不存在')
-          if (row.status === 'saved') return row.sessionIds
-          if (row.revision !== previous.revision) throw new Error('计时已变化，请重新查看')
-          if (!['paused', 'review'].includes(row.status))
-            throw new Error('请先结束或暂停本次计时，再核对保存')
-          if (intervalMs(row.intervals) < 1000)
-            throw new Error('有效学习不足1秒，可继续本次或作废，未计入实际学习')
-          if (row.intervals.some((p) => Date.parse(p.endedAt) > this.clock.wall()))
-            throw new Error('片段晚于现在，请先核对电脑时间')
-          await learningContext(d, row.cycleId, row.taskId, row.chapterId, true)
-          await checkLearningOverlap(d, row.intervals, undefined, row.id)
-          const groups = splitLearningDays(row.intervals)
-          await checkDayCapacity(d, groups)
-          const ids: string[] = [],
-            entryId = `focus-${row.id}`
-          for (const [day, pieces] of groups) {
-            const id = `${entryId}:${day}`
-            const session: StudySession = {
-              ...stamp(id, at),
-              cycleId: row.cycleId,
-              taskId: row.taskId,
-              chapterId: row.chapterId,
-              studyDate: day,
-              status: 'confirmed',
-              timeMode: 'segments',
-              durationOnlySeconds: null,
-              source: 'timer',
-              entryId,
-              timerId: row.id,
-              notes: notes.trim(),
-              overlapAcknowledged: false,
-              voidReason: '',
-            }
-            await d.studySessions.add(session)
-            for (let i = 0; i < pieces.length; i++)
-              await d.timeSegments.add({ ...stamp(`${id}:${i}`, at), sessionId: id, ...pieces[i] })
-            ids.push(id)
+      return d.transaction('rw', d.tables, async () => {
+        const row = await d.focusTimers.get(previous.id)
+        if (!row) throw new Error('本次计时不存在')
+        if (row.status === 'saved') return row.sessionIds
+        if (row.revision !== previous.revision) throw new Error('计时已变化，请重新查看')
+        if (!['paused', 'review'].includes(row.status))
+          throw new Error('请先结束或暂停本次计时，再核对保存')
+        if (intervalMs(row.intervals) < 1000)
+          throw new Error('有效学习不足1秒，可继续本次或作废，未计入实际学习')
+        if (row.intervals.some((p) => Date.parse(p.endedAt) > this.clock.wall()))
+          throw new Error('片段晚于现在，请先核对电脑时间')
+        await learningContext(d, row.cycleId, row.taskId, row.chapterId, true)
+        await checkLearningOverlap(d, row.intervals, undefined, row.id)
+        const groups = splitLearningDays(row.intervals)
+        await checkDayCapacity(d, groups)
+        const ids: string[] = [],
+          entryId = `focus-${row.id}`
+        for (const [day, pieces] of groups) {
+          const id = `${entryId}:${day}`
+          const session: StudySession = {
+            ...stamp(id, at),
+            cycleId: row.cycleId,
+            taskId: row.taskId,
+            chapterId: row.chapterId,
+            studyDate: day,
+            status: 'confirmed',
+            timeMode: 'segments',
+            durationOnlySeconds: null,
+            source: 'timer',
+            entryId,
+            timerId: row.id,
+            notes: notes.trim(),
+            overlapAcknowledged: false,
+            voidReason: '',
           }
-          await d.focusTimers.put(this.stamp({ ...row, status: 'saved', sessionIds: ids }))
-          this.marks.delete(row.id)
-          return ids
-        },
-      )
+          await d.studySessions.add(session)
+          for (let i = 0; i < pieces.length; i++)
+            await d.timeSegments.add({ ...stamp(`${id}:${i}`, at), sessionId: id, ...pieces[i] })
+          ids.push(id)
+        }
+        await d.focusTimers.put(this.stamp({ ...row, status: 'saved', sessionIds: ids }))
+        await settleDailyRewards(d)
+        this.marks.delete(row.id)
+        return ids
+      })
     })
   }
   discard(previous: FocusTimer) {

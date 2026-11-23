@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="zh-CN" data-mode="day">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>小考鸭 · 冬·新岁 · 动效确认 R2</title>
+    <link rel="stylesheet" href="preview.css" />
+  </head>
+  <body>
+    <main>
+      <header class="topbar">
+        <a class="brand" href="#street"
+          ><span class="seal" aria-hidden="true">岁</span
+          ><span>小考鸭<small>冬·新岁</small></span></a
+        >
+        <nav aria-label="新年定稿内容">
+          <a href="#street">新年街景</a><a href="#actions">伙伴动作</a
+          ><a href="#outfits">汉服定稿</a>
+        </nav>
+        <span class="preview-label">动效确认</span>
+      </header>
+      <section id="street" class="street-section" aria-label="冬·新岁主题街景">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow">新年，慢慢向前</p>
+            <h1>把新的期盼，放进今天。</h1>
+          </div>
+          <div class="view-controls">
+            <div class="segment" role="group" aria-label="日间与夜间">
+              <button data-mode="day" aria-pressed="true">☀ 白天</button
+              ><button data-mode="night" aria-pressed="false">☾ 夜间</button>
+            </div>
+            <button id="effects-toggle" aria-pressed="true">飘雪开启</button
+            ><button id="motion-toggle" aria-pressed="false">暂停动画</button>
+          </div>
+        </div>
+        <div class="hero" id="hero">
+          <img
+            class="scene-bg"
+            id="scene-bg"
+            src="assets/street-day.png"
+            width="2172"
+            height="724"
+            alt=""
+          />
+          <div class="reading-shade"></div>
+          <canvas id="weather" aria-hidden="true"></canvas>
+          <div class="hero-copy">
+            <p class="kicker">✧ 给今天的你</p>
+            <h2>给新的尝试一点耐心，<br />它可能带来意外收获。</h2>
+            <p class="quote-source">小考鸭 · 原创鼓励</p>
+            <p class="quote-meta"><span>每日一句</span> 每天一句，慢慢积攒力量</p>
+            <div class="study-action">
+              <button id="study-start">◷ 开始学习</button>
+              <p><small>接下来</small><strong>读完会计第一章，整理三个知识点</strong></p>
+            </div>
+          </div>
+          <div class="light-pool"></div>
+          <div class="ground-shadow"></div>
+          <div id="hero-actor" class="actor hero-actor"></div>
+          <div class="companion-pill" id="companion-pill">阿鸭陪着你</div>
+        </div>
+        <div class="scene-toolbar">
+          <div
+            class="companion-choices"
+            id="companion-choices"
+            role="group"
+            aria-label="选择新年伙伴"
+          ></div>
+          <span id="scene-description">白天 · 右上向左下的轻雪</span>
+        </div>
+      </section>
+      <section id="actions" aria-label="七位伙伴的主题动作">
+        <div class="section-top actions-heading">
+          <div>
+            <p class="eyebrow">七位伙伴，七份年味</p>
+            <h2>穿上新衣，也带上小小的心意。</h2>
+          </div>
+          <div class="segment state-controls" role="group" aria-label="伙伴动作状态">
+            <button data-state="idle" aria-pressed="true">首页互动</button
+            ><button data-state="study" aria-pressed="false">学习翻书</button
+            ><button data-state="rest" aria-pressed="false">暂停休息</button
+            ><button data-state="celebrate" aria-pressed="false">结束鼓励</button>
+          </div>
+        </div>
+        <p class="state-note" id="state-note" role="status" aria-live="polite">
+          红包、糖葫芦、福字、仙女棒、爆竹、元宝与灯笼。
+        </p>
+        <div class="animal-grid" id="animal-grid"></div>
+        <details class="frame-tools">
+          <summary>逐帧查看动作细节</summary>
+          <div>
+            <button id="frame-prev" aria-label="上一动作帧">← 上一帧</button
+            ><output id="frame-output">1 / 4</output
+            ><button id="frame-next" aria-label="下一动作帧">下一帧 →</button
+            ><button id="frame-resume">继续播放</button>
+          </div>
+        </details>
+      </section>
+      <section id="outfits" aria-label="最终汉服与首页动作">
+        <div class="section-top">
+          <div>
+            <p class="eyebrow">定稿 · 新春衣冠</p>
+            <h2>同一抹新年红，各自不同的衣冠。</h2>
+          </div>
+          <a class="text-link" href="新年汉服与首页动作定稿.png" target="_blank">查看定稿大图 ↗</a>
+        </div>
+        <figure class="outfit-figure">
+          <img
+            src="新年汉服与首页动作定稿.png"
+            alt="七位伙伴的新年汉服及各自首页动作定稿；阿鸭为明风男童造型"
+            width="2172"
+            height="724"
+            loading="lazy"
+          />
+        </figure>
+      </section>
+      <footer>
+        <span>小考鸭 · 冬·新岁</span>
+        <p>新年专属动态设计预览。四种状态可循环查看，不产生学习记录。</p>
+        <span id="motion-status" role="status">动画播放中</span>
+      </footer>
+    </main>
+    <script src="assets/manifest.js"></script>
+    <script src="preview.js"></script>
+  </body>
+</html>

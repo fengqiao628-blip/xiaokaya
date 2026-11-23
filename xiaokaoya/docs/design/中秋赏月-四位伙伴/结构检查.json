@@ -1,0 +1,48 @@
+{
+  "characters": 4,
+  "states": 16,
+  "frames": 128,
+  "productionCatalogChanged": false,
+  "report": [
+    {
+      "id": "bear",
+      "states": 4,
+      "frames": 32,
+      "scale": 1.0666666666666667,
+      "completeSourceWindows": true,
+      "stageBoundsPassed": true,
+      "fixedAnchors": true,
+      "artApproved": true
+    },
+    {
+      "id": "dog",
+      "states": 4,
+      "frames": 32,
+      "scale": 1.0585241730279897,
+      "completeSourceWindows": true,
+      "stageBoundsPassed": true,
+      "fixedAnchors": true,
+      "artApproved": true
+    },
+    {
+      "id": "pig",
+      "states": 4,
+      "frames": 32,
+      "scale": 1.0947368421052632,
+      "completeSourceWindows": true,
+      "stageBoundsPassed": true,
+      "fixedAnchors": true,
+      "artApproved": true
+    },
+    {
+      "id": "panda",
+      "states": 4,
+      "frames": 32,
+      "scale": 1.0298850574712644,
+      "completeSourceWindows": true,
+      "stageBoundsPassed": true,
+      "fixedAnchors": true,
+      "artApproved": true
+    }
+  ]
+}

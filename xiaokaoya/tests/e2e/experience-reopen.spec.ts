@@ -24,7 +24,7 @@ async function launch(profile: string) {
 test.afterEach(async () => {
   await app?.close().catch(() => {})
 })
-test('live completion celebrates once; reopening historical completion keeps the pose without replaying celebration, and click reaction remains available', async () => {
+test('live completion celebrates once; reopening historical completion returns to idle without replaying celebration, and click reaction remains available', async () => {
   const profile = `experience-reopen-${Date.now()}`
   await launch(profile)
   await page.getByRole('button', { name: '选择我的科目', exact: true }).click()
@@ -36,9 +36,7 @@ test('live completion celebrates once; reopening historical completion keeps the
   await page.getByRole('button', { name: '完成任务：只庆祝一次的任务', exact: true }).click()
   const pet = page.locator('.hero-pet > .companion-art')
   await expect(pet).toHaveAttribute('data-reaction', 'complete')
-  expect(
-    await pet.evaluate((el) => getComputedStyle(el.querySelector('.pet-motion')!).animationName),
-  ).toBe('pet-cheer')
+  await expect(pet.locator('.dog-illustration')).toHaveAttribute('data-action', 'celebrate')
   await expect(pet).toHaveAttribute('data-reaction', '')
   expect(
     await pet.evaluate((el) => getComputedStyle(el.querySelector('.pet-motion')!).animationName),
@@ -46,13 +44,9 @@ test('live completion celebrates once; reopening historical completion keeps the
   await app.close()
   await launch(profile)
   const reopened = page.locator('.hero-pet > .companion-art')
-  await expect(reopened).toHaveAttribute('data-state', 'celebrate')
+  await expect(reopened).toHaveAttribute('data-state', 'idle')
   await expect(reopened).toHaveAttribute('data-reaction', '')
-  expect(
-    await reopened.evaluate(
-      (el) => getComputedStyle(el.querySelector('.pet-motion')!).animationName,
-    ),
-  ).toBe('pet-breathe')
+  await expect(reopened.locator('.dog-illustration')).toHaveAttribute('data-action', 'idle')
   await reopened.focus()
   await reopened.press('Enter')
   await expect(reopened).toHaveAttribute('data-reaction', 'click')

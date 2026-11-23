@@ -1,0 +1,23 @@
+{
+  "tool": "built-in imagegen",
+  "fixes": [
+    {
+      "id": "pig",
+      "state": "rest-floor",
+      "source": "pig/rest.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact EIGHT-FRAME pig sleeping sheet, FOUR columns TWO rows. Fix ONLY the gold two-tier cake stand, which currently floats beside her shoulder. In EVERY frame move the existing cake stand DOWN to rest on the FLOOR at the lower-left beside the cushion. Its small gold pedestal BASE must be at the same floor level as the cushion's bottom, so it is clearly standing on the ground, not hovering or being held. Keep all cakes, both tiers, loop handle and gold design complete. Keep the pig, her TWO paws relaxed on her lap, her CLOSED eyes in all frames, strawberry bonnet and bow, entire gown, cushion, body size, positions, colors and breathing phases unchanged. No extra arms or third tier. Preserve original transparent canvas and 4x2 sprite layout; generous clear gutters. Do not redraw her costume or face. No table or new background. Genuine transparent alpha outside the drawings."
+    },
+    {
+      "id": "rabbit",
+      "state": "study-transparent",
+      "source": "rabbit/study.png",
+      "prompt": "Use case: background-extraction. Edit this EXACT eight-frame white rabbit study sprite sheet, FOUR COLUMNS TWO ROWS. Remove ONLY the soft white/beige BACKGROUND, ground shadow and haze OUTSIDE the rabbit, bouquet and cushion. Make empty space and inter-frame gutters truly transparent alpha ZERO, not a white rectangle or soft translucent vignette. Keep all eight character drawings, exact positions, costume, floral bonnet, TWO ears, rose ribbons, gown, cushion, bouquet, face and all eight paw-driven complete RIGHT-to-LEFT book-turn phases exactly unchanged. Do NOT remove the rabbit's WHITE FUR or IVORY DRESS: these are opaque foreground, not background. Preserve complete lace, ears, ribbons and petals. Keep every existing book/prop and all four columns/two rows, generous clear alpha gutters, no overlap or cropping. No new elements or text. This is ONLY precise alpha cleanup; do not redesign the animal."
+    },
+    {
+      "id": "rabbit",
+      "state": "rest-transparent",
+      "source": "rabbit/rest.png",
+      "prompt": "Use case: background-extraction. Edit this EXACT eight-frame white rabbit rest sprite sheet, FOUR COLUMNS TWO ROWS. Remove ONLY the soft white/beige BACKGROUND, ground shadow and haze OUTSIDE the rabbit, bouquet and cushion. Make empty space and inter-frame gutters truly transparent alpha ZERO, not a white rectangle or soft translucent vignette. Keep all eight character drawings, exact positions, costume, floral bonnet, TWO ears, rose ribbons, gown, cushion, bouquet, face and all eight CLOSED-EYE breathing phases exactly unchanged. Do NOT remove the rabbit's WHITE FUR or IVORY DRESS: these are opaque foreground, not background. Preserve complete lace, ears, ribbons and petals. Keep every existing book/prop and all four columns/two rows, generous clear alpha gutters, no overlap or cropping. No new elements or text. This is ONLY precise alpha cleanup; do not redesign the animal."
+    }
+  ]
+}

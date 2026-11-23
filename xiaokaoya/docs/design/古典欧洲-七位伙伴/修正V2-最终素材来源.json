@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cat",
+    "state": "study",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-444357aa-069b-4781-a8e6-91bb0c46beaf.png",
+    "target": "assets/cat/study-v2.png"
+  },
+  {
+    "id": "cat",
+    "state": "rest",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-00c13acf-90d4-4301-81d4-d6e80b0b50f2.png",
+    "target": "assets/cat/rest-v2.png"
+  },
+  {
+    "id": "cat",
+    "state": "celebrate",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-3791737b-8898-4be4-b8f7-ddc40701fba1.png",
+    "target": "assets/cat/celebrate-v2-clean.png"
+  },
+  {
+    "id": "bear",
+    "state": "study",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-ab107c11-892c-4b84-88d5-a6a66989b6c1.png",
+    "target": "assets/bear/study-v2.png"
+  },
+  {
+    "id": "rabbit",
+    "state": "idle",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-f7700274-a43a-4205-a230-45c1f561fd4c.png",
+    "target": "assets/rabbit/idle-v2.png"
+  },
+  {
+    "id": "rabbit",
+    "state": "study",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-1c45ce5a-c786-4dc6-a3cb-231d30198924.png",
+    "target": "assets/rabbit/study-v2-spaced.png"
+  },
+  {
+    "id": "dog",
+    "state": "study",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-2a1b5113-43af-4244-8d9b-a8e383d14a0e.png",
+    "target": "assets/dog/study-v2-clean.png"
+  },
+  {
+    "id": "pig",
+    "state": "study",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-a74818b0-103e-4216-a8cf-a94e164291af.png",
+    "target": "assets/pig/study-v2.png"
+  },
+  {
+    "id": "panda",
+    "state": "study",
+    "revision": 2,
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-2128cda0-e1b6-4093-a7cf-91607ec876b6.png",
+    "target": "assets/panda/study-v2.png"
+  }
+]

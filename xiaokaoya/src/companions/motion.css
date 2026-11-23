@@ -14,6 +14,16 @@
 .companion-art[data-state='study'] .pet-motion {
   animation-name: pet-study;
 }
+/* This reading sprite is stationary, including when clicked during a study session. */
+.companion-art[data-wardrobe='midautumn-duck-v2'][data-state='study'] .pet-motion {
+  animation: none !important;
+  transform: none !important;
+}
+/* Registered pose sequences contain the complete movement; do not add body drift. */
+.companion-art[data-registered-atlas='true'] .pet-motion {
+  animation: none !important;
+  transform: none !important;
+}
 .companion-art[role='button'] {
   pointer-events: auto;
   cursor: pointer;
@@ -72,20 +82,39 @@
 .pet-hand-right {
   transform-origin: 199px 190px;
 }
-.companion-art[data-reaction='complete'] .pet-motion {
+.companion-art:is([data-reaction='complete'], [data-reaction='end'], [data-reaction='due'])
+  .pet-motion {
   animation: pet-cheer 0.8s ease-in-out 3;
 }
-.companion-art[data-reaction='complete'] .pet-hand-left {
+.companion-art:is([data-reaction='complete'], [data-reaction='end'], [data-reaction='due'])
+  .pet-hand-left {
   animation: pet-clap-left 0.48s ease-in-out 5;
 }
-.companion-art[data-reaction='complete'] .pet-hand-right {
+.companion-art:is([data-reaction='complete'], [data-reaction='end'], [data-reaction='due'])
+  .pet-hand-right {
   animation: pet-clap-right 0.48s ease-in-out 5;
 }
-.companion-art[data-reaction='complete'] .pet-clap-lines {
+.companion-art:is([data-reaction='complete'], [data-reaction='end'], [data-reaction='due'])
+  .pet-clap-lines {
   animation: pet-clap-lines 0.48s ease-in-out 5;
 }
 .companion-art[data-reaction='click'] .pet-motion {
   animation: pet-greet 0.65s ease-in-out 2;
+}
+/* Preview loops are local display states; live completion reactions remain brief. */
+.companion-art[data-preview='true'][data-renderer='vector'][data-state='celebrate'] .pet-motion {
+  animation: pet-cheer 0.8s ease-in-out infinite;
+}
+.companion-art[data-preview='true'][data-renderer='vector'][data-state='celebrate'] .pet-hand-left {
+  animation: pet-clap-left 0.48s ease-in-out infinite;
+}
+.companion-art[data-preview='true'][data-renderer='vector'][data-state='celebrate']
+  .pet-hand-right {
+  animation: pet-clap-right 0.48s ease-in-out infinite;
+}
+.companion-art[data-preview='true'][data-renderer='vector'][data-state='celebrate']
+  .pet-clap-lines {
+  animation: pet-clap-lines 0.48s ease-in-out infinite;
 }
 .companion-art[data-motion='off'],
 .companion-art[data-motion='off'] * {

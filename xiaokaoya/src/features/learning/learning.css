@@ -217,7 +217,7 @@ form[aria-label='开始任务倒计时'] fieldset {
 .focus-banner p {
   font-size: 12px;
   margin: 6px 0 0;
-  color: #8e9c7f;
+  color: inherit;
   line-height: 1.6;
 }
 .timer-error {

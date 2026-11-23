@@ -1,0 +1,266 @@
+html[data-season] .hero-card.seasonal-garden {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: 26px;
+  min-height: 410px;
+  padding: 32px 36px;
+}
+html[data-season] .hero-card.seasonal-garden::after {
+  content: none;
+}
+html[data-season] .hero-card.seasonal-garden .hero-copy {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  align-self: center;
+  z-index: 2;
+}
+html[data-season] .hero-card.seasonal-garden .hero-actions {
+  flex-wrap: wrap;
+}
+html[data-season] .hero-card.seasonal-garden .hero-pet {
+  width: 320px;
+  height: 350px;
+  margin: 0;
+  justify-self: center;
+  align-self: end;
+  justify-content: flex-end;
+  z-index: 1;
+}
+html[data-season] .hero-card.seasonal-garden .hero-pet > .companion-art {
+  width: 280px;
+  height: 250px;
+}
+html[data-season] .hero-card.seasonal-garden .hero-pet::before {
+  content: '';
+  position: absolute;
+  bottom: 46px;
+  left: 50%;
+  width: 174px;
+  height: 12px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: #78906e26;
+}
+html[data-season] .hero-card.seasonal-garden .pet-spark {
+  display: none;
+}
+.spring-landscape {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+  background: #e6eff1;
+}
+.spring-scenery-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  filter: saturate(0.94);
+}
+.spring-landscape::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #f8fcfa3d, transparent 58%);
+}
+.spring-canopy {
+  position: absolute;
+  top: -95px;
+  right: -95px;
+  width: 420px;
+  height: 210px;
+  pointer-events: none;
+  z-index: 0;
+}
+.spring-canopy > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: none;
+  transform-origin: 100% 0;
+  animation: spring-branch-breeze 8s ease-in-out infinite;
+  filter: saturate(0.7);
+}
+.spring-canopy[data-motion='off'] > img {
+  animation: none;
+}
+@keyframes spring-branch-breeze {
+  0%,
+  100% {
+    transform: rotate(-0.5deg);
+  }
+  50% {
+    transform: rotate(0.7deg);
+  }
+}
+html[data-color-mode='night'] .spring-landscape {
+  background: #233b34;
+}
+html[data-color-mode='night'] .spring-scenery-image {
+  filter: saturate(1.3) contrast(1.16) brightness(0.98);
+}
+html[data-color-mode='night'] .spring-landscape::after {
+  background: linear-gradient(90deg, #142c4655, transparent 60%);
+}
+html[data-color-mode='night'] .spring-canopy > img {
+  filter: brightness(0.98) saturate(1.02) contrast(1.06) drop-shadow(-3px -4px 5px #e5edff22);
+}
+@media (max-width: 1050px) {
+  html[data-season] .hero-card.seasonal-garden {
+    grid-template-columns: minmax(0, 1fr) 280px;
+    gap: 14px;
+    padding: 26px;
+  }
+  html[data-season] .hero-card.seasonal-garden .hero-pet {
+    width: 280px;
+  }
+  html[data-season] .hero-card.seasonal-garden .hero-pet > .companion-art {
+    width: 260px;
+    height: 244px;
+  }
+}
+@media (max-width: 650px) {
+  html[data-season] .hero-card.seasonal-garden {
+    display: flex;
+    flex-direction: column;
+    min-height: 520px;
+    padding: 22px;
+    gap: 12px;
+  }
+  html[data-season] .hero-card.seasonal-garden .hero-pet {
+    width: 100%;
+    height: 300px;
+    min-height: 300px;
+    margin: 20px 0 -4px;
+  }
+  html[data-season] .hero-card.seasonal-garden .hero-pet > .companion-art {
+    width: 240px;
+    height: 218px;
+  }
+  .spring-canopy {
+    width: 300px;
+    height: 150px;
+    top: -55px;
+    right: -90px;
+  }
+}
+
+/* The illustration, interactive companion and picnic remain separate layers. */
+html[data-season='spring'] .hero-card.seasonal-garden {
+  grid-template-columns: minmax(0, 1fr) 380px;
+  border-color: #dfe7d9;
+}
+html[data-season='spring'] .hero-card.seasonal-garden .hero-pet {
+  width: 380px;
+}
+html[data-season='spring'] .hero-card.seasonal-garden .hero-pet > .companion-art {
+  align-self: flex-start;
+  filter: saturate(0.9);
+}
+html[data-season='spring'] .hero-card.seasonal-garden .hero-pet > .pet-name {
+  align-self: flex-start;
+  margin-left: 56px;
+}
+html[data-season='spring'] .hero-card.seasonal-garden .hero-pet::before {
+  left: 140px;
+}
+.spring-picnic {
+  display: block;
+  position: absolute;
+  right: -12px;
+  bottom: 42px;
+  width: 174px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+  filter: saturate(0.82);
+}
+html[data-season='spring'][data-color-mode='night'] .hero-card {
+  border-color: var(--line);
+}
+html[data-color-mode='night'] .spring-picnic {
+  filter: brightness(1.01) saturate(1.06) contrast(1.08) drop-shadow(-3px -4px 4px #d7e8ff33);
+}
+html[data-season='spring'][data-color-mode='night']
+  .hero-card.seasonal-garden
+  .hero-pet
+  > .companion-art {
+  filter: saturate(1.08) brightness(1.02) contrast(1.08) drop-shadow(-5px -7px 6px #d7e8ff44)
+    drop-shadow(0 7px 6px #15293255);
+}
+html[data-season='spring'][data-color-mode='night'] .hero-card.seasonal-garden .hero-pet::before {
+  background: #d8edff24;
+  box-shadow: 0 0 16px 8px #d5e9e41a;
+}
+@media (min-width: 651px) and (max-width: 1050px) {
+  html[data-season='spring'] .hero-card.seasonal-garden {
+    grid-template-columns: minmax(0, 1fr) 300px;
+    gap: 14px;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet {
+    width: 300px;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet > .companion-art {
+    width: 240px;
+    height: 238px;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet > .pet-name {
+    margin-left: 34px;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet::before {
+    left: 120px;
+    width: 145px;
+  }
+  .spring-picnic {
+    width: 132px;
+    right: -14px;
+  }
+}
+@media (max-width: 650px) {
+  .spring-landscape {
+    background: linear-gradient(#e6f0f4, #e5edce);
+  }
+  .spring-scenery-image {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    object-position: 80% 100%;
+    mask-image: linear-gradient(transparent, #000 24%);
+  }
+  .spring-landscape::after {
+    background: linear-gradient(to bottom, #edf4f280, transparent 64%);
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet {
+    width: 100%;
+    max-width: 370px;
+    align-self: center;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet > .companion-art {
+    width: 225px;
+    height: 218px;
+    margin-left: -8px;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet > .pet-name {
+    margin-left: 15px;
+  }
+  html[data-season='spring'] .hero-card.seasonal-garden .hero-pet::before {
+    left: 105px;
+    width: 135px;
+  }
+  .spring-picnic {
+    width: clamp(110px, 32vw, 146px);
+    right: -12px;
+    bottom: 43px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spring-canopy[data-motion='system'] > img {
+    animation: none;
+  }
+}

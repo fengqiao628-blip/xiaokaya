@@ -16,3 +16,6 @@ xiaokaoya/docs/voice-previews/
 !.env.example
 *.pem
 *.key
+# Reproducible design delivery bundles and playback recordings stay local.
+xiaokaoya/docs/design/**/*.zip
+xiaokaoya/docs/design/**/*.webm

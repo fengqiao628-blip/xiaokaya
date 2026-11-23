@@ -1,0 +1,16 @@
+{
+  "tool": "built-in image_gen",
+  "approvedReferences": [
+    ".runtime/summer-blue-design-20261118/白天-蓝海椰林效果图.png",
+    ".runtime/summer-blue-design-20261118/夜间-蓝海椰林效果图.png"
+  ],
+  "prompts": {
+    "day": "Use case: compositing / production illustration background extraction. Image1 is the APPROVED blue summer dashboard mockup. Extract and recreate ONLY its wide HERO ILLUSTRATION as a standalone seamless scene, no UI, no mascot. EXACT 3:1 landscape canvas. Keep its soft storybook watercolor, bright BLUE SKY, tiny white clouds, layered BLUE ocean, cream sandy shore, and THREE coconut palms clustered on the far RIGHT with curving trunks, coconuts and fronds extending from upper-right. Tiny sailboat near center-right. Horizon at 64% canvas height. Shore slopes from bottom LEFT to 76% height on RIGHT. Airy pale-blue LEFT sky for overlaid text. Sea predominantly blue not turquoise green; only gentle water texture, NO large static foamy crests since animated foam is overlaid in code. Sand and shell accents in bottom20%, generous character standing area on right shore. Render ONLY scene from edge to edge, NO text, widgets, logo, duck, animal, borders or white margin.",
+    "night": "Use case: compositing / production illustration background extraction. Image1 is the APPROVED blue summer NIGHT dashboard mockup. Extract and recreate ONLY its wide HERO ILLUSTRATION as a standalone seamless scene, no UI, no mascot. EXACT 3:1 landscape canvas. Keep its soft storybook watercolor, deep BLUE NIGHT SKY, sparse tiny stars, small crescent moon above center-right and pale moonlit reflection, layered BLUE ocean, warm dim sandy shore, THREE coconut palms clustered on far RIGHT with curving trunks, coconuts and fronds extending from upper-right. Horizon at64% canvas height. Shore slopes from bottom LEFT to76% height on RIGHT. Clear deep-navy LEFT sky for overlaid text. Sea BLUE not green; gentle texture only, NO large static foamy crests since animated foam is overlaid in code. Sand and shells in bottom20%, generous character standing area on right shore. Render ONLY scene edge to edge, NO text, widgets, logo, duck, animal, borders or white margin."
+  },
+  "assets": {
+    "day": "public/themes/summer/blue-coast-day.png",
+    "night": "public/themes/summer/blue-coast-night.png"
+  },
+  "note": "仅提取背景插画，不包含小动物、文字、控件；正式页面布局与文字继续使用现有代码，海浪由独立动画图层呈现。"
+}

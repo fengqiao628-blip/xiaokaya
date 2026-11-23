@@ -3,6 +3,7 @@ import { validDate, weekStart } from '../domain/dates'
 import { TABLES, tablesForVersion, type DataTable } from '../data/schema'
 import companions from '../companions/catalog.json'
 import { DATABASE_VERSION } from './identity'
+import { rewardRows, validateRewards } from '../rewards/integrity'
 import { upgradePayload } from './migration'
 import { validateLearningV5 } from './learning-integrity'
 import { practiceRows, validatePracticeV7 } from './practice-integrity'
@@ -67,6 +68,17 @@ const attributionSchema = z
   })
   .strict()
 const rows = {
+  ...rewardRows,
+  diaryEntries: z
+    .object({
+      ...entity,
+      entryDate: date,
+      title: z.string().max(160),
+      content: z.string().max(30000),
+      mood: z.enum(['happy', 'calm', 'fulfilled', 'tired', 'down']).nullable(),
+      deletedAt: nullableTimestamp,
+    })
+    .strict(),
   ...practiceRows,
   quoteDetails: attributionSchema.extend({ ...entity, archivedAt: nullableTimestamp }).strict(),
   quoteFavorites: z.object({ ...entity, active: z.boolean() }).strict(),
@@ -392,7 +404,7 @@ export function validateData(
   data: Record<string, Record<string, unknown>[]>,
   schemaVersion: number,
 ): string[] {
-  if (![1, 2, 3, 4, 5, 6, 7].includes(schemaVersion))
+  if (![1, 2, 3, 4, 5, 6, 7, 8, 9].includes(schemaVersion))
     throw new Error('备份数据库版本高于当前支持范围，请使用兼容版本，原数据未改变')
   const expected = tablesForVersion(schemaVersion)
   if (
@@ -441,6 +453,7 @@ export function validateData(
     }
   }
   if (schemaVersion >= 7) validatePracticeV7(data)
+  if (schemaVersion >= 9) validateRewards(data)
   const maps = Object.fromEntries(
     Object.entries(data).map(([name, list]) => [
       name,

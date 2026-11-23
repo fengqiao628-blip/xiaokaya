@@ -1,0 +1,6 @@
+{
+  "tool": "built-in imagegen",
+  "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a1ec5b-3b3c-7711-8363-c75ad441b03f\\exec-d15d9691-2cd5-41a6-816f-1a0f82ab6e6e.png",
+  "target": "public/rewards/midautumn/four-draft-v1/pig/idle-clean.png",
+  "prompt": "Use case: background-extraction. Edit THIS EXACT eight-frame pig animation sheet. Remove ONLY every trace of the colored, speckled background/halo in the empty areas; background and large inter-cell gutters must be genuinely transparent alpha ZERO. Preserve all EIGHT pig drawings, their poses, teacups, pale steam curls, hanfu, hair comb, size, watercolor texture and positions exactly. No redesign or layout changes. Clean natural antialiased character outlines, do not erase sleeves or steam. FOUR columns TWO rows. Do not add a checkerboard or white backdrop. Keep the character interiors fully opaque. This is precision transparency cleanup, not recoloring or redrawing."
+}

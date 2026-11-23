@@ -1,0 +1,30 @@
+.winter-companion-art {
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  container-type: inline-size;
+}
+.winter-illustration {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  animation: winter-breathe 4.8s ease-in-out infinite;
+}
+.winter-frame {
+  opacity: 0;
+  animation: var(--winter-frame-animation) var(--winter-frame-duration) step-end infinite;
+}
+.winter-frame[data-first='true'] {
+  opacity: 1;
+}
+@keyframes winter-breathe {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-0.7px);
+  }
+}

@@ -20,6 +20,7 @@ import {
 } from '../../domain/models'
 import { todayKey } from '../../domain/dates'
 import './curriculum.css'
+import { Understood } from '../../rewards/Coupons'
 
 type Context = { data: Snapshot; run: Runner; busy: boolean }
 const submit = (event: FormEvent<HTMLFormElement>) => {
@@ -389,6 +390,9 @@ function CycleDetail({ cycle, data, run, busy }: Context & { cycle: StudyCycle }
                   {!progress.length && <small>教材/视频进度尚未记录</small>}
                 </div>
                 {chapter.notes && <p className="chapter-notes">{chapter.notes}</p>}
+                {!chapter.archivedAt && !cycle.archivedAt && (
+                  <Understood kind="chapter" id={chapter.id} run={run} busy={busy} />
+                )}
                 <button
                   className="text-button"
                   disabled={busy || !!cycle.archivedAt || !!chapter.archivedAt || !choices.length}

@@ -15,7 +15,11 @@
       "wave": "sine",
       "baseFrequency": 587
     },
-    "motionDuration": 4.2
+    "motionDuration": 4.2,
+    "springAction": "挥挥翅膀，和飘落的花瓣打个招呼。",
+    "summerAction": "轻轻摇一摇小扇，把海风送给你。",
+    "autumnAction": "伸出小翅膀，接住一片暖暖的枫叶。",
+    "winterAction": "双手各拿一个红包，把其中一个轻轻递到你面前。"
   },
   {
     "id": "cat",
@@ -33,7 +37,11 @@
       "wave": "sine",
       "baseFrequency": 659
     },
-    "motionDuration": 3.8
+    "motionDuration": 3.8,
+    "springAction": "伸出小爪，轻轻接住一片花瓣。",
+    "summerAction": "扶住帽檐，听听夏日的风。",
+    "autumnAction": "把枫叶夹进书里，留住一点秋天。",
+    "winterAction": "尝一口糖葫芦，尾尖跟着心情弯起来。"
   },
   {
     "id": "bear",
@@ -51,7 +59,11 @@
       "wave": "triangle",
       "baseFrequency": 392
     },
-    "motionDuration": 4.8
+    "motionDuration": 4.8,
+    "springAction": "给小幼芽浇点水，一起慢慢长大。",
+    "summerAction": "喝一口冰水，清清凉凉再出发。",
+    "autumnAction": "捧起暖暖的杯子，陪你慢慢读。",
+    "winterAction": "举起福字，笑着轻轻点头。"
   },
   {
     "id": "rabbit",
@@ -69,7 +81,11 @@
       "wave": "sine",
       "baseFrequency": 784
     },
-    "motionDuration": 3.6
+    "motionDuration": 3.6,
+    "springAction": "凑近小花，闻一闻春天的味道。",
+    "summerAction": "扶好遮阳帽，让长耳朵吹吹风。",
+    "autumnAction": "举起一颗小橡果，发现秋天的小惊喜。",
+    "winterAction": "轻挥仙女棒，金色火花在身侧散开。"
   },
   {
     "id": "dog",
@@ -87,6 +103,54 @@
       "wave": "triangle",
       "baseFrequency": 523
     },
-    "motionDuration": 4.0
+    "motionDuration": 4,
+    "springAction": "迎着春风，轻轻摇一摇尾巴。",
+    "summerAction": "坐着吹吹海风，轻轻摇一摇尾巴。",
+    "autumnAction": "轻扶护目镜，看看枫叶飘向哪里。",
+    "winterAction": "捂住软耳朵，看小爆竹与红纸屑跳起来。"
+  },
+  {
+    "id": "pig",
+    "name": "小猪桃桃",
+    "shortName": "小猪",
+    "description": "轻轻出发，收获一点小进步。",
+    "color": "#fff0c7",
+    "assets": {
+      "study": "companions/pig/spring/study.png",
+      "rest": "companions/pig/spring/rest.png",
+      "celebrate": "companions/pig/spring/celebrate.png",
+      "idle": "companions/pig/spring/idle.png"
+    },
+    "sound": {
+      "wave": "triangle",
+      "baseFrequency": 494
+    },
+    "motionDuration": 4.4,
+    "springAction": "轻轻吹口气，让花瓣随春风出发。",
+    "summerAction": "吹出一串泡泡，让小心愿随风飘。",
+    "autumnAction": "捧好小南瓜，收藏今天的小收获。",
+    "winterAction": "捧着金元宝，小幅晃身迎新年。"
+  },
+  {
+    "id": "panda",
+    "name": "熊猫竹竹",
+    "shortName": "熊猫",
+    "description": "把每一步，都走得稳稳当当。",
+    "color": "#edf0de",
+    "assets": {
+      "study": "companions/panda/spring/study.png",
+      "rest": "companions/panda/spring/rest.png",
+      "celebrate": "companions/panda/spring/celebrate.png",
+      "idle": "companions/panda/spring/idle.png"
+    },
+    "sound": {
+      "wave": "sine",
+      "baseFrequency": 349
+    },
+    "motionDuration": 4.6,
+    "springAction": "摇一摇竹叶，向今天问声好。",
+    "summerAction": "捧起竹节水瓶，慢慢补充一点水分。",
+    "autumnAction": "拾起一片银杏叶，慢慢看看秋天。",
+    "winterAction": "灯笼轻摆，歪头向你挥挥爪。"
   }
 ]
