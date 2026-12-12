@@ -9,16 +9,18 @@ import {
   dialog,
   powerMonitor,
 } from 'electron'
-import { mkdirSync, appendFileSync } from 'node:fs'
-import { join, resolve } from 'node:path'
+import { mkdirSync, appendFileSync, existsSync } from 'node:fs'
+import { join, resolve, extname } from 'node:path'
 import { pathToFileURL } from 'node:url'
 import { APP_ID, APP_ORIGIN, DATABASE_NAME, type DesktopInfo } from '../shared/identity'
 import { storagePaths } from './storage'
 import { resolveAppFile } from './protocol'
 import { registerBackupIpc } from './backup-ipc'
+import { registerMemoryImageIpc } from './memory-image-ipc'
 import { registerLifecycle } from './lifecycle'
 import { WindowsSpeech } from './speech'
-import { serveWave } from './audio'
+import { serveWave, serveAudio } from './audio'
+import { LocalMusicLibrary, musicSeason, musicTypes } from './music'
 const speech = new WindowsSpeech()
 let speechBlocked = false
 // Process lifetime only: renderer reloads and backup restores cannot replay the greeting.
@@ -32,6 +34,8 @@ const paths = storagePaths(
   app.isPackaged,
   process.env.XIAOKAOYA_E2E_PROFILE,
 )
+const musicLibrary = new LocalMusicLibrary(paths.userData)
+const musicSourceFolder = process.platform==='win32' && existsSync('D:/小考鸭音乐') ? 'D:/小考鸭音乐' : musicLibrary.directory
 mkdirSync(paths.sessionData, { recursive: true })
 mkdirSync(join(paths.userData, 'logs'), { recursive: true })
 // Both must be set before ready / any Session or BrowserWindow is created.
@@ -72,6 +76,13 @@ else {
       const devUrl = !app.isPackaged ? process.env.ELECTRON_RENDERER_URL : undefined
       const root = join(__dirname, '../renderer')
       protocol.handle('app', async (request) => {
+        if(new URL(request.url).pathname.startsWith('/local-music/')) {
+          if(!['GET','HEAD'].includes(request.method))return new Response('Not found',{status:404})
+          const musicFile=await musicLibrary.resolve(request.url)
+          if(!musicFile)return new Response('Not found',{status:404})
+          try { return await serveAudio(musicFile,request,musicTypes[extname(musicFile)]) }
+          catch { return new Response('Not found',{status:404}) }
+        }
         const file = resolveAppFile(root, request.url)
         if (!file || !['GET', 'HEAD'].includes(request.method))
           return new Response('Not found', { status: 404 })
@@ -124,6 +135,24 @@ else {
               : undefined,
         } satisfies DesktopInfo
       })
+      ipcMain.handle('music:list',(event)=>{
+        validateSender(event)
+        return musicLibrary.list()
+      })
+      ipcMain.handle('music:import',async(event,value)=>{
+        validateSender(event)
+        const season=musicSeason.parse(value)
+        if(!mainWindow)throw Error('程序窗口尚未就绪')
+        const selected=await dialog.showOpenDialog(mainWindow,{title:'选择已获取的本地背景音乐',defaultPath:musicSourceFolder,properties:['openFile'],filters:[{name:'音频',extensions:['mp3','ogg','wav','m4a','flac']}]})
+        if(selected.canceled||selected.filePaths.length!==1)return null
+        return musicLibrary.importFile(season,selected.filePaths[0])
+      })
+      ipcMain.handle('music:open-folder',async(event)=>{
+        validateSender(event)
+        mkdirSync(musicSourceFolder,{recursive:true})
+        const result=await shell.openPath(musicSourceFolder)
+        if(result)throw Error(result)
+      })
       ipcMain.handle('desktop:visible', (event) => {
         validateSender(event)
         return Boolean(mainWindow?.isVisible() && !mainWindow.isMinimized())
@@ -155,6 +184,10 @@ else {
         validateSender(event)
         return speech.stop()
       })
+      ipcMain.handle('speech:busy',(event)=>{
+        validateSender(event)
+        return speech.isSpeaking()
+      })
       powerMonitor.on('lock-screen', () => {
         speechBlocked = true
         cancelSpeech()
@@ -169,6 +202,10 @@ else {
       powerMonitor.on('resume', () => {
         speechBlocked = false
       })
+      registerMemoryImageIpc(() => {
+        if (!mainWindow) throw Error('程序窗口尚未就绪')
+        return mainWindow
+      }, validateSender)
       registerBackupIpc(
         paths.userData,
         () => {

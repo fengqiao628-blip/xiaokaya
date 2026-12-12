@@ -1,0 +1,81 @@
+{
+  "version": 2,
+  "seriesName": "周末野餐团",
+  "purpose": "七位伙伴明亮日常野餐服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "generatedWith": "built-in image_gen",
+  "createdAt": "2026-12-04",
+  "referenceImage": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/周末野餐团-七位伙伴/周末野餐团-七位伙伴-服装设计V1.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴风野餐篮",
+      "role": "野餐篮小伙伴",
+      "outfit": "奶油白宽袖娃娃衫、向日葵花瓣领、鼠尾草绿灯笼短裤、橘红打结头巾、奶油橘圆头布鞋",
+      "prop": "双翅托稳一只带盖小藤编野餐篮，篮沿露出少量珊瑚红格纹衬布"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓莓晴野",
+      "role": "草莓分享小伙伴",
+      "outfit": "薄荷绿泡泡连体短裤、草莓形莓红前襟与奶油扇贝领、草编软帽配莓红缎带、莓红奶油玛丽珍鞋",
+      "prop": "双爪托稳一盒有透明卡扣盖的草莓盒，保持一条橘色尾巴"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "檬檬补给",
+      "role": "柠檬水小伙伴",
+      "outfit": "蜂蜜黄短袖连体灯笼裤、奶油白方形大翻领、鼠尾草绿宽腰带、奶油绿圆头布鞋，双耳完整露出",
+      "prop": "一爪握壶把、一爪托底，拿稳一只浅蓝盖透明柠檬水壶"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花影餐垫",
+      "role": "餐垫小伙伴",
+      "outfit": "淡紫短款双排扣蓬摆夹克、奶油白扇贝领、鹅黄百褶阔腿裙裤、蜜桃色编织耳边发结、白紫双带布鞋",
+      "prop": "双爪托住一卷奶油黄格纹野餐垫，薄荷色绑带固定"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "晴野快门",
+      "role": "拍照小伙伴",
+      "outfit": "湖蓝斜襟宽袖短罩衫、奶油色高腰阔腿七分裤、珊瑚色小贝雷帽、橘蓝圆头布鞋",
+      "prop": "双爪在腹前拿稳一台奶油黄小相机，只有一条松垂的短腕带"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃香便当",
+      "role": "便当小伙伴",
+      "outfit": "杏桃色斜裁层叠棉布连衣裙、薄荷花瓣领、淡黄灯笼短袖、奶油色小花发结、奶油绿玛丽珍鞋",
+      "prop": "双爪托稳一只薄荷绿透明盖小便当盒，里面有两块三角三明治；双耳自然协调"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹风纳凉",
+      "role": "微风小伙伴",
+      "outfit": "奶油白交叠叶片剪裁短马甲、浅青绿短袖内搭、柿橙色宽腿短裤、奶油黄细发带小叶结、橘绿圆头布鞋",
+      "prop": "一只带竹叶纹的奶油色小团扇，一爪握竹柄、一爪轻托扇面下沿；双侧完整黑眼圈"
+    }
+  ],
+  "prompt": "Use case: identity-preserve.\nAsset type: WEEKEND PICNIC FRIENDS outfit concept board, FULL WARDROBE REDESIGN V2.\nImage1 is the current V1 board. User finds the clothing too similar to previous collections. Redesign ALL SEVEN outfits with genuinely DISTINCT GARMENT CONSTRUCTION, silhouettes and headwear. This is a substantial wardrobe redesign, not a palette change or small accessory addition.\nLOCK the SAME animal faces, plush proportions, watercolor style, exact seven identities/order, natural hand-supported PICNIC PROPS, complete full-body spacing, warm paper background, banner/nameplates and readable Chinese. Keep all SAME props: duck closed wickerbasket, cat closed strawberrybox, bear lidded lemonadepitcher, rabbit rolled picnicmat, dog yellowcamera with short dangling wristloop, pig closed sandwichlunchbox, panda small bamboo-leaf handfan. Props remain below faces with both attached paws visible.\nCHANGE clothing, footwear and headwear to a cheerful LIGHT RETRO BOTANICAL PICNIC capsule: soft cotton/linen, petal/scallop collars, softly gathered balloon shapes, curved leaf-cut panels, wrap-front seams and airy culottes. Each animal has ONE clear unique garment shape, not merely a printed badge. Bright fresh sunny colors and fine fabric detailing. Keep these wearable cozy children's outing clothes, NOT giant food costumes, flower mascots, fairy/princess gowns or extravagant special-event outfits. No denim, gingham shirts, cargo shorts, bib overalls, pinafore dresses, zip hoodies, shop aprons, uniforms or generic T-shirt/shorts combinations in this redesigned collection. Props can retain their original gingham cloth; clothing changes completely.\n\nTOP ROW:\n1. 小鸭阿鸭: Same yellowduck/orangebill and both yellowwings holding original closed basket. Replace strawboater/blueginghamshirt/chinos with IVORY loose gathered BLOUSE with SHORT WIDE sleeves and a distinctive GOLDEN-YELLOW SUNFLOWER-PETAL COLLAR lying flat over shoulders, face completely unobstructed. SAGE-GREEN HIGH-WAIST BALLOON SHORTS with a soft gathered hem, no bib or straps. Tiny RUST-CORAL knotted HEADSCARF across top of head instead of strawhat. Ivory/orange rounded cloth shoes, original two duckfeet housed naturally. Petal collar is real stitched cotton collar, not a huge sunflower around face or full flower costume.\n2. 小猫奶糖: Same orangetabby face/stripes, TWO ears, EXACTLY ONE connected orangetail. Replace pink pinafore and mintblouse with ONE MINT-GREEN SHORT-SLEEVED PUFF ROMPER: fitted soft upper bodice, gently gathered bloomer-short legs with scalloped hem, CREAM scalloped Peter-Pan collar and a BERRY-RED STRAWBERRY-SHAPED curved front placket inset sewn into bodice. No bib/shoulderstraps or skirt. Small soft STRAW CLOCHE/BONNET with BERRY ribbon, both ears still fully exposed. Berry/ivory rounded MaryJane shoes. Both original paws still naturally support SAME closed strawberrybox; neckline and romper-short shape visible above/below box.\n3. 小熊栗子: Same cinnamonbear/creammuzzle and TWO roundears exposed, holding SAME clear lidded lemonadepitcher (onepaw handle, other base). Replace mintzipjacket/yellowtee/cargoshorts with ONE HONEY-YELLOW SHORT-SLEEVE COTTON PLAY SUIT with a broad CREAM SQUARE SAILOR-LIKE COLLAR (no navy stripes), simple short buttonfront and a wide SAGE-GREEN soft WAIST SASH. Loose gathered BALLOON KNEE-LENGTH PANT LEGS, one-piece garment without bib/straps or cargo pockets. Cream/green rounded cloth shoes. No hat, no giant bow, no extra drinkcup.\n4. 小兔糯糯: Same ivoryrabbit/TWO complete tall ears and rolled picnicmat in BOTH original paws. Replace lavenderginghampinafore with a LAVENDER SHORT DOUBLE-BREASTED PEPLUM JACKET: rounded ivory buttons, short puff sleeves, CREAM SCALLOPED COLLAR, softly flared rounded peplum hem ending at hips. LEMON-YELLOW PLEATED WIDE-LEG CULOTTE SHORTS under jacket, clear TWO separate short legs rather than skirt, lemon socks and white/lavender double-strap cloth shoes. Small PEACH braided fabric knot at one ear base. Both ears/face/forearms fully visible, no bonnet covering ears, no cape.\n\nBOTTOM ROW:\n5. 小狗布丁: Same goldendog/creammuzzle/TWO longfloppyears with SAME yellowcamera held by bothpaws belowface. Replace coralraglantee/bluecargoshorts/creambuckethat with LAKE-BLUE SHORT WIDE-SLEEVE WRAP-FRONT BLOUSE: clearly DIAGONAL OVERLAPPING FRONT SEAM and two small coral fabric ties at one side, a soft ivory foldover collar. CREAM HIGH-WAIST WIDE-LEG CROPPED TROUSERS ending above ankles, not shorts or overalls. Small CORAL-RED soft BERET on crown between ears; entire long ears visible. Orange/blue rounded cloth shoes, NO jacket lapel/utility pockets or neckcamera strap.\n6. 小猪桃桃: Same pinkpig/originalsnout, TWO complete naturally balanced ears and SAME closed mintlunchbox/two sandwiches supported in bothpaws. Replace blueginghamshirt/orangebibs with PEACH/APRICOT LIGHT COTTON DAYDRESS: asymmetrical diagonal wrap-front bodice, MINT-GREEN PETAL COLLAR, pale-yellow SHORT BALLOON SLEEVES, an AIRY SCULPTED SCALLOP/PETAL-EDGE TWO-TIER SKIRT with contrasting apricot/cream curved panels (small practical picnic dress, no tulle/ballgown). Narrow headband with one small CREAM DAISY FABRIC KNOT BETWEEN ear bases, both pigears fully exposed. Cream/green MaryJane shoes/ivorysocks. No large red headbow or workwear.\n7. 熊猫竹竹: Same ivory/blackpanda, TWO fullblackears, BLACKpaws, TWO COMPLETE DARK oval EYEPATCHES enclosing BOTH openeyes. SAME single bamboo-leaf handfan held BELOW chin, onepaw handle/other bottomedge; fan never covers eyes/nose/mouth. Replace plain greenovershirt/lavendershorts with IVORY SHORT WRAP VEST made of TWO visibly OVERLAPPING CURVED LEAF-SHAPED FRONT PANELS, green piping and small side fabric knot, worn over light AQUA/MINT short-sleeve tee. PERSIMMON-ORANGE WIDE-LEG SHORTS with soft pleats and curved hems, no cargo pockets. Slim cream-yellow fabric HEADBAND with tiny flat LEAF KNOT BETWEEN blackears, no earcovering. Orange/green rounded cloth shoes. Keep panda face contrast and full dark patches; no glasses/wink.\n\nComposition/text: Keep EXACT seven-figure 4top/3bottom arrangement and same fullbody comfortable front-facing stance as Image1. BOTH attached paws and forearms and all footwear/props must remain clearly visible; no missing hands, no extra hands, no floating prop, all ears/headwear/tails inside canvas. Calm upright heads and both eyes open naturally, no excessive tilts. Use complete coherent newly dressed bodies, no disconnected head/body collage.\nTop banner EXACTLY “周末野餐团”. Top nameplates EXACTLY “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”. Bottom EXACTLY “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. No extra text, prices, logos, watermark, app UI or animationgrid. Landscape1536x1024 or larger3:2, warm finely painted watercolor texture, original faces/props/layout unchanged.",
+  "file": "周末野餐团-七位伙伴-服装设计V2.png",
+  "userFeedback": "感觉服装和别的有点雷同，不是很特别",
+  "direction": "轻复古植物野餐风，重点重做廓形、领口、剪裁与帽饰"
+}

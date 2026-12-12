@@ -1,0 +1,192 @@
+[
+  {
+    "key": "halloween",
+    "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-6460dacc-a506-4c26-b2bd-c2c79d20a3b3.png",
+    "target": "rewards/backgrounds/v1/halloween.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3135237,
+    "sha256": "331d384e3e494461d57db60e9eefdceda480da7273d2a93c49fd4210594d7ce6",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "classical-europe",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-c28378e9-479c-42a7-baf0-3d46da9c1b1b.png",
+    "target": "rewards/backgrounds/v1/classical-europe.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2863038,
+    "sha256": "27a307b445332db05eebbebc253d7eed9c9479b6132f04dbc9c2bd0a364feff2",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "wedding-flower",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-a06856e2-ecde-4957-8551-06735d6fe9f0.png",
+    "target": "rewards/backgrounds/v1/wedding-flower.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2681046,
+    "sha256": "5334d672989b7768f0352f4e4bcd4b213adfa30e40c44977e976aee723cc6245",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "fairytale",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-1eec0891-2ed0-4928-904d-5d11e5c890a7.png",
+    "target": "rewards/backgrounds/v1/fairytale.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2991433,
+    "sha256": "f4016cbb6e1c1d047777468b3246cf6dc88a5ee5ac9d4eff798c99955dbf0e59",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "modern-newyear",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-7b4c2b75-c716-496d-bab5-1a6761997de4.png",
+    "target": "rewards/backgrounds/v1/modern-newyear.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3033087,
+    "sha256": "e17566a327beaada0ab94aaa6499d7f3bd902967ec0d26bf777619d45388c936",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "christmas",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-28b3790e-d896-4136-82dc-1d9ab764b3e8.png",
+    "target": "rewards/backgrounds/v1/christmas.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2883186,
+    "sha256": "c628590302c7cb7c29aef7ece7e5925414116a7ad51fbdfe07d0ca94635dd326",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "dragonboat",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-4132c676-8d00-4c0e-8f40-8e87ab61dc40.png",
+    "target": "rewards/backgrounds/v1/dragonboat.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3023333,
+    "sha256": "a58117f184e762baa334fb24c75405a1672d991d4b873569e31ddf071f8a9cd6",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "birthday-garden",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-3247a197-5f23-4d2e-bfda-333c9e395ec3.png",
+    "target": "rewards/backgrounds/v1/birthday-garden.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2756912,
+    "sha256": "f874a6d47b6e8a60fbdb628d55d209da24e3eb7f740d92aaa128ef34ccbd7129",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "chef",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-bd14e916-029c-4c9e-a78a-609d6652a53d.png",
+    "target": "rewards/backgrounds/v1/chef.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2867133,
+    "sha256": "565533a07239206cd0f7529f2410203ae6a192e92d3971260b0e43bd9ad5902b",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "music",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-4847de98-6f44-417e-9401-8abb98ad6bb2.png",
+    "target": "rewards/backgrounds/v1/music.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2895253,
+    "sha256": "8334cd0db5562a04d0dcc222720910e78a52d6ac10ecd1d073ed7ab9dde825fb",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "garden",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-544461a6-2d55-4723-a3a2-935ed3688902.png",
+    "target": "rewards/backgrounds/v1/garden.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3371296,
+    "sha256": "f4875057b9b40f5ca4f19a129db5e8a76281470490d4fcfc3dfe34324001ba16",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "cpa-honor",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-e1f38976-ec4b-4f9d-bc93-9700bd473fa5.png",
+    "target": "rewards/backgrounds/v1/cpa-honor.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2796454,
+    "sha256": "e1a9ae5429d0676df65cb9c6d2eda9945584484bbd249f15fba96d7b8d818220",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "graduation",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-52b039fa-6043-4998-af09-4625416c0031.png",
+    "target": "rewards/backgrounds/v1/graduation.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2921792,
+    "sha256": "5236259fd5d11c2e2bcb67d94d5e2f4082a63c59192ac2e062472e075caf2a86",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "sunny-sports",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-fe6a0290-be6f-4986-a1ce-6a817ce7dfee.png",
+    "target": "rewards/backgrounds/v1/sunny-sports.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2776655,
+    "sha256": "fa802e77e8034076a7586afab664ae13746fcc0294339a63764068ca0fd89925",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "campus-friends",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-80f68e09-22fa-4afa-9b05-6b04c0d86f6b.png",
+    "target": "rewards/backgrounds/v1/campus-friends.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2797257,
+    "sha256": "75681d44f6f2724be681248365706e71dc9dbf6d18f1c6869f08516894db3213",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "rainy-walk",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-8e507ebb-906b-468e-97f5-87703b3a522a.png",
+    "target": "rewards/backgrounds/v1/rainy-walk.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3058626,
+    "sha256": "cb9cbca2a4b42fa980f696857e783fd0b13fd27d90193bacb4769f2c4015101c",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "city-shopkeepers",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-fadf1438-bd7a-484e-b93b-5ca795e59d68.png",
+    "target": "rewards/backgrounds/v1/city-shopkeepers.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3011039,
+    "sha256": "c0f81d2afa8068e0c4157e440de72c9f3053a74fd8aa078dd2015c0d3754edb9",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "midautumn",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-611549ff-88f7-4ac0-9e70-fdc821c60c05.png",
+    "target": "rewards/backgrounds/v1/midautumn.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 2948455,
+    "sha256": "06ac51872a4a86b06430ab21547184d648ef8818172295f64d73dd92a29254bd",
+    "tool": "built-in image_gen"
+  },
+  {
+    "key": "weekend-picnic",
+    "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-711c313e-d8a3-4fc8-8694-f48c96242ab5.png",
+    "target": "rewards/backgrounds/v1/weekend-picnic.png",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 3013834,
+    "sha256": "b7bc7ecab383120625f10f3c318d21fc313f47a84cc18236deab72d3d6f6b602",
+    "tool": "built-in image_gen"
+  }
+]

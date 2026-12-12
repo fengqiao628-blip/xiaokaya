@@ -1,0 +1,24 @@
+{
+  "mode": "内置 image_gen",
+  "version": 1,
+  "series": "城市小店员",
+  "file": "城市小店员-七位伙伴-服装设计V1.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-247cfa04-5c57-4be0-91c2-a61f655f2c66.png",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewedAt": "2026-12-04",
+  "reviewNotes": [
+    "七位伙伴与四上三下排版完整，标题与七个姓名正确",
+    "职业服装配色明亮，各有不同款式与职业道具",
+    "双爪均可见并与身体相连，道具在脸部下方且有握持支撑",
+    "七位鞋子完整，奶糖单尾，桃桃双耳协调，竹竹双侧黑眼圈完整"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V1.json",
+  "sha256": "f3860a161a50a3e523922040f5aaf02e95def38466a7fafdb8af522814d1cb3d",
+  "width": 1536,
+  "height": 1024
+}

@@ -1,0 +1,20 @@
+{
+  "sourceVersion": 1,
+  "seriesName": "端午安康",
+  "titles": {
+    "duck": "龙舟鼓手",
+    "cat": "艾香锦囊",
+    "bear": "粽叶小厨",
+    "rabbit": "艾叶安康",
+    "dog": "逐浪桨手",
+    "pig": "荷叶粽宝",
+    "panda": "竹香清茗"
+  },
+  "approvedAt": "2026-11-24T07:57:33.824Z",
+  "artApproved": true,
+  "price": 150,
+  "userInstruction": "预览确认，将这个端午主题套装取名并上架商城，价格为150一套",
+  "sourceManifestSha256": "1bdafe3d3cffd8c0cc538630a4c037cdddfacbea3825f88f8e325867c7939824",
+  "preserveApprovedTimings": true,
+  "preservePandaEyePatches": true
+}

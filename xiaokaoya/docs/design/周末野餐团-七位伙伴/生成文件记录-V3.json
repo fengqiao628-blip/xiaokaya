@@ -1,0 +1,25 @@
+{
+  "mode": "内置 image_gen",
+  "version": 3,
+  "series": "周末野餐团",
+  "file": "周末野餐团-七位伙伴-服装设计V3.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-591aeb10-7910-4fba-b645-78c042612012.png",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewedAt": "2026-12-04",
+  "userFeedback": "野餐完全可以风格各异哇，不用这么统一的风格",
+  "reviewNotes": [
+    "七位分别采用海岛度假、法式甜美、轻机能户外、网球运动、英伦复古摄影、田园波西米亚、明快街头风，服装剪裁和搭配各自独立",
+    "保留野餐篮、草莓盒、柠檬水壶、餐垫、相机、便当盒和团扇，以道具串联野餐主题",
+    "七位双爪与前臂相连，道具有握持支撑，完整鞋子可见",
+    "奶糖保持单条尾巴，桃桃两耳自然可见，竹竹双眼睁开且两侧黑眼圈完整"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V3.json",
+  "sha256": "c1e3e3e5b432728a3d52a4929d8ea02b093aca535554baa2b672e0f78515e2e5",
+  "width": 1536,
+  "height": 1024
+}

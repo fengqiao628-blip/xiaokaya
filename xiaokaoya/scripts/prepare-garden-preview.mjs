@@ -1,0 +1,20 @@
+import fs from 'node:fs'
+import path from 'node:path'
+const root=path.resolve(import.meta.dirname,'..')
+const get=f=>fs.readFileSync(path.join(root,f),'utf8')
+const save=(f,s)=>{const file=path.join(root,f);if(fs.existsSync(file))throw Error('Refuse overwrite '+f);fs.writeFileSync(file,s)}
+const config=JSON.parse(get('docs/design/花间小园丁-七位伙伴/动作配置与提示词.json'))
+const brand=s=>s.replaceAll('厨师主题-七位伙伴','花间小园丁-七位伙伴').replaceAll('缤纷小厨房','花间小园丁').replaceAll('chef','garden').replaceAll('Chef','Garden').replaceAll('CHEF','GARDEN').replaceAll('厨具','园艺工具').replaceAll('厨师','园丁').replaceAll('厨艺','园艺')
+fs.mkdirSync(path.join(root,'.runtime/garden-v1'),{recursive:true})
+fs.mkdirSync(path.join(root,'docs/design/花间小园丁-七位伙伴/assets'),{recursive:true})
+let builder=brand(get('scripts/build-chef-preview.mjs'))
+builder=builder.replace(/const homeDescriptions = \{[\s\S]*?\n\}/,'const homeDescriptions = '+JSON.stringify(Object.fromEntries(config.characters.map(c=>[c.id,c.home])),null,2))
+builder=builder.replace('idle: Array(8).fill(300)','idle: Array(8).fill(450)').replace('celebrate: Array(8).fill(350)','celebrate: Array(8).fill(380)').replace('[350, 350, 380, 420, 400, 360, 340, 460]','[450, 450, 450, 450, 450, 450, 400, 500]')
+save('scripts/build-garden-preview.mjs',builder)
+save('scripts/art-preview/garden.html',brand(get('scripts/art-preview/chef.html')))
+save('scripts/check-garden-preview.mjs',brand(get('scripts/check-chef-preview.mjs')))
+save('scripts/check-garden-performance.mjs',brand(get('scripts/check-chef-performance.mjs')))
+save('scripts/render-garden-overview.mjs',brand(get('scripts/render-chef-overview.mjs')))
+save('scripts/serve-garden-preview.mjs',brand(get('scripts/serve-chef-preview.mjs')))
+save('scripts/save-garden-sources.mjs',brand(get('scripts/save-chef-sources.mjs')))
+console.log(JSON.stringify({prepared:true,characters:7,loopPositions:252,studyEntryPositions:56,quietRest:true}))

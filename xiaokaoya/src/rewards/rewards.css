@@ -1,3 +1,71 @@
+.reward-graduation-heading {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.reward-graduation-heading strong {
+  color: var(--green);
+  font-size: 15px;
+}
+.tax-graduation-gift progress,
+.cpa-honor-gift progress {
+  width: 100%;
+  height: 9px;
+  accent-color: var(--green);
+  margin: 6px 0;
+}
+.reward-graduation-subjects {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 20px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.reward-graduation-subjects [data-passed='true'] {
+  color: var(--green);
+}
+.reward-graduation-outfits {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+.reward-graduation-outfits figure {
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+.reward-graduation-outfits .companion-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+}
+.reward-graduation-outfits figcaption {
+  font-size: 13px;
+  line-height: 1.8;
+}
+.reward-graduation-outfits small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+}
+@media (max-width: 900px) {
+  .reward-graduation-outfits {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (max-width: 500px) {
+  .reward-graduation-outfits {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
 .reward-memory-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

@@ -1,0 +1,26 @@
+{
+  "approvedAt": "2026-12-12",
+  "userApproval": "直接上架商城吧，150一套，顺便做一个适配此套装的背景，80一个背景",
+  "seriesName": "锦绣明风",
+  "artApproved": true,
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userPreviewApproval": false,
+  "sourceManifestSha256": "51604999ff1d7bf336c9fb55dc5404189b0e4af7e43605d2f6bb1818dd0f2b72",
+  "outfitPriceEach": 150,
+  "backgroundPrice": 80,
+  "titles": {
+    "duck": "晴蓝锦扇",
+    "cat": "海棠绮绣",
+    "bear": "青竹文澜",
+    "rabbit": "铃兰紫绡",
+    "dog": "橙锦逐风",
+    "pig": "榴花绣语",
+    "panda": "玉笛竹风"
+  },
+  "backgroundName": "晴锦书院",
+  "backgroundSha256": "bb589eabe1f85ee7fe185ef174fbfba5715dcf6e66939caeeaf802c14fddde30",
+  "sourcePixelsModified": false,
+  "published": true,
+  "installedVersion": "0.10.35.0",
+  "publicationVerification": ".runtime/update-0.10.35/release-complete.json"
+}

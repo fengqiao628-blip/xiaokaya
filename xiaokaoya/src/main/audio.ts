@@ -2,10 +2,13 @@ import { readFile } from 'node:fs/promises'
 
 /** Finite, byte-addressable local audio; file paths must already pass resolveAppFile. */
 export async function serveWave(file: string, request: Request): Promise<Response> {
+  return serveAudio(file,request,'audio/wav')
+}
+export async function serveAudio(file: string, request: Request, type: string): Promise<Response> {
   const bytes = await readFile(file),
     total = bytes.length
   const headers = new Headers({
-    'Content-Type': 'audio/wav',
+    'Content-Type': type,
     'Accept-Ranges': 'bytes',
     'Cache-Control': 'no-store',
     'X-Content-Type-Options': 'nosniff',

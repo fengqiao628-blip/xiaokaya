@@ -1,0 +1,101 @@
+{
+  "theme": "敦煌流彩",
+  "version": 1,
+  "status": "costume-concept-review",
+  "draft": true,
+  "published": true,
+  "artApproved": true,
+  "price": 150,
+  "mode": "built-in imagegen",
+  "intent": "edit the identity reference board; replace all clothing and props with Dunhuang-inspired fantasy costumes",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-9383387c-6977-4e29-aac2-f387800772da.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\敦煌流彩-七位伙伴\\敦煌流彩-七位伙伴-服装设计V1.png",
+  "sha256": "e773e87378c9e5df7fd6ca123e0ff524a793c3ae66157765829e7e5d323775c3",
+  "referenceImages": [
+    {
+      "path": "参考-现代新年.png",
+      "role": "七位伙伴脸部、毛色、动物身体比例与四上三下版式；全部冬季服装及道具替换"
+    }
+  ],
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "title": "赤霞鼓韵",
+      "outfit": "杏金短披衫、朱砂红宽软舞裤、孔雀蓝镶金宽腰带、金色额链与小羽形饰物、蓝金翘头软靴",
+      "props": "系稳的小腰鼓与两支短鼓槌"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "title": "飞弦绮梦",
+      "outfit": "青碧覆身舞衣、珊瑚与杏金不对称层叠长裙、细珠肩链和腰链、浅碧飘带、珠花额饰与绣鞋；一条橘色尾巴",
+      "props": "小琵琶，琴弦正面朝外"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "title": "天籁箜篌",
+      "outfit": "深紫斜领锦衣、石绿斜肩织绣披挂、杏金护腕、奶油宽裤、青绿软靴、绿松石金箍",
+      "props": "小巧木制箜篌，双爪分别托底与触弦"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "title": "月华莲舞",
+      "outfit": "浅紫覆身短衣、奶油金莲瓣束腰、天青与玫瑰粉交错莲瓣裙、轻薄月白飘带、珠链小月牙额饰、粉金绣鞋",
+      "props": "一朵长梗粉莲花"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "title": "丝路驼铃",
+      "outfit": "暖橘胡风短夹衣、青绿窄肩披帛、石青束脚裤、金色串珠腰链、橘蓝缠布软巾帽、棕金软靴",
+      "props": "短皮带系着的两枚小铜驼铃"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "title": "丹青流彩",
+      "outfit": "珊瑚短上衣、杏粉宽软舞裤、石青不对称垂裙片、金珠腰链、花瓣珠链额饰、杏金绣鞋",
+      "props": "有三格颜色的小漆绘盘和短画笔，笔尖接触朝上的绘盘正面"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "title": "青莲守光",
+      "outfit": "石青斜襟披衣、月白宽软绸裤、翠绿玉腰封、金色肩帛、金镶绿石额饰、青金软靴；黑耳黑爪与完整黑眼圈",
+      "props": "双爪托稳的小莲花形罩灯"
+    }
+  ],
+  "prompt": "Use case: precise-object-edit / identity-preserve\nAsset type: a polished seven-character wardrobe concept sheet for a cozy animal study companion app.\nPrimary request: Replace ALL the modern New Year outfits in Image1 with a new ornate, vividly colored fantasy collection inspired by DUNHUANG MURAL MUSIC, DANCE AND SILK ROAD COSTUME, titled exactly \"敦煌流彩\". Preserve the seven established cute animal identities and proportions. The new clothes must have distinctly Dunhuang flowing silk, jewel chains, lotus-petal/geometric borders and asymmetric draping, rather than another matching set of round-collar Tang garden robes.\nInput image: Image1 is the PRIMARY EDIT TARGET for the seven animal faces, fur, chubby short bodies, four-top/three-bottom layout and watercolor drawing style ONLY. Replace winter garments, modern hats and all props completely.\nComposition: landscape 1536x1024 or larger. Exactly SEVEN full-body animals, FOUR in the top row (duck, cat, bear, rabbit) and THREE in the lower row (dog, pig, panda), evenly spaced, entire headwear, ears, hands, silk ribbons, props and shoes visible. Similar visual scale. No extra characters. Light warm ivory paper background, a few restrained fine gold cloud/lotus-petal border accents, ample clean separation. Main focus is clothing. No scenic backdrop, no temple or cave behind them.\nStyle: charming plush children's-book watercolor with fine colored-pencil details and warm delicate outlines. Soft furry cheeks, round natural expressive eyes, blush, tiny friendly smiles. Ornate yet clear clothing, flat cute animal chests and fully fabric-covered torsos, no human anatomy or adult figure proportions. Rich luminous azurite blue, malachite green, coral, apricot gold, pale lilac, ivory and small turquoise jewels. Fresh and bright, not faded muddy brown, not all the same colors. Gold detailing should be painted embroidery/jewelry, not a heavy glowing outline.\nExact heading: \"敦煌流彩\". Exact plaques under matching animals: \"小鸭阿鸭\", \"小猫奶糖\", \"小熊栗子\", \"小兔糯糯\", \"小狗布丁\", \"小猪桃桃\", \"熊猫竹竹\". No other text.\n1 TOP LEFT YELLOW DUCK BOY 阿鸭: same golden-yellow duck face, orange bill. Short apricot-gold draped shoulder jacket with fine beaded borders over a covered ivory chest panel, vermilion loose silk dance trousers, broad peacock-blue/gold woven waist sash and TWO deep blue/gold slightly curled-toe soft ankle boots. Small delicate gold forehead chain with a modest feather-shaped ornament, no official hat, no winter cap, no human hair. A SMALL waist drum secured with a real sash at belly, drumhead visible and not hiding entire clothes. Exactly two wing-paws clearly grip two short drumsticks poised naturally near the drumhead; connected elbows and relaxed balanced pose.\n2 TOP SECOND ORANGE TABBY CAT GIRL 奶糖: same orange kitten with forehead stripes, cream muzzle, two triangular ears and EXACTLY ONE orange tail. Rich celadon/peacock-teal fully covering dance bodice with short soft sleeves, asymmetric layered flowing skirt of coral and pale apricot-gold panels, tiny pearl shoulder chains, fine gold hip chain, pale AQUA silk ribbons gently draped from forearms with only two simple soft curves. Jewel-and-pearl forehead ornament between natural ears, no human hair/wig, gold-edged embroidered slippers. Holds ONE small pear-shaped PIPA diagonally against body: one paw grips neck below tuning pegs, other paw lightly touches the visible strings on the FRONT soundboard. Strings and soundboard face viewer; no hand or strings on instrument back. Comfortable wrists, instrument does not cover face. Her ONE orange tail stays visually distinct from the AQUA fabric ribbons.\n3 TOP THIRD CINNAMON BROWN BEAR BOY 栗子: same round-eared warm brown bear and cream muzzle. Plum-violet asymmetrically crossed embroidered tunic, a malachite-green woven diagonal shoulder drape, apricot-gold wrist trim, cream loose trousers and soft jade-green boots. A modest gold forehead band with one small turquoise stone, bear ears entirely visible. Holds ONE small wooden angular konghou-style harp beside lower chest, with a curved wooden arm and a neat set of clearly connected strings. One paw securely supports its base, other gently rests on FRONT strings. Harp small enough to show tunic and waist, no huge floor harp, no extra arms.\n4 TOP RIGHT IVORY RABBIT GIRL 糯糯: same white rabbit with two long upright pink-lined ears. Pale-lilac covering short blouse, cream-gold lotus-petal waist wrap, layered long lotus-petal skirt of soft sky-blue and rose-pink overlapping panels, a light moon-white silk ribbon around forearms with two elegant restrained tails. Delicate pearl-chain forehead jewel with a TINY crescent between ear bases, no halo or huge crown, no human hair. Pink/gold embroidered shoes. One small paw clearly holds the stem of ONE graceful pink lotus flower beside chest, the other gently supports the lower stem; naturally bent wrists. Two matching happy CLOSED crescent eyes, serene sweet smile, no wink.\n5 BOTTOM LEFT GOLDEN FLOPPY-EARED DOG BOY 布丁: same tan puppy, cream muzzle, TWO long floppy brown ears. Warm orange Silk Road-inspired short wrap jacket with turquoise woven edging, narrow jade shoulder silk drape, AZURITE-BLUE gathered ankle trousers, gold beaded belt and caramel/gold soft boots. Small soft orange/blue wrapped-cloth travel cap with both long ears hanging naturally outside. No aviator goggles, Western cap or hoodie. Holds a SHORT leather loop threaded through TWO small brass camel bells: one paw securely grips loop and other lightly steadies bell body. Both bells physically attached to same loop, no floating ornaments, no third ear. Quiet adventurous smile.\n6 BOTTOM CENTER PINK PIG GIRL 桃桃: same round pink piglet and round snout, TWO coherent natural triangular pink ears of consistent anatomy and size. Coral-red short-sleeved embroidered top, pale apricot-pink LOOSE SILK DANCE TROUSERS, one long ASYMMETRIC AZURITE-BLUE draped skirt-panel over one hip, fine gold waist chain and delicate lotus-petal/pearl forehead ornament. Apricot-gold embroidered slippers. This trousers-plus-side-panel silhouette must be clearly different from both girls' long skirts. No red beret and no apron. One paw supports a SMALL red-brown lacquer painting tray with THREE tiny inset paint wells (turquoise, vermilion, gold), tray top tilted slightly UP toward viewer. Other paw holds ONE short brush whose tip lightly touches the VISIBLE UPWARD FRONT painting surface/well, never the back of the tray. Both hands stay connected to sleeves and below face. Cheerful artist expression.\n7 BOTTOM RIGHT BLACK/WHITE PANDA BOY 竹竹: same white panda with TWO complete dark black-brown oval FUR EYE PATCHES, black round ears and black paws. Both eyes OPEN naturally INSIDE the two permanent dark patches. Azurite-blue draped cross-front shoulder robe, moon-white wide soft silk trousers, broad jade-green waist sash, gold shoulder silk and small green-stone/gold forehead ornament between ears. Blue/gold embroidered soft boots. Both BLACK paws securely support ONE small LOTUS-SHAPED COVERED LANTERN at waist: layered celadon lotus-petal base, tiny brass-framed cream glass lantern center with soft warm candle light. Small contained light, no glow hiding hands or face. Both paws visible under base, no floating lamp. Do not paint over, lighten or omit either black eye patch; these permanent fur markings remain even around closed eyes in any future animation.\nDesign invariants: seven DIFFERENT elegant silhouettes and accessory designs, individually balanced colors, lavish but wearable full animal outfits with clear paw openings. No identical seven robes. No modern New Year clothes/props, no reused garden fans/scrolls/fish lanterns/tea sets, no Qing official hats, no dragon emblems, no giant crowns, no human hair, no exposed human chest, no exaggerated flying/backbend pose. All seven stand grounded in comfortable natural poses, no floating characters or forced raised arms. Exactly two paws and two legs per animal. Entire shoes visible, duck wears boots. Silk ribbons must not hide hands, resemble extra animal tails, cross neighboring characters or twist into impossible loops. Fine borders, lotus-petal medallions and pearl-roundel patterns instead of dense floral bouquets. Preserve natural faces and paired eyes, avoid wink and head/body mismatch. A complete beautiful wardrobe board, no watermarks or UI.",
+  "futureMotionConstraints": [
+    "沿用确认后的服装、纹样、珠链、飘带和手持道具",
+    "手部与道具接触要连续；乐器琴弦正面、画笔与绘盘朝上的正面关系明确",
+    "学习先放稳乐器或道具，再双爪扶书并连贯完成翻页、抚平与收手",
+    "学习、休息、结束头部保持自然稳定，避免过度转头或低头",
+    "奶糖只有一条橘色尾巴，青碧飘带不得误画为第二条尾巴",
+    "竹竹无论睁眼、眨眼、闭眼、笑眼均保留两个完整黑眼圈",
+    "休息时双眼一致闭合，保留自然微表情"
+  ],
+  "visualReview": {
+    "reviewer": "当前主代理",
+    "independent": false,
+    "characters": 7,
+    "allNamesCorrect": true,
+    "fullFiguresAndShoesVisible": true,
+    "individualSilhouettes": true,
+    "allSevenPropsPresent": true,
+    "attachedHands": true,
+    "catOneTail": true,
+    "pandaBothEyePatches": true,
+    "pipaStringsAndPaintingSurfaceVisible": true,
+    "sourcePixelsModified": false
+  },
+  "approvedAt": "2026-12-10",
+  "userApproval": "没问题，根据图片的形象和服装为7位小伙伴设计主页，学习，休息，结束的动态动作",
+  "fourStatePreview": "动态预览.html",
+  "animationApprovalPending": false,
+  "installedVersion": "0.10.33.0",
+  "publicationApproval": "商城上架确认-V1.json"
+}

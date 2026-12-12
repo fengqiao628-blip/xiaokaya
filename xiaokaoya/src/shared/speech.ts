@@ -10,6 +10,7 @@ export interface SpeechRequest {
   key: string
 }
 export interface SpeechBridge {
+  isSpeaking?(): Promise<boolean>
   claimStartupGreeting(): Promise<boolean>
   canPlay?(): Promise<boolean>
   onCancel?(listener: () => void): () => void

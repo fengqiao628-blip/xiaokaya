@@ -1,0 +1,70 @@
+{
+  "characters": 7,
+  "states": 28,
+  "sourceAtlases": 14,
+  "drawnSourcePoses": 308,
+  "loopPositions": 280,
+  "entryPositions": 56,
+  "published": false,
+  "price": null,
+  "formalCatalogSha256": "5356dce67ddf2eed732b74620373b3fe23d03e35f034b55c279df381b2e2787e",
+  "sourcePixelsModified": false,
+  "assets": [
+    {
+      "path": "assets/duck-base-v1.png",
+      "sha256": "5cb015c63f2a6b98d4360d4725e3058cd15061c9c180455a89e9ed8931785b13"
+    },
+    {
+      "path": "assets/duck-study-v1.png",
+      "sha256": "97dbee278ff88bbcdbcc103fb6d4747b0ec0732c700faa961d2a1143356ba53b"
+    },
+    {
+      "path": "assets/cat-base-v2.png",
+      "sha256": "869ceb532d3448e1eac99b0b49786e180e70f124a54161f7af1dc46cc2f73728"
+    },
+    {
+      "path": "assets/cat-study-v1.png",
+      "sha256": "a53c9125ca74a5d6304174ec37b696e9a4c97a4d1185f37bf7bfb9c4f9da93ce"
+    },
+    {
+      "path": "assets/bear-base-v1.png",
+      "sha256": "5dde06b3d1a2d8959a8bc252caec47076b73cf09251804f4ae0ce13cb49a5eed"
+    },
+    {
+      "path": "assets/bear-study-v1.png",
+      "sha256": "0571caf224597817b1a815b522a7a27bf83b1bf1939235b5cc0a4887a5327ff5"
+    },
+    {
+      "path": "assets/rabbit-base-v1.png",
+      "sha256": "2ead22c383752e2fafd8933f80bb46f4661a602fd5a2d21bbc3f1084a51c3c65"
+    },
+    {
+      "path": "assets/rabbit-study-v2.png",
+      "sha256": "4993eed928c1e791ad793ef4763df54ab42012b430f27161a59c2d13afe119b1"
+    },
+    {
+      "path": "assets/dog-base-v1.png",
+      "sha256": "4cf1e0ab9d370b4716e006e8db8d6a2be27f778db2d1601ef958799e69c89696"
+    },
+    {
+      "path": "assets/dog-study-v1.png",
+      "sha256": "4545e8f849017bacf4ac66f30231818b21ed1f10ac8be85a664c248804b236ce"
+    },
+    {
+      "path": "assets/pig-base-v1.png",
+      "sha256": "7e8419957678a1aad11de3145ebb05c0bb8b5fba1b66f5d3fd51110a58f285e4"
+    },
+    {
+      "path": "assets/pig-study-v2.png",
+      "sha256": "d1c48f2d3edf0dbd4a6cd99aa51c895d157561751943d03589362fb0f3a0ff64"
+    },
+    {
+      "path": "assets/panda-base-v2.png",
+      "sha256": "9dad8caa14726ac6d4ab1941dab11362b181ccc7fe1d83d795a235ee3739a5bd"
+    },
+    {
+      "path": "assets/panda-study-v1.png",
+      "sha256": "bbe5b7c28c0e44079c164bd3e13c153e718e7298e6c88793c5170c789202530d"
+    }
+  ]
+}

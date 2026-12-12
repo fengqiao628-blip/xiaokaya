@@ -1,0 +1,69 @@
+{
+  "characters": 7,
+  "states": 28,
+  "frames": 252,
+  "introductoryFrames": 56,
+  "studyFramesPerCharacter": 12,
+  "published": false,
+  "price": null,
+  "sourcePixelsModified": false,
+  "formalCatalogSha256": "eb929d2a71776bf3a13fb3cfc8b385f7327b7b4208c88dfe4c7d7683385c702a",
+  "assets": [
+    {
+      "path": "assets/duck-base-boots-v6-alpha.png",
+      "sha256": "46c63e0ab86aa6112b52a2d779a38b61e4d2974225f553627976ea717271f959"
+    },
+    {
+      "path": "assets/duck-study-boots-v6-alpha.png",
+      "sha256": "81d7bc23d90da4d22e2087e401070f76c16be7b46bf2f679d339f9d180cbefe4"
+    },
+    {
+      "path": "assets/cat-base-neutral-v3.png",
+      "sha256": "6e6ab1d2297598883c6f24d2de1792780b33974b9eac1ab7447a0df90207057c"
+    },
+    {
+      "path": "assets/cat-study-neutral-v3.png",
+      "sha256": "3285316c01c57594e16932e23e7beebe8b77614979fc7d2670ccf54755dcd819"
+    },
+    {
+      "path": "assets/bear-base-neutral-v3.png",
+      "sha256": "d7edbfe4ff10fb474c3f62ddbc806660ba86574c140a79aa01605dec006229b6"
+    },
+    {
+      "path": "assets/bear-study-neutral-v3.png",
+      "sha256": "d5840eb4a50e8eb0d237ed13fe7a7febe4bfa38525c43b30ec11c6869294eb85"
+    },
+    {
+      "path": "assets/rabbit-base-coherent-v5.png",
+      "sha256": "e99ed935f5f525e0b79d66484aff4812640d6ca54fd69ed4673833133144576a"
+    },
+    {
+      "path": "assets/rabbit-study-coherent-v5-entry.png",
+      "sha256": "7748edd690a3f6e9f13540a805cf5bb274b75512d13fba07233a39d00b97d700"
+    },
+    {
+      "path": "assets/dog-base-coherent-v5-alpha.png",
+      "sha256": "959a926e4bcb4789360509ee414af5949f856673e4361bc78eb365b674a5e5e0"
+    },
+    {
+      "path": "assets/dog-study-coherent-v5-entry.png",
+      "sha256": "56659c5e476c0e8fda59be9f03a617b8377a8bfefb12cf2c73c6beb7a241b84c"
+    },
+    {
+      "path": "assets/pig-base-neutral-v3.png",
+      "sha256": "47438bed48ae4bb4d4ea21622f16ea617b3be5efd6278f74f4fada19599bb6c6"
+    },
+    {
+      "path": "assets/pig-study-neutral-v3.png",
+      "sha256": "dc1bd6b3e12eeb155409bfe2075c789a91eac5a79738b404562c62f2c1a575c8"
+    },
+    {
+      "path": "assets/panda-base-neutral-v3.png",
+      "sha256": "fa9c4c6f660ef5aea22279d29ddf6eadeffa47d30b8727008c287c38e0ffef0c"
+    },
+    {
+      "path": "assets/panda-study-neutral-v3.png",
+      "sha256": "ac39c94351be2e12c36e3f8c75b04975919cd22394bb0f1f8a06db5e40608c72"
+    }
+  ]
+}

@@ -76,6 +76,7 @@ import { WinterLandscape } from '../../appearance/WinterScenery'
 import { SPRING_PREVIEW_LABEL, SPRING_PREVIEW_ID } from '../../appearance/preview'
 import { RewardsWorkspace } from '../../rewards/RewardsWorkspace'
 import { useRewardBackground, RewardHomeBackground } from '../../rewards/RewardArt'
+import { MusicMini } from '../../companions/MusicControls'
 
 const workspacePages = {
   overview: { label: '学习总览', title: '学习总览' },
@@ -638,6 +639,7 @@ function Dashboard() {
                     <button className="text-button" onClick={() => navigate('quotes')}>
                       打开励志语库
                     </button>
+                    <MusicMini />
                   </div>
                   {nextTask && !workingFocus && (
                     <div className="hero-study-entry">

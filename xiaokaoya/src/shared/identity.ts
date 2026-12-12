@@ -19,6 +19,8 @@ export interface DesktopInfo {
 }
 
 export interface DesktopBridge {
+  memories?: { exportImage(content: string, name: string): Promise<import('./backup-bridge').SavedFile | null> }
+  music?: import('./music').MusicBridge
   visibility?: {
     isVisible(): Promise<boolean>
     listen(listener: (visible: boolean) => void): () => void

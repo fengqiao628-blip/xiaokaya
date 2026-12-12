@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "seriesName": "晴日运动会",
+  "file": "晴日运动会-七位伙伴-服装设计V1.png",
+  "generatedWith": "built-in image_gen",
+  "sha256": "747cbf0f7639f90fdcb2e32a5bd71448855ec453560ea0e5cdada87b5ff46ed2",
+  "width": 1536,
+  "height": 1024,
+  "sourcePixelsModifiedByCode": false,
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "plannedPrice": 100,
+  "promptFile": "设计配置与完整提示词-V1.json",
+  "visualReview": {
+    "reviewer": "主代理",
+    "independent": false,
+    "passed": true,
+    "checks": [
+      "七位角色齐全，四上三下，名字牌及标题核对无误",
+      "七套款式、配色与运动项目可辨，全部穿运动鞋",
+      "道具完整，手部握持自然，头身协调；奶糖一条尾巴，竹竹双眼睁开且两侧眼圈完整",
+      "糯糯为双眼一致的弯弯笑眼；跳绳连接两个手柄，桃桃彩带连接体操棒，布丁滑板有地面支撑"
+    ],
+    "scope": "静态服装概念图目视检查"
+  }
+}

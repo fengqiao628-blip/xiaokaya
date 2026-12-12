@@ -1,0 +1,26 @@
+{
+  "approvedAt": "2026-12-11",
+  "userApproval": "费用为150一套，再配一个搭配的背景上架程序商城",
+  "seriesName": "敦煌流彩",
+  "artApproved": true,
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userPreviewApproval": false,
+  "sourceManifestSha256": "99593b924272ff97ac96c01d3d107e0eadafcce5d481e52d095265797dcc1403",
+  "outfitPriceEach": 150,
+  "backgroundPrice": 80,
+  "titles": {
+    "duck": "赤霞鼓韵",
+    "cat": "飞弦绮梦",
+    "bear": "天籁箜篌",
+    "rabbit": "月华莲舞",
+    "dog": "丝路驼铃",
+    "pig": "丹青流彩",
+    "panda": "青莲守光"
+  },
+  "backgroundName": "流彩月泉台",
+  "backgroundSha256": "86031a715cbe185c93085406b06efc709a8dfb216c3339ae1241f026242e82f4",
+  "sourcePixelsModified": false,
+  "published": true,
+  "installedVersion": "0.10.33.0",
+  "publicationVerification": ".runtime/update-0.10.33/release-complete.json"
+}

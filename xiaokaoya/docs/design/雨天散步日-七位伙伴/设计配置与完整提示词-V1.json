@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "seriesName": "雨天散步日",
+  "purpose": "七位伙伴雨天散步服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "plannedPrice": 100,
+  "generatedWith": "built-in image_gen",
+  "referenceImage": "C:/Users/ADMIN/Desktop/服装素材/现代新年.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴黄听雨",
+      "outfit": "明黄经典雨衣、湖蓝内衬与纽扣、薄荷绿圆头雨靴",
+      "prop": "天空蓝与奶油白拼色小雨伞"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "紫铃雨滴",
+      "outfit": "浅紫半透明雨披、奶油白波浪边连衣裙、莓粉短雨靴",
+      "prop": "带紫色细边的透明小雨伞"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "海盐雨信",
+      "outfit": "青蓝短款防水外套、奶油白卷边短裤、橘黄雨靴",
+      "prop": "收拢的橘色长柄雨伞"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "云朵轻步",
+      "outfit": "水蓝透明小雨披、长春花蓝A字裙、柠檬黄雨靴",
+      "prop": "珊瑚粉与奶油白云纹雨伞"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "蓝湾漫游",
+      "outfit": "宝蓝防水连帽衫、橘色口袋、浅卡其短裤、青柠雨靴",
+      "prop": "收拢的橘蓝拼色雨伞，配防水斜挎小包"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃花雨语",
+      "outfit": "珊瑚玫瑰粉A字雨衣、奶油白小波点袖口、薄荷绿雨靴",
+      "prop": "薄荷白与浅桃粉拼色花瓣形小雨伞"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹叶听雨",
+      "outfit": "鲜叶绿宽松雨披、浅黄包边、深蓝短裤、暖黄雨靴",
+      "prop": "竹叶纹浅绿透明小雨伞"
+    }
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: one finished seven-character rainy-day costume design board for the established Chinese study companion app 小考鸭.\nInput image1 is a CHARACTER IDENTITY / WATERCOLOUR STYLE / FOUR-ABOVE-THREE-BELOW LAYOUT REFERENCE ONLY. Create NEW rainy-day walking clothes for the SAME seven animals. Replace winter/New-Year clothes and props completely; preserve exact soft rounded heads, plush fur, short animal limbs, facial features, and warm hand-painted storybook character models. This is costume concept art, not an app UI or an animation sprite sheet.\n\nTitle text verbatim: “雨天散步日”. Landscape3:2 composition, ideally1536x1024 or larger. Warm creamy ivory watercolor paper, subtle cool pale-blue rain droplets and tiny puddle ripples at the outer edges, a few simple leaf accents. Airy, bright, cheerful rainy afternoon, not dim or gray. Seven large clearly separated FULL BODY figures, 4 across top and3 centered below, same order as reference. All umbrella canopies/handles, ears, hands and BOTH rain boots fit entirely inside the canvas and their own character area. Umbrellas must not overlap adjacent characters, title or nameplates. Body proportions and size consistent, with generous whitespace. Soft watercolor textures, warm brown fine linework, bright but harmonious colors, gentle matte rainwear with just restrained waterproof highlights, no photorealism or plastic3D. Clothing silhouettes genuinely differ: classic coat, translucent cape, short jacket, dress cape, anorak, A-line coat, roomy poncho.\n\nTOP ROW:\n1. Yellow duck 小鸭阿鸭. Rounded yellow fluffy head and orange duck bill. Bright sunshine-YELLOW classic raincoat to thigh, sky-blue facing and chunky blue buttons, small matching yellow rain hat, MINT GREEN short rounded rain boots on BOTH feet. One yellow wing naturally grips the curved handle of ONE sky-blue-and-ivory paneled umbrella held upright slightly to the side, canopy above head with a SINGLE shaft clearly connecting to the held handle. Other wing relaxed at coat pocket. Keep face clear and neck/body coherent.\n2. Orange tabby cat 小猫奶糖. Original forehead stripes, cream muzzle, pink nose, two cat ears entirely visible, EXACTLY ONE orange tail attached to one hip. LILAC lightly translucent short rain cape with pale lavender binding and small snap buttons, ivory simple dress with delicate scalloped hem showing below, BERRY-PINK short rain boots. Hood folded back behind shoulders, not hiding ears or face. One rounded paw grips ONE clear dome umbrella with thin lilac ribs and trim, shaft and handle physically connected; other paw gently touches cape front. Original round expressive face, gentle smile, both eyes naturally open together.\n3. Cinnamon-brown bear 小熊栗子. Original round ears and cream muzzle. Bright SEA-TEAL short waterproof utility jacket with ivory facing, two rounded flap pockets, small matching rain hat BETWEEN exposed ears, ivory cuffed shorts, ORANGE-YELLOW rain boots. Holds ONE CLOSED/folded orange long umbrella at its curved handle beside body, tip supported on ground. Other paw relaxed in front of coat, natural easy standing posture. No second umbrella, no object floating. Distinct practical jacket silhouette.\n4. Ivory white rabbit 小兔糯糯. TWO full long pink-inner ears rise naturally, neither ear folded or hidden. Light AQUA transparent short rain cape with blue trim over a PERIWINKLE BLUE A-line dress; LEMON YELLOW short rain boots. Hood rests folded behind neck under ear bases. One paw naturally holds ONE coral-pink and ivory cloud-pattern umbrella, canopy above and slightly beside the ears, never touches or compresses ears. Other paw relaxed near waist. Both eyes gently open or both matching smile-eyes, never a wink.\n\nBOTTOM ROW:\n5. Golden floppy-eared dog 小狗布丁. Two long golden floppy ears fully visible outside a small royal-blue rain cap, original cream muzzle and puppy face. ROYAL BLUE lightweight waterproof anorak, vivid TANGERINE flap pockets, small lime zipper, LIGHT KHAKI shorts, LIME GREEN rain boots. Hood folded back. A compact cream/blue waterproof crossbody satchel rests at hip with a natural shoulder strap; one paw naturally holds ONE folded orange/blue umbrella, tip resting on the ground, other paw lightly rests on satchel strap. Happy relaxed pose, no skating or sports gear, full ears and both legs.\n6. Pink pig 小猪桃桃. Round pink face, original small pig snout and TWO similar balanced triangular pig ears, front-facing head, neither ear replaced by a bow or folded oddly. CORAL ROSE-PINK A-line raincoat with a real gentle waist seam, ivory snap buttons, tiny ivory polka-dot cuffs, MINT GREEN rain boots. Small matching rose rain hat sits BETWEEN the two fully exposed ears; one tiny mint bow on hat brim away from ear silhouettes. One paw grips ONE softly scalloped flower-shaped umbrella with mint-ivory and light-peach panels, one continuous shaft and handle. Other paw lightly rests against raincoat. Sweet natural expression and upright head, both eyes open together.\n7. Black-and-ivory panda 熊猫竹竹. Original plush panda proportions, TWO BLACK ROUND EARS, BLACK PAWS, and TWO COMPLETE DARK BLACK-BROWN OVAL EYE PATCHES framing BOTH open eyes. Bright LEAF GREEN roomy rain PONCHO with pale-yellow binding and small front snaps, NAVY BLUE shorts visible underneath, WARM YELLOW rain boots. Hood folded back so black ears and ALL of both full eye patches remain visible. One black paw holds ONE pale green transparent umbrella with delicate bamboo-leaf print, canopy above and beside head, single shaft connected naturally to handle; other paw gently rests in front. Both eyes OPEN naturally together; NEVER one closed eye, do not remove or lighten black patches. No bamboo stick mistaken for umbrella shaft, no hat hiding patches.\n\nAll seven stand comfortably as if ready for an easy rainy walk, two boots grounded or one tiny natural half step only. Correct anatomy: exactly TWO connected arms/paws/wings and TWO legs each, rounded animal paws rather than human fingers. Hands visibly hold the actual umbrella HANDLE at a comfortable chest/waist height; umbrella shaft not through head, face, ear, paw or body. Open umbrellas only for duck, cat, rabbit, pig, panda; folded umbrellas for bear and dog. No spare hands, duplicate tails, missing feet, detached props, extreme head turns, deep bows, cross-eyed faces, winking or forced arm poses. Outfits must preserve the specific animal identity. Umbrellas do not cover clothes, hands or faces. Rainwear shapes functional and cute, not chef aprons, graduation gowns, sports uniforms or winter coats.\n\nTypography: clear warm dark-brown Chinese hand lettering. Top centered title “雨天散步日”, small simple rainy-leaf decoration. Under each figure ONE small ivory rounded nameplate with a fine warm-brown border. Top nameplates verbatim left-to-right: “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”. Bottom nameplates left-to-right: “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. No clothing titles in the picture, no price, no English, no logo, no watermark, no extra animals."
+}

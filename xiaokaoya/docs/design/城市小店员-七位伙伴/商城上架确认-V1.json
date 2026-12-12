@@ -1,0 +1,27 @@
+{
+  "seriesName": "城市小店员",
+  "sourceVersion": 1,
+  "sourceCostumeVersion": 1,
+  "artApproved": true,
+  "approvedAt": "2026-12-04",
+  "price": 100,
+  "userInstruction": "没问题，上架商城，100",
+  "sourceManifestSha256": "808f34a0e811e2294f66781805d34eac5ad6adf696c9780dc70efe7139859dcb",
+  "titles": {
+    "duck": "晨光面包铺",
+    "cat": "墨香书屋",
+    "bear": "街角便利店",
+    "rabbit": "花语小铺",
+    "dog": "橙风快递站",
+    "pig": "糖果玩具屋",
+    "panda": "巷口文具铺"
+  },
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preservePandaMatchingEyes": true,
+  "preserveCatSingleTail": true,
+  "preserveCatEndBook": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true
+}

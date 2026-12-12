@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "series": "星光毕业季",
+  "reference": "星光毕业季-七位伙伴-学士服设计V1.png",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴空初章",
+      "identity": "The TOP LEFT fluffy YELLOW DUCK, round head and shiny brown eyes, orange bill and TWO orange webfeet. Exact accepted graduation clothes: charcoal navy academic robe with wide sleeves and gold laurel cuff embroidery, ivory shirt collar, blue V stole with thin gold trim and little open-book chest pin. BLACK FLAT SQUARE mortarboard with GOLD tassel resting on head. Prop: ONE IVORY DIPLOMA ROLL with BLUE ribbon held horizontally by BOTH yellow wings at low waist.",
+      "idle": "Both yellow wings continuously support opposite ends of the SAME horizontal blue-ribbon diploma. 1 relaxed hold; 2 gently lift roll a little; 3 glance down; 4 tiny proud nod; 5 both eyes close in matching happy arcs; 6 open eyes and lower; 7 return; 8 exact pose1. Roll never leaves wings or floats. Feet remain planted.",
+      "side": "the SAME blue-ribbon ivory diploma lying horizontally beside viewer-LEFT hip; never above lap or across book",
+      "placement": "Both wings lower the diploma together toward viewer-LEFT side. Both wings remain in contact until the roll is supported on the ground, then release and move toward the blue book.",
+      "home": "双翅托稳蓝缎带证书卷，轻轻展示、低头看看，再自然放低。",
+      "itemId": "graduation-duck-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "蔷薇笺语",
+      "identity": "The TOP SECOND ORANGE TABBY KITTEN, striped forehead, cream muzzle, pink nose, whiskers, pointed ears and curled orange tail. Charcoal navy academic robe with wide sleeves and fine gold cuff embroidery, ivory small rounded shirt collar, BERRY RED V stole with gold leaf embroidery. Ivory floral ribbon at viewer-right ear base, black flat square mortarboard with GOLD tassel, berry Mary Jane shoes. Prop: ONE small cream/pink rose bouquet wrapped in muted BLUE paper with BERRY ribbon, gripped at narrow handle by VIEWER-RIGHT orange paw.",
+      "idle": "VIEWER-RIGHT paw keeps a continuous firm gentle grip on the SAME bouquet handle; left paw relaxed beside body. 1 low side hold; 2 right elbow gently lifts; 3 bring flowers slightly nearer nose; 4 tiny head incline; 5 matching happy closed eyes; 6 open eyes, right arm lowers smoothly; 7 return low hold; 8 exact pose1. No bouquet switching paws.",
+      "side": "the SAME blue-wrapped rose bouquet resting beside viewer-RIGHT hip, blooms pointing outward, handle visible and never covering lap or book",
+      "placement": "IMPORTANT SAME-SIDE RULE: the bouquet stays on VIEWER-RIGHT throughout the introductory action. Original VIEWER-RIGHT paw lowers it OUTWARD to the ground on VIEWER-RIGHT, still gripping handle in pose2. Left paw remains visibly on the closed book. Do NOT switch bouquet to the left side or left paw. In pose3 right paw releases already-grounded bouquet and moves toward book.",
+      "home": "一爪始终握稳玫瑰花束，轻轻闻香，再沿原路线放低。",
+      "itemId": "graduation-cat-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "桂冠荣光",
+      "identity": "The TOP THIRD warm caramel BROWN TEDDY BEAR with round ears, cream muzzle and small dark nose. Charcoal navy academic robe with gold laurel cuff embroidery, ivory pointed shirt collar, CHAMPAGNE GOLD V stole with navy-gold edging and little laurel pin. BLACK FLAT SQUARE mortarboard with gold tassel, brown strap shoes. Prop: ONE CLOSED BLUE DIPLOMA FOLDER with gold border and gold open-book laurel emblem, both brown paws supporting lower side corners.",
+      "idle": "Both brown paws continuously support the SAME closed blue diploma folder. 1 folder low at waist; 2 gently lift a little to show gold book emblem; 3 tiny proud nod; 4 look down briefly; 5 both eyes smile closed; 6 open eyes and lower; 7 return; 8 exact pose1. Folder stays CLOSED and never becomes a reading book in homepage.",
+      "side": "the SAME CLOSED flat blue diploma folder with gold book-laurel emblem resting beside viewer-LEFT hip, separate from the ONE open reading book on lap",
+      "placement": "Both paws carry the closed diploma folder down together toward viewer-LEFT ground, support until set down, then release and place both paws onto the reading book. Do not turn the diploma folder into a second open book.",
+      "home": "双爪托稳蓝金证书夹，微微举起展示徽记，点头后轻轻收回。",
+      "itemId": "graduation-bear-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "星愿启程",
+      "identity": "The TOP RIGHT CREAM-WHITE RABBIT with TWO long upright pink-lined ears and tiny coral nose. Charcoal navy academic robe, ivory shirt collar, LAVENDER V stole with gold edging and a tiny gold star pin, lavender strap shoes. BLACK FLAT SQUARE MORTARBOARD sits LOW BETWEEN long ears with gold tassel at viewer-right, both ears visible fully, never add extra ears. Prop: ONE vertical IVORY DIPLOMA ROLL tied with LAVENDER ribbon, gripped by VIEWER-RIGHT cream paw; viewer-left paw relaxed.",
+      "idle": "VIEWER-RIGHT paw continuously grips SAME lavender-ribbon diploma, never switches sides. Left paw does a very small gentle hello with connected low elbow: 1 relaxed; 2 left paw lifts slightly; 3 little wave; 4 both eyes happy closed; 5 tiny nod; 6 open both eyes; 7 left paw returns; 8 exact pose1. Scroll stable and tassel stays outside face.",
+      "side": "the SAME lavender-ribbon diploma roll lying safely beside viewer-RIGHT hip, away from lap/book",
+      "placement": "IMPORTANT SAME-SIDE RULE: original VIEWER-RIGHT paw lowers scroll to VIEWER-RIGHT ground while left paw stays on the closed book. Pose2 must still show right paw physically holding lower diploma. In pose3 roll is securely supported on ground and right paw releases it and returns to book. Never transfer scroll to left paw.",
+      "home": "一爪握稳紫缎带证书卷，另一爪小幅招手，微笑后放松。",
+      "itemId": "graduation-rabbit-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      },
+      "baseFile": "assets/rabbit-base-v2.png"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "远行纪念",
+      "identity": "The BOTTOM LEFT honey-gold DOG, long brown floppy ears, cream muzzle and small dark nose. Charcoal navy academic robe with gold laurel cuff embroidery, ivory collar, TEAL GREEN V stole with gold edge and small gold star pin. Black flat square mortarboard with gold tassel, ivory/navy lace shoes. Prop: ONE CLOSED NAVY GRADUATION MEMORY BOOK with gold border and ONE gold mortarboard emblem, supported by VIEWER-LEFT tan paw and forearm; right paw small gentle wave.",
+      "idle": "VIEWER-LEFT paw continuously cradles SAME CLOSED navy graduation memory book by its lower edge, right paw makes a gentle small hello. 1 low book hold; 2 right elbow bends a little; 3 small wave; 4 tiny head inclination; 5 matching happy closed eyes; 6 open eyes; 7 right paw lowers; 8 exact pose1. Exactly one closed book, never change gold mortarboard cover emblem.",
+      "side": "the SAME ONE navy graduation memory book CLOSED beside viewer-LEFT hip in REST/FINISH, no second book",
+      "placement": "DOG EXCEPTION: the original navy graduation memory book is the ONE book read during STUDY. Do NOT place a spare book beside the dog, and do NOT add any separate blue book. Intro1: seated with original closed book held low by left paw; intro2: both attached paws bring SAME closed book to lap; intro3: both paws hold the opposite cover edges, starting to open it; intro4: same book now open, ready to read. The gold mortarboard emblem remains on its navy cover, even when partially hidden by perspective. ALL twelve reading poses have exactly ONE book, no side prop.",
+      "home": "一爪抱稳毕业纪念册，另一爪轻轻招手，书本始终有前臂承托。",
+      "itemId": "graduation-dog-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          7,
+          5,
+          0
+        ]
+      },
+      "studyFile": "assets/dog-study-v2.png"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "向阳花信",
+      "identity": "The BOTTOM CENTER soft PINK PIG, triangular ears and round pink snout with TWO nostrils. Charcoal navy academic robe with gold laurel cuff embroidery, ivory collar, PEACH V stole with small gold/ivory flowers. BLACK FLAT SQUARE mortarboard with GOLD tassel and small peach side bow, peach strap shoes. Prop: ONE small SUNFLOWER/IVORY DAISY bouquet in CREAM paper with PEACH ribbon, both pink paws gently gripping narrow lower stems.",
+      "idle": "Both pink paws maintain continuous gentle support of SAME bouquet stems. 1 low bouquet; 2 lift slightly; 3 look at sunflower; 4 small affectionate nod; 5 both eyes smile closed; 6 open eyes and relax elbows; 7 lower; 8 exact pose1. Bouquet remains one connected bundle; hands never emerge from flower petals.",
+      "side": "the SAME sunflower/daisy bouquet in cream paper with peach ribbon resting beside viewer-LEFT hip, blooms angled outward away from book",
+      "placement": "Both connected paws gently lower bouquet TOGETHER to viewer-LEFT ground. Keep both paws holding narrow stem handle until bouquet rests securely on floor, then release and move toward book. No instant switch to just the opposite paw.",
+      "home": "双爪轻握向日葵花束，低头看看花朵，抱近一点后再放低。",
+      "itemId": "graduation-pig-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹青书卷",
+      "identity": "The BOTTOM RIGHT PANDA, cream-white round face/body, DARK BROWN round ears, dark brown nose and TWO COMPLETE LARGE SOLID DARK BROWN OVAL EYE PATCHES as permanent fur markings. Both dark patches remain full and dark in EVERY pose, eyes open or CLOSED or smiling or sleeping; eyelids are drawn INSIDE filled patches. Never replace patches with bare curves on white face or erase patches. Exact graduation clothes: charcoal navy academic robe with gold laurel cuff embroidery, ivory shirt collar, SAGE GREEN V stole with bamboo-leaf embroidery and gold edge. BLACK FLAT SQUARE mortarboard with GOLD tassel resting between ears, dark brown shoes. No eye mask. Prop: ONE IVORY DIPLOMA ROLL with SAGE ribbon, held by VIEWER-LEFT DARK BROWN paw, other dark paw relaxed.",
+      "idle": "VIEWER-LEFT dark paw continuously grips SAME sage-ribbon diploma. 1 low vertical roll; 2 small lift; 3 gently angle the roll outward; 4 tiny proud nod; 5 BOTH eyes smile closed INSIDE TWO FULL DARK PATCHES; 6 open both eyes inside patches and lower roll; 7 return; 8 exact pose1. Viewer-right paw relaxed at side, no extra hand under sleeve.",
+      "side": "the SAME sage-ribbon diploma roll resting safely beside viewer-LEFT hip, not held by either paw. Both FULL DARK EYE PATCHES remain visible around actual eyes in all states",
+      "placement": "Original VIEWER-LEFT dark paw lowers diploma to viewer-LEFT ground and remains visibly gripping it in pose2, while right paw waits on closed book. Pose3 roll rests on ground; left paw has released and returned to book. NEVER switch diploma to right paw. No extra hand under wide sleeve.",
+      "home": "一爪握稳绿缎带证书卷，轻轻展示并点头，睁眼闭眼均保留黑眼圈。",
+      "itemId": "graduation-panda-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ],
+        "celebrate": [
+          3,
+          1,
+          2,
+          1,
+          3,
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  ]
+}

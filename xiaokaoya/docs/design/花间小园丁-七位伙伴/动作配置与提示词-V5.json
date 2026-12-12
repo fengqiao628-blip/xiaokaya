@@ -1,0 +1,321 @@
+{
+  "version": 1,
+  "garmentReferenceVersion": 2,
+  "revision": "头身协调重绘 V5",
+  "series": "花间小园丁",
+  "reference": "花间小园丁-七位伙伴-服装设计V2.png",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "introFrames": 8,
+  "studyRows": 5,
+  "characters": [
+    {
+      "id": "duck",
+      "fullName": "小鸭阿鸭",
+      "name": "阿鸭",
+      "title": "向阳花语",
+      "role": "向日葵园丁",
+      "identity": "YELLOW DUCK, round fluffy yellow head, orange bill and TWO orange webfeet. Exact accepted WATERMELON-CORAL short zip garden gilet with sunflower pocket embroidery over white tee, CELERY-GREEN loose cropped trousers, flat pale straw sunhat with coral chin cords and ONE sunflower. No apron, no blue/yellow chef uniform.",
+      "home": "双翅稳握浇水壶，缓缓倾斜给向日葵浇水，再收回壶身。",
+      "homeZh": "双翅稳握浇水壶，缓缓倾斜给向日葵浇水，再收回壶身。",
+      "entry": "Begin seated on small stool with closed blue book already resting on lap, both wings still holding can near LEFT sunflower pot. Stop pouring; bring can upright; move can toward clear place on SAME left stand; set can base onto stand; confirm it is supported; release both wings and withdraw empty wings; touch closed book; open book. Do not grow a second can.",
+      "parked": "SAME low garden stand at VIEWER-LEFT with ONE sunflower pot and ONE ivory/coral watering can resting upright, no water stream",
+      "instrument": "向日葵园丁",
+      "itemId": "garden-duck-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/duck-base-coherent-v5.png",
+      "studyFile": "assets/duck-study-coherent-v5-entry.png",
+      "homeEn": "One sunflower plant rooted in a cream pot rests on a small low garden stand at VIEWER-LEFT. BOTH wings hold the SAME ivory watering can with coral handle/spout and sunflower motif: one wing firmly at handle, other under body. Eight poses: 1 can held level near pot; 2 tilt slightly; 3 tilt a little more and short fine water stream reaches soil; 4 gentle controlled pour; 5 hold small pour; 6 ease can upright so stream thins; 7 return level, no water; 8 exact first pose. Water ONLY enters soil, never crosses wings/feet. One plant and same can throughout, natural connected elbows, stable head.",
+      "parking": "SAME low garden stand at VIEWER-LEFT with ONE sunflower pot and ONE ivory/coral watering can resting upright, no water stream",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true,
+      "gazePolicy": {
+        "home": "头颈肩胸作为完整姿态，轻微同向完成任务。",
+        "study": "整个坐姿正面，头颈与肩胸同向，保持自然连接。",
+        "rest": "整身正面平稳，双眼闭合。",
+        "celebrate": "整身正面，双手自然鼓掌。"
+      }
+    },
+    {
+      "id": "cat",
+      "fullName": "小猫奶糖",
+      "name": "奶糖",
+      "title": "蔷薇晨露",
+      "role": "玫瑰花匠",
+      "identity": "ORANGE TABBY CAT with cream muzzle, pink nose, forehead stripes, TWO triangular ears and EXACTLY ONE orange tail on VIEWER-RIGHT. Exact HYDRANGEA-BLUE short-sleeved denim ROMPER with rolled sleeves and balloon shorts, ivory waist drawstring and rose pocket embroidery, CORN-YELLOW garden boots, ivory bucket hat with yellow stitching and one rose accent. No skirt, no pink/mint chef dress. NO orange tuft or second tail behind left sleeve, armpit or waist.",
+      "home": "一爪扶稳玫瑰花盆，另一爪轻按喷壶，为叶片喷洒细雾。",
+      "homeZh": "一爪扶稳玫瑰花盆，另一爪轻按喷壶，为叶片喷洒细雾。",
+      "entry": "Seated on low stool, closed blue book already on lap. Left paw steadies LEFT rose pot while right paw stops misting; lower bottle toward small empty holder on same stand; bottle base contacts holder; release trigger and handle once supported; release left pot grip; both empty paws withdraw to lap; touch book; open book. The SAME single tail remains attached on viewer-right in all8 poses.",
+      "parked": "SAME low garden stand at VIEWER-LEFT with ONE cream rose pot with TWO blooms and ONE ivory/yellow mist bottle standing securely, no spray",
+      "instrument": "玫瑰花匠",
+      "itemId": "garden-cat-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/cat-base-neutral-v3.png",
+      "studyFile": "assets/cat-study-neutral-v3.png",
+      "homeEn": "The SAME cream ceramic pot with TWO coral rose blooms and leaves rests on a low garden stand at VIEWER-LEFT. Left paw steadies pot rim. Right paw securely holds ONE small ivory/yellow garden mist bottle with short nozzle directed at leaves. Eight poses: 1 bottle near outer leaf; 2 bring nozzle a little closer; 3 gently squeeze trigger with paw pad; 4 tiny fine mist touches leaf; 5 ease trigger; 6 withdraw nozzle slightly, no mist; 7 bottle returns near starting point; 8 exact first pose. Paw and bottle move together, no human fingers. No rose pruning, lost flower, extra rose pot or second tail. Calm friendly face, BOTH eyes open.",
+      "parking": "SAME low garden stand at VIEWER-LEFT with ONE cream rose pot with TWO blooms and ONE ivory/yellow mist bottle standing securely, no spray",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "celebrate": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          1
+        ]
+      },
+      "quietRest": true,
+      "eyeSelectionNote": "结束剔除第1个单眼眨眼源姿势，仅使用其余双眼一致的连贯鼓掌姿势。休息复用第1个双眼闭合源姿势。",
+      "gazePolicy": {
+        "home": "近正面，仅极小转头；眼神轻看操作点。",
+        "study": "头部正面平稳，眼睛轻向书页。",
+        "rest": "正面平稳，双眼同时闭合。",
+        "celebrate": "正面平稳，双眼同时睁开看向用户。"
+      }
+    },
+    {
+      "id": "bear",
+      "fullName": "小熊栗子",
+      "name": "栗子",
+      "title": "果蔬晴日",
+      "role": "果蔬种植师",
+      "identity": "HONEY-BROWN teddy BEAR, cream muzzle and TWO round ears. Exact bright GRASS-GREEN chore jacket with large square pockets and ivory toggles, white tee, BUTTER-YELLOW loose carpenter cropped trousers, white/green garden clogs, butter-yellow visor with green edge. No turquoise bib overalls or orange checked shirt.",
+      "home": "一爪扶稳育苗盒，另一爪用小铲松土、轻轻整理栽培土。",
+      "homeZh": "一爪扶稳育苗盘，另一爪用小铲给菜苗松土、轻轻培土。",
+      "entry": "Seated on low stool with closed blue book already on lap, tray supported on LEFT stand. Stop trowel stroke; lift trowel from soil; move handle toward small tool holder at side of SAME stand; rest trowel securely; release right grip when supported; release left tray grip and withdraw paws; touch closed book; open it. Same TWO pots and seedlings stay on tray.",
+      "parked": "SAME low garden stand at VIEWER-LEFT with ONE tray holding TWO planted vegetable pots, rounded silver trowel resting securely in tool holder",
+      "instrument": "果蔬种植师",
+      "itemId": "garden-bear-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/bear-base-neutral-v3.png",
+      "studyFile": "assets/bear-study-neutral-v3.png",
+      "homeEn": "ONE light-wood seedling tray with TWO small vegetable pots rests on a low garden stand at VIEWER-LEFT. The SAME two seedlings remain rooted, fully visible. Left paw steadies tray/front pot. Right paw grips ONE short ivory-handled rounded silver garden trowel. Eight poses: 1 trowel touches soil beside front seedling; 2 gentle short scoop at pot edge; 3 shift the SAME little soil inward; 4 small tamp beside stem; 5 relax pressure; 6 lift tool a little; 7 return tool to soil rim; 8 exact first pose. No uprooting, flying soil, growing vegetables or trowel through stems. Exactly two attached paws, no extra hand under tray.",
+      "parking": "SAME low garden stand at VIEWER-LEFT with ONE tray holding TWO planted vegetable pots, rounded silver trowel resting securely in tool holder",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true,
+      "gazePolicy": {
+        "home": "近正面，仅极小转头；眼神轻看操作点。",
+        "study": "头部正面平稳，眼睛轻向书页。",
+        "rest": "正面平稳，双眼同时闭合。",
+        "celebrate": "正面平稳，双眼同时睁开看向用户。"
+      }
+    },
+    {
+      "id": "rabbit",
+      "fullName": "小兔糯糯",
+      "name": "糯糯",
+      "title": "彩虹花束",
+      "role": "花艺师",
+      "identity": "IVORY WHITE RABBIT with TWO long upright pink-lined ears, pink nose. Exact APRICOT-ORANGE square-neck diagonal WRAP GARDEN TUNIC with ivory edging, side waist tie and tulip pockets, WHITE short bloomers, orange/white garden shoes, ivory sun visor with apricot ties fitted between both ears. No lavender petal dress or chef puff sleeves.",
+      "home": "一爪托稳花束，另一爪抚平包装纸、整理缎带，再自然收回。",
+      "homeZh": "一爪托稳花束，另一爪抚平包装纸、整理缎带，再自然收回。",
+      "entry": "Seated on low stool with closed blue book already on lap. Both paws support SAME bouquet; move bouquet toward empty ivory holder on LEFT stand; lower stems into holder; stems contact bottom; release one paw then the other only after holder supports bouquet; both empty paws return to lap; touch book; open it. Exactly ONE bouquet, never duplicated between paws and stand.",
+      "parked": "SAME low garden stand at VIEWER-LEFT with ONE bouquet of coral tulips, white daisies and yellow flowers supported in short ivory holder, pale-green wrap and yellow ribbon intact",
+      "instrument": "花艺师",
+      "itemId": "garden-rabbit-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/rabbit-base-coherent-v5.png",
+      "studyFile": "assets/rabbit-study-coherent-v5-entry.png",
+      "homeEn": "Left paw supports stems of the SAME modest bouquet of coral tulips, white daisies and yellow flowers in pale-green wrapping with yellow ribbon, held at waist and below face. Right paw does real floristry finishing. A low stand at VIEWER-LEFT contains ONE empty short ivory bouquet holder. Eight poses: 1 right paw at wrapping side; 2 smooth upper paper fold downward; 3 tuck same fold inward; 4 gently align yellow ribbon; 5 release ribbon; 6 smooth lower fold; 7 return right paw beside stems; 8 exact first pose. Flowers remain attached to coherent stems and do not appear/disappear. Not waving or making flowers hover. Quiet head, both eyes open together.",
+      "parking": "SAME low garden stand at VIEWER-LEFT with ONE bouquet of coral tulips, white daisies and yellow flowers supported in short ivory holder, pale-green wrap and yellow ribbon intact",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true,
+      "gazePolicy": {
+        "home": "头颈肩胸作为完整姿态，轻微同向完成任务。",
+        "study": "整个坐姿正面，头颈与肩胸同向，保持自然连接。",
+        "rest": "整身正面平稳，双眼闭合。",
+        "celebrate": "整身正面，双手自然鼓掌。"
+      }
+    },
+    {
+      "id": "dog",
+      "fullName": "小狗布丁",
+      "name": "布丁",
+      "title": "苗圃小队",
+      "role": "苗圃管理员",
+      "identity": "GOLDEN floppy-eared DOG with cream muzzle and TWO long soft ears. Exact IRIS-PURPLE short hooded garden wind jacket with LIME zipper, ivory rolled cuffs, separate IVORY cargo shorts, slim LIME tool belt with two seed-packet pockets, purple/white garden shoes, lime visor with purple crown. No blue vest or yellow bib overalls.",
+      "home": "双爪稳扶苗木车把手，小步推动车子，再轻轻停稳。",
+      "homeZh": "双爪稳扶苗木车把手，小步推动车子，再轻轻停稳。",
+      "entry": "Begin beside LEFT cart, seated on low stool with closed blue book already on lap and both paws on handlebar. Stop cart wheels; draw handle gently into stable parked position; hold steady; confirm wheels stationary; release one paw; release other and return both empty paws toward lap; touch book; open book. Cart stays fully supported on its wheels on viewer-left, exactly2 potted seedlings, never floats or duplicates.",
+      "parked": "SAME tiny wooden TWO-WHEEL cart parked on VIEWER-LEFT, same TWO planted seedling pots, handlebar and wheels stationary",
+      "instrument": "苗圃管理员",
+      "itemId": "garden-dog-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/dog-base-coherent-v5-alpha.png",
+      "studyFile": "assets/dog-study-coherent-v5-entry.png",
+      "homeEn": "The SAME tiny low light-wood TWO-WHEEL nursery cart holding TWO potted seedlings is beside dog on VIEWER-LEFT, full cart and dog fit cell. BOTH paws grip SAME short handlebar and stay in contact. Eight poses: 1 parked starting stance; 2 begin one very small forward step; 3 gently push cart a few centimeters forward, wheels turn a little; 4 finish short step; 5 ease to stop; 6 guide cart back very slightly; 7 return to starting stance; 8 exact first pose. Cart stays on ground, plants stay in pots, same2 pots, no feet sliding through cart or exaggerated body rocking. Head angle stays calm. A small plain stool behind dog may remain for other states.",
+      "parking": "SAME tiny wooden TWO-WHEEL cart parked on VIEWER-LEFT, same TWO planted seedling pots, handlebar and wheels stationary",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "study": [
+          1,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      },
+      "quietRest": true,
+      "gazePolicy": {
+        "home": "头颈肩胸作为完整姿态，轻微同向完成任务。",
+        "study": "整个坐姿正面，头颈与肩胸同向，保持自然连接。",
+        "rest": "整身正面平稳，双眼闭合。",
+        "celebrate": "整身正面，双手自然鼓掌。"
+      }
+    },
+    {
+      "id": "pig",
+      "fullName": "小猪桃桃",
+      "name": "桃桃",
+      "title": "莓园甜心",
+      "role": "草莓采摘员",
+      "identity": "PALE PINK PIG with triangular ears, round rosy snout. Exact LAKE-AQUA straight cargo SHIRT-DRESS with pointed collar, rolled sleeves, waist drawstring and two cargo pockets, small strawberry embroidery, BERRY-RED wide-brim garden sunhat with ivory inner brim and aqua chin ties, berry/ivory garden boots. No pink checked pinafore, orange chef blouse or big mint bow.",
+      "home": "一爪扶住采摘篮，另一爪拿起同一颗草莓查看，再轻轻放回。",
+      "homeZh": "一爪扶住采摘篮，另一爪拿起同一颗草莓查看，再轻轻放回。",
+      "entry": "Seated on low stool with closed blue book already on lap. Both paws hold SAME basket containing all5 strawberries; guide basket toward empty LEFT stand; lower basket; basket base contacts stand; release one paw then other once supported; both empty paws return to lap; touch book; open it. No loose berries move or duplicate.",
+      "parked": "SAME low garden stand at VIEWER-LEFT with ONE shallow woven basket containing FIVE red strawberries with green tops, all stationary",
+      "instrument": "草莓采摘员",
+      "itemId": "garden-pig-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/pig-base-neutral-v3.png",
+      "studyFile": "assets/pig-study-neutral-v3.png",
+      "homeEn": "Left pink paw supports SAME shallow woven strawberry basket at waist; right paw sorts recently picked berries. A low empty garden stand rests on VIEWER-LEFT. Exactly FIVE ripe strawberries total, green tops intact. Eight poses: 1 all5 berries in basket, right paw near one top berry; 2 right paw gently grips THAT berry; 3 lift same berry a little above basket,4 remain inside; 4 inspect raised berry without head rocking; 5 lower same berry; 6 settle it back into basket, all5 inside; 7 release and withdraw paw to basket edge; 8 exact first pose. No berry appears twice, grows on paw or vanishes. Natural bent elbow, exactly two paws. Both eyes open matched.",
+      "parking": "SAME low garden stand at VIEWER-LEFT with ONE shallow woven basket containing FIVE red strawberries with green tops, all stationary",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true,
+      "gazePolicy": {
+        "home": "近正面，仅极小转头；眼神轻看操作点。",
+        "study": "头部正面平稳，眼睛轻向书页。",
+        "rest": "正面平稳，双眼同时闭合。",
+        "celebrate": "正面平稳，双眼同时睁开看向用户。"
+      }
+    },
+    {
+      "id": "panda",
+      "fullName": "熊猫竹竹",
+      "name": "竹竹",
+      "title": "竹芽清风",
+      "role": "竹园养护师",
+      "identity": "PANDA with fluffy ivory-white head, TWO round dark ears, BLACK paws, TWO COMPLETE SOLID DARK BLACK-BROWN EYE PATCHES fully enclosing BOTH eyes. Exact MARIGOLD-YELLOW short-sleeved collared garden shirt with bamboo embroidery and leaf-shaped pocket, SKY-BLUE wide-leg shorts, ivory tool belt with two light-blue pouches, cream/blue garden clogs, ivory narrow rolled headscarf with side knot and little bamboo sprig. No green overalls or brown barista apron. Full dark eye patches persist in open, closed and smiling expressions.",
+      "home": "一爪扶稳竹盆，另一爪用软布轻拭竹叶，再自然收回。",
+      "homeZh": "一爪扶稳竹盆，另一爪用软布轻拭竹叶，再自然收回。",
+      "entry": "Seated on low stool with closed blue book already on lap. Left paw steadies planter on LEFT stand; right paw stops wiping leaf; lower cloth toward clear corner of same stand; set folded cloth down; release cloth; release planter once supported and return both empty black paws to lap; touch book; open book. Both dark eye patches remain complete in all poses, no wink.",
+      "parked": "SAME low garden stand at VIEWER-LEFT with ONE pale-turquoise rectangular planter and THREE bamboo canes, ONE folded ivory cloth resting on stand, no loose leaves",
+      "instrument": "竹园养护师",
+      "itemId": "garden-panda-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/panda-base-neutral-v3.png",
+      "studyFile": "assets/panda-study-neutral-v3.png",
+      "homeEn": "The SAME pale-turquoise rectangular planter with THREE young bamboo canes rooted in soil rests on a low stand at VIEWER-LEFT. Left black paw steadies planter rim; right black paw holds ONE small folded ivory soft cloth and gently cleans ONE low bamboo leaf below face height. Eight poses: 1 cloth near leaf; 2 cloth touches SAME leaf; 3 short gentle wipe toward leaf tip; 4 continue tiny supported stroke; 5 ease pressure; 6 lift cloth slightly; 7 return near start; 8 exact first pose. Leaf remains attached, three stems unchanged, no extra hand supporting leaf or planter. Cloth and paw travel together, nothing covers face. BOTH eyes fully OPEN together in all8; absolutely NO wink. TWO full solid dark eye patches always visible. Head upright and quiet.",
+      "parking": "SAME low garden stand at VIEWER-LEFT with ONE pale-turquoise rectangular planter and THREE bamboo canes, ONE folded ivory cloth resting on stand, no loose leaves",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true,
+      "gazePolicy": {
+        "home": "近正面，仅极小转头；眼神轻看操作点。",
+        "study": "头部正面平稳，眼睛轻向书页。",
+        "rest": "正面平稳，双眼同时闭合。",
+        "celebrate": "正面平稳，双眼同时睁开看向用户。"
+      }
+    }
+  ],
+  "gazeRevision": 5
+}

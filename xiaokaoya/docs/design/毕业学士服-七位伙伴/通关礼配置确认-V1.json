@@ -1,0 +1,20 @@
+{
+  "seriesName": "星光毕业季",
+  "artApproved": true,
+  "approvedAt": "2026-11-30",
+  "price": null,
+  "giftOnly": true,
+  "unlockGate": "tax-all-passed",
+  "bundleSize": 7,
+  "requiredSubjectIds": [
+    "tax-1",
+    "tax-2",
+    "tax-3",
+    "tax-4",
+    "tax-5"
+  ],
+  "crossYear": true,
+  "permanent": true,
+  "userRequest": "这套服装我打算等妹妹通过所有的税务师考试全部解锁，可以做到通关礼",
+  "sourceManifestSha256": "40397d7a3992522ec9625ddf0f6613b5e133a00ce3a5d820deb1cfeef8b0c246"
+}

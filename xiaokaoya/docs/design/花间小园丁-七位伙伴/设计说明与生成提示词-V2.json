@@ -1,0 +1,99 @@
+{
+  "version": 2,
+  "series": "花间小园丁",
+  "image": "花间小园丁-七位伙伴-服装设计V2.png",
+  "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/花间小园丁-七位伙伴-服装设计V1.png",
+  "referenceRole": "仅保留角色形象、园艺道具、画风和排版；重设计全部服装与配色",
+  "mode": "内置 imagegen",
+  "previewOnly": true,
+  "published": false,
+  "price": null,
+  "userFeedback": "花和蔬菜可以差不多，但是没必要服装风格和颜色抄缤纷小厨房，请重新设计一下",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "role": "向日葵园丁",
+      "palette": [
+        "西瓜珊瑚红",
+        "清亮芹菜绿",
+        "暖白"
+      ],
+      "clothing": "短款花园拉链马甲、短袖内搭、宽松七分裤、系绳平顶草帽",
+      "prop": "小浇水壶"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "role": "玫瑰花匠",
+      "palette": [
+        "绣球蓝",
+        "玉米黄",
+        "暖白"
+      ],
+      "clothing": "短袖牛仔连体灯笼短裤、卷边袖、渔夫帽、黄色园艺靴",
+      "prop": "盆栽玫瑰"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "role": "果蔬种植师",
+      "palette": [
+        "青草绿",
+        "奶油黄",
+        "暖白"
+      ],
+      "clothing": "方袋工装短外套、宽松木匠裤、遮阳帽舌、园艺木屐鞋",
+      "prop": "育苗盘和圆头小园艺铲"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "role": "花艺师",
+      "palette": [
+        "杏橘色",
+        "暖白",
+        "少量叶绿"
+      ],
+      "clothing": "方领斜襟花园罩衫、宽松短灯笼裤、折边遮阳帽、系带园艺鞋",
+      "prop": "彩色花束"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "role": "苗圃管理员",
+      "palette": [
+        "清亮鸢尾紫",
+        "青柠绿",
+        "暖白"
+      ],
+      "clothing": "连帽短款园艺风衣、工装短裤、园艺工具腰带、遮阳帽",
+      "prop": "小型苗木手推车"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "role": "草莓采摘员",
+      "palette": [
+        "湖水蓝",
+        "莓果红",
+        "暖白"
+      ],
+      "clothing": "抽绳收腰直身工装衬衫裙、卷边袖、莓红宽檐遮阳帽、园艺短靴",
+      "prop": "草莓采摘篮"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "role": "竹园养护师",
+      "palette": [
+        "金盏黄",
+        "清浅天蓝",
+        "暖白"
+      ],
+      "clothing": "大贴袋翻领园艺衬衫、宽松短阔腿裤、帆布工具腰带、浅色棉质头巾",
+      "prop": "小竹子盆栽"
+    }
+  ],
+  "prompt": "Use case: identity-preserve / major wardrobe redesign.\nCreate ONE polished new V2 landscape 3:2 illustrated seven-animal gardener fashion collection, target1536x1024.\n\nThe attached V1 is the EDIT TARGET and reference ONLY for the seven animal faces, species, fluffy short-limbed proportions, illustration rendering, the plant/vegetable props, and the seven-character layout. The user REJECTED V1 CLOTHING because its silhouettes and per-character color schemes resembled their prior chef collection. Make a MAJOR, OBVIOUS WARDROBE REDESIGN, not a recolor of the same outfits, not another set of pinafores/aprons. Preserve the flowers, vegetable seedlings, watering can, nursery cart, strawberry basket and bamboo planter approximately. Completely replace every character's garments, pattern layout, fastenings, footwear, hat design and palette with the specifications below. Never consult or recreate a chef uniform. Design coherent fresh playful GARDEN WORKWEAR: linen/cotton chore jackets, sun-protective tunics, short rompers, loose cropped trousers, rolled sleeves, cargo pockets, drawstrings and garden shoes. Distinctive garment CONSTRUCTION, not simply flower motifs stuck on old clothes.\n\nTHE NEW PALETTES must differ for EACH animal from V1:\nduck formerly yellow/blue -> now WATERMELON-CORAL with CLEAR CELERY GREEN;\ncat formerly pink/mint dress -> now HYDRANGEA BLUE romper with CORN-YELLOW details;\nbear formerly orange-check/aqua overalls -> now GRASS-GREEN chore jacket with BUTTER-YELLOW pants;\nrabbit formerly purple petal dress -> now APRICOT-ORANGE wrap garden tunic with WARM-WHITE shorts;\ndog formerly blue/yellow vest -> now CLEAR IRIS-LILAC hooded jacket with LIME details;\npig formerly pink-check dress -> now LAKE-AQUA straight cargo shirt-dress with BERRY-RED hat/boots;\npanda formerly green overalls -> now MARIGOLD-YELLOW shirt with SKY-BLUE loose shorts.\nAll colors cheerful, clear and LIGHT/MID value with lively textile contrast, soft but not washed out. No muddy sepia filter, no dull gray-green/olive/khaki, no dark heavy fabric and no neon. Keep warm white as a small light accent, not identical white chef blouses on all. Keep natural fur colors unchanged. Clear neutral daylight and airy ivory paper.\n\nSHAPE RULES: no aprons, no large front bibs on duck/bear/panda, no scalloped pastry pinafores, no chef double-breasted buttons, no repeated puff-sleeve-plus-gingham-skirt formula, no chef toques or barista berets. NO GINGHAM anywhere in the new clothing; use subtle solid color blocking, seam lines and small botanical embroidery. No huge neck bows. At least seven thoughtfully different silhouettes with different practical pocket/collar/hat constructions. Clothes stay simple enough to animate later with connected paws and hand-held props.\n\nKeep exactly SEVEN full-body animals in the same order: top row DUCK, CAT, BEAR, RABBIT; bottom row DOG, PIG, PANDA evenly centered. All ears, headwear, paws, props, legs and feet fit. Generous separation, no overlaps. Same warm watercolor/colored-pencil fluffy storybook identity, crisp fabric details, matte materials, not 3D plastic. Pale ivory paper with very faint grain, minimal tiny flower/leaf motifs in corners, tiny grounding shadows. Title ribbon reads exactly “花间小园丁”. Below figures, separate clean nameplates read exactly “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”, “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. No other words or logos.\n\nANATOMY: Same specific friendly face per animal as attached. Exactly two short connected arms/wings and two legs each; cute animal paws, NO human fingers. BOTH eyes naturally OPEN and matched, no wink. Cat exactly ONE orange tail on viewer-right, no second tail-like orange tuft. Panda TWO FULL SOLID DARK BLACK-BROWN EYE PATCHES around BOTH open eyes, black paws and TWO dark round ears always intact. Show species-specific ears around hats. Props physically supported, believable handle grips, mildly bent elbows, no third hand, no floating plants or tools. Props must not obscure face, most torso details or feet.\n\n1 TOP LEFT, 小鸭阿鸭 — SUNFLOWER GARDENER:\nRound yellow duck, orange bill and orange webfeet. A WATERMELON-CORAL sleeveless short garden zip gilet over a neat warm-white tee, CLEAR CELERY-GREEN loose cropped trousers, one small yellow sunflower embroidery on a side patch pocket. Off-center zipper with small flower-shaped pull and functional side pockets, NO overall bib or apron. Small pale flat-crown straw boater with CORAL chin cords and a tiny sunflower tucked to side, no huge blue bow. Bare orange webfeet visible. Both wings naturally support the same compact watering can, now pale ivory with a coral handle and a sunflower motif, one wing on handle and other supporting body. Bright, fresh, sporty garden outfit with a clear new silhouette.\n\n2 TOP SECOND, 小猫奶糖 — ROSE GROWER:\nSame orange tabby, cream muzzle, triangular ears and ONE tail. CLEAR HYDRANGEA-BLUE soft DENIM SHORT ROMPER with short rolled sleeves, small V-notched collar, a narrow white waist drawstring, roomy balloon shorts, tiny rose embroidery on one hip pocket. No skirt, no pink pinafore, no large mint bow. Small warm-white cotton bucket hat with corn-yellow stitching and one tiny rose accent; ears protrude clearly. CORN-YELLOW rubber ankle garden boots. Both paws cradle same small warm-white ceramic pot holding a rose bush with two or three red/coral roses and green leaves. Comfortable practical gardener silhouette, both eyes open.\n\n3 TOP THIRD, 小熊栗子 — VEGETABLE GROWER:\nHoney-brown bear, cream muzzle and exposed round ears. Bright GRASS-GREEN cotton CHORE JACKET with square patch pockets, ivory wooden-style toggles, lightly rolled sleeves over a warm-white tee; separate BUTTER-YELLOW loose carpenter cropped trousers with side tool loop, warm-white/green garden clogs. NO overalls, NO orange gingham shirt, NO turquoise bib. Slim butter-yellow open-top sun visor with green edging, ears clear. Left paw supports small light-wood tray carrying two little vegetable seedlings in pots; right paw grips the same short round-ended garden trowel with ivory handle. Tray at waist, full jacket and trousers visible, coherent connected arms.\n\n4 TOP RIGHT, 小兔糯糯 — FLORIST:\nSame white rabbit with long upright pink-lined ears. A bright APRICOT-ORANGE loose SQUARE-NECK WRAP GARDEN TUNIC with an asymmetric side tie, short straight kimono-style sleeves, warm-white piping and two simple tulip-shaped low pockets, over WARM-WHITE short bloomers with orange hem bands. No lavender dress, no layered petal skirt, no puff sleeves or giant yellow waist bow. Petite folded-edge ivory cotton sun visor with apricot chin ties fitted between ears; leave both ears full-height. Warm-white/apricot lace-up garden shoes. Both paws hold same modest mixed fresh bouquet of coral tulips, white daisies and yellow blossoms wrapped in clear pale-green paper. Bouquet below face and to side. Distinct breezy florist workwear rather than princess/chef dress.\n\n5 BOTTOM LEFT, 小狗布丁 — NURSERY MANAGER:\nSame golden dog with cream muzzle and two floppy ears. CLEAR LIGHT IRIS-PURPLE cropped HOODED GARDEN WIND JACKET, one visible lime zipper, warm-white sleeve lining and rolled cuffs. Separate ivory cargo shorts, slim LIME fabric garden tool belt with two little seed-packet pockets, iris/white garden shoes. NO blue vest, NO yellow patch pockets on blue bib. Small lime open-top visor with white/purple edging, floppy ears fully visible. Both paws naturally rest on same short handlebar of the tiny low wooden two-wheel plant cart placed beside him on viewer-left, holding two small leafy seedling pots. Full torso, shorts, legs and feet clear, comfortable attached forearms, no twisted body or cart crossing neighbor. Outdoorsy violet/lime palette and jacket construction should look entirely new.\n\n6 BOTTOM CENTER, 小猪桃桃 — STRAWBERRY PICKER:\nSame pale-pink pig with triangular ears, rosy snout. Bright LAKE-AQUA safari-style CARGO SHIRT-DRESS: a clean simple straight A-line knee-above silhouette, small pointed shirt collar, rolled elbow-length sleeves, drawstring waist and two neat cargo pockets. Tiny strawberry embroidery near hem and small white contrasting button placket. No bib apron, no checked skirt, no frilly chef sleeves. Lightweight BERRY-RED flexible wide-brim gardening sunhat with warm-white inner brim and thin aqua chin cord, ears clear through side openings. Berry-red/ivory rubber ankle boots. Both pink paws support same shallow pale woven strawberry basket at waist. Keep ripe red berries and green tops, natural grip. Bright clean aqua and berry, not the V1 pink-and-yellow checked dress.\n\n7 BOTTOM RIGHT, 熊猫竹竹 — BAMBOO GARDENER:\nSame panda white fluffy head, black paws, TWO complete solid dark eye patches around BOTH OPEN eyes and TWO visible dark ears. A MARIGOLD-YELLOW short-sleeved COLLARED GARDEN SHIRT with one asymmetrical oversized leaf-shaped patch pocket, white buttons and tiny bamboo-leaf embroidery, tucked loosely into separate light clear SKY-BLUE wide-leg shorts. Warm-white canvas garden utility belt with two slim pale-blue pouches and cream/blue garden clogs. NO green overalls, NO green shirt, NO brown barista apron. Instead of the old hat, a simple pale warm-white cotton gardener HEADSCARF rolled into a narrow band with a small side knot and one tiny bamboo sprig tucked beside the ear; leave entire face, black patches and round ears visible. Both black paws securely hold the same compact pale-turquoise rectangular planter with three young slender bamboo canes and fresh green leaves, plant to viewer-left of torso and away from eyes. Yellow/blue work shirt and shorts, entirely distinct from green bib outfit.\n\nQuality check before completing: the seven unchanged animals and familiar garden props must be recognizable, but all SEVEN clothing silhouettes and their per-animal color stories must be visibly new. Bright readable fabric colors; no recycled chef silhouettes, no same V1 dresses with different prints. No absent props, floating tools, extra tails/limbs, winks, incomplete panda patches, giant hats, giant cart or cut-off feet. Exactly seven animals."
+}

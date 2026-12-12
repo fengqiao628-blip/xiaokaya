@@ -1,0 +1,55 @@
+{
+  "revision": 6,
+  "mode": "内置 imagegen",
+  "request": "可以给鸭鸭穿个鞋子吗？",
+  "scope": "只给阿鸭的四态、学习入场及整身姿势参考增加同一双鞋，其他六位保留V5。",
+  "design": "奶油黄色短筒园艺靴，嫩绿色鞋底/包边，小绿叶点缀，圆头宽楦适应鸭脚。",
+  "edits": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-base-coherent-v5.png",
+      "target": "assets/duck-base-boots-v6.png",
+      "replaces": "assets/duck-base-coherent-v5.png",
+      "prompt": "Use case: precise-object-edit. Add footwear ONLY to the yellow duck in this EXACT image. Preserve every existing full-body pose, head/neck/shoulder/body relationship and proportions, facial expression, eyes, beak, hat, clothing above trouser cuffs, hands/wings, book/page angles, watering can, sunflower pot, stools, motion sequence and cell layout. Do not redraw or reposition the head, torso or hands. Put the SAME PAIR of cute short gardening rain boots on BOTH feet in EVERY cell: warm cream-yellow uppers, subtle fresh sage/leaf-green thin rubber soles and trim, one tiny simple green leaf on the outer side. Rounded, broad duck-friendly toe shape, low ankle-height cuff directly below the green trouser hems, soft watercolor material matching the existing art. Boots fully cover the orange webbed feet and toes with no bare toes sticking out, no duplicate feet or extra legs. Correct left/right boot and perspective in standing, seated and moving poses, soles supported by ground when appropriate, no floating. Keep original leg lengths, foot contact points, body height and camera scale. Preserve true transparent alpha with alpha0 empty borders/gutters, no colored matte/haze/checkerboard, no text or logos. The ONLY visual change is the new footwear below cuffs. This is a 1024x1536 atlas with4 columns x6 rows and24 full poses: home8, rest8, finish8. Add both boots in ALL24 cells. Keep exactly the same atlas resolution and separate empty gutters."
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-study-coherent-v5-entry.png",
+      "target": "assets/duck-study-boots-v6.png",
+      "replaces": "assets/duck-study-coherent-v5-entry.png",
+      "prompt": "Use case: precise-object-edit. Add footwear ONLY to the yellow duck in this EXACT image. Preserve every existing full-body pose, head/neck/shoulder/body relationship and proportions, facial expression, eyes, beak, hat, clothing above trouser cuffs, hands/wings, book/page angles, watering can, sunflower pot, stools, motion sequence and cell layout. Do not redraw or reposition the head, torso or hands. Put the SAME PAIR of cute short gardening rain boots on BOTH feet in EVERY cell: warm cream-yellow uppers, subtle fresh sage/leaf-green thin rubber soles and trim, one tiny simple green leaf on the outer side. Rounded, broad duck-friendly toe shape, low ankle-height cuff directly below the green trouser hems, soft watercolor material matching the existing art. Boots fully cover the orange webbed feet and toes with no bare toes sticking out, no duplicate feet or extra legs. Correct left/right boot and perspective in standing, seated and moving poses, soles supported by ground when appropriate, no floating. Keep original leg lengths, foot contact points, body height and camera scale. Preserve true transparent alpha with alpha0 empty borders/gutters, no colored matte/haze/checkerboard, no text or logos. The ONLY visual change is the new footwear below cuffs. This is a 1024x1536 atlas with4 columns x5 rows and20 full seated poses: entry8 and reading/page-turn12. Add both boots in ALL20 cells. Keep every hand contact, prop placement, closed book on lap in entry, and right-to-left page-turn EXACTLY the same. Keep atlas resolution/grid/gutters."
+    },
+    {
+      "id": "duck",
+      "kind": "keyposes",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-coherent-keyposes-v5.png",
+      "target": "assets/duck-keyposes-boots-v6.png",
+      "replaces": "assets/duck-coherent-keyposes-v5.png",
+      "prompt": "Use case: precise-object-edit. Add footwear ONLY to the yellow duck in this EXACT image. Preserve every existing full-body pose, head/neck/shoulder/body relationship and proportions, facial expression, eyes, beak, hat, clothing above trouser cuffs, hands/wings, book/page angles, watering can, sunflower pot, stools, motion sequence and cell layout. Do not redraw or reposition the head, torso or hands. Put the SAME PAIR of cute short gardening rain boots on BOTH feet in EVERY cell: warm cream-yellow uppers, subtle fresh sage/leaf-green thin rubber soles and trim, one tiny simple green leaf on the outer side. Rounded, broad duck-friendly toe shape, low ankle-height cuff directly below the green trouser hems, soft watercolor material matching the existing art. Boots fully cover the orange webbed feet and toes with no bare toes sticking out, no duplicate feet or extra legs. Correct left/right boot and perspective in standing, seated and moving poses, soles supported by ground when appropriate, no floating. Keep original leg lengths, foot contact points, body height and camera scale. Preserve true transparent alpha with alpha0 empty borders/gutters, no colored matte/haze/checkerboard, no text or logos. The ONLY visual change is the new footwear below cuffs. This is a2x2 four-pose whole-body model sheet. Put matching boots on BOTH feet in ALL4 poses so this reference matches the animation. Preserve its exact square dimensions and layout."
+    }
+  ],
+  "alphaCorrections": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-base-boots-v6.png",
+      "target": "assets/duck-base-boots-v6-alpha.png",
+      "replaces": "assets/duck-base-boots-v6.png",
+      "prompt": "Use case: background-extraction. Remove ONLY the colored/translucent matte and background haze from this exact 4-column x6-row,24-pose duck animation atlas. Keep the SAME1024x1536 canvas, exact grid positions and all complete duck poses. Preserve every existing cream-yellow garden boot with green sole/trim and leaf detail on BOTH feet in EVERY cell. Preserve head/body proportions, faces, clothing, hands, books/pages, watering can, flowers, stands, body positions, all art colors and every action unchanged. Output TRUE transparent PNG alpha, with alpha exactly ZERO outside each character/prop group, at all borders/corners and along clear empty gutters between every cell. No white, brown, colored, gradient or checkerboard backdrop. Do not redraw, crop, scale, rearrange, duplicate or alter any character or shoe. Only remove the unwanted backdrop.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0 as C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-66fc50d7-23f3-49c9-a3db-d55c4cd9bbe3.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-66fc50d7-23f3-49c9-a3db-d55c4cd9bbe3.png"
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-study-boots-v6.png",
+      "target": "assets/duck-study-boots-v6-alpha.png",
+      "replaces": "assets/duck-study-boots-v6.png",
+      "prompt": "Use case: background-extraction. Remove ONLY the colored/translucent matte and background haze from this exact 4-column x5-row,20-pose duck animation atlas. Keep the SAME1024x1536 canvas, exact grid positions and all complete duck poses. Preserve every existing cream-yellow garden boot with green sole/trim and leaf detail on BOTH feet in EVERY cell. Preserve head/body proportions, faces, clothing, hands, books/pages, watering can, flowers, stands, body positions, all art colors and every action unchanged. Output TRUE transparent PNG alpha, with alpha exactly ZERO outside each character/prop group, at all borders/corners and along clear empty gutters between every cell. No white, brown, colored, gradient or checkerboard backdrop. Do not redraw, crop, scale, rearrange, duplicate or alter any character or shoe. Only remove the unwanted backdrop.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0 as C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-e2a8c160-69e9-4094-aca5-2626c1247dca.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-e2a8c160-69e9-4094-aca5-2626c1247dca.png"
+    }
+  ]
+}

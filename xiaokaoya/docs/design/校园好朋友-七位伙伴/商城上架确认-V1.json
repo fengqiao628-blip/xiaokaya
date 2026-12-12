@@ -1,0 +1,26 @@
+{
+  "seriesName": "校园好朋友",
+  "sourceVersion": 1,
+  "sourceCostumeVersion": 1,
+  "artApproved": true,
+  "approvedAt": "2026-12-04",
+  "price": 100,
+  "userInstruction": "上线，100",
+  "sourceManifestSha256": "d5d68112b6fc551b87d16a01807dbe1ea745c7ba8ae4b9d8efcad543dab72507",
+  "titles": {
+    "duck": "晨光领读",
+    "cat": "书香同桌",
+    "bear": "暖阳值日",
+    "rabbit": "薄荷课间",
+    "dog": "操场拍档",
+    "pig": "彩绘同窗",
+    "panda": "竹影探知"
+  },
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true,
+  "preservePigCrayonHandoff": true
+}

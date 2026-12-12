@@ -1,0 +1,23 @@
+{
+  "sourceVersion": 3,
+  "seriesName": "森林小小乐团",
+  "titles": {
+    "duck": "金号晨曲",
+    "cat": "蔷薇弦语",
+    "bear": "暖木低吟",
+    "rabbit": "银笛轻歌",
+    "dog": "木弦晴日",
+    "pig": "风箱圆舞",
+    "panda": "竹青鼓点"
+  },
+  "approvedAt": "2026-12-01",
+  "artApproved": true,
+  "price": 150,
+  "userInstruction": "预览确认，将这个主题套装取名并上架商城，价格为150一套",
+  "sourceManifestSha256": "35a988f50b580a4740a4db27a1e4e42fb4c9b191823640f8de9d04c360359b3a",
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveCatQuietClosedEyeRest": true
+}

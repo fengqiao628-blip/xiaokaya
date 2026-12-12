@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "seriesName": "星曜荣誉殿堂",
+  "file": "星曜荣誉殿堂-七位伙伴-服装概念V1.png",
+  "sha256": "952e492c071219d100e681eaa25569980766a39f84e4926b356b9b1f1b7d86b6",
+  "width": 1536,
+  "height": 1024,
+  "generatedWith": "built-in image_gen",
+  "sourcePixelsModified": false,
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "visualReview": {
+    "reviewer": "主代理",
+    "passed": true,
+    "checks": [
+      "七位伙伴齐全，四上三下，头身协调且全身及鞋子完整",
+      "各自礼服、头饰和手持道具可辨，双手与道具接触自然",
+      "奶糖只见一条尾巴，竹竹双眼自然睁开且两侧完整眼圈保留",
+      "标题、副标题及七个名字牌核对无误"
+    ],
+    "note": "糯糯采用与原角色一致的双眼笑眯表情；这是一张静态服装概念图，四态动画和具体通关条件尚未制作。"
+  },
+  "promptFile": "设计配置与完整提示词-V1.json"
+}

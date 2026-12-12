@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "revision": "长安游园四态预览V1",
+  "reference": "长安游园会-七位伙伴-服装设计V1.png",
+  "sourceDesignVersion": 1,
+  "defaultPet": "duck",
+  "previewFile": "动态预览.html",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "锦鲤游灯",
+      "role": "提灯游园",
+      "identity": "TOP LEFT golden yellow DUCK with orange bill, original VERMILION round-collar Tang robe, blue trim, pale jade belt and pendant, cream trousers, TWO indigo embroidered boots and indigo SOFT KNOTTED HEADWRAP with long soft ties behind head. Preserve exact reference hat, garment embroidery and shoes. ONE orange-red koi lantern suspended on short cord from one short wooden rod in viewer-RIGHT wing-paw.",
+      "parking": "the SAME koi lantern is securely supported by a small low wooden rod-rest on the tiny viewer-RIGHT side table; the short rod lies in the rest with its cord and fish suspended beside the table, fish not floating or touching the book",
+      "itemId": "changan-garden-duck-v1",
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "stateDescriptions": {
+        "idle": "稳稳握住灯杆，轻轻提起锦鲤灯，目光跟随灯笼，再带着笑意放回原位。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "杏雨绮罗",
+      "role": "团扇赏春",
+      "identity": "TOP SECOND ORANGE TABBY CAT, cream muzzle, forehead stripes, small blossom/pearl hairpin between ears, NO hat, exactly ONE orange tail on viewer-RIGHT. Original peach/apricot blouse, coral-rose high-waisted embroidered long skirt, sheer LILAC pibo resting around forearms, peach/gold embroidered shoes. ONE round lotus silk fan on its wooden handle.",
+      "parking": "the SAME lotus round fan rests securely in a shallow wooden groove on the tiny viewer-LEFT side table, silk disk and handle both visibly supported; original lilac pibo remains on forearms, not around face",
+      "itemId": "changan-garden-cat-v1",
+      "baseFile": "assets/cat-base-v2.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "stateDescriptions": {
+        "idle": "握稳团扇轻轻扇动，停一下眨眼微笑，再回到起始位置。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      },
+      "restFrameSelection": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "青衫赏春",
+      "role": "游园看图",
+      "identity": "TOP THIRD warm cinnamon BROWN BEAR with round ears, cream muzzle and SAME soft cream cloth cap. Original fresh jade-teal narrow-sleeved lapel Tang robe, warm orange-gold geometric edging, russet belt/brass buckle, cream trousers and brown embroidered boots. ONE small cream garden-picture SCROLL with two wooden roller ends, shown partly UNROLLED as in approved board, NOT a second hardback book.",
+      "parking": "the SAME partly unrolled picture scroll lies flat and securely supported on the tiny viewer-LEFT side table, two little wooden roller ends visible, clearly separate from the SINGLE lap reading book",
+      "itemId": "changan-garden-bear-v1",
+      "baseFile": "assets/bear-base-v1.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪托稳游园图，另一爪沿着图中的路线轻轻查看，再回到卷轴边缘。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      },
+      "restFrameSelection": [
+        0,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "海棠踏歌",
+      "role": "花篮采春",
+      "identity": "TOP RIGHT IVORY RABBIT with TWO COMPLETE upright peach-lined long ears, original tiny blossom/pearl ornament at viewer-RIGHT ear base, no hat. Same coral-red/cream blouse and short banbi, flowing LAKE-BLUE embroidered high-waisted skirt, gold waist bow, narrow GOLDEN-YELLOW pibo and coral embroidered shoes. ONE small woven basket with a curved handle and a few pink spring flowers.",
+      "parking": "the SAME flower basket stands firmly on the tiny viewer-LEFT side table with curved handle and SAME few pink flowers stationary, yellow pibo stays on the animal sleeves",
+      "itemId": "changan-garden-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v1.png",
+      "studyFile": "assets/rabbit-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪提稳花篮，另一爪轻轻理好篮边的小花，再收回披帛旁。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      },
+      "restFrameSelection": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "纸鸢追风",
+      "role": "纸鸢追风",
+      "identity": "BOTTOM LEFT GOLDEN FLOPPY-EARED DOG, cream muzzle, TWO brown floppy ears, SAME slim red cloth forehead band with gold cloud emblem and NO hat/goggles. Original rich COBALT-BLUE cross/lapel Tang tunic with gold geometric trim, russet/orange tie belt, cream trousers and brown boots. SAME small swallow-shaped decorated paper kite on a slim bamboo support rod in LEFT paw, ONE wooden string reel in RIGHT paw; kite string connects to reel.",
+      "parking": "the SAME swallow kite leans securely against the tiny viewer-LEFT side table, bottom of its bamboo support planted on ground and wing resting against table edge; SAME reel rests on tabletop with short neatly coiled attached string. Kite/rod/reel all have firm physical support and remain stationary beside animal, not behind its face",
+      "itemId": "changan-garden-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪稳住纸鸢，另一爪缓缓收好线轮，燕子纸鸢轻轻响应。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "榴花春宴",
+      "role": "点心春宴",
+      "identity": "BOTTOM CENTER round PINK PIG with same round snout and original TWO natural pink triangular ears, original small red cap/cloth hair ornament and golden blossom with pearl drop, no human hair. Original cream blouse, POMEGRANATE-RED embroidered short banbi, mint-green/butter-yellow striped pleated long skirt and green embroidered shoes. ONE round red lacquer sweet-box with SAME hinged open lid and SAME small flower-shaped pastries.",
+      "parking": "the SAME round red sweet-box stands stable on tiny viewer-LEFT side table with its SAME attached lid open and SAME pastries inside, all stationary and clearly separate from reading book",
+      "itemId": "changan-garden-pig-v1",
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪托稳食盒，轻轻向前展示点心，笑着收回到身前。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹泉点茶",
+      "role": "竹泉斟茶",
+      "identity": "BOTTOM RIGHT white/black PANDA with TWO COMPLETE DARK BLACK-BROWN OVAL FUR EYE PATCHES, black round ears and black paws. Same SMALL CELADON/GOLD woven cap, lilac-purple round-collar robe, pale celadon short vest with bamboo embroidery, ivory/gold waist tie and jade pendant, dark moss embroidered boots. ONE small celadon bamboo-pattern teapot in LEFT BLACK paw and ONE matching small cup in RIGHT BLACK paw. BOTH DARK EYEPATCHES are permanent fur, NOT eyelids: fully visible around open eyes, simultaneous blinks, happy crescents and fully CLOSED sleeping lids ALL poses.",
+      "parking": "the SAME celadon teapot and SAME small cup stand securely side by side on the tiny viewer-LEFT side table; both bottoms contact tabletop and NO pouring/tea stream in rest/end/study loop",
+      "itemId": "changan-garden-panda-v1",
+      "baseFile": "assets/panda-base-v2.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪握稳小茶壶，另一爪托杯，轻轻斟茶后放平壶身，再自然微笑。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    }
+  ]
+}

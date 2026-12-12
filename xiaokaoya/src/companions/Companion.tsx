@@ -5,6 +5,7 @@ import { seasonalArt } from './seasonal-art'
 import { SeasonalCompanion } from './SeasonalCompanion'
 import { useAppearance } from '../appearance/AppearanceProvider'
 import { useAnimationVisibility } from '../appearance/useAnimationVisibility'
+import { useReducedMotion } from '../appearance/useReducedMotion'
 import { useCompanionExperience } from './ExperienceProvider'
 import './motion.css'
 import { useRewardWardrobe, RewardAtlas, useRewardArtResolver } from '../rewards/RewardArt'
@@ -37,6 +38,7 @@ export function Companion({
   const season = outfit?.season ?? themeSeason
   const illustrations = seasonalArt[season]
   const { ref, active } = useAnimationVisibility<HTMLSpanElement>()
+  const reducedMotion = useReducedMotion()
   const { settings, event, interact } = useCompanionExperience()
   const reaction = !preview && event?.pet === animal.id ? event : null
   // Celebration is a short reaction to a new event, never a saved/history pose.
@@ -68,6 +70,9 @@ export function Companion({
       data-state={visibleState}
       data-companion={animal.id}
       data-wardrobe={outfit?.id ?? (illustrated ? season : undefined)}
+      data-clean-outline={
+        outfit?.naturalOutline || outfit?.atlas?.darkHaloFrames?.length ? 'true' : undefined
+      }
       data-registered-atlas={
         outfit?.stateAtlases?.[visibleState]?.frames?.length ? 'true' : undefined
       }
@@ -109,7 +114,7 @@ export function Companion({
                 active &&
                 settings?.motion !== 'off' &&
                 (settings?.motion === 'on' ||
-                  !matchMedia('(prefers-reduced-motion: reduce)').matches)
+                  !reducedMotion)
               }
             />
           ) : illustrated ? (

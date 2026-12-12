@@ -83,7 +83,7 @@ async function frameSnapshot(index: number, name: string) {
 test.afterEach(async () => {
   await app?.close().catch(() => {})
 })
-test('staged rabbit plays eight frames per state with key poses, complete crops and motion-off first frames', async () => {
+test('refined rabbit plays registered full-state loops with key poses, complete crops and motion-off first frames', async () => {
   test.setTimeout(150000)
   await mkdir(dir, { recursive: true })
   await launch('midautumn-art-' + Date.now())
@@ -105,17 +105,19 @@ test('staged rabbit plays eight frames per state with key poses, complete crops 
     await page.getByRole('button', { name: label, exact: true }).click()
     await scene().scrollIntoViewIfNeeded()
     await expect(scene().locator('.companion-art')).toHaveAttribute('data-state', state)
-    await expect(svg()).toHaveAttribute('data-frames', '8')
-    await expect(svg().locator('image')).toHaveAttribute('width', '4096')
+    const sheet = rewardItem(ID)!.stateAtlases![state as 'idle']!
+    const count = sheet.framesPerState
+    await expect(svg()).toHaveAttribute('data-frames', String(count))
+    await expect(svg().locator('image')).toHaveAttribute('width', String(sheet.width))
     const sequence = await svg().evaluate(
-      (svg) =>
+      (svg, {count, timeoutMs}) =>
         new Promise<number[]>((resolve, reject) => {
           const values = [Number(svg.getAttribute('data-frame'))]
           const observer = new MutationObserver(() => {
             const value = Number(svg.getAttribute('data-frame'))
             if (value === values.at(-1)) return
             values.push(value)
-            if (values.length >= 10) {
+            if (values.length >= count + 2) {
               observer.disconnect()
               clearTimeout(timeout)
               resolve(values)
@@ -123,13 +125,15 @@ test('staged rabbit plays eight frames per state with key poses, complete crops 
           })
           const timeout = setTimeout(() => {
             observer.disconnect()
-            reject(Error('Eight-frame cycle stalled'))
-          }, 8000)
+            reject(Error('Four-state animation cycle stalled'))
+          }, timeoutMs)
           observer.observe(svg, { attributes: true, attributeFilter: ['data-frame'] })
         }),
+      {count, timeoutMs: Math.ceil(sheet.duration * 2000 + 1000)},
     )
-    for (let i = 1; i < sequence.length; i++) expect(sequence[i]).toBe((sequence[i - 1] + 1) % 8)
-    expect(sequence.some((n, i) => n === 7 && sequence[i + 1] === 0)).toBe(true)
+    for (let i = 1; i < sequence.length; i++)
+      expect(sequence[i]).toBe((sequence[i - 1] + 1) % count)
+    expect(sequence.some((n, i) => n === count - 1 && sequence[i + 1] === 0)).toBe(true)
     cycles[state] = sequence
     if (state === 'idle') {
       await frameSnapshot(3, 'idle-fourth-frame')

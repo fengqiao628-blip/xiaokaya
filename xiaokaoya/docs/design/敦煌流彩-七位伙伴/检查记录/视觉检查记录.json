@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Shanghai",
+  "reviewer": "main agent visual inspection",
+  "independent": false,
+  "passed": true,
+  "characters": 7,
+  "states": 28,
+  "drawnSourcePoses": 308,
+  "sourceAtlases": 14,
+  "loopPositions": 280,
+  "learningEntryPositions": 56,
+  "checks": {
+    "allRestEyesPairedClosed": true,
+    "pandaDarkPatchesInAll44SourcePoses": true,
+    "catSingleOrangeTailAndDistinctAquaRibbons": true,
+    "pawsAttachedDuringPageTurn": true,
+    "pageLiftCrossSpineLowerSmoothRetractReviewed": true,
+    "propsSupportedBeforeRelease": true,
+    "frontStringsAndPaintTrayVisible": true,
+    "dayAndDarkBackgroundsReviewed": true,
+    "mobile390pxReviewed": true,
+    "fullFigureBoundsAndTransparentGutters": true,
+    "noFaceOverlays": true
+  },
+  "repairs": [
+    "奶糖、栗子、布丁、桃桃基础图透明底色残留已用内置imagegen重新修正，保存V2原始输出",
+    "布丁结束状态的单眼眨眼改为双眼一致闭合微笑",
+    "阿鸭和布丁学习入场第5帧补回同一本合起的书，另26个状态数据保持一致"
+  ],
+  "frameExclusions": [],
+  "programmaticRasterEdits": false,
+  "sourceHashesMatch": true,
+  "formalCatalogUnchanged": true,
+  "published": false,
+  "price": null,
+  "animationApprovalPending": true,
+  "previewSha256": "fe489e3d5a476fd40631ba93299af3e3539dceb3477f9acde32e55c2893dca2a",
+  "screenshots": [
+    "rest-eyes.png",
+    "duck-study-hands.png",
+    "cat-study-hands.png",
+    "bear-study-hands.png",
+    "rabbit-study-hands.png",
+    "dog-study-hands.png",
+    "pig-study-hands.png",
+    "panda-study-hands.png",
+    "duck-study-intro-film.png",
+    "dog-study-intro-film.png",
+    "panda-idle-film.png",
+    "panda-celebrate-film.png",
+    "panda-four-dark.png",
+    "rabbit-mobile.png"
+  ],
+  "unusedEarlierVariants": [
+    "assets/bear-base-v1.png",
+    "assets/cat-base-v1.png",
+    "assets/dog-base-v1.png",
+    "assets/dog-study-v1.png",
+    "assets/duck-study-v1.png",
+    "assets/pig-base-v1.png"
+  ]
+}

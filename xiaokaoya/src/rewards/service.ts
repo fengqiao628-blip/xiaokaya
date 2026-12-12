@@ -13,6 +13,20 @@ import {
 } from './models'
 import { policySchema } from './integrity'
 import { settleMilestones, putMilestone, syncCoupons, type RewardStage, STAGES } from './milestones'
+import {
+  taxGraduationProgress,
+  TAX_GRADUATION_ITEMS,
+  TAX_GRADUATION_TITLE,
+  graduationReceiptId,
+  isGraduationReceipt,
+} from './graduation'
+import {
+  cpaHonorProgress,
+  CPA_HONOR_ITEMS,
+  CPA_HONOR_TITLE,
+  cpaHonorReceiptId,
+  isCpaHonorReceipt,
+} from './cpa-honor'
 
 export async function walletBalance(d: StudyDatabase) {
   return (await d.rewardLedger.toArray()).reduce((n, x) => n + x.amount, 0)
@@ -148,6 +162,9 @@ export class RewardService {
         policy = await d.rewardPolicy.get('policy')
       if (!item || !item.ready || !policy) throw Error('商品素材尚未就绪，暂不能兑换')
       if (item.free || (await d.rewardOwnership.get(id))) return id
+      if (item.unlockGate === 'cpa-all-passed')
+        throw Error('这是CPA全科通关礼，请在专业六科及综合阶段正式通过后一次免费领取七套')
+      if (item.unlockGate) throw Error('这是税务师全科通关礼，请在五科正式通过后一次免费领取七套')
       if (item.pool?.some((p) => p !== 'pass') && !item.pool.includes('pass'))
         throw Error('这是阶段专属礼，请从通关礼领取')
       const price = itemPrice(item, policy)
@@ -396,11 +413,119 @@ export class RewardService {
       await settleMilestones(d)
     })
   }
+  claimTaxGraduation() {
+    return this.transaction(async () => {
+      const d = this.database
+      const owned = await d.rewardOwnership.toArray()
+      const missing = TAX_GRADUATION_ITEMS.filter((id) => !ownsItem(id, owned))
+      if (!missing.length) return TAX_GRADUATION_ITEMS
+      const progress = taxGraduationProgress(
+        await d.cycles.toArray(),
+        await d.cycleStatuses.toArray(),
+      )
+      if (!progress.eligible)
+        throw Error(`税务师五科尚未全部正式通过（${progress.count}/5），请先在我的科目录入正式成绩`)
+      const items = missing.map((id) => rewardItem(id))
+      if (items.some((item) => !item?.ready || item.unlockGate !== 'tax-all-passed'))
+        throw Error('学士服素材尚未全部就绪，领取资格会保留')
+      const date = todayKey()
+      // Seven ordinary gift receipts keep V9 exports compatible; all writes commit together.
+      for (const item of items) {
+        const id = graduationReceiptId(item!.id)
+        await d.rewardMilestones.add({
+          ...rewardStamp(id),
+          kind: 'stage',
+          subjectId: null,
+          cycleId: null,
+          date,
+          system: 'tax',
+          year: Number(date.slice(0, 4)),
+          title: TAX_GRADUATION_TITLE,
+          active: true,
+          pool: 'laurel',
+          claimedItemId: item!.id,
+        })
+        await d.rewardOwnership.add({
+          ...rewardStamp(item!.id),
+          itemId: item!.id,
+          origin: 'gift',
+          sourceId: id,
+        })
+      }
+      return TAX_GRADUATION_ITEMS
+    })
+  }
+  claimCpaHonor() {
+    return this.transaction(async () => {
+      const d = this.database
+      const owned = await d.rewardOwnership.toArray()
+      const missing = CPA_HONOR_ITEMS.filter((id) => !ownsItem(id, owned))
+      if (!missing.length) return CPA_HONOR_ITEMS
+      const progress = cpaHonorProgress(await d.cycles.toArray(), await d.cycleStatuses.toArray())
+      if (!progress.eligible)
+        throw Error(
+          `CPA尚未全部正式通过（专业阶段${progress.professionalCount}/6科，综合阶段${progress.comprehensivePassed ? '已通过' : '待通过'}），请先在我的科目录入正式成绩`,
+        )
+      const items = missing.map((id) => rewardItem(id))
+      if (items.some((item) => !item?.ready || item.unlockGate !== 'cpa-all-passed'))
+        throw Error('荣誉礼服素材尚未全部就绪，领取资格会保留')
+      const date = todayKey()
+      for (const item of items) {
+        const id = cpaHonorReceiptId(item!.id)
+        await d.rewardMilestones.add({
+          ...rewardStamp(id),
+          kind: 'stage',
+          subjectId: null,
+          cycleId: null,
+          date,
+          system: 'cpa',
+          year: Number(date.slice(0, 4)),
+          title: CPA_HONOR_TITLE,
+          active: true,
+          pool: 'graduation',
+          claimedItemId: item!.id,
+        })
+        await d.rewardOwnership.add({
+          ...rewardStamp(item!.id),
+          itemId: item!.id,
+          origin: 'gift',
+          sourceId: id,
+        })
+      }
+      return CPA_HONOR_ITEMS
+    })
+  }
+  claimThemeBackground(itemId: string) {
+    return this.transaction(async () => {
+      const d = this.database, item = rewardItem(itemId)
+      if (!item?.ready || item.kind !== 'background' || !item.unlockGate)
+        throw Error('这张背景不属于全科通关礼')
+      if (await d.rewardOwnership.get(itemId)) return itemId
+      const cpa = item.unlockGate === 'cpa-all-passed'
+      const cycles = await d.cycles.toArray(), statuses = await d.cycleStatuses.toArray()
+      const eligible = cpa ? cpaHonorProgress(cycles, statuses).eligible : taxGraduationProgress(cycles, statuses).eligible
+      if (!eligible) throw Error(cpa ? 'CPA专业六科及综合阶段尚未全部正式通过' : '税务师五科尚未全部正式通过')
+      const receipt = cpa ? cpaHonorReceiptId(itemId) : graduationReceiptId(itemId)
+      const date = todayKey()
+      await d.rewardMilestones.add({
+        ...rewardStamp(receipt), kind: 'stage', subjectId: null, cycleId: null, date,
+        system: cpa ? 'cpa' : 'tax', year: Number(date.slice(0, 4)),
+        title: `${cpa ? CPA_HONOR_TITLE : TAX_GRADUATION_TITLE} · 配套背景`, active: true,
+        pool: cpa ? 'graduation' : 'laurel', claimedItemId: itemId,
+      })
+      await d.rewardOwnership.add({ ...rewardStamp(itemId), itemId, origin: 'gift', sourceId: receipt })
+      return itemId
+    })
+  }
   claim(milestoneId: string, itemId: string) {
     return this.transaction(async () => {
       const d = this.database,
         m = await d.rewardMilestones.get(milestoneId),
         item = rewardItem(itemId)
+      if (item?.unlockGate === 'cpa-all-passed' || isCpaHonorReceipt(milestoneId))
+        throw Error('荣誉礼服须从CPA全科通关礼一次领取全部七套')
+      if (item?.unlockGate || isGraduationReceipt(milestoneId))
+        throw Error('学士服须从税务师全科通关礼一次领取全部七套')
       if (!m?.active || !m.pool) throw Error('此通关资格尚未生效或成绩已更正')
       if (m.claimedItemId) {
         if (m.claimedItemId === itemId) return
@@ -465,6 +590,42 @@ export class RewardService {
         updatedAt: new Date().toISOString(),
         revision: (old?.revision ?? 0) + 1,
       })
+    })
+  }
+  savePersonalMemory(input: {
+    sourceId: string; revision?: number; date: string; title: string; cycleId: string | null;
+    pet: string; outfitId: string; backgroundId: string | null; text: string
+  }) {
+    return this.transaction(async () => {
+      const d = this.database, old = await d.rewardMemories.get('memory:' + input.sourceId)
+      if (!/^personal-memory:[a-f0-9-]{36}$/.test(input.sourceId)) throw Error('纪念卡标识无效')
+      if (!validDate(input.date) || input.date > todayKey() || !input.title.trim() || input.title.trim().length > 120 || input.text.length > 2000)
+        throw Error('请填写今天或过去的日期、120字以内的标题和2000字以内的感想')
+      if (old && input.revision === undefined) return old.id // Retry of the same creation token.
+      if (input.revision !== undefined && old?.revision !== input.revision) throw Error('这张纪念卡已更新，请重新打开后编辑')
+      const owned = await d.rewardOwnership.toArray(), outfit = rewardItem(input.outfitId), bg = rewardItem(input.backgroundId)
+      if (!outfit?.ready || outfit.companionId !== input.pet || !ownsItem(outfit.id, owned) ||
+        (input.backgroundId && (!bg?.ready || bg.kind !== 'background' || !ownsItem(bg.id, owned))))
+        throw Error('请选择已经拥有的伙伴服装和背景')
+      const cycle = input.cycleId ? await d.cycles.get(input.cycleId) : null
+      if (input.cycleId && !cycle) throw Error('关联科目不存在，请重新选择')
+      const subject = cycle ? await d.subjects.get(cycle.subjectId) : null,
+        plan = cycle ? await d.annualPlans.get(cycle.annualPlanId) : null
+      await putMilestone(d, {
+        id: input.sourceId, kind: 'sticker', subjectId: subject?.id ?? null, cycleId: cycle?.id ?? null,
+        date: input.date, system: subject?.system ?? null, year: plan?.year ?? Number(input.date.slice(0, 4)),
+        title: input.title.trim(), active: true, pool: null,
+      })
+      const id = 'memory:' + input.sourceId
+      await d.rewardMemories.put({
+        ...(old ?? rewardStamp(id)), sourceId: input.sourceId, date: input.date,
+        system: subject?.system ?? null, year: plan?.year ?? Number(input.date.slice(0, 4)),
+        subject: subject?.name ?? '我的珍藏', title: input.title.trim(), companionId: input.pet,
+        outfitId: outfit.id, backgroundId: bg?.id ?? null, outfitName: outfit.name,
+        backgroundName: bg?.name ?? '四季场景', text: input.text.trim(),
+        updatedAt: new Date().toISOString(), revision: (old?.revision ?? 0) + 1,
+      })
+      return id
     })
   }
   weekMemory(noteId: string) {

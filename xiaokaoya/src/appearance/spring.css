@@ -197,7 +197,11 @@ html[data-season] .home-companion-totals small {
   font-size: 11px;
 }
 html[data-season] .button.primary {
-  background: #4f785c;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+html[data-season] .button.primary:hover {
+  background: var(--primary-hover);
 }
 html[data-season] .button.outline {
   background: var(--cream);
@@ -528,11 +532,11 @@ html[data-color-mode='night']
   border-color: var(--line);
 }
 html[data-color-mode='night'] :is(input, textarea)::placeholder {
-  color: #9caa97;
+  color: var(--muted);
 }
 html[data-color-mode='night'] :is(input, select, textarea):focus {
   border-color: var(--focus) !important;
-  box-shadow: 0 0 0 3px #bfd5ac20;
+  box-shadow: 0 0 0 3px var(--focus-ring);
 }
 html[data-color-mode='night'] :is(.subject-option, .learning-record.voided) {
   background: var(--cream);
@@ -540,14 +544,14 @@ html[data-color-mode='night'] :is(.subject-option, .learning-record.voided) {
   border-color: var(--line);
 }
 html[data-color-mode='night'] :is(.companion-card, .home-companion-totals, .encouragement-card) {
-  background: #383644;
-  border-color: #4c4859;
-  color: #d2c5db;
+  background: var(--surface-soft);
+  border-color: var(--line);
+  color: var(--text);
 }
 html[data-color-mode='night']
   :is(.companion-card, .home-companion-totals, .encouragement-card)
   :is(p, strong, span, small) {
-  color: #d2c5db;
+  color: var(--text);
 }
 html[data-color-mode='night'] .pet-name {
   background: var(--cream);
@@ -556,12 +560,12 @@ html[data-color-mode='night'] .version-tag {
   border-color: var(--line);
 }
 html[data-color-mode='night'] .button.primary {
-  background: #bfd0a5;
-  color: #213526;
+  background: var(--primary);
+  color: var(--on-primary);
   box-shadow: 0 4px 10px #0002;
 }
 html[data-color-mode='night'] .button.primary:hover {
-  background: #d1dfba;
+  background: var(--primary-hover);
 }
 html[data-color-mode='night'] .button.subtle {
   background: var(--surface-soft);
@@ -592,11 +596,11 @@ html[data-color-mode='night'] .metric-icon {
 }
 html[data-color-mode='night'] .task-check {
   background: var(--page);
-  border-color: #91a782;
+  border-color: var(--focus);
 }
 html[data-color-mode='night'] .task-check.checked {
-  background: #617b51;
-  color: #fff;
+  background: var(--primary);
+  color: var(--on-primary);
 }
 html[data-color-mode='night'] :is(.task-controls, .task-row, .subject-overview) {
   border-color: var(--line);

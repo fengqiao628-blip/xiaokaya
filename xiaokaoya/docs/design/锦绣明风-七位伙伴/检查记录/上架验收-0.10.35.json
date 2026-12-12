@@ -1,0 +1,40 @@
+{
+  "completedAt": "2026-12-12T05:09:50.701Z",
+  "version": "0.10.35",
+  "installedVersion": "0.10.35.0",
+  "feature": "锦绣明风七套服装与晴锦书院动态背景",
+  "outfits": 7,
+  "outfitPriceEach": 150,
+  "backgroundName": "晴锦书院",
+  "backgroundPrice": 80,
+  "backgroundEffects": [
+    "两枚轻摆玉穗",
+    "六片飘落竹叶"
+  ],
+  "approvedOutfitSourceVersion": 1,
+  "sourceAtlases": 14,
+  "approvedStates": 28,
+  "loopPositions": 280,
+  "learningEntryPositions": 56,
+  "sourcePixelsModified": false,
+  "unitChecks": 314,
+  "desktopFlowsPassed": 2,
+  "packagedFiles": 884,
+  "installedPackageMatches": true,
+  "shortcutsVerified": 2,
+  "backupReadbackValidated": true,
+  "toolVisibleStorage": {
+    "tableCount": 41,
+    "recordCount": 567,
+    "allTablesExactMatch": true,
+    "datasetIdPreserved": true,
+    "formalDatabaseWritten": false,
+    "desktopProfileIndependentlyVerified": false
+  },
+  "musicFilesUnchanged": 5,
+  "formalDataUsedInTests": false,
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.34",
+  "previousInstallerArchive": "D:\\小考鸭安装包归档",
+  "beforeBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-锦绣明风上架前-0.10.34到0.10.35-2026-12-12T05-05-14-481Z.json",
+  "afterBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-锦绣明风上架后-0.10.35-2026-12-12T05-08-18-350Z.json"
+}

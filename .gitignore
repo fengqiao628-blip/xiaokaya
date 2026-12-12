@@ -19,3 +19,8 @@ xiaokaoya/docs/voice-previews/
 # Reproducible design delivery bundles and playback recordings stay local.
 xiaokaoya/docs/design/**/*.zip
 xiaokaoya/docs/design/**/*.webm
+# Local handoff packages, source music and runtime archives never enter the public repository.
+.runtime/
+交付包/
+output/private/
+xiaokaoya/tmp/

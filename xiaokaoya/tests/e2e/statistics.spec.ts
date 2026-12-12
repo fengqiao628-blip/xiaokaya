@@ -11,6 +11,7 @@ import electronPath from 'electron'
 import { resolve, join } from 'node:path'
 import { mkdir, readFile, writeFile, cp } from 'node:fs/promises'
 import { createRequire } from 'node:module'
+import { DATABASE_VERSION } from '../../src/shared/identity'
 import {
   analyticsFixture,
   chapter,
@@ -526,7 +527,7 @@ test('full V5 JSON restore and failed restore recompute every statistic; offline
   await seed()
   const file = join(root, 'complete-v5.json'),
     backup = await exportJson(file)
-  expect(backup.schemaVersion).toBe(7)
+  expect(backup.schemaVersion).toBe(DATABASE_VERSION)
   await closePanel()
   await page.getByRole('button', { name: '学习记录与计时', exact: true }).click()
   let learning = workspacePanel(page, '学习记录与计时')
@@ -588,7 +589,7 @@ test('full V5 JSON restore and failed restore recompute every statistic; offline
   panel = await stats()
   await pastWeek(panel)
   await expect(metric(panel, '本范围实际学习')).toContainText('36分钟')
-  expect((await snapshot()).version).toBe(7)
+  expect((await snapshot()).version).toBe(DATABASE_VERSION)
 })
 test('real 0.5.1 compiled app upgrades the identical isolated profile to V6 and preserves every original business row', async () => {
   test.setTimeout(90000)
@@ -615,7 +616,7 @@ test('real 0.5.1 compiled app upgrades the identical isolated profile to V6 and 
     JSON.parse(await readFile('package.json', 'utf8')).version,
   )
   const after = await snapshot()
-  expect(after.version).toBe(7)
+  expect(after.version).toBe(DATABASE_VERSION)
   for (const [name, rows] of Object.entries(before.tables))
     if (name === 'migrationHistory') {
       for (const row of rows) expect(after.tables[name]).toContainEqual(row)

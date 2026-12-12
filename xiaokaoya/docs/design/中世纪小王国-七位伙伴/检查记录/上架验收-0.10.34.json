@@ -1,0 +1,40 @@
+{
+  "completedAt": "2026-12-12T03:27:53.100Z",
+  "version": "0.10.34",
+  "installedVersion": "0.10.34.0",
+  "feature": "中世纪小王国七套服装与晴光王国庭院动态背景",
+  "outfits": 7,
+  "outfitPriceEach": 150,
+  "backgroundName": "晴光王国庭院",
+  "backgroundPrice": 80,
+  "backgroundEffects": [
+    "三面轻摆纹章旗",
+    "六枚金色微光"
+  ],
+  "approvedOutfitSourceVersion": 3,
+  "sourceAtlases": 14,
+  "approvedStates": 28,
+  "loopPositions": 280,
+  "learningEntryPositions": 56,
+  "sourcePixelsModified": false,
+  "unitChecks": 312,
+  "desktopFlowsPassed": 2,
+  "packagedFiles": 869,
+  "installedPackageMatches": true,
+  "shortcutsVerified": 2,
+  "backupReadbackValidated": true,
+  "toolVisibleStorage": {
+    "tableCount": 41,
+    "recordCount": 567,
+    "allTablesExactMatch": true,
+    "datasetIdPreserved": true,
+    "formalDatabaseWritten": false,
+    "desktopProfileIndependentlyVerified": false
+  },
+  "musicFilesUnchanged": 5,
+  "formalDataUsedInTests": false,
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.33",
+  "previousInstallerArchive": "D:\\小考鸭安装包归档",
+  "beforeBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-中世纪小王国上架前-0.10.33到0.10.34-2026-12-12T03-25-14-082Z.json",
+  "afterBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-中世纪小王国上架后-0.10.34-2026-12-12T03-27-21-609Z.json"
+}

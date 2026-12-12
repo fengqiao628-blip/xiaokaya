@@ -8,6 +8,8 @@ import { rewards } from './service'
 import type { RewardLook } from './models'
 import { useRewardArtResolver } from './RewardArt'
 import './shop.css'
+import { taxGraduationProgress } from './graduation'
+import { cpaHonorProgress } from './cpa-honor'
 export function Shop({
   result,
   balance,
@@ -27,10 +29,15 @@ export function Shop({
 }) {
   const { season } = useAppearance()
   const resolveArt = useRewardArtResolver()
-  const savedLook = (pet: string): RewardLook => ({
-    outfitId: result.wardrobe?.outfits[pet] ?? `free:${pet}:${season}`,
-    backgroundId: result.wardrobe?.backgroundId ?? `free-bg:${season}`,
-  })
+  const savedLook = (pet: string): RewardLook => {
+    const outfitId = result.wardrobe?.outfits[pet] ?? `free:${pet}:${season}`
+    return {
+      outfitId: !wardrobe && rewardItem(outfitId)?.hiddenFromShop
+        ? pet === 'duck' ? 'cozy-pajamas-duck-v1' : `free:${pet}:${season}`
+        : outfitId,
+      backgroundId: result.wardrobe?.backgroundId ?? `free-bg:${season}`,
+    }
+  }
   const initialPet =
     rewardItem(initialLook?.outfitId)?.companionId ?? data.preferences?.companionId ?? 'duck'
   const saved = savedLook(initialPet)
@@ -45,7 +52,7 @@ export function Shop({
             ? initialLook.backgroundId
             : saved.backgroundId,
       }
-    : { outfitId: 'pajamas-duck-v1', backgroundId: 'moon-bedroom-v1' }
+    : { outfitId: 'cozy-pajamas-duck-v1', backgroundId: 'moon-bedroom-v1' }
   const [look, setLook] = useState(startLook),
     [selected, setSelected] = useState(startLook.outfitId),
     [pet, setPet] = useState(rewardItem(startLook.outfitId)?.companionId ?? initialPet),
@@ -55,7 +62,8 @@ export function Shop({
     [confirm, setConfirm] = useState(false),
     [wishOnly, setWishOnly] = useState(false),
     [filtersOpen, setFiltersOpen] = useState(false)
-  const items = rewardCatalog.filter(
+  const catalog = wardrobe ? rewardCatalog : rewardCatalog.filter((i) => !i.hiddenFromShop)
+  const items = catalog.filter(
     (i) =>
       (!wishOnly || result.wishlist.some((w) => w.itemId === i.id)) &&
       (!wardrobe || ownsItem(i.id, result.owned)) &&
@@ -82,8 +90,13 @@ export function Shop({
     (item.kind === 'outfit'
       ? result.wardrobe?.outfits[item.companionId!]
       : result.wardrobe?.backgroundId) === item.id
+  const backgroundGift = item?.kind === 'background' && Boolean(item.unlockGate)
+  const backgroundEligible = backgroundGift && (item?.unlockGate === 'cpa-all-passed'
+    ? cpaHonorProgress(data.cycles, data.cycleStatuses).eligible
+    : taxGraduationProgress(data.cycles, data.cycleStatuses).eligible)
   const pick = (id: string) => {
     const next = rewardItem(id)!
+    if (!wardrobe && next.hiddenFromShop) return
     setSelected(id)
     setConfirm(false)
     if (!next.ready && !next.atlas) return
@@ -101,10 +114,11 @@ export function Shop({
     }
   }
   const viewItem = (id: string) => {
+    if (!wardrobe && rewardItem(id)?.hiddenFromShop) return
     setSelected(id)
     setConfirm(false)
   }
-  const options = rewardCatalog.filter(
+  const options = catalog.filter(
     (i) => (i.ready || (!wardrobe && i.atlas)) && (!wardrobe || ownsItem(i.id, result.owned)),
   )
   const optionLabel = (id: string) => {
@@ -225,7 +239,9 @@ export function Shop({
                   ? '待上线'
                   : ownsItem(i.id, result.owned)
                     ? '已拥有'
-                    : `${itemPrice(i, result.policy!)} 币`}
+                    : i.unlockGate
+                      ? '全科通关礼 · 免费'
+                      : `${itemPrice(i, result.policy!)} 币`}
               </small>
               {i.recommended && (
                 <small className="reward-product-recommend">
@@ -239,7 +255,15 @@ export function Shop({
           {item && (
             <>
               <div className="reward-product-status">
-                {!item.ready ? '待上线' : using ? '使用中' : usable ? '已拥有' : '待兑换'}
+                {!item.ready
+                  ? '待上线'
+                  : using
+                    ? '使用中'
+                    : usable
+                      ? '已拥有'
+                      : item.unlockGate
+                        ? '全科通过后领取'
+                        : '待兑换'}
               </div>
               <div className="reward-detail-heading">
                 <h2>{item.name}</h2>
@@ -266,16 +290,28 @@ export function Shop({
               )}
               {giftOnly && (
                 <p className="reward-note">
-                  阶段专属礼 · 免费领取，请在「通关礼」中选择；素材就绪前资格会保留。
+                  {backgroundGift ? '全科正式通过后，可在下方免费领取配套背景，七位伙伴共用。' : item.unlockGate
+                    ? item.unlockGate === 'cpa-all-passed'
+                      ? 'CPA专业六科及综合阶段正式通过后，到「通关礼」一次免费领取全部七套荣誉礼服，永久拥有。'
+                      : '税务师五科正式通过后，到「通关礼」一次免费领取全部七套学士服，永久拥有。'
+                    : '阶段专属礼 · 免费领取，请在「通关礼」中选择；素材就绪前资格会保留。'}
                 </p>
               )}
               {!wardrobe && item.ready && (
                 <p className="reward-note reward-tryon-summary">
                   试穿组合：{trialOutfit.name} ＋ {trialBackground.name}
-                  <span>服装与背景分别兑换，拥有后到衣橱应用。</span>
+                  <span>
+                    {backgroundGift ? '背景随全科通关免费解锁，服装与背景可分别应用。' : item.unlockGate
+                      ? '专属服装从通关礼免费领取，背景单独选择；拥有后到衣橱应用。'
+                      : '服装与背景分别兑换，拥有后到衣橱应用。'}
+                  </span>
                 </p>
               )}
               <div className="reward-actions reward-main-actions">
+                {backgroundGift && !usable && <button className="button primary" disabled={busy || !backgroundEligible}
+                  onClick={() => run(() => rewards.claimThemeBackground(item.id), '配套背景已免费收入衣橱')}>
+                  {backgroundEligible ? '免费领取通关背景' : '全科通过后免费领取背景'}
+                </button>}
                 {!item.free && !giftOnly && (
                   <button
                     className="button outline"

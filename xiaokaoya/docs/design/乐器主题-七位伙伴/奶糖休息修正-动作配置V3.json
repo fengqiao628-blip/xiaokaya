@@ -1,0 +1,14 @@
+{
+  "request": "奶糖休息时的眼睛应该是一致闭着的，头不要总是晃动",
+  "method": "复用已检查的完整闭眼姿势，调整播放配置；不重绘或修改PNG像素",
+  "source": "assets/cat-rest-end-v2.png",
+  "sourcePose": 0,
+  "states": ["rest"],
+  "frameSelection": [0, 0, 0, 0, 0, 0, 0, 0],
+  "quietRest": true,
+  "eyes": "所有位置使用同一对自然下弯的闭眼弧线，不切换为笑眼或单眼眨动",
+  "head": "固定头部角度、水平位置与缩放，无左右摇摆、歪头或点头",
+  "verticalBreathingOffsetsOn512Stage": [0, -0.08, -0.2, -0.35, -0.2, -0.08, 0, 0],
+  "frameDurationsMs": [1000, 1000, 1000, 1000, 1000, 1000, 1000, 1000],
+  "tail": "沿用V2已修正的一条尾巴"
+}

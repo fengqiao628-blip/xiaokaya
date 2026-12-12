@@ -1,0 +1,158 @@
+{
+  "version": 1,
+  "series": "睡衣伙伴衣橱",
+  "reference": "reference.png",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "云朵晚安",
+      "identity": "The YELLOW DUCK at TOP LEFT of reference image1. Round fluffy yellow face/body, orange bill and orange webbed feet. Exact PAJAMA outfit: floppy CREAM-and-muted-LAVENDER STRIPED NIGHTCAP with small GOLD STAR on brim and cream fluffy POMPOM hanging at viewer-left; long-sleeved collared button-up CREAM and LAVENDER VERTICAL STRIPED pajama jacket with cream piping, gold buttons and small cloud-face patch pocket at viewer-left hip; matching striped knee-length pajama trousers. Exactly TWO connected yellow wing-arms through lavender-striped sleeves. Original handheld prop ONE soft CREAM CLOUD-shaped pillow with a sleepy small face and rosy cheeks. Preserve all clothing; no green hanfu, headband, drum or sailor outfit.",
+      "idle": "Both yellow wings continuously grip opposite sides of ONE cloud pillow. 1 pillow at chest; 2 gently draw it a little closer; 3 glance down at sleepy cloud face; 4 tiny affectionate head inclination; 5 matching closed-eye smile; 6 lower pillow slightly; 7 open both eyes and look up; 8 exact pose1. Same two connected wings throughout, no third wing under pillow; feet remain planted. Keep nightcap and pompom consistent.",
+      "prop": "the same single cream cloud pillow resting safely beside the seated duck; both wings are empty before book handling or clap",
+      "home": "双翅抱稳云朵枕，轻轻靠近、低头看看，再微笑着放回胸前。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-duck-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "月牙软梦",
+      "identity": "The ORANGE TABBY KITTEN at TOP ROW SECOND FROM LEFT of reference image1. Round orange face, forehead stripes, cream muzzle, pink nose, whiskers, pointed ears and curled orange tail. CORAL-PINK bow beside viewer-left ear with a small GOLD CRESCENT charm fixed at bow center. CREAM long-sleeved pajama blouse with rounded collar, two little coral HEART motifs on collar tips, cream/gold piping, gold buttons; PEACH-and-CREAM GINGHAM shorts with ruffled cream hem. Two connected orange furry paws emerge from cream cuffs. Original prop ONE warm YELLOW CRESCENT-MOON pillow with sleepy closed eyes and pink cheeks. No nightcap, green herbs, sachets or Santa cape.",
+      "idle": "Both paws continuously cradle the SAME crescent pillow, one at lower inner curve and one on lower outer curve. 1 moon at chest; 2 lift a little; 3 glance down at crescent tip; 4 hug it gently closer without hiding wrists; 5 BOTH eyes close in matching happy arcs; 6 relax hug and lower; 7 both eyes open; 8 exact pose1. Both shoulder-to-cuff-to-paw chains stay attached and visible. Moon pillow never duplicates or floats.",
+      "prop": "the same single yellow crescent-moon pillow lying beside the seated kitten, fully visible and not held by any paw",
+      "home": "双爪托住月牙枕，轻轻抱近，低头微笑后放松双臂。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-cat-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          1
+        ]
+      }
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "抱抱小熊",
+      "identity": "The warm BROWN BEAR at TOP ROW THIRD FROM LEFT of reference image1. Round fluffy brown ears, cream muzzle, small dark brown nose. No headwear. Exact sleepwear: CREAM finely ribbed long-sleeve HENLEY pajama top with short golden-brown placket and three gold buttons, small brown BEAR-FACE emblem at viewer-left chest; COCOA-BROWN pajama trousers with evenly spaced CREAM POLKA DOTS; CREAM fluffy BEAR-FACE SLIPPERS on both feet. Two connected brown furry arms through cream ribbed cuffs. Original prop ONE small CREAM TEDDY BEAR with rounded ears and BROWN neck bow held at viewer-right, teddy is a distinct small toy not an extra living animal. No leaf cap, apron, basket, antlers or scarf.",
+      "idle": "Viewer-right paw continuously supports the SAME small cream teddy under its body at chest; viewer-left paw stays relaxed at waist. 1 teddy close at side; 2 right elbow lifts teddy slightly; 3 look toward teddy; 4 bring teddy gently closer to own cheek while grip stays clear; 5 matching closed-eye smile; 6 right elbow lowers teddy; 7 open both eyes; 8 exact pose1. Teddy limbs are toy limbs and must not become spare paws on main bear. Exactly two main bear arms.",
+      "prop": "the same small cream teddy with brown neck bow seated securely on ground beside the main seated bear; main bear both paws are empty",
+      "home": "一爪托稳小熊玩偶，轻轻举近脸旁，再放低微笑。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-bear-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          1
+        ]
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "星光绒裙",
+      "identity": "The CREAM WHITE RABBIT at TOP RIGHT of reference image1. Two long upright pink-lined ears, round fluffy cream face, tiny coral nose. Muted LAVENDER-PINK bow at viewer-right ear base with one small dangling GOLD STAR charm attached by a short cord. Exact outfit: soft LAVENDER SLEEP DRESS with delicate light polka dots, CREAM ruffled collar, short LAVENDER PUFF SLEEVES with cream frilled cuffs, lavender A-line skirt and CREAM scalloped lower ruffle decorated with small purple STAR motifs. Cream feet visible. Both cream paws emerge from their corresponding puff sleeves through TWO continuous arms, one shoulder per side. Original handheld prop ONE pale GOLD FIVE-POINT STAR PILLOW with a sleepy face and pink cheeks. No hood, green cape, gold wand or tiara.",
+      "idle": "Both paws hold opposite lower edges of SAME soft star pillow throughout. 1 star pillow at waist/chest; 2 lift slightly; 3 glance at sleepy star; 4 tiny gentle symmetric nod; 5 matching closed-eye smile; 6 bring pillow back and lower; 7 look forward; 8 original pose. Preserve one neckline and exactly two puff sleeves, continuous forearms in front of dress. No third hand below star, detached sleeve or second bodice.",
+      "prop": "the same single pale-gold star pillow resting securely beside the seated rabbit, skirt naturally gathered and both arms empty",
+      "home": "双爪捧起星星枕，低头点点头，再轻轻放低。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-rabbit-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          1
+        ]
+      }
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "星夜读本",
+      "identity": "The TAN FLOPPY-EARED DOG at BOTTOM LEFT of reference image1. Golden-tan round face, long brown floppy ears, cream muzzle and brown nose. No hat or headband. Exact pajamas: NAVY BLUE long-sleeved collared button-up jacket with CREAM piping around collar, cuffs, placket and hem; scattered GOLD STARS, one larger GOLD CRESCENT on upper chest, gold buttons; matching NAVY star-pattern pajama trousers; NAVY SLIPPERS with cream edging and one GOLD STAR on each toe. Two connected tan furry paws through navy cuffs. Original prop ONE thick NAVY bedtime STORYBOOK with cream page edges, gold border, GOLD CRESCENT and scattered little GOLD STARS on cover. No satchel, paddle, green vest or gift box.",
+      "idle": "Viewer-left paw and forearm continuously hold the SAME CLOSED navy moon-and-stars book against chest by supporting its lower cover; viewer-right paw stays relaxed at side. 1 book at chest; 2 left elbow lifts it slightly; 3 glance at crescent on cover; 4 tilt the cover toward viewer a little, closed pages stay one coherent block; 5 matching closed-eye smile; 6 return book toward body; 7 open both eyes and lower; 8 exact pose1. Do not open book in homepage state. Exactly one book and two paws, grip always attached.",
+      "prop": "the same one navy moon-and-stars storybook CLOSED and resting securely beside the seated dog, no second book",
+      "studyProp": "The original NAVY MOON-AND-STARS STORYBOOK is the ONE OPEN BOOK being read. Keep navy covers, gold border, crescent/star decoration and cream pages. There is NO side prop and NO second closed book on floor, lap or behind character. Both paws handle this same one book only.",
+      "home": "一爪抱稳星月故事书，轻轻举起展示封面，再收回胸前。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-dog-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "莓莓暖毯",
+      "identity": "The PINK PIG at BOTTOM CENTER of reference image1. Round pink ears, rosy cheeks and round pink snout with two nostrils. CREAM ruffled elastic HEADBAND with one small RED STRAWBERRY and green leaves at viewer-right. Exact pajamas: soft PEACH-PINK collared SHORT-SLEEVED button-up sleep shirt printed with small RED STRAWBERRIES and green leaves, CREAM collar and cuff edging, cream buttons; matching PEACH strawberry-print shorts with cream hems; pink feet. Original prop ONE folded thick CREAM FLUFFY BLANKET with scalloped plush edges and one small CORAL HEART patch at a lower corner, held across both forearms. Two connected pink arms from matching peach sleeves. No leaf hat/cape, zongzi, elf hat, peppermint or red cardigan.",
+      "idle": "Both forearms continuously support the SAME folded cream fluffy blanket. 1 blanket folded across arms at waist/chest; 2 gently lift the folded bundle; 3 look at heart patch; 4 cuddle bundle a little closer, never hide disconnected wrists; 5 matching happy closed-eye smile; 6 lower bundle; 7 open both eyes; 8 exact pose1. Blanket remains one folded object, no extra hands inside its folds and no changes to strawberry motifs/headband.",
+      "prop": "the same single folded cream fluffy blanket with coral heart patch resting on ground beside the seated pig, not over the book or hiding either hand",
+      "home": "双臂托稳毛绒毯，抱近一点，看看爱心角标后轻轻放低。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-pig-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      },
+      "baseFile": "assets/pig-base-v2.png"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹叶酣梦",
+      "identity": "The PANDA at BOTTOM RIGHT of reference image1. Round cream white face/body, DARK BROWN ears, dark brown nose and TWO LARGE SOLID DARK BROWN OVAL EYE PATCHES as permanent fur markings. BOTH filled patches stay equally full and dark in EVERY drawing: open eyes, closed eyes, smiling and sleeping; eyelids/eyes are drawn INSIDE dark patches, never replace patches with thin curves on white fur. Pale CREAM SLEEP MASK with olive GREEN piping and stitched sleepy-eyelash symbols stays pushed HIGH ON FOREHEAD ABOVE BOTH REAL EYES in ALL states, including REST; never lower it over eyes or hide patches. Exact clothes: SAGE-GREEN short-sleeved cross-wrap pajama robe with CREAM edging along cross neckline, sleeve cuffs and hem, CREAM waist sash tied in a bow at viewer-right; loose CREAM pajama trousers; CREAM plush slippers with olive-green soles/edging. Two attached DARK BROWN furry arms from sage cuffs. Original prop ONE rectangular SAGE-GREEN soft PILLOW with a small BAMBOO LEAF sprig motif, held by viewer-left paw; viewer-right paw relaxed at waist. No tea cup, sachet, Christmas tree or hat.",
+      "idle": "Viewer-left dark paw continuously grips the SAME rectangular bamboo-leaf pillow along lower side, holding it upright against body; viewer-right dark paw rests at waist. 1 pillow upright at chest; 2 left elbow draws pillow gently closer; 3 look down at bamboo sprig; 4 small warm head inclination; 5 BOTH eyes close in matching happy arcs INSIDE TWO FULL DARK EYE PATCHES; 6 relax left arm; 7 open both eyes inside patches; 8 exact original pose. Mask stays HIGH ON FOREHEAD above real eyes throughout, never slides down. Exactly two connected dark paws; pillow never needs a spare hand.",
+      "prop": "the same single rectangular sage-green bamboo-leaf pillow resting securely beside the seated panda; forehead sleep mask remains HIGH ABOVE real eyes and eye patches throughout",
+      "home": "一爪抱稳竹叶枕，轻轻靠近并微笑；眼罩留在额头，睁眼闭眼都保留黑眼圈。",
+      "eyes": "paired matching open or closed eyes, never winking",
+      "itemId": "cozy-pajamas-panda-v1",
+      "ready": false,
+      "price": null
+    }
+  ]
+}

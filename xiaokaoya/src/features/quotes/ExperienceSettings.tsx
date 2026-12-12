@@ -12,6 +12,8 @@ import type { ExperienceSettings as Settings } from '../../domain/experience'
 import './quotes.css'
 import { SpeechControls, useSpeech } from '../../companions/SpeechProvider'
 import { holdSpeechMute, clearSpeechMute } from '../../companions/speech-policy'
+import { MusicSettings } from '../../companions/MusicControls'
+import { useMusic } from '../../companions/MusicProvider'
 const values = (s: Settings) => ({
   soundEnabled: s.soundEnabled,
   volume: s.volume,
@@ -50,6 +52,7 @@ function SettingsEditor({
     [previewError, setPreviewError] = useState('')
   const [masterEnabled, setMasterEnabled] = useState(settings.soundEnabled)
   const speech = useSpeech()
+  const music = useMusic()
   async function save(event: FormEvent) {
     event.preventDefault()
     await run(() => experience.saveSettings(settings, draft), '体验设置已保存')
@@ -57,6 +60,7 @@ function SettingsEditor({
   async function mute(enabled: boolean) {
     setMasterEnabled(enabled)
     if (!enabled) {
+      music.silence()
       speech.stop()
       mutePartnerAudioUntilSaved(settings.revision)
       holdSpeechMute(settings.revision)
@@ -193,6 +197,7 @@ function SettingsEditor({
       </form>
       {previewError && <p role="status">{previewError}</p>}
       <SpeechControls />
+      <MusicSettings />
     </section>
   )
 }

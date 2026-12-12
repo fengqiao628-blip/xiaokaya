@@ -1,0 +1,11 @@
+{
+  "tool": "built-in imagegen",
+  "jobs": [
+    {
+      "id": "rabbit",
+      "kind": "base-alpha-fix",
+      "output": "assets/rabbit-base-v2.png",
+      "prompt": "Use case: background-extraction. Input image is the EDIT TARGET, a finished FOUR-COLUMN by SIX-ROW24-pose cream rabbit graduation animation atlas. Change ONLY THE BACKGROUND ALPHA. Preserve all24 complete rabbit drawings, caps, long ears, gold tassels, lavender V stoles, charcoal graduation robes, lavender shoes, ivory diploma scrolls, paw gestures, expressions, silhouettes, camera, row/column layout and exact dimensions1024x1536. Do not redraw, resize, reposition, crop, relight or alter the character art. Original has a faint semitransparent pale gray/cream wash covering transparent gutters. Remove this residual background wash FULLY. All space OUTSIDE the rabbit, diploma props, robe outlines and tassel contours must be REAL fully transparent alpha=0, including ALL corners, outer margins and gutters between EVERY cell. No beige/gray rectangle or gradient, no white background, no checkerboard drawing, no shadow. Keep soft antialiased watercolor contour edges naturally semitransparent; retain all cream fur, white shirt collars, gold details and diploma parchment as opaque character content, never confuse them with background. No labels or watermark. Return a genuine RGBA PNG transparent sprite atlas, exact original4x6 arrangement."
+    }
+  ]
+}

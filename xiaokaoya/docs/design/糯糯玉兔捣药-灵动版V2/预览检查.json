@@ -1,0 +1,180 @@
+{
+  "previewOnly": true,
+  "imageSizes": {
+    "idle": [
+      1448,
+      1086
+    ],
+    "study": [
+      1254,
+      1254
+    ],
+    "rest": [
+      1448,
+      1086
+    ],
+    "celebrate": [
+      1448,
+      1086
+    ]
+  },
+  "coverage": {
+    "idle": {
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "loopFrame": 0,
+      "poses": 13,
+      "durationMs": 3370
+    },
+    "study": {
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "loopFrame": 0,
+      "poses": 17,
+      "durationMs": 6210
+    },
+    "rest": {
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "loopFrame": 0,
+      "poses": 13,
+      "durationMs": 5300
+    },
+    "celebrate": {
+      "seen": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "loopFrame": 0,
+      "poses": 13,
+      "durationMs": 3120
+    }
+  },
+  "realTimeFrames": {
+    "idle": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "study": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "rest": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "celebrate": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "pause": true,
+  "halfSpeed": true,
+  "nextFrame": true,
+  "restart": true,
+  "lightAndDarkScreenshots": true,
+  "mobileHorizontalOverflow": false,
+  "errors": []
+}

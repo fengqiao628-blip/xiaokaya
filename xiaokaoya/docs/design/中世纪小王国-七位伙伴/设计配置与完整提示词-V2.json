@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "theme": "中世纪小王国",
+  "mode": "built-in imagegen",
+  "request": "我想更换一下，想换得更好看一点。颜色更明亮一点",
+  "references": [
+    {
+      "path": "参考-现代新年.png",
+      "purpose": "仅角色模型、比例与水彩风格",
+      "sha256": "00ec4a8c74a00e7d7f9e3d7f4a2523bdae57573bc838676802207d1cbe956cb3"
+    },
+    {
+      "path": "中世纪小王国-七位伙伴-服装设计V1.png",
+      "purpose": "旧版身份、道具、版式；服装重新设计",
+      "sha256": "ae5d46b6bb7da14a6261402ad64c0bbce2498e982493ec51a3b4ed59d345a772"
+    }
+  ],
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "role": "小国王",
+      "design": "宝蓝修身分片罩衣、象牙白泡袖、珊瑚红短披风、淡金腰带和蓝宝石权杖。"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "role": "宫廷乐师",
+      "design": "玫瑰粉系带上身、薄荷绿层叠裙、浅丁香不对称肩巾和鲁特琴，仅一条橙色尾巴。"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "role": "小骑士",
+      "design": "珍珠银甲、浅青碧分叉罩袍、珊瑚短披风、青碧圆盾与入鞘木剑。"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "role": "小公主",
+      "design": "天蓝修身长裙、象牙白铃兰刺绣前片、浅紫内衬和细珍珠腰链，保留小花束，以轻薄蓝丝带代替大头纱。"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "role": "绿林游侠",
+      "design": "鲜亮薄荷兜帽、天蓝内衬、祖母绿短披风、象牙白系带短上衣与绿靴，保留地图和指南针。"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "role": "宫廷点心师",
+      "design": "蜜桃珊瑚系带裙、奶油黄泡袖、薄荷侧裙片与精巧樱桃刺绣围裙，双爪稳托樱桃挞，双耳保持一致自然形状。"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "role": "城堡守护者",
+      "design": "晴蓝分片罩衣、象牙白绗缝内衫、奶油黄短披风和蓝金靴，握大铜钥匙，保留两块完整黑眼圈。"
+    }
+  ],
+  "prompt": "Use case: illustration-story / identity-preserve costume REDESIGN.\nAsset type: finished seven-character wardrobe concept board, \"中世纪小王国衣橱\", VERSION2 fresh luminous fairytale fashion.\nUser feedback: the last costume collection was not pretty enough and colors were dull. REDESIGN THE CLOTHES with prettier cuts, refined layered silhouettes and visibly BRIGHTER CLEAN COLORS. Do not just increase image exposure or recolor the same garments.\nInput image1: original modern New Year board, CHARACTER IDENTITY / PROPORTIONS / CUTE WATERCOLOR STYLE ONLY; do not use its winter garments.\nInput image2: the REJECTED medieval V1 board, reference only for same7roles, animals, props, exact4-top/3-bottom layout and nameplate locations. Replace its heavy maroon, olive, brown, mustard garments and old cuts with the following new fashion designs. Do NOT reproduce its dark muted wardrobe.\nPreserve species, faces, warm fur colors and chubby short animal proportions. Tiny attached rounded animal paws and wings, no human hands/hair. Exactly seven full-body animals: TOP LEFT duck, TOP SECOND cat, TOP THIRD bear, TOP RIGHT rabbit; BOTTOM LEFT dog, BOTTOM CENTER pig, BOTTOM RIGHT panda. Complete ears/crowns/props/feet/shoes and exactly one orange cat tail fit comfortably inside board, no overlap.\nArt direction: gorgeous charming storybook medieval spring kingdom; airy, polished watercolor + fine colored-pencil texture, delicate warm outlines, luminous natural daylight, clear jewel and fresh pastel color combinations against CREAM WHITE cloth and pale gold ornament. Vibrant cornflower/sapphire blue, clear mint and emerald, coral pink, peach, sky blue, lilac and buttercream gold. LIGHT IVORY NEAR-WHITE background (#fffdf8), almost imperceptible paper texture. NO sepia/yellow cast, tea-stained parchment, grey-brown shadows, dirty olive green, dark wine-red, dark eggplant purple, dull ochre/mustard, solid heavy brown garments or high-contrast gloomy lighting. Clothing should have clearly distinct attractive silhouettes, interesting small hems, tasteful embroidery and light jewelry. Colors are luminous and lively, NOT neon and NOT all pale washed-out white.\n1 DUCK little king 阿鸭: warm golden-yellow duck, orange bill; neat little gold crown with blue jewel and pearls. A fitted vivid CORNFLOWER/SAPPHIRE BLUE medieval vest-surcoat with a small gold crown crest and curved split hem, white/ivory linen puffed sleeves visible, slim pale-gold belt with a small blue gemstone clasp, cream gathered short breeches. Beautiful SCARLET-CORAL short royal cape that opens in front and fans softly to one side, pale apricot lining, fine gold vine edging with narrow ivory piping, no heavy fur. Blue/gold round-toe little boots. ONE wing holds the same short gold scepter topped by a sapphire orb, other wing rests naturally at waist. Elegant cheerful young king; light detailed fitted silhouette rather than bulky old straight tabard. Crown, all hands and boots fully visible.\n2 ORANGE TABBY CAT court lutenist 奶糖: same face, forehead stripes, cream muzzle, two ears and exactly ONE orange tail visible on viewer-right. Prettier feminine ROSE-PINK lace-front fitted medieval bodice over ivory short puffed sleeves with small pearl cuffs. A lively scalloped rose overskirt, LIGHT MINT chiffon-like underskirt and a slim lilac inner hem, delicate ivory/gold embroidery; asymmetric small shoulder scarf in pastel lilac pinned with a mint gemstone, NOT the old heavy green cape. Tiny pearl/gold circlet with a rose-colored central jewel, two ears unobstructed. Pink/gold ankle boots or rounded slippers. ONE pear-shaped small wooden LUTE, round carved sound hole and FRONT strings visible: one paw supports neck pointing viewer-right and the other lightly rests on the FRONT soundboard/strings. Body and beautiful bodice still visible above instrument. Gentle warm smile, natural hands attached, one orange tail only; scarf/skirt fabric not an extra tail. NO dark plum/wine/olive.\n3 CINNAMON BEAR knight 栗子: same round bear ears and cream muzzle; beautiful PEARL-SILVER rounded armor with light sky-blue reflections, small pale-gold rivets, open silver headband behind exposed ears with a tiny GOLDEN YELLOW feather. A LIGHT TURQUOISE medieval surcoat with a modest golden star/leaf crest and short split hem over an ivory padded tunic, white/light-sky breeches. Small bright coral shoulder cape, sky-blue/silver padded little boots. A SMALL ROUND turquoise-and-silver shield held at viewer-left with a gold leaf/star crest, other attached paw at rounded hilt of the same wooden practice sword safely SHEATHED at hip. Keep silver armor elegant and cute, not bulky gritty dark metal. Face exposed and smiling, prop contacts clear. Different palette from duck.\n4 CREAM WHITE RABBIT princess 糯糯: same long upright pink-lined ears and sweet BOTH-eyes smiling face. Graceful gown with a clear SKY-BLUE fitted bodice, ivory square neck inset edged with tiny pearls, soft blush-pink shoulder puffs; a flowing A-LINE SKY BLUE long skirt with elegant curved side drapes, pale ivory central panel embroidered with delicate gold lily vines, LIGHT LILAC lining peeking at hem, tiny crystal/pearl waist chain. Slim gold and blue-jewel tiara between ears, two SMALL translucent blue ribbons flowing BEHIND shoulders; REMOVE the full bridal veil of V1 so face/ears stay airy. Blue/ivory dainty shoes visible. BOTH attached paws gently cradle the same SMALL bouquet of lily-of-the-valley and two tiny peach-pink roses with a pale blue tie at waist. Pretty princess with refined fabric layers, no enormous bouquet hiding gown; no human hair or wings.\n5 HONEY BROWN FLOPPY-EARED DOG woodland ranger 布丁: same two long brown floppy ears completely visible outside a small fresh MINT-GREEN soft hood sitting back from face, SKY BLUE lining in hood. A short EMERALD/MINT shoulder cape with pale gold leaf edging and an angled hem, airy IVORY fitted linen tunic with a small bright green lace-up front panel; slim honey-tan leather belt, pale sand knee breeches, bright emerald cuffed short boots with gold buckles. Tiny pale tan map case on belt. One rounded attached paw holds partly unfolded cream parchment MAP at low waist, the other holds a small polished brass COMPASS. Open curious smile, playful adventurous silhouette. No brown leather vest dominating torso, no dull olive or rust, no pointed Peter Pan cap. Hands touch map and compass naturally.\n6 PALE-PINK PIG palace pastry maker 桃桃: same cute pink snout, TWO matching gently folded natural PIG EARS clearly exposed on both sides (not cat ears; neither one straight-up while other folded). Pretty PEACH/CORAL lace-front medieval bodice, buttercream short puffed sleeves with light lace cuffs, soft CORAL-PINK full midi skirt with a MINT scalloped side overskirt tied at hip, small IVORY scalloped embroidered apron with just two tiny red cherries and fine GOLD wheat-vine detail. Pale blush soft linen coif tucked behind BOTH ears with a small side ribbon, NOT a modern tall chef hat. Coral/cream Mary Jane shoes. BOTH attached rounded pink paws steadily support same small ROUND WOODEN TRAY holding ONE pretty CHERRY TART, held low enough to show bodice, no floating cake. Cute refined fairytale palace baker, no uniform chefs jacket.\n7 PANDA castle guardian 竹竹: same soft black ears, black paws and TWO COMPLETE DARK OVAL FUR EYEPATCHES fully surround both eyes. Do NOT brighten or remove eye patches. A bright CORNFLOWER/SKY BLUE sleeveless split-hem medieval tunic with a small gold key embroidery over IVORY quilted puff sleeves, MINT cuffs, a slim gold belt; beautiful short BUTTER-YELLOW cape with pale ivory lining and two small blue gemstone shoulder clasps, ivory gathered trousers, blue/gold rounded soft boots. Little SOFT SKY BLUE cloth cap between the two fully exposed black ears, narrow pale-gold trim and one tiny ivory feather, no heavy burgundy cap. BOTH BLACK attached paws hold same big decorative GOLD/BRASS CASTLE KEY (one paw on ring, one near shaft). Warm friendly BOTH-eye expression, no wink. Clearly a joyful castle guardian in soft cloth, not the bear's armored knight.\nBoard design: at top ONE airy parchment-shaped banner (almost cream-white, no tea stain) with exact clear simplified Chinese title \"中世纪小王国衣橱\" in warm brown. Small BLUE/PINK/GOLD medieval pennants and tiny castle line accents only in the far upper corners. Under each animal ONE pale cream nameplate with exact text, top row \"小鸭阿鸭\", \"小猫奶糖\", \"小熊栗子\", \"小兔糯糯\"; bottom row \"小狗布丁\", \"小猪桃桃\", \"熊猫竹竹\". Keep Chinese readable, no role captions or extra words/prices/logos.\nFull wide canvas1536x1024 or equivalent3:2, exactly4animals top and3bottom. Balanced body scale and generous separation. Natural upright gentle poses, attached forearms/wrists visible on props, exactly2paws/wings and2legs each, no duplicate arms, no floating props or hands, all feet/shoes complete, no excessive head tilt. Preserve identifiable animals and warmth, expressive paired eyes. No whitewashed fur, no dark filter, no realistic human bodies, no 3D/plastic, no scenery crowds, no extra characters, no watermarks.",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "status": "concept-preview",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-df733196-a650-4d08-8a01-fab9c7f6d051.png",
+  "savedImage": "中世纪小王国-七位伙伴-服装设计V2.png",
+  "sha256": "40d2e65574be16da64dbd07f72d57daabd489b593ed17e2289e340661e6dad11",
+  "width": 1536,
+  "height": 1024,
+  "sourcePixelsModified": false,
+  "visualReview": {
+    "passed": true,
+    "characters": 7,
+    "fullFigures": true,
+    "propsPresent": true,
+    "catSingleTail": true,
+    "pandaCompleteEyePatches": true,
+    "correctNamesAndOrder": true,
+    "brighterPaletteReviewed": true,
+    "newGarmentLayersReviewed": true
+  }
+}

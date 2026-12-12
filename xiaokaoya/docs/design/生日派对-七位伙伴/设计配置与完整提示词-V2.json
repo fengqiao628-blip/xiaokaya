@@ -1,0 +1,54 @@
+{
+  "name": "奶油花园生日会",
+  "version": "V2",
+  "generatedDate": "2026-11-26",
+  "request": "换一套吧，动作不自然，服装也一般",
+  "mode": "built-in image_gen",
+  "sourceImage": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-3882a8b3-56c7-44c0-83b2-63585aeaed00.png",
+  "referenceImage": "C:/Users/ADMIN/Desktop/服装素材/现代新年.png",
+  "transparentBackground": false,
+  "artifact": "生日派对-七位伙伴-服装设计V2.png",
+  "changes": [
+    "重新设计七套生日礼服，以奶油白、雾蓝、莓果粉统一配色，增加剪裁和面料层次。",
+    "取消手持道具，以自然低位手部姿势展示服装。",
+    "熊猫在闭眼微笑时保留完整双侧黑眼圈。"
+  ],
+  "characters": [
+    {
+      "name": "小鸭阿鸭",
+      "outfit": "奶油烛光",
+      "design": "雾蓝海军领短礼服、奶油褶短裤、蛋糕小礼帽"
+    },
+    {
+      "name": "小猫奶糖",
+      "outfit": "莓语花笺",
+      "design": "莓粉花瓣裙、奶油泡袖、蕾丝裙摆"
+    },
+    {
+      "name": "小熊栗子",
+      "outfit": "星冠小绅士",
+      "design": "雾蓝刺绣外套、奶油菱纹马甲、小皇冠"
+    },
+    {
+      "name": "小兔糯糯",
+      "outfit": "蓝纱星愿",
+      "design": "雾蓝星纱裙、奶油礼服上身、珍珠缎带耳饰"
+    },
+    {
+      "name": "小狗布丁",
+      "outfit": "庆生小礼宾",
+      "design": "奶油双排扣外套、雾蓝领口、蛋糕胸前刺绣"
+    },
+    {
+      "name": "小猪桃桃",
+      "outfit": "莓莓奶油花",
+      "design": "奶油花瓣层叠裙、莓色滚边、草莓珍珠发箍"
+    },
+    {
+      "name": "熊猫竹竹",
+      "outfit": "星光小披肩",
+      "design": "奶油星星披肩、雾蓝马甲、莓色领结"
+    }
+  ],
+  "prompt": "Use case: stylized-concept\nAsset type: a polished character costume collection sheet for the existing seven animal companions in a Chinese study app, birthday party wardrobe SECOND DESIGN, landscape 1536 × 1024.\nInput image: the provided reference is ONLY for the seven animals' identity, chubby proportions, warm watercolor illustration style, and 4-on-top / 3-on-bottom arrangement. Completely replace all winter/New Year clothes. This is a fresh birthday costume collection.\n\nPrimary request:\n设计一张全新的「奶油花园生日会」七位伙伴服装设定图。服装要比常见的波点裙、吊带裤和派对纸帽更精致，有清楚剪裁、面料层次、细致领口与配饰。七位仍是原参考图里的同一批圆润毛茸茸小动物，保持大头、短四肢、温柔表情和水彩绘本感。主色统一为奶油白、雾蓝、莓果粉，点缀少量香槟金。每位服装轮廓各有区别，既是适合生日派对的漂亮小礼服，也保留可爱舒适感。生日感通过精致的缎带、蛋糕刺绣、珍珠扣、小皇冠和柔和花园派对元素表达。\n\nSeven outfits, exact order and identities:\nTOP LEFT / 小鸭阿鸭: fluffy yellow duck with orange bill and orange webbed feet. Wear a tailored dusty-blue sailor party jacket with a generous ivory scalloped sailor collar, a narrow berry-pink silk ribbon at neck, two pairs of small champagne buttons, ivory pleated shorts with blue hem piping. A tiny ivory birthday cake-shaped beret tilted gently above head, delicately embroidered one candle motif (fabric decoration, not real fire). The jacket's sleeves follow the wings. Both small yellow wings hang comfortably by the sides and are clearly visible, rounded wing ends; no held object.\nTOP SECOND / 小猫奶糖: orange tabby kitten, striped forehead, cream muzzle, pointed ears and visible gently curled tail. A sophisticated berry-rose pinafore party dress over an ivory short puff sleeve blouse: square neckline, fitted bodice, scalloped berry overdress over an ivory lace underskirt, fine gold tiny buttons. An asymmetric ivory hair ribbon beside one ear, matching berry Mary Jane shoes. One paw hangs beside the skirt, the other rests very lightly on the side seam at hip height with a gentle relaxed elbow; no clutching or holding the skirt in front.\nTOP THIRD / 小熊栗子: warm caramel teddy bear, round ears, cream muzzle. A miniature elegant birthday prince outfit: dusty-blue velvet short open jacket, ivory jacquard waistcoat with subtle diamond texture, cream shirt with small rounded collar, berry velvet bow tie, fitted dusty-blue shorts, warm brown strap shoes. A SMALL soft champagne crown resting between ears. Relaxed shoulders, two brown paws down beside the shorts, clearly connected to their sleeves.\nTOP RIGHT / 小兔糯糯: cream-white rabbit, two long upright pink-lined ears. A graceful powder-blue organza birthday dress with ivory sweetheart bodice, small transparent short sleeves, very fine embroidered gold stars on the airy blue skirt, ivory underskirt only slightly visible below, slim berry waist ribbon tied at the SIDE. A tiny pearl-and-ribbon ornament beside the base of one ear, blue ballet-style shoes. Both paws relaxed low at the sides with a gentle bend at elbows, not clasped in front. Sweet crescent smile eyes.\nBOTTOM LEFT / 小狗布丁: honey-gold dog with long brown floppy ears and cream muzzle. A handsome ivory short double-breasted party jacket with blue rounded lapels and berry piping, a small cake embroidery at breast pocket, berry knotted cravat, dusty-blue cuffed shorts and blue-cream lace shoes. NO hat, so the floppy ears and face are fully readable. One paw naturally resting at the outside edge of the jacket pocket (not inside an impossible hole), other paw hanging relaxed by the side. Feet firmly on ground, tiny comfortable weight shift.\nBOTTOM CENTER / 小猪桃桃: soft pink pig, triangular ears, round pink snout with two nostrils. A couture-inspired cream birthday dress: neat round collar, short petal sleeves, three soft scalloped skirt tiers resembling elegant buttercream cake piping, each outlined by narrow berry ribbon, a berry bow at the BACK with only its ends visible from the sides. Small strawberry-and-pearl headband, berry strap shoes. Both little pink paws gently down near skirt sides, visible separately, NOT holding objects.\nBOTTOM RIGHT / 熊猫竹竹: cream-white panda, dark brown ears and paws, dark nose. TWO COMPLETE DARK EYE PATCHES must be present around BOTH eyes even with smiling closed eyes; retain clear dark patches, never erase them or turn them into eyebrows. Wear an ivory shirt with delicate rounded collar under a dusty-blue textured waistcoat with champagne star-shaped buttons, high-waisted ivory shorts and a small berry ribbon tie. A short ivory capelet attached at shoulders with subtle gold star embroidery and blue scalloped edge, open at front so arms/sleeves are unobstructed. NO hat. Both dark paws down and slightly forward beside hips, sleeves and wrists clearly continuous; no gifts in hands.\n\nAnatomy and natural posing — highest priority:\nThese are STATIC outfit model poses, not performing actions. Each animal has exactly two arms/wings, exactly two paws/wing ends and two legs/feet. Show each shoulder → upper arm → elbow → forearm → paw as one natural continuous shape. Short animal limbs, no human fingers, no long human wrists. Relaxed shoulders, elbows comfortably low, tiny asymmetry, mostly forward-facing posture, heads level or only subtly tilted. Paws stay low beside body or hip, never stiffly sticking straight sideways, never floating unattached, never overlapping into a third hand. No crossed arms. No objects held between hands, no cakes, balloons, plates, gift boxes or cups obscuring the torso or hand anatomy. Clothes visibly wrap around body, cuffs meet fur; no detached sleeves. Both feet fully visible and naturally grounded, no bent impossible knees, no jumping. Natural animal paws rather than human hands.\n\nArt direction:\nWarm, highly finished watercolor storybook illustration with soft colored-pencil details, fine warm brown contours, plush fur texture, delicate embroidery, satin sheen and restrained translucent organza. Match reference's rounded faces and warm expression; retain the same characters, not humanized fashion models. Soft creamy paper background and gentle oval grounding shadows. Very sparse pastel birthday bunting in the upper corners with a few tiny stars. Large characters, consistent scale, comfortable spacing, full body visible including ears/hair ornaments and feet. Seven separate silhouettes, no overlap. Four on top and three centered below. Do not add environment props around feet. Keep dark patches on the panda clear.\n\nText (verbatim):\nTop elegant cream ribbon banner: \"奶油花园生日会\"\nOne small cream nameplate under each character, in this exact order:\n\"小鸭阿鸭\" \"小猫奶糖\" \"小熊栗子\" \"小兔糯糯\"\n\"小狗布丁\" \"小猪桃桃\" \"熊猫竹竹\"\nNo other text, no watermark, no logos, no English.\nAvoid: generic previous-style outfits with huge front bows, everyone holding things at chest height, oversized cones, loud candy colors, winter jackets, Christmas accessories, excessive decorations, thick costume clutter, stiff stick arms, missing paws, extra limbs, misplaced joints, skin-toned human hands, angry faces, missing panda eye patches."
+}

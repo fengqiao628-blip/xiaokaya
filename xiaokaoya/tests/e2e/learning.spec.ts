@@ -13,6 +13,7 @@ import { readFile, mkdir } from 'node:fs/promises'
 import { actualSeconds } from '../../src/domain/statistics'
 import type { StudySession, TimeSegment } from '../../src/domain/models'
 import { parseBackup, inspectBackup } from '../../src/shared/backup'
+import { DATABASE_VERSION } from '../../src/shared/identity'
 let app: ElectronApplication, page: Page, root: string
 async function launch(profile: string) {
   const env = Object.fromEntries(
@@ -447,7 +448,7 @@ test('full V5 JSON/CSV restore preserves confirmed records, quarantines pending 
   await backup.getByRole('button', { name: '导出完整 JSON', exact: true }).click()
   await expect(backup.getByText(`已导出：${file}`, { exact: true })).toBeVisible()
   const original = await inspectBackup(await parseBackup(await readFile(file, 'utf8')))
-  expect(original.envelope.schemaVersion).toBe(7)
+  expect(original.envelope.schemaVersion).toBe(DATABASE_VERSION)
   expect(original.data.focusTimers[0].status).toBe('review')
   expect(original.data.studySessions).toHaveLength(1)
   for (const kind of ['sessions', 'focus-timers']) {

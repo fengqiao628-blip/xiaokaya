@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "series": "森林小小乐团",
+  "status": "服装设计预览",
+  "published": false,
+  "price": null,
+  "request": "请给小伙伴们以乐器为主题设计7套衣服",
+  "referenceImage": "C:/Users/ADMIN/Desktop/服装素材/现代新年.png",
+  "generationMode": "内置 imagegen",
+  "sourcePixelsModified": false,
+  "image": "森林小小乐团-七位伙伴-服装设计V1.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "instrument": "小号",
+      "outfit": "藏蓝金边乐队外套、红领结、奶油短裤、小乐队帽"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "instrument": "小提琴",
+      "outfit": "浆果紫丝绒背带裙、奶油泡泡袖衬衫、音符蝴蝶结"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "instrument": "大提琴",
+      "outfit": "鼠尾草绿灯芯绒马甲、金色领结、棕色格纹长裤"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "instrument": "长笛",
+      "outfit": "雾蓝紫蕾丝演奏裙、金色腰结、耳畔蝴蝶结"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "instrument": "木吉他",
+      "outfit": "砖红金边短外套、墨绿裤、贝雷帽和休闲鞋"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "instrument": "手风琴",
+      "outfit": "蜜桃粉演奏裙、奶油领口、鼠尾草绿腰结"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "instrument": "小军鼓",
+      "outfit": "橄榄绿马甲、酒红领结、奶油短裤、贝雷帽；保留完整黑眼圈"
+    }
+  ],
+  "prompt": "Use case: identity-preserve / stylized-concept. Create a polished new SEVEN-CHARACTER musical instrument costume collection sheet for a cozy Chinese study-companion app, redesigning ONLY the outfits, accessories and held props of the seven animals in the reference. The attached image is the reference for exact character identities, fluffy plush body proportions, friendly faces, warm children's-book watercolor and colored-pencil rendering, brown hand-drawn outlines, and tidy 4-above / 3-below collection-sheet layout. Do not preserve the winter or New Year clothing or props. New theme: 森林小小乐团. The CLOTHING must look thoughtfully designed, charming and distinctive, not just the old clothes with added instruments.\n\nComposition: landscape 3:2, like the reference, seven complete full-body animals, top row DUCK CAT BEAR RABBIT, lower row DOG PIG PANDA centered. Generous breathing room between every silhouette and every instrument, no overlaps between characters, no cropped ears, shoes, hats, bows, cello endpin, or flute. Each character large enough to clearly appreciate its outfit, hands and instrument. Cream paper background, very subtle watercolor texture, tiny gold/sage musical-note ornaments at the corners, pale soft ground shadows. No stage, no room, no additional people or animals. Upper central elegant brown hand-lettered Chinese banner reads exactly “森林小小乐团”. Warm cream rounded nameplates under each animal read exactly, left to right: “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”, “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. Do not add any other text.\n\nAll seven share a refined storybook chamber-band feel with cream accents, fine piping, small gold music-note details and carefully coordinated muted colors; each has a DIFFERENT tailored costume suited to its instrument. Keep faces and head proportions matching the reference, short soft animal limbs and round paws/wings, two arms and two legs per animal; do NOT give them long human arms or realistic human hands. Instruments must be tangible, recognizable and physically supported by the paws, body strap, lap or floor. Show natural relaxed music-making poses, anatomically connected wrists and elbows, no floating tools, no detached paws, no extra limbs, no body parts merging into instruments. Keep clothing details visible around the props. Headwear stays small and reveals the ears or head shape. Full-body framing remains essential even for seated bear.\n\n1 TOP LEFT — the SAME fluffy yellow DUCK, round head, shiny dark brown eyes, small orange bill and two orange webfeet. Outfit: petite NAVY BLUE band jacket with neat GOLD piping and restrained braided epaulettes, ivory shirt, red bow tie, ivory short trousers with navy side stripes, small navy-and-gold band cap. Instrument: one correctly shaped small GOLD TRUMPET with bell and three valves, scaled for the little duck. BOTH yellow wings naturally hold the SAME trumpet at chest height, one supports the valve casing and the other rests on the three valves; mouthpiece gently reaches the bill, bell points diagonally sideways without hiding the face. A proud gentle posture, feet planted.\n\n2 TOP SECOND — the SAME peach-orange TABBY CAT, round head, small three forehead stripes, pink nose, white muzzle, upright triangular ears and curved tail. Outfit: delicate PLUM-LILAC velvet pinafore dress over an ivory puff-sleeved blouse with lace collar, mauve pleated skirt with tiny embroidered music notes, plum bow between the ears, cream socks and brown Mary Jane shoes. Instrument: one warm amber SMALL VIOLIN, wooden bow with hair. Violin naturally supported beneath chin, left paw supporting the neck with fingertips near fingerboard, right paw holding the bow at its frog with the bow crossing the strings. Distinct violin and bow, natural bent elbows, the cat's face remains fully visible.\n\n3 TOP THIRD — the SAME honey-brown TEDDY BEAR with rounded ears, caramel fur, cream muzzle and shiny brown eyes. Outfit: SAGE-GREEN corduroy waistcoat, ivory rolled-sleeve shirt, ochre bow tie, brown tailored cropped trousers and polished brown shoes. Instrument: small warm CHESTNUT CELLO. Bear is seated naturally on a simple tiny wooden stool, feet on floor, full shoes visible, cello between knees with its endpin reaching the floor. Left paw holds the cello neck, right paw holds one bow across strings. Proper cello outline, bridge, strings and f-holes; don't turn it into a guitar. Body and limbs stay plush, compact and reference-consistent.\n\n4 TOP RIGHT — the SAME ivory-white RABBIT with two long upright ears, pink inner ears and tiny smiling mouth. Outfit: airy PERIWINKLE BLUE recital dress with subtle ivory scalloped collar, short puff sleeves, layered soft skirt, delicate gold waistband and small music-note embroidery, pale blue ear ribbon and cream ballet shoes. Instrument: one SILVER TRANSVERSE FLUTE. Hold it horizontally close to the mouth with both paws along the keywork, elbows relaxed, tube extending naturally to one side, no flute through the face, ears unblocked. Soft happy expression, both legs naturally positioned.\n\n5 BOTTOM LEFT — the SAME floppy-eared golden DOG with light cream muzzle and fluffy orange fur. Outfit: warm CORAL-RED cropped musician jacket over ivory shirt, small tan neckerchief, deep TEAL knee-length trousers, brown belt, cream-and-coral sneakers, small muted brick beret. Instrument: ONE small honey-wood ACOUSTIC GUITAR on a real tan shoulder strap. Guitar rests diagonally across the lower torso, left paw wraps around neck on fretboard, right paw rests over the sound hole in a gentle strumming gesture. Neck, six strings, bridge and sound hole readable; guitar and strap cannot float. Show both floppy ears and a warm smile.\n\n6 BOTTOM CENTER — the SAME pale-pink PIG with round peach-pink snout, triangular pink ears and blush cheeks. Outfit: PEACH-ROSE little performer dress, ivory Peter Pan collar and puff sleeves, neat mint-green waist bow and cream hem with tiny red music-note embroidery, rose hair bow, brown Mary Jane shoes. Instrument: ONE compact vintage RED-AND-CREAM PIANO ACCORDION with visible red pleated bellows, a real small black-and-white piano keyboard on one end and bass buttons on the other, two soft shoulder straps. Both short pink paws rest naturally on the two ends, bellows slightly open, body securely supported by straps. Do not make two accordions or extra arms. Visible dress above and below instrument.\n\n7 BOTTOM RIGHT — the SAME PANDA with ivory-white fluffy head, round BLACK ears, black paws and **TWO COMPLETE DARK BLACK-BROWN EYE PATCHES AROUND THE EYES AT ALL TIMES**, dark pupils sitting visibly within the eye patches; absolutely never erase or lighten the patches, even with a happy expression or closed eyelids. Outfit: OLIVE-GREEN tailored vest over ivory short-sleeved shirt, burgundy bow tie, cream shorts with olive trim and brown shoes, small olive musician beret leaving both black ears visible. Instrument: one little reddish mahogany SNARE DRUM with gold rims suspended at waist by a real cream shoulder strap. TWO black paws hold TWO small wooden drumsticks above the drum head, natural gently bent elbows, both sticks aimed at the drum surface without crossing the panda's face. Drum strap supports drum; paws need not hold drum body. Proud happy panda face with clear solid eye patches.\n\nRendering: exceptionally charming, soft matte textile textures, visible seams, velvet/corduroy/cotton variety, soft warm highlights, delicate gold details, cohesive professional children's apparel design sheet. Match the lovable reference models closely; avoid realistic fur photography, 3D plastic, anime humans, exaggerated fashion-model legs, stiff poses, identical outfits for all animals, holiday symbols, winter mittens/scarves, birthday props, academic caps or gowns, missing instruments, duplicate animals or extra hands. Seven animals exactly."
+}

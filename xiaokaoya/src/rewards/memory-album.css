@@ -1,0 +1,350 @@
+.memory-album {
+  --memory-gap: 22px;
+}
+.memory-album-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 22px;
+  flex-wrap: wrap;
+}
+.memory-album-toolbar h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 21px;
+  margin: 0 0 5px;
+  color: var(--text-strong);
+}
+.memory-album-toolbar p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.memory-filters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(180px, 1.4fr);
+  gap: 14px;
+  margin-bottom: 28px;
+}
+.memory-filters .field {
+  min-width: 0;
+  margin: 0;
+}
+.memory-search > span {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.memory-timeline {
+  border-left: 1px solid var(--line);
+  padding-left: 25px;
+  margin-left: 8px;
+}
+.memory-month {
+  margin-bottom: 30px;
+  min-width: 0;
+}
+.memory-month-title {
+  position: relative;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin: 0 0 13px;
+}
+.memory-month-title:before {
+  content: '';
+  position: absolute;
+  left: -30px;
+  top: 9px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 4px var(--cream);
+}
+.memory-month-title span {
+  color: var(--text-strong);
+  font-size: 21px;
+  font-weight: 700;
+}
+.memory-album .reward-memory-grid {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+.memory-album .reward-memory {
+  display: grid;
+  grid-template-columns: 235px minmax(0, 1fr);
+  border-radius: 15px;
+  overflow: hidden;
+  background: var(--cream);
+}
+.memory-album .reward-memory .reward-scene {
+  height: 100%;
+  min-height: 222px;
+  border: 0;
+  border-radius: 0;
+  margin: 0;
+}
+.memory-album .reward-memory .companion-art {
+  width: 180px;
+  height: 180px;
+  right: 10px;
+  bottom: 8px;
+}
+.memory-album .memory-card-copy {
+  padding: 20px 24px;
+  min-width: 0;
+}
+.memory-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--muted);
+}
+.memory-kind {
+  border: 1px solid var(--line);
+  background: var(--accent-soft);
+  color: var(--text-strong);
+  padding: 3px 9px;
+  border-radius: 6px;
+  font-size: 12px;
+}
+.memory-album .reward-memory h2 {
+  font-size: 20px;
+  line-height: 1.55;
+  margin: 12px 0 7px;
+  overflow-wrap: anywhere;
+}
+.memory-album .memory-excerpt {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.85;
+}
+.memory-card-actions {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.memory-card-actions button {
+  min-height: 40px;
+}
+.memory-empty {
+  padding: 40px 24px;
+  border: 1px dashed var(--line);
+  border-radius: 16px;
+  text-align: center;
+  background: var(--surface-soft);
+  color: var(--muted);
+}
+.memory-empty > svg {
+  color: var(--green);
+}
+.memory-empty h3 {
+  font-size: 21px;
+  color: var(--text-strong);
+  margin: 14px 0 8px;
+}
+.memory-empty p {
+  font-size: 14px;
+  line-height: 1.9;
+  max-width: 480px;
+  margin: 0 auto 20px;
+}
+.memory-pagination {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 13px;
+  color: var(--muted);
+}
+.memory-editor.reward-memory-editor {
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.memory-editor .field {
+  min-width: 0;
+}
+.memory-editor .reward-scene {
+  height: 230px;
+  width: 100%;
+  max-width: none;
+}
+.memory-editor .reward-config-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.memory-editor-hint {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+  margin: -4px 0 18px;
+}
+.memory-source {
+  margin-bottom: 20px;
+  line-height: 1.8;
+}
+.memory-source p {
+  color: var(--muted);
+  margin: 4px 0;
+  font-size: 13px;
+}
+.memory-detail .reward-scene {
+  height: 300px;
+  margin-bottom: 23px;
+}
+.memory-detail .reward-scene > .companion-art {
+  width: 260px;
+  height: 260px;
+  right: 6%;
+  bottom: 5px;
+}
+.memory-detail-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.memory-detail h3 {
+  font-size: 25px;
+  color: var(--text-strong);
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  margin: 13px 0;
+}
+.memory-full-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 2;
+  color: var(--text);
+  font-size: 15px;
+}
+.memory-detail > small {
+  display: block;
+  color: var(--muted);
+  line-height: 1.8;
+  font-size: 12px;
+}
+.memory-detail-actions {
+  flex-shrink: 0;
+  background: var(--cream);
+  padding: 18px 0 8px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  margin-top: 24px;
+}
+dialog[open].memory-detail-modal {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  max-height: calc(100dvh - 32px);
+}
+.memory-detail-modal > .modal-heading {
+  flex-shrink: 0;
+}
+.memory-detail-modal .memory-detail {
+  min-height: 0;
+  overflow: auto;
+  padding-right: 8px;
+}
+.memory-detail-modal > .memory-export-result,
+.memory-detail-modal > .memory-export-error {
+  flex-shrink: 0;
+}
+.memory-export-result,
+.memory-export-error {
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.memory-export-error,
+.memory-save-error {
+  color: var(--danger, #b04545);
+}
+.memory-editor .reward-actions {
+  position: sticky;
+  bottom: -1px;
+  padding: 14px 0;
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 900px) {
+  .memory-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .memory-album .reward-memory {
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  .memory-album-toolbar {
+    align-items: stretch;
+  }
+  .memory-album-toolbar > .button {
+    width: 100%;
+    justify-content: center;
+  }
+  .memory-album .memory-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .memory-album .memory-filters .field {
+    min-width: 0;
+  }
+  .memory-timeline {
+    padding-left: 17px;
+    margin-left: 3px;
+  }
+  .memory-month-title:before {
+    left: -22px;
+  }
+  .memory-album .reward-memory {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .memory-album .reward-memory .reward-scene {
+    height: 190px;
+    min-height: 0;
+  }
+  .memory-album .memory-card-copy {
+    padding: 17px;
+  }
+  .memory-editor .reward-config-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .memory-detail .reward-scene {
+    height: 225px;
+  }
+  .memory-detail .reward-scene > .companion-art {
+    width: 210px;
+    height: 210px;
+  }
+  .memory-detail h3 {
+    font-size: 22px;
+  }
+  .memory-detail-actions .button {
+    flex: 1;
+    justify-content: center;
+  }
+}

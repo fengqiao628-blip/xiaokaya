@@ -1,0 +1,81 @@
+{
+  "name": "星光毕业季",
+  "version": "服装设计V1",
+  "date": "2026-11-27",
+  "request": "给7个小动物设计一下毕业学士服",
+  "tool": "built-in imagegen",
+  "transparentBackground": false,
+  "sourceImage": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-6b0f7338-11a7-4257-8c72-f165516fcf14.png",
+  "artifact": "星光毕业季-七位伙伴-学士服设计V1.png",
+  "referenceImages": [
+    "C:/Users/ADMIN/Desktop/服装素材/现代新年.png",
+    "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/生日派对-七位伙伴/生日派对-七位伙伴-服装设计V3-道具版.png"
+  ],
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "title": "晴空初章",
+      "clothes": "深墨蓝学士袍、雾蓝金边垂领、翻书胸针、方形学士帽与金色流苏",
+      "prop": "蓝缎带毕业证书卷",
+      "pose": "双翅轻托横向证书卷"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "title": "蔷薇笺语",
+      "clothes": "深墨色学士袍、莓红桂叶刺绣垂领、奶油耳边蝴蝶结、方形学士帽与金色流苏",
+      "prop": "奶油玫瑰毕业花束",
+      "pose": "一爪握稳花束把手，另一爪自然放低"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "title": "桂冠荣光",
+      "clothes": "深墨蓝学士袍、香槟金垂领与桂冠胸针、方形学士帽与金色流苏",
+      "prop": "蓝金毕业证书夹",
+      "pose": "双爪稳托证书夹两侧"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "title": "星愿启程",
+      "clothes": "深墨蓝学士袍、浅紫金边垂领与星形胸针、长耳两侧露出的方形学士帽",
+      "prop": "紫缎带毕业证书卷",
+      "pose": "一爪握竖向证书卷，另一爪自然放松"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "title": "远行纪念",
+      "clothes": "深墨蓝学士袍、青绿金边垂领、金星胸针、方形学士帽与金色流苏",
+      "prop": "蓝金毕业纪念册",
+      "pose": "一爪托住纪念册，另一爪小幅招手"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "title": "向阳花信",
+      "clothes": "深墨色学士袍、蜜桃花朵刺绣垂领、方形学士帽与小桃色蝴蝶结",
+      "prop": "向日葵雏菊毕业花束",
+      "pose": "双爪轻握花束细把手"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "title": "竹青书卷",
+      "clothes": "深墨蓝学士袍、鼠尾草绿竹叶刺绣垂领、方形学士帽与金色流苏",
+      "prop": "绿缎带毕业证书卷",
+      "pose": "一爪握证书卷，另一爪自然放低，闭眼笑时保留完整双侧眼圈"
+    }
+  ],
+  "visualReview": {
+    "exactlySevenCharacters": true,
+    "allFullBody": true,
+    "allBachelorCaps": true,
+    "allHaveHandheldProps": true,
+    "naturalConnectedPaws": true,
+    "pandaClosedEyePatchesRetained": true
+  },
+  "prompt": "Use case: stylized-concept\nAsset type: one polished seven-character graduation bachelor's gown wardrobe design sheet for the existing animal companions in a Chinese study app.\nInput image1: identity and proportions reference for the seven specific animals. Input image2: accepted design quality reference, showing the exact same round plush characters, detailed watercolor materials and natural handheld props. Preserve the animal models and warm illustrated aesthetic. Completely replace the birthday and winter clothes with a cohesive NEW bachelor's graduation collection.\n\nPrimary request:\n为这七位同一批小伙伴设计「星光毕业季」学士服，精致、温暖、有毕业仪式感。每位都穿真正能认出是学士服的深墨蓝/炭黑毕业长袍、白衬衣领、V形毕业垂领和方形学士帽；帽顶为清楚的扁平方形板，金色流苏固定在帽顶中心并垂在帽边，不是圆帽、三角派对帽、皇冠或博士软帽。七套属于同一毕业班的统一学士服系列，用垂领配色、细小刺绣、毕业胸针和手持纪念道具区分个性。服装要有真实剪裁，肩线、宽松袖口、前襟、垂顺袍摆和细腻褶皱，避免把服装画成僵硬的黑色三角块。童话绘本中的小动物毕业照，亲切圆润，不成人化，不照搬生日礼服。\n\nSeven full-body characters, exact order:\nTOP LEFT 1 / 小鸭阿鸭:\nSame fluffy yellow duck, round head, shiny brown eyes, orange bill, two orange webbed feet. Dark navy bachelor's gown, ivory shirt collar, muted cornflower-blue V-shaped graduation stole with a fine champagne-gold edge, one tiny open-book pin at chest. Black square mortarboard with gold tassel, correctly resting on head. Both short yellow wings gently support opposite ends of ONE small horizontal ivory rolled diploma tied with dusty-blue ribbon at lower waist. Low relaxed elbows, two connected wing tips, no third wing. Robe ends above orange feet so webfeet are fully visible.\n\nTOP SECOND 2 / 小猫奶糖:\nSame soft orange tabby kitten, forehead stripes, cream muzzle, pink nose, whiskers, two pointed ears and curled orange tail. Charcoal-navy bachelor's gown with ivory peter-pan shirt collar, berry-rose V graduation stole with subtle thin gold edging, tiny laurel embroidery at lower stole tip. Black flat square mortarboard and gold tassel, ears visible naturally beside cap, one small ivory ribbon at ear base. One orange paw gently grips stems of a PETITE graduation bouquet of cream roses and muted pink flowers in blue paper, held beside viewer-right hip at a slight outward angle. Other paw naturally hangs beside robe. Matching dark berry strap shoes, tail visible at side.\n\nTOP THIRD 3 / 小熊栗子:\nSame warm caramel teddy bear with round ears and cream muzzle. Classic navy academic gown, ivory white pointed shirt collar, warm champagne-gold V stole with a delicate narrow navy border and small laurel pin. Black flat square mortarboard with gold tassel sits neatly between ears. Two brown paws gently hold ONE small closed dusty-blue diploma folder with thin gold border and a small embossed book-and-laurel emblem, low at waist, one paw under each lower corner. Folder modest width, preserve collar and stole visibility. Brown formal strap shoes show below gown.\n\nTOP RIGHT 4 / 小兔糯糯:\nSame cream-white rabbit, long upright pink-lined ears, round face, tiny coral nose and sweet closed crescent eyes. Deep ink-blue bachelor's gown with graceful gathered lower folds, ivory blouse collar, soft lavender V stole with tiny pearl-like embroidered star at tip, subtle blue-gold narrow edge. Black square mortarboard placed LOW BETWEEN the TWO long ears so both complete ears extend naturally on either side of cap; never crop or fold ears awkwardly, cap still securely seated. Gold tassel falls outside face. One cream paw holds ONE small ivory rolled diploma with lavender ribbon vertically beside the waist, with fingers represented only as a simple rounded animal paw wrapping around the roll. Other paw rests relaxed at side. Muted lavender Mary Jane shoes visible.\n\nBOTTOM LEFT 5 / 小狗布丁:\nSame honey-gold dog, long brown floppy ears, cream muzzle and dark nose. Deep navy bachelor's gown with clear sleeves and ivory shirt collar, muted forest-teal V stole, small gold four-point star pin. Black square mortarboard and gold tassel sit on head while both long floppy ears hang fully visible. One tan paw and attached forearm cradle ONE thin closed navy graduation memory book with a small gold mortarboard emblem against lower torso, clearly supporting bottom edge. Other paw lifted only a little beside the body in a small gentle hello with relaxed elbow. Ivory-and-dark-blue lace shoes visible. Do not add goggles or birthday confetti.\n\nBOTTOM CENTER 6 / 小猪桃桃:\nSame soft pink pig, triangular ears, round pink snout with two nostrils and rosy cheeks. Charcoal-navy bachelor's gown with softly gathered robe hem, ivory blouse collar, warm blush-peach V stole with tiny gold floral embroidery at the ends. Black square mortarboard with gold tassel, one TINY peach ribbon at its side. Both little pink paws lightly hold the narrow stems of ONE petite celebratory graduation bouquet of pale golden sunflowers, ivory daisies and a few green leaves, wrapped in cream paper and tied with a peach ribbon. Bouquet is modest and low at waist, not hiding sleeves or neck. Peach strap shoes visible. No giant skirt bow or birthday present.\n\nBOTTOM RIGHT 7 / 熊猫竹竹:\nSame cream-white panda, DARK BROWN ears and DARK BROWN paws, little dark nose. TWO COMPLETE SOLID DARK BROWN OVAL EYE PATCHES around both real eyes must remain clearly visible. BOTH eyes may smile closed but closed eyelid arcs are drawn INSIDE the full dark fur patches; never remove, bleach or shrink the patches. Ink-blue academic gown, ivory shirt collar, soft sage-green V stole with small tasteful bamboo-leaf embroidery only at ends. Black square mortarboard and gold tassel between round ears, no sleep mask, no capelet. One dark paw firmly but gently holds ONE ivory rolled diploma with sage ribbon at waist, the other dark paw rests naturally beside gown. Small dark brown shoes visible. Keep patch shape and fur texture faithful to reference.\n\nAnatomy and natural hands — very high priority:\nEach character has EXACTLY TWO arms and two paws/wing tips. Every shoulder, sleeve, forearm, wrist and paw is connected continuously and visibly. Short rounded animal limbs, NO human fingers or long human wrists. Prop grips and supports are clearly believable; paws contact stems/rolls/folder edges, no floating objects, no extra paw under books. Relaxed shoulders, low elbows, small comfortable bends, mostly frontal graduation portrait poses, tiny individual head inclinations only. Do not cross arms, raise elbows awkwardly or pose as rigid stick figures. Clothing drapes naturally from shoulders and around small plush body. Feet firmly on ground, full-body silhouettes, each animal distinct and recognizable. Props modest in size so sleeves, stole and robe silhouette remain readable.\n\nArt direction and composition:\nA beautiful detailed warm watercolor children's storybook costume design sheet, matching the attached references' plush rounded heads, soft shaded fur, fine warm brown outlines and delicate paper texture. Layered cloth with gentle silk highlights on stoles, matte woven academic robes, soft cream diploma parchment, fine tasteful embroidery. Cohesive deep navy/charcoal gown color for all seven; distinguish with restrained blue, berry, champagne, lavender, teal, peach and sage accent stoles. Balanced elegant graduation portrait arrangement, four animals evenly spaced across top row, three evenly spaced and centered below. Similar visible scale as reference2, faces large enough to read. Landscape1536x1024, roomy full-body framing including all caps, ears and feet, no overlap or clipping. Cream parchment backdrop with subtle oval grounding shadows, sparse tiny gold stars and laurel branches only around header/corners. No giant props, no graduation crowd, no black background.\n\nText, exact Chinese:\nTop cream ribbon banner: \"星光毕业季\"\nSmall cream nameplates under each character, top row left to right:\n\"小鸭阿鸭\" \"小猫奶糖\" \"小熊栗子\" \"小兔糯糯\"\nBottom row left to right:\n\"小狗布丁\" \"小猪桃桃\" \"熊猫竹竹\"\nNo other text, no English, no institution logos, no watermark.\nAvoid: changed animal faces, thin human bodies, doctoral bonnets or crowns, birthday cake hats, winter clothes, bulky scarves, missing paws, floating books or diplomas, paper rolls growing from sleeves, extra arms, human hands, duplicate animals, missing panda dark eye patches, cropped long ears, huge objects covering clothes, candy-colored robes."
+}

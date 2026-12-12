@@ -1,0 +1,27 @@
+{
+  "seriesName": "万圣奇妙夜",
+  "sourceVersion": 1,
+  "sourceCostumeVersion": 1,
+  "artApproved": true,
+  "approvedAt": "2026-12-08",
+  "price": 150,
+  "userInstruction": "算了，还是直接上架商城吧，150一套",
+  "sourceManifestSha256": "525e11dec25be3049c7f500ef453626856a44a5c49d93cdc274597c21e9ac0c8",
+  "titles": {
+    "duck": "南瓜糖果夜",
+    "cat": "星糖小女巫",
+    "bear": "伯爵糖果罐",
+    "rabbit": "幽灵夜游灯",
+    "dog": "星页小巫师",
+    "pig": "焦糖棒棒糖",
+    "panda": "蝠翼南瓜灯"
+  },
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true,
+  "preserveDogOriginalMagicBook": true,
+  "preserveRabbitBothPaws": true
+}

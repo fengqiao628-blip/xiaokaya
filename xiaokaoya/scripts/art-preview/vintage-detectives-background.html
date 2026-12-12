@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>暖灯侦探事务所 · 动态背景预览 V2</title>
+<style>
+:root{color-scheme:light;--ink:#50372a;--muted:#806653;--line:#dfcbb4;--accent:#7b4c32;--paper:#fffaf2}*{box-sizing:border-box}body{margin:0;background:#f5eee4;color:var(--ink);font:15px/1.65 'Microsoft YaHei','PingFang SC',sans-serif}main{width:min(1160px,100%);margin:auto;padding:26px 28px 30px}header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:16px}h1{font-size:25px;line-height:1.4;margin:0}.eyebrow{margin:0 0 3px;color:var(--muted);font-size:13px}.badge{padding:6px 12px;border:1px solid var(--line);border-radius:30px;background:var(--paper);font-size:13px;white-space:nowrap}.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 14px}button,select{font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:10px;min-height:44px;padding:8px 13px}button{cursor:pointer}button:hover{border-color:var(--accent)}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #be8961;outline-offset:3px}label{display:inline-flex;align-items:center;gap:7px}input{accent-color:var(--accent);width:18px;height:18px}.field-label{color:var(--muted);font-size:13px}.toggles{display:flex;align-items:center;flex-wrap:wrap;gap:16px;margin-left:auto}.scene{position:relative;isolation:isolate;aspect-ratio:3/2;overflow:hidden;background:#ead0a9;border-radius:19px;border:1px solid #caa57a;box-shadow:0 8px 30px #74513410}.painting{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;user-select:none;pointer-events:none}.night-wash{position:absolute;inset:0;background:#24395e;mix-blend-mode:multiply;opacity:0;pointer-events:none}.scene[data-night=true] .night-wash{opacity:.24}.effects{position:absolute;inset:0;overflow:hidden;pointer-events:none}.glow{position:absolute;mix-blend-mode:screen;border-radius:50%;background:radial-gradient(ellipse,#fff7b45c 0%,#ffd47b2e 28%,#ffce6400 70%);animation:lamp-breathe 7.4s ease-in-out infinite}.wall-glow{left:0%;top:3%;width:21%;height:36%;animation-delay:-2.8s}.desk-glow{left:43%;top:20%;width:24%;height:38%;animation-duration:8.6s}.window-light{left:23%;top:5%;width:29%;height:56%;background:radial-gradient(ellipse,#b9d6f12b,#b9d6f100 68%);mix-blend-mode:screen;animation:window-breathe 12s ease-in-out infinite}.dust{position:absolute;left:var(--x);top:var(--y);width:var(--size);height:var(--size);border-radius:50%;background:#fff0bc;box-shadow:0 0 5px #fff3cc55;animation:dust-drift var(--time) ease-in-out var(--delay) infinite}.companion{position:absolute;right:8%;bottom:0;width:41%;height:auto;aspect-ratio:1;filter:url(#detective-preview-alpha);pointer-events:none}.quotation{position:absolute;left:4.5%;top:26%;max-width:28%;font-size:clamp(12px,1.5vw,19px);line-height:1.8;color:#5b3b29;font-weight:600;text-shadow:0 1px 10px #fff4dacc}.quotation small{display:block;font-size:.7em;font-weight:400;opacity:.8;margin-top:6px}.scene[data-night=true] .quotation{color:#fff0d4;text-shadow:0 1px 8px #493021aa}.caption{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:12px 0 0;color:var(--muted);font-size:14px}.price{color:var(--ink)}.note{margin:14px 0 0;font-size:14px;color:var(--muted)}.error{color:#a33330;background:#fff0eb;border:1px solid #d99b8e;padding:15px;border-radius:12px}[hidden]{display:none!important}.scene[data-background-motion=false] .effects{display:none}.scene[data-playing=false] .effects *,.scene[data-active=false] .effects *{animation-play-state:paused}
+@keyframes lamp-breathe{0%,100%{opacity:.22;transform:scale(.985)}50%{opacity:.52;transform:scale(1.015)}}@keyframes window-breathe{0%,100%{opacity:.3}50%{opacity:.6}}@keyframes dust-drift{0%,100%{opacity:0;transform:translate(0,8px)}35%{opacity:.25}65%{opacity:.16}90%{opacity:0;transform:translate(8px,-14px)}}
+@media(max-width:650px){main{padding:18px 14px 24px}header{align-items:flex-start;gap:8px}h1{font-size:21px}.badge{font-size:11px;padding:5px 8px}.toolbar{gap:8px}.toolbar select{padding:7px 8px}.toggles{margin-left:0;width:100%;gap:14px;font-size:14px}.scene{border-radius:13px}.quotation{font-size:clamp(9px,2.4vw,13px);max-width:27%;left:4%}.quotation small{font-size:.7em}.caption{gap:5px;font-size:12px}.note{font-size:13px}}@media(prefers-reduced-motion:reduce){.effects{display:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><filter id="detective-preview-alpha" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncA type="linear" slope="1.0323886639676114" intercept="-0.032388663967611336"/></feComponentTransfer></filter></defs></svg>
+<main>
+<header><div><p class="eyebrow">小考鸭 · 复古侦探社</p><h1>暖灯侦探事务所</h1></div><span class="badge">无花版 V2 · 暂未上架</span></header>
+<div class="toolbar">
+<label><span class="field-label">伙伴</span><select id="pet" aria-label="选择伙伴"></select></label>
+<label><span class="field-label">动作</span><select id="state" aria-label="选择动作"><option value="idle">主页</option><option value="study">学习</option><option value="rest">休息</option><option value="celebrate">结束</option></select></label>
+<button id="play" aria-pressed="true">暂停动画</button><button id="restart">从头播放</button><button id="night" aria-pressed="false">夜间效果</button>
+<div class="toggles"><label><input id="show-pet" type="checkbox" checked>显示伙伴</label><label><input id="background-motion" type="checkbox" checked>背景动态</label><label><input id="show-copy" type="checkbox">主页文字</label></div>
+</div>
+<p class="error" role="alert" hidden></p>
+<section class="scene" aria-label="暖灯侦探事务所动态搭配预览" data-night="false" data-playing="true" data-active="true" data-background-motion="true">
+<img class="painting" alt="复古侦探事务所：暖灯、街区地图线索板、书桌、放大镜与档案书柜，没有花卉装饰">
+<div class="night-wash"></div>
+<div class="effects" aria-hidden="true"><span class="glow wall-glow"></span><span class="glow desk-glow"></span><span class="glow window-light"></span></div>
+<p class="quotation" hidden>每一小步，<br>都离答案更近。<small>今天，也和你一起专注。</small></p>
+<canvas class="companion" width="512" height="512" role="img" aria-label="奶糖的已确认动作"></canvas>
+</section>
+<div class="caption"><span id="phase">主页 · 已确认 V2 动作</span><span class="price">每套服装 100 币 · 背景 80 币</span></div>
+<p class="note">暖灯轻微明暗变化，少量微尘缓慢漂移。取消“显示伙伴”可单独看背景；当前仅预览，尚未写入商城。</p>
+</main>
+<script>/*DETECTIVE_BACKGROUND_DATA*/</script>
+<script>
+const {manifest,images:sourceImages,background}=window.detectiveBackgroundData;
+const $=s=>document.querySelector(s),scene=$('.scene'),canvas=$('.companion'),ctx=canvas.getContext('2d'),images={};
+const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+let selected='cat',state='idle',playing=!reduced.matches,elapsed=0,previous=performance.now(),lastKey='';
+const stateLabels={idle:'主页',study:'学习',rest:'休息',celebrate:'结束'};
+function sum(sequence){return sequence.frameDurationsMs.reduce((a,b)=>a+b,0)}
+function frameAt(sequence,time,loop=true){let t=Math.max(0,time),total=sum(sequence);t=loop?t%total:Math.min(t,total-.001);for(let i=0;i<sequence.frames.length;i++){if(t<sequence.frameDurationsMs[i])return i;t-=sequence.frameDurationsMs[i]}return sequence.frames.length-1}
+function position(sheet){if(state==='study'&&sheet.intro&&elapsed<sum(sheet.intro))return{index:frameAt(sheet.intro,elapsed,false),intro:true};return{index:frameAt(sheet,elapsed-(state==='study'&&sheet.intro?sum(sheet.intro):0)),intro:false}}
+function paint(){const item=manifest.characters.find(c=>c.id===selected),sheet=item.stateAtlases[state],p=position(sheet),sequence=p.intro?sheet.intro:sheet,f=sequence.frames[p.index],key=[selected,state,p.intro,p.index].join('/');if(key===lastKey)return;lastKey=key;ctx.clearRect(0,0,512,512);ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(images[sheet.path],...f.clip,f.x,f.y,f.clip[2]*f.scale,f.clip[3]*f.scale);canvas.dataset.frame=String(p.index);canvas.dataset.phase=p.intro?'intro':'loop';canvas.dataset.pet=selected;canvas.dataset.state=state;canvas.setAttribute('aria-label',item.fullName+' · '+stateLabels[state]);$('#phase').textContent=item.fullName+' · '+stateLabels[state]+(p.intro?' · '+sequence.labels[p.index]:state==='study'?' · '+sheet.phaseLabels[p.index]:' · 已确认 V2 动作')}
+function setPlaying(value){playing=value;previous=performance.now();scene.dataset.playing=String(value);$('#play').textContent=value?'暂停动画':'播放动画';$('#play').setAttribute('aria-pressed',String(value))}
+function restart(){elapsed=0;lastKey='';previous=performance.now();paint()}
+function setPet(id){if(!manifest.characters.some(c=>c.id===id))throw Error('Unknown companion');selected=id;$('#pet').value=id;restart()}
+function setState(value){if(!Object.hasOwn(stateLabels,value))throw Error('Unknown state');state=value;$('#state').value=value;restart()}
+for(const c of manifest.characters){const o=document.createElement('option');o.value=c.id;o.textContent=c.fullName;$('#pet').append(o)}$('#pet').value=selected;
+for(let i=0;i<10;i++){const dust=document.createElement('span');dust.className='dust';dust.style.cssText='--x:'+([7,15,28,45,50,56,65,84,91,96][i])+'%;--y:'+(10+(i*13%58))+'%;--size:'+(2+i%2)+'px;--time:'+(9+i*.37)+'s;--delay:'+(-i*1.31)+'s';$('.effects').append(dust)}
+$('#pet').onchange=e=>setPet(e.target.value);$('#state').onchange=e=>setState(e.target.value);$('#play').onclick=()=>setPlaying(!playing);$('#restart').onclick=()=>{restart();setPlaying(true)};
+$('#night').onclick=()=>{const night=scene.dataset.night!=='true';scene.dataset.night=String(night);$('#night').textContent=night?'日间效果':'夜间效果';$('#night').setAttribute('aria-pressed',String(night))};
+$('#show-pet').onchange=e=>{canvas.hidden=!e.target.checked};$('#background-motion').onchange=e=>{scene.dataset.backgroundMotion=String(e.target.checked)};$('#show-copy').onchange=e=>{$('.quotation').hidden=!e.target.checked};
+document.addEventListener('visibilitychange',()=>{scene.dataset.active=String(!document.hidden);previous=performance.now()});reduced.addEventListener('change',e=>{if(e.matches)setPlaying(false)});
+function load(src){return new Promise((resolve,reject)=>{const img=new Image;img.onload=()=>resolve(img);img.onerror=()=>reject(Error('图片加载失败'));img.src=src})}
+Promise.all([load(background).then(img=>{$('.painting').src=img.src}),...Object.entries(sourceImages).map(([key,src])=>load(src).then(img=>{images[key]=img}))]).then(()=>{setPlaying(playing);paint();document.body.dataset.ready='true';requestAnimationFrame(tick)}).catch(e=>{$('.error').hidden=false;$('.error').textContent=e.message;document.body.dataset.ready='error'});
+function tick(now){const delta=Math.max(0,now-previous);previous=now;if(playing&&!document.hidden){elapsed+=delta;paint()}requestAnimationFrame(tick)}
+window.detectiveBackgroundPreview={getState:()=>({selected,state,playing,elapsed,backgroundMotion:scene.dataset.backgroundMotion==='true',night:scene.dataset.night==='true'}),setPet,setState,setPlaying,restart,seek:time=>{elapsed=time;lastKey='';paint()}};
+</script>
+</body>
+</html>

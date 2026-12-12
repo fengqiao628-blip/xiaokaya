@@ -1,0 +1,21 @@
+{
+  "mode": "内置 imagegen",
+  "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-302756c9-5f6f-4a67-be66-a1909840de3d.png",
+  "target": "花间小园丁-七位伙伴-服装设计V1.png",
+  "sha256": "9FD19C0A5EF130986C0804FEC28C4E9B398CABACE29624BD59FA25CDB93E6067",
+  "sourcePixelsModified": false,
+  "previewOnly": true,
+  "published": false,
+  "review": {
+    "characters": 7,
+    "fullBody": true,
+    "gardeningPropsPresent": true,
+    "brightFreshClothingPalette": true,
+    "catSingleTail": true,
+    "pandaEyePatchesIntact": true,
+    "bothEyesOpenTogether": true,
+    "reviewer": "主代理",
+    "independent": false
+  },
+  "promptFile": "设计说明与生成提示词-V1.json"
+}

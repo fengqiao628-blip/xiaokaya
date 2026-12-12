@@ -1,0 +1,21 @@
+import fs from 'node:fs'
+import path from 'node:path'
+const root=path.resolve(import.meta.dirname,'..'),prior=path.join(root,'.runtime/update-0.10.34'),next=path.join(root,'.runtime/update-0.10.35')
+const read=f=>fs.readFileSync(f,'utf8').replace(/^\uFEFF/,'')
+const revise=s=>s.replaceAll('0.10.34','__NEXT__').replaceAll('0.10.33','0.10.34').replaceAll('__NEXT__','0.10.35').replaceAll('10\\.34','10\\.35').replaceAll('medieval-kingdom','jinxiu-ming').replaceAll('medievalKingdom','jinxiuMing').replaceAll('中世纪小王国','锦绣明风').replaceAll('晴光王国庭院','晴锦书院')
+let promoter=revise(read(path.join(root,'scripts/promote-medieval-kingdom.mjs'))).replaceAll('sourceDesignVersion,3','sourceDesignVersion,1').replaceAll('sourceVersion:3','sourceVersion:1').replaceAll("effect:'kingdom'","effect:'ming'")
+fs.writeFileSync(path.join(root,'scripts/promote-jinxiu-ming.mjs'),promoter)
+let unit=revise(read(path.join(root,'tests/unit/medieval-kingdom.test.ts'))).replaceAll('approved V3 costumes','approved V1 costumes').replaceAll('sourceVersion:3','sourceVersion:1').replaceAll("sceneMotion:'kingdom'","sceneMotion:'ming'").replaceAll('kingdom-fund','ming-fund')
+fs.writeFileSync(path.join(root,'tests/unit/jinxiu-ming.test.ts'),unit)
+let e2e=revise(read(path.join(root,'tests/e2e/medieval-kingdom.spec.ts'))).replaceAll('kingdom-art','ming-art').replaceAll('kingdom-commerce','ming-commerce').replaceAll('medieval courtyard background','Ming academy background').replaceAll("'data-effect','kingdom'","'data-effect','ming'").replaceAll('.kingdom-banner','.ming-tassel').replaceAll('.kingdom-glint','.ming-leaf').replace("effects.locator('.theme-particle').count()).toBe(9)","effects.locator('.theme-particle').count()).toBe(8)").replace("effects.locator('.ming-tassel').count()).toBe(3)","effects.locator('.ming-tassel').count()).toBe(2)")
+fs.writeFileSync(path.join(root,'tests/e2e/jinxiu-ming.spec.ts'),e2e)
+fs.mkdirSync(next,{recursive:true})
+for(const f of ['read-indexeddb-copy.cjs','backup-api.ts','export-readonly-copy.mjs','install.ps1','build-installer.ps1'])fs.writeFileSync(path.join(next,f),revise(read(path.join(prior,f))))
+fs.writeFileSync(path.join(next,'archive-installers.ps1'),read(path.join(prior,'archive-installers.ps1')).replaceAll('0.10.33','0.10.34'))
+for(const [source,target]of [['verify-medieval-kingdom-shortcuts.ps1','verify-jinxiu-ming-shortcuts.ps1'],['check-medieval-kingdom-music.mjs','check-jinxiu-ming-music.mjs'],['record-medieval-kingdom-release.mjs','record-jinxiu-ming-release.mjs']])fs.writeFileSync(path.join(root,'scripts',target),revise(read(path.join(root,'scripts',source))))
+let finalizer=revise(read(path.join(root,'scripts/finalize-medieval-kingdom-release.mjs'))).replaceAll('312','314').replaceAll('869','884').replaceAll('设计配置与完整提示词-V3.json','设计配置与完整提示词-V1.json').replaceAll('approvedOutfitSourceVersion:3','approvedOutfitSourceVersion:1').replaceAll('保留确认V3服装','保留确认V1服装').replaceAll('三面轻摆纹章旗','两枚轻摆玉穗').replaceAll('六枚金色微光','六片飘落竹叶').replaceAll('轻摆纹章旗和金色微光','轻摆玉穗和飘落竹叶').replaceAll('三面轻摆纹章旗和少量金色微光','两枚轻摆玉穗和六片飘落竹叶').replaceAll('奶油色城堡、晴蓝尖塔和宽敞石铺庭院','明式回廊、粉墙黛瓦、朱红窗棂和宽敞石铺庭院')
+finalizer=finalizer.replace('学习先放稳道具，再扶书完整翻页、抚平并收手','学习先放稳道具，再扶书完整翻页、抚平并收手；栗子沿用原有红色书册')
+finalizer=finalizer.replace("readme=readme.replace('动作预览待确认。','动作已确认并上架0.10.35，服装每套150币，配套背景80币。')","readme=readme.replaceAll('动作预览待确认。','动作已确认并上架0.10.35，服装每套150币，配套背景80币。').replace('正式程序、商城和个人存档未在本轮更改；本轮未定价或上架。','服装与配套背景已上架并更新至0.10.35。')")
+fs.writeFileSync(path.join(root,'scripts/finalize-jinxiu-ming-release.mjs'),finalizer)
+console.log('Prepared Jinxiu Ming promotion, tests, 0.10.35 backup/install/archive/build and release helpers')
+

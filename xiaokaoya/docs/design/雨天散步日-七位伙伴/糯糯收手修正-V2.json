@@ -1,0 +1,19 @@
+{
+  "mode": "内置 image_gen",
+  "version": 2,
+  "correction": "补齐主页第四帧收回的爪子与相连前臂",
+  "id": "rabbit",
+  "state": "idle",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-73a86629-2d35-4422-a165-d24878c3c160.png",
+  "target": "assets/rabbit-home-hand-v2.png",
+  "sha256": "a24a631cbbff4852036f7affc8675574ff8a4f67783c5bd31bc4b5188b31453a",
+  "width": 1024,
+  "height": 1536,
+  "columns": 4,
+  "rows": 6,
+  "sourcePoses": 24,
+  "usedPoses": 8,
+  "sourcePixelsModified": false,
+  "promptFile": "糯糯收手修正提示词-V2.json",
+  "unchangedStates": 27
+}

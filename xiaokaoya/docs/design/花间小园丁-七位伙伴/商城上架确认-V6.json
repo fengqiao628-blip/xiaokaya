@@ -1,0 +1,25 @@
+{
+  "sourceVersion": 6,
+  "seriesName": "花间小园丁",
+  "titles": {
+    "duck": "向阳花语",
+    "cat": "蔷薇晨露",
+    "bear": "果蔬晴日",
+    "rabbit": "彩虹花束",
+    "dog": "苗圃小队",
+    "pig": "莓园甜心",
+    "panda": "竹芽清风"
+  },
+  "approvedAt": "2026-12-02",
+  "artApproved": true,
+  "price": 100,
+  "userInstruction": "上架商城并命名吧，费用100币一套",
+  "sourceManifestSha256": "47f5f82739446308da8a991cf5709b674fad2551e26d60a03b5aa675313d540f",
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true,
+  "preserveDuckGardeningBoots": true
+}

@@ -1,0 +1,26 @@
+{
+  "mode": "内置 image_gen",
+  "version": 2,
+  "series": "周末野餐团",
+  "file": "周末野餐团-七位伙伴-服装设计V2.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-60122a31-eaaf-4e2c-9e67-21f355dbf207.png",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewedAt": "2026-12-04",
+  "userFeedback": "感觉服装和别的有点雷同，不是很特别",
+  "reviewNotes": [
+    "沿用七位动物的原有形象、野餐道具及四上三下版式",
+    "相较V1已重做七套衣服的廓形、领口、裙裤剪裁及帽饰",
+    "加入向日葵花瓣领、连体灯笼裤、双排扣蓬摆夹克、斜襟罩衫和交叠叶片马甲，服装辨识度提高",
+    "双爪与前臂保持相连、道具有握持支撑、鞋子与耳朵完整",
+    "奶糖单尾，桃桃双耳自然协调，竹竹双侧完整黑眼圈可见"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V2.json",
+  "sha256": "8b0397ad5f8de4e84344403ca55dcf26f0a2e39729cab26db654f44f73ea3d6d",
+  "width": 1536,
+  "height": 1024
+}

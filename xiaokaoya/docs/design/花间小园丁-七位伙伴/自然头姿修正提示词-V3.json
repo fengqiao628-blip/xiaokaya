@@ -1,0 +1,125 @@
+{
+  "revision": 3,
+  "mode": "内置 imagegen",
+  "userFeedback": "主页稍微转头，学习、休息、结束不转头，不要过多低头。",
+  "headPolicy": {
+    "home": "近正面，仅极小转头；眼神轻看操作点。",
+    "study": "头部正面平稳，眼睛轻向书页。",
+    "rest": "正面平稳，双眼同时闭合。",
+    "celebrate": "正面平稳，双眼同时睁开看向用户。"
+  },
+  "edits": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-base-v1.png",
+      "replaces": "assets/duck-base-v1.png",
+      "target": "assets/duck-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the soil and watering stream at viewer-left. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-study-v1.png",
+      "replaces": "assets/duck-study-v1.png",
+      "target": "assets/duck-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    },
+    {
+      "id": "cat",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/cat-base-v1.png",
+      "replaces": "assets/cat-base-v1.png",
+      "target": "assets/cat-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. Cat: exactly ONE tail in each frame; both eyes closed together during rest, both open together at other times.\n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the rose leaves and mist nozzle at viewer-left. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "cat",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/cat-study-v1.png",
+      "replaces": "assets/cat-study-v1.png",
+      "target": "assets/cat-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. Cat: exactly ONE tail in each frame; both eyes closed together during rest, both open together at other times.\n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    },
+    {
+      "id": "bear",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/bear-base-v1.png",
+      "replaces": "assets/bear-base-v1.png",
+      "target": "assets/bear-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the trowel and soil tray in front. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "bear",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/bear-study-v1.png",
+      "replaces": "assets/bear-study-v1.png",
+      "target": "assets/bear-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    },
+    {
+      "id": "rabbit",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/rabbit-base-v1.png",
+      "replaces": "assets/rabbit-base-v1.png",
+      "target": "assets/rabbit-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the bouquet wrapping at the front. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "rabbit",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/rabbit-study-v1.png",
+      "replaces": "assets/rabbit-study-v1.png",
+      "target": "assets/rabbit-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    },
+    {
+      "id": "dog",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/dog-base-v1.png",
+      "replaces": "assets/dog-base-v1.png",
+      "target": "assets/dog-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the cart and path just ahead at viewer-left. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "dog",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/dog-study-v2.png",
+      "replaces": "assets/dog-study-v2.png",
+      "target": "assets/dog-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    },
+    {
+      "id": "pig",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/pig-base-v1.png",
+      "replaces": "assets/pig-base-v1.png",
+      "target": "assets/pig-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the strawberry and basket immediately in front. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "pig",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/pig-study-v1.png",
+      "replaces": "assets/pig-study-v1.png",
+      "target": "assets/pig-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. \n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    },
+    {
+      "id": "panda",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/panda-base-v1.png",
+      "replaces": "assets/panda-base-v1.png",
+      "target": "assets/panda-base-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. Panda: preserve the two FULL SOLID dark eye patches in EVERY frame, including closed eyes.\n4 columns by 6 rows: first 8 cells are gardening, middle 8 are rest, final 8 are applause. First 8: head nearly frontal and upright, only a TINY hint of attention toward the cloth and bamboo leaf at viewer-left. Maximum head yaw 3 degrees, downward pitch 2 degrees, NO sideways head tilt/roll. Both eyes fully visible, face centered over torso. Let subtle pupil placement do most of the looking; absolutely no deep bow or large turn. Keep that same gentle head orientation constant throughout gardening; do not bob/track with the head. Middle 8 rest: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, eyes on a horizontal line and BOTH CLOSED. Final 8 applause: head STRAIGHT UPRIGHT FRONTAL and LEVEL, nose centered over torso, both eyes open naturally looking toward viewer. Rest and applause must have NO left/right turn, NO downward head pitch, NO head tilt, NO nodding. Hand and tool motion remains exactly the original."
+    },
+    {
+      "id": "panda",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/panda-study-v1.png",
+      "replaces": "assets/panda-study-v1.png",
+      "target": "assets/panda-study-neutral-v3.png",
+      "prompt": "Use case: precise-object-edit. Edit this exact transparent animation atlas, changing ONLY head orientation and eye gaze. Preserve the exact character identity, clothing, colors, accessories, props, hands, book/pages, movement timing, body pose, cell layout and canvas size 1024x1536. Keep original tiny cute eyes and original facial proportions. No text. True transparent alpha and empty cell gutters. Do NOT add large eye whites, eyebrows, exaggerated eyelids, crossed eyes or winks. Both eyes act together. Panda: preserve the two FULL SOLID dark eye patches in EVERY frame, including closed eyes.\n4 columns by 5 rows: first 8 entry poses, last 12 page-turn poses. In EVERY ONE of the 20 cells, head must be STRAIGHT UPRIGHT FRONTAL and LEVEL, NO sideways yaw, NO downward head pitch, NO sideways tilt/roll. Nose stays centered over torso; eyes on a horizontal line. Preserve this ORIGINAL frontal head pose from the reference, and keep it constant throughout. The ONLY looking change is that the two small dark pupils sit subtly lower in their existing eye shapes when reading, to suggest looking at the book without moving/bowing/turning the head. Face itself remains forward at all times, including putting tools away. Both eyes remain softly OPEN together. Do not lower the whole eyes/nose/mouth within the head. Preserve the original right-to-left page-turn and all hand contacts, tool placement, supports and one-tail/eye-patch anatomy."
+    }
+  ]
+}

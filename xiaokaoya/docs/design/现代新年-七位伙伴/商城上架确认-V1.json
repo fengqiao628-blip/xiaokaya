@@ -1,0 +1,20 @@
+{
+  "sourceVersion": 1,
+  "seriesName": "新岁暖绒",
+  "titles": {
+    "duck": "福笺迎春",
+    "cat": "橘香红格",
+    "bear": "曲奇送暖",
+    "rabbit": "橘愿绒绒",
+    "dog": "星愿飞行",
+    "pig": "暖心赠礼",
+    "panda": "福结团圆"
+  },
+  "approvedAt": "2026-11-23T15:21:32.315Z",
+  "artApproved": true,
+  "price": 150,
+  "userInstruction": "这是新年主题的服装，请给每套服装命名并上架商城，每套价格为150",
+  "sourceManifestSha256": "4861c98be52097c3a25b6dc3ec2bf507fc7b88ce91df593fa7f1753e1e5d815d",
+  "preserveApprovedTimings": true,
+  "preservePandaEyePatches": true
+}

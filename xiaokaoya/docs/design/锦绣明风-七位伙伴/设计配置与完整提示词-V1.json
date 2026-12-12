@@ -1,0 +1,109 @@
+{
+  "theme": "锦绣明风",
+  "version": 1,
+  "createdAt": "2026-12-12",
+  "status": "published",
+  "mode": "built-in imagegen",
+  "intent": "identity-preserving new costume concept board",
+  "request": "锦绣明风 来一个这个主题的套装",
+  "draft": true,
+  "published": true,
+  "artApproved": true,
+  "price": 150,
+  "referenceImages": [
+    {
+      "path": "参考-现代新年.png",
+      "role": "七位伙伴身份、脸部、物种、身体比例、画风与四上三下布局；服装与道具全部更换"
+    }
+  ],
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "title": "晴蓝锦扇",
+      "outfit": "晴蓝圆领袍、金色如意云纹、珊瑚腰带、蓝色软帽与蓝布鞋",
+      "props": "半展开的山水折扇"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "title": "海棠绮绣",
+      "outfit": "珊瑚红立领斜襟短袄、湖蓝马面裙、金红小花簪与珊瑚绣鞋",
+      "props": "梅花丝面团扇"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "title": "青竹文澜",
+      "outfit": "青碧直身袍、象牙白领缘、梅红腰绦、小方巾帽与浅棕布靴",
+      "props": "合拢的珊瑚红线装小书册"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "title": "铃兰紫绡",
+      "outfit": "粉白立领长袄、晴蓝小云肩、浅紫铃兰马面裙与紫白绣鞋",
+      "props": "浅蓝绣花香囊"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "title": "橙锦逐风",
+      "outfit": "鲜橙窄袖曳撒、青碧腰带、象牙白裤、青绿色小帽与软靴",
+      "props": "青玉、奶油、珊瑚拼色蹴鞠球"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "title": "榴花绣语",
+      "outfit": "杏金立领袄、石榴红长比甲、桃粉马面裙与薄荷绣鞋",
+      "props": "绣有桃花的小绣绷"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "title": "玉笛竹风",
+      "outfit": "玉白道袍、翠竹绿缘边与侧摆、湖蓝腰绦、浅青小帽与绿布鞋",
+      "props": "短竹笛"
+    }
+  ],
+  "prompt": "Use case: stylized-concept / identity-preserve costume design.\nAsset type: a polished SEVEN-character wardrobe concept illustration for the existing cozy Chinese animal study companion app 小考鸭.\nPrimary request: Design a NEW clothing collection called \"锦绣明风\", a delightful bright Ming-inspired Chinese hanfu wardrobe for the SAME seven animal friends in the reference image. Use Image 1 ONLY as the animal identity, body proportions, faces, fur colors, soft illustration style and 4+3 board layout reference. Replace ALL the winter/modern clothing, hats, bags, shoes and handheld objects with the new designs below. This is a fresh full collection, not a recolor of the New Year outfits.\nVisual language: warm delicate watercolor and colored-pencil storybook illustration, soft plush fur, fine warm brown outlines, luminous clean color, charming rounded SHORT childlike bodies, natural little paws, gentle blush, refined tiny brocade embroidery, beautifully layered believable fabric. Rich clear colors, never dark or muddy, no photorealism or 3D plastic. No heavy black silhouette halo.\nLayout: landscape 1536x1024 or higher, exactly FOUR complete separate characters across top row: DUCK, CAT, BEAR, RABBIT. Exactly THREE across lower row centered: DOG, PIG, PANDA. Keep all at similar visual scale. Generous clean breathing room around every full figure, no overlap. All ears, head ornaments, paws, props, hems and shoes fully visible. Cream ivory paper background, a quiet narrow title scroll at the top, only two tiny understated Chinese auspicious-cloud corner flourishes; no busy scenery.\nText verbatim: title \"锦绣明风衣橱\". One little cream name plaque below each correct character: top \"小鸭阿鸭\", \"小猫奶糖\", \"小熊栗子\", \"小兔糯糯\"; bottom \"小狗布丁\", \"小猪桃桃\", \"熊猫竹竹\". NO other text or prices.\nDesign each individual distinctly, especially different garment cuts, collars, layered silhouettes and colors. Recognizable Ming-inspired stand-collar jackets, structured front panels and side pleats of mamian skirts, round-collar robes, daopao and yesa-inspired pleated robes. NOT Tang high-waist chest dresses or floating pibo scarves. Style is a cute artistic interpretation, no claim of a museum reconstruction.\n\n1. TOP LEFT: 小鸭阿鸭, same plump golden yellow duck boy, orange bill. Costume nickname \"晴蓝锦扇\". Bright sapphire/cornflower BLUE ankle-length round-collar robe, restrained golden cloud-and-ruyi woven motifs at the shoulder and hem, luminous ivory inner cuffs, narrow warm coral-red belt with small jade ornament. Small rounded dark-blue Ming-inspired cloth damao with a thin coral cord, no long official hat wings. Ivory trousers and BLUE cloth shoes enclosing both orange webbed feet, small orange tips may show only above shoes. One wing-paw visibly holds the short handle of a HALF-OPEN ivory folding fan with a tiny blue landscape motif beside his body, other wing-paw lightly supports the fan's bottom rib near his waist. Fan does not obscure face or entire robe. Friendly naturally balanced standing pose.\n\n2. TOP SECOND: 小猫奶糖, same orange tabby kitten girl, cream muzzle, three clear forehead stripes, TWO natural cat ears fully visible, EXACTLY ONE orange tail coming out at one side behind the skirt. Costume nickname \"海棠绮绣\". Clear luminous CORAL-RED stand-collar diagonal-front short ao jacket with tidy cream collar, fine small gold buttons and a small embroidered begonia branch, soft slightly rounded sleeves ending at exposed paws. Rich LAKE-TURQUOISE mamian long skirt, a distinct flat decorated front panel and neat side pleats, fine gold-and-cream floral embroidery at the lower front panel. Tiny gold-and-red blossom hairpin between ears, NO human hair or wig. Coral-and-cream embroidered shoes visible. One paw naturally grips a short wooden handle of a SMALL ROUND SILK FAN bearing a delicate pink plum-blossom design, other paw rests gently near waist; neither paw is swallowed by sleeves. A graceful but cute upright pose, gentle smile with both eyes open.\n\n3. TOP THIRD: 小熊栗子, same warm caramel teddy bear boy with round ears. Costume nickname \"青竹文澜\". Bright clear JADE-TEAL Ming-inspired crossed-collar straight long shen robe, simple broad IVORY collar borders, fine tiny bamboo-leaf embroidered hem, a neat plum-red woven waist cord and small pale-jade belt pendant. Relaxed moderately wide straight sleeves, NOT enormous bell sleeves, ends above exposed attached paws. A small soft blue scholar square cap seated between the round ears, both ears visible, no human hair. Warm tan cloth boots and ivory hems. Both paws clearly support ONE closed dark-coral thread-bound little book horizontally at waist height, one paw at each lower corner. Book has visible cream page block, subtle golden corner pattern, NO legible text. Gentle scholarly smile, direct natural forward gaze. Keep the bear short and cuddly, not a tall slim adult.\n\n4. TOP RIGHT: 小兔糯糯, same soft white rabbit girl with TWO tall naturally symmetric pink-lined ears. Costume nickname \"铃兰紫绡\". Soft luminous IVORY-TO-BLUSH PINK long ao jacket with a stand collar, refined curved pipa sleeves held close to the forearms, small fabric frog buttons; a delicate pale SKY-BLUE little cloud-shaped shoulder collar with short pearl accents, not a long pibo scarf. LIGHT LILAC mamian long skirt with silver-ivory lily-of-the-valley embroidery, distinct flat front panel and fine side pleats. Clear pastel colors and beautifully readable layers. Small lilac blossom and pearl hairpin at base of one ear; no veil, crown or human wig. Lavender-and-ivory embroidered shoes visible under hem. Both paws naturally cradle ONE small rounded pale-blue embroidered silk fragrance pouch at upper waist height, its tiny lilac cord and short tassel hang down naturally, no duplicated pouch. BOTH eyes the same gently smiling CLOSED arcs, no wink, sweet relaxed face; head upright.\n\n5. BOTTOM LEFT: 小狗布丁, same golden-tan puppy boy with TWO long natural floppy brown ears visible OUTSIDE his headwear. Costume nickname \"橙锦逐风\". Luminous TANGERINE-ORANGE Ming-inspired narrow-sleeved yesa robe with a neat fitted upper body, crossed ivory collar, a clearly defined waist and crisp flared lower side pleats to knee/calf height, subtle golden cloud lines, NO imperial dragon or rank-square badge. A vivid teal woven sash, ivory trousers, deep teal soft boots. Small jaunty jade-green cloth cap worn between ears, no feather, no aviator goggles. Both paws comfortably support ONE grapefruit-sized embroidered traditional cuju-style leather play ball, alternating jade, ivory and coral panels, held near his side at waist level so the pleated garment stays visible. Feet grounded in a mildly playful balanced stance, no leaping, no floating ball.\n\n6. BOTTOM CENTER: 小猪桃桃, same soft pink piglet girl with round snout and TWO coherent triangular pig ears of the SAME anatomy and size, gently angled in a natural symmetric way. Costume nickname \"榴花绣语\". Luminous APRICOT-GOLD stand-collar blouse under a STRAWBERRY/POMEGRANATE-RED sleeveless long BIJIA vest, its clean open front and delicately embroidered edges frame a soft pale peach-pink mamian skirt with an ivory flat front panel, subtle gold pomegranate-blossom embroidery and carefully arranged side pleats. A small mint-green waist detail and MINT embroidered shoes; small pearl-and-gold flower ornament between ears, NO human hair or hairstyle. Both paws clearly hold ONE small wooden circular embroidery hoop with pale mint silk and a simple pink peach blossom; one paw grasps the lower wooden rim and the other rests on the side of the rim. NO sharp loose needle, no disconnected hands. Hoop sits at upper waist, modest size, shows lovely vest layers. Gentle lively bright face, both eyes open, rosy cheeks. No Western apron, bonnet, puffed princess gown or human body.\n\n7. BOTTOM RIGHT: 熊猫竹竹, same round white panda boy with BLACK ears, BLACK paws, and TWO FULL unbroken dark black-brown eye patches clearly surrounding BOTH eyes. Preserve patches completely even for a cheerful expression: small matching open eyes INSIDE both patches, gentle small smile, no wink. Costume nickname \"玉笛竹风\". Luminous IVORY Ming-inspired DAOPAO robe with clear BAMBOO-GREEN broad collar borders and green side panels, a deep lake-blue narrow woven waist cord and little jade pendant. Small gold bamboo embroidery at hem, restrained refined details; no Qing vest or mandarin-square badge. Two black rounded ears visible above a modest small celadon cloth headband/cap, no giant hat. Deep bamboo-green cloth shoes. Both black paws naturally support ONE short warm bamboo transverse flute horizontally across the lower chest / waist, visible simple tone holes; each paw curls naturally around the flute with clear contact, no extra fingers, flute NOT at mouth and not covering eye patches. Friendly stable standing pose.\n\nCritical anatomy and future animation constraints: Exactly seven animals and exactly two attached arms/paws per animal; paws and wrists clearly emerge from sleeves and comfortably contact the held object. All seven have their own clearly HELD prop; no floating objects, no extra book, no extra hand, no third arm, no duplicate cat tail, no inconsistent pig ears. No character must stare far away from a held prop or dramatically twist/bow the head; keep faces engaging and natural. Garments must be practical for later study/book-turning animation, paws remain visible. Preserve distinctive animal heads and ears, the exact original soft model proportions, no human wigs, no changed species, no adult human bodies. Clean natural fine outer outlines, no black drop shadow on bodies, no harsh halo.\nAvoid: modern winter/new year clothes, scarves, denim, Western gowns, excessive brown/olive/dark burgundy, seven matching costumes, Qing court dress, imperial crowns, full-face masks, huge sleeves, Tang high-waisted chest skirts, pibo sashes, cropped ears/shoes/props, photographic fur, watermark, UI screenshot.",
+  "futureMotionConstraints": [
+    "手部始终自然连接袖口，手与道具接触清楚",
+    "学习先安置道具，扶书、翻页、抚平、收手须连贯",
+    "奶糖只有一条尾巴",
+    "竹竹睁眼、眨眼、闭眼、笑眼均保留两块完整黑眼圈",
+    "糯糯双眼一致闭合，桃桃两只耳朵保持一致自然解剖形态",
+    "避免大幅转头、低头或头身不协调"
+  ],
+  "sourcePath": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-1e43c2c8-ab19-4c68-9ed2-c48d60f0d257.png",
+  "savedImage": "锦绣明风-七位伙伴-服装设计V1.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\锦绣明风-七位伙伴\\锦绣明风-七位伙伴-服装设计V1.png",
+  "sha256": "5c89d14c8031c34f25bb88cfae1173108eac7fb694eb9c882663111bfe442845",
+  "width": 1536,
+  "height": 1024,
+  "sourcePixelsModified": false,
+  "visualReview": {
+    "rabbitBothEyesClosed": true,
+    "pigEarsCoherent": true,
+    "independent": false,
+    "allFullFiguresAndShoesVisible": true,
+    "labelsCorrect": true,
+    "fourTopThreeBottom": true,
+    "passed": true,
+    "characters": 7,
+    "distinctGarmentLayers": true,
+    "note": "服装概念图已人工视觉检查；用户尚未确认，不代表动作制作或商城上架验收。",
+    "handsConnected": true,
+    "allPropsPresent": true,
+    "pandaCompleteEyePatches": true,
+    "catOneTail": true,
+    "reviewedBy": "当前主代理"
+  },
+  "approvedAt": "2026-12-12",
+  "userApproval": "没问题，根据图片的形象和服装为7位小伙伴设计主页，学习，休息，结束的动态动作",
+  "fourStatePreview": "动态预览.html",
+  "animationApprovalPending": false,
+  "installedVersion": "0.10.35.0",
+  "publicationApproval": "商城上架确认-V1.json"
+}

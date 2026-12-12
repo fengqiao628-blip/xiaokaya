@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "independent": false,
+  "reviewer": "主代理",
+  "reviewedAt": "2026-12-04",
+  "scope": "城市小店员七位伙伴独立四态动态预览V1",
+  "method": [
+    "查看确认的服装设计V1及全部七位基础/学习原始PNG",
+    "查看实际浏览器渲染的七位四态总览、七位学习12帧检查图、关键入场与主页逐帧图",
+    "查看深色手机布局并结合连续播放检查核对循环、入场、暂停、半速和离线显示"
+  ],
+  "checks": {
+    "costumeAndIdentityPreserved": true,
+    "homeActionsFitShopRoles": true,
+    "wholeBodyFramesOnly": true,
+    "noMissingRetractingPawsObserved": true,
+    "propsSupportedBeforeRelease": true,
+    "pageFollowsHoldingPawAndReturns": true,
+    "catSingleTail": true,
+    "catOriginalBookRetainedInEnd": true,
+    "pandaBothFullPatchesInAllSelectedStates": true,
+    "pandaEndMatchingOpenEyes": true,
+    "restEyesClosedTogether": true,
+    "quietClosedEyeRest": true,
+    "mobileAndDarkReviewed": true
+  },
+  "roleActions": {
+    "duck": "托稳并轻轻展示面包篮",
+    "cat": "托稳原有图书并理齐页口",
+    "bear": "小幅转动购物篮查看货品",
+    "rabbit": "托稳花束并理顺包装系带",
+    "dog": "托稳包裹并抚平标签",
+    "pig": "托稳玩具火车并小幅转向展示",
+    "panda": "托稳文具盒并轻扶齐三支彩铅"
+  },
+  "revisions": [
+    "补齐奶糖结束鼓掌时膝上原有图书",
+    "糯糯基础图去除背景底层，保留完整白色爪子与全部姿势",
+    "竹竹结束第5播放位置复用双眼一致睁开的完整第2姿势，排除原图单眼眨眼姿势",
+    "栗子主页自然眨眼位置缩短为140毫秒"
+  ],
+  "restPolicy": "各自复用一张核对过的完整闭眼姿势，只有不超过0.35像素的整体纵向呼吸位移；无独立头部旋转/拼接。",
+  "sourceNote": "内置image_gen生成与修正，最终PNG按字节保存；没有代码去底、像素修改或人物局部拼接。部分角像素alpha为1/255，保持原样；可见边缘与深浅背景检查通过。",
+  "formalCatalogChanged": false,
+  "published": false,
+  "price": null
+}

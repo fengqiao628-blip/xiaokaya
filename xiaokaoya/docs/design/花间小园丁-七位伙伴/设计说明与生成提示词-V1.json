@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "series": "花间小园丁",
+  "image": "花间小园丁-七位伙伴-服装设计V1.png",
+  "reference": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/厨师主题-七位伙伴/缤纷小厨房-七位伙伴-服装设计V1.png",
+  "mode": "内置 imagegen",
+  "previewOnly": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "role": "向日葵园丁",
+      "title": "向阳花语",
+      "colors": [
+        "明亮柠檬黄",
+        "晴空蓝",
+        "奶油白"
+      ],
+      "prop": "双翅握稳一只小蓝色浇水壶"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "role": "玫瑰花匠",
+      "title": "蔷薇晨露",
+      "colors": [
+        "鲜玫瑰粉",
+        "薄荷绿",
+        "暖白"
+      ],
+      "prop": "双爪托稳一盆盛开的玫瑰"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "role": "果蔬种植师",
+      "title": "果蔬晴日",
+      "colors": [
+        "蜜橘黄",
+        "明亮湖蓝",
+        "暖白"
+      ],
+      "prop": "小育苗盘与圆头园艺铲"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "role": "花艺师",
+      "title": "彩虹花束",
+      "colors": [
+        "明亮丁香紫",
+        "嫩薄荷绿",
+        "暖白"
+      ],
+      "prop": "双爪捧彩色花束"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "role": "苗圃管理员",
+      "title": "苗圃小队",
+      "colors": [
+        "矢车菊蓝",
+        "樱草黄",
+        "奶油白"
+      ],
+      "prop": "双爪扶一辆小型苗木手推车"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "role": "草莓采摘员",
+      "title": "莓园甜心",
+      "colors": [
+        "草莓珊瑚粉",
+        "奶油黄",
+        "薄荷绿"
+      ],
+      "prop": "双爪捧一篮红草莓"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "role": "竹园养护师",
+      "title": "竹芽清风",
+      "colors": [
+        "鲜嫩竹绿",
+        "明亮浅黄",
+        "奶白"
+      ],
+      "prop": "双爪托一盆小竹子"
+    }
+  ],
+  "prompt": "Use case: identity-preserve / stylized-concept, original illustrated animal apparel collection.\nCreate ONE finished landscape 3:2 costume-design collection sheet, target1536x1024, for a cozy study-companion app, titled EXACTLY “花间小园丁”. Exactly SEVEN full-body animals. The supplied seven-CHEF reference image is an IDENTITY AND DRAWING-STYLE REFERENCE ONLY. Keep the same exact seven faces, species, fur markings, short fluffy limbs, natural animal paws/wings, round heads, cute body proportions and polished watercolor/colored-pencil storybook texture. Completely REPLACE the chef clothing, chef hats, aprons and food props with seven different professional little GARDENER outfits and botanical props specified below. These are gardeners, NOT school uniforms, chefs or winter clothes.\n\nMOST IMPORTANT USER REQUEST: clothes must be noticeably BRIGHTER, CLEARER, LIVELIER and LIGHTER than reference, NEVER dark/dull/muddy. Use clean cheerful spring textile colors: sunshine lemon, vivid rose pink, juicy coral, clear cornflower blue, luminous aqua, bright light lilac and fresh apple/bamboo green with generous WARM WHITE. Mid/light-value fabric, restrained crisp saturated accent details. NO sepia wash, antique brown filter, khaki-heavy uniforms, olive/military green, dull gray-green, brown outfits, dark teal overalls or dark background. Keep natural fur colors and the panda's essential dark fur/patches unchanged. Soft neutral daylight with accurate clear colors, airy light exposure. NOT neon, fluorescent or plastic; preserve sophisticated illustrated cotton texture, tiny seams, embroidery and clean checks. Each silhouette and palette must be distinct while belonging to one garden collection. Do not make all seven wear the same green overalls.\n\nCOMPOSITION: same orderly complete-figure collection as reference: TOP ROW left-to-right yellow DUCK, orange tabby CAT, honey-brown BEAR, white RABBIT; BOTTOM ROW centered left-to-right golden floppy-eared DOG, pink PIG, black-and-white PANDA. Full hats, ears, paws, feet, ONE cat tail and all props fully inside the frame. Plenty of space between each separate character, no overlaps. Off-white/light ivory paper background with ONLY extremely faint paper grain, neutral and clean rather than yellow-brown. Tiny bright sunflower, leaf, strawberry and butterfly motifs in corners only. Very light small grounding shadows. No large garden scene or furniture hiding costumes. One petite pale cream ribbon at top with coral-orange edging and elegant readable Chinese title EXACTLY “花间小园丁”. One separate cream rounded nameplate below each figure, with EXACT readable Chinese names: “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”, “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. Only title and these seven names; no other labels or words.\n\nANATOMY AND EXPRESSIONS: exactly TWO connected short arms/paws and TWO legs per animal, no human fingers. Natural mildly bent elbows, secure logical grip and supported props at waist/chest. Never hide face, neckline, most costume details or feet behind props. Friendly relaxed smiles. BOTH eyes coordinated and naturally OPEN in all seven figures, no asymmetric wink or one closed eye. Eye direction generally toward viewer. All species-specific ears must be visible and correct. Cat has EXACTLY ONE continuous orange tail on viewer-right, never a second tail-like tuft behind left arm. Panda has TWO COMPLETE SOLID DARK BLACK-BROWN EYE PATCHES fully enclosing both open eyes, not just pupils; retain both round dark ears and black paws. Patches may not be erased, lightened, fragmented, replaced with pale makeup or covered by a hat.\n\nTOP LEFT — 小鸭阿鸭, SUNFLOWER GARDENER:\nSame fluffy round bright YELLOW DUCK, little orange bill and TWO orange webfeet. Sunny LEMON-YELLOW short garden bib overalls with a small sunflower embroidered pocket over a WARM-WHITE-and-SKY-BLUE striped short-sleeved shirt. Sky-blue piping/side buttons and neat blue bow or bandana at neck. A small pale straw sunhat with SKY-BLUE ribbon and ONE sunflower accent, proportional rather than huge. Keep bill and webfeet clear. BOTH wings naturally support ONE compact CORNFLOWER-BLUE watering can at waist: one wing grips its top handle and other supports body, short spout pointing gently sideways away from neighbors. Can has one tiny sunflower motif. No floating water, detached handle or extra wing. Cheerful fresh blue/yellow contrast.\n\nTOP SECOND — 小猫奶糖, ROSE GARDENER:\nSame peach-orange TABBY CAT with three forehead stripes, pink nose, cream muzzle, TWO visible triangular ears and exactly ONE fluffy orange tail curving on VIEWER-RIGHT. Bright ROSE-PINK garden pinafore dress with two practical patch pockets, WARM-WHITE puff sleeves with petite MINT-GREEN checks, mint waist sash tied in one neat side bow, white scalloped hem and small pink/mint garden ankle boots. Petite pale straw lace-edged gardening bonnet/visor with a rose-pink ribbon, placed so both cat ears remain fully visible; no chef cap. Tiny rose embroidery on bib. BOTH short paws securely cradle ONE small round warm-white ceramic plant pot at lower chest. The pot contains ONE healthy rose bush with two or three fresh coral/rose blooms and clear green leaves, real stems connect blooms to soil. Flowers stay lower and off to one side enough to leave face fully clear. No basket, no pastry, no extra hand. Sweet focused face, BOTH eyes open.\n\nTOP THIRD — 小熊栗子, FRUIT AND VEGETABLE GROWER:\nSame honey-brown TEDDY BEAR with two round ears and cream muzzle. Bright juicy TANGERINE-AND-WHITE small-gingham rolled-sleeve shirt, luminous AQUA/TURQUOISE cropped bib overalls, warm-white buttons and tiny tomato/carrot embroidery on pocket, orange-and-white garden clogs. Small pale straw visor or soft light-aqua work cap with a tiny leaf badge, both round ears exposed. Left brown paw supports ONE very small light-wood seedling tray carrying TWO little young vegetable seedlings in tiny pots; right paw naturally grips ONE short rounded orange-handled garden trowel beside the tray. Tray balanced close to waist, plants small, outfits and legs visible, all objects held by exactly two paws. No dark blue/olive clothing, no wok or chef cap.\n\nTOP RIGHT — 小兔糯糯, FLORIST:\nSame soft ivory WHITE RABBIT with two long pink-lined upright ears and tiny pink nose. Bright LIGHT-LILAC garden dress with tulip-petal-shaped layered skirt, WARM-WHITE short cardigan/puff sleeves, fresh MINT-GREEN waist ribbon and petite daisy buttons. White/lilac garden shoes. A delicate colorful little flower headband at base of ears, with daisies and small coral/yellow blossoms, BOTH long ears complete and visible; no hat covering ears. BOTH white paws naturally hold ONE modest fresh mixed bouquet at waist, wrapped in mint-green paper and tied with sunny-yellow ribbon. Bouquet includes small coral tulips, white daisies and yellow blossoms with coherent real stems, no artificial flower hands. Bouquet never covers face or most dress. Bright gentle expression, BOTH eyes OPEN together.\n\nBOTTOM LEFT — 小狗布丁, NURSERY MANAGER:\nSame GOLDEN DOG with cream muzzle and two long floppy ears. Clear CORNFLOWER-BLUE short gardening utility vest with a little sprout badge and SUNNY PRIMROSE-YELLOW cargo pockets, over WARM-WHITE short-sleeve top, cream/light-yellow cropped shorts, blue/white garden boots. Petite blue gardening cap with a fresh mint visor, both floppy ears completely visible. Place ONE tiny low light-wood TWO-WHEEL seedling handcart at viewer-left BESIDE dog, not across body. Cart contains TWO modest planted pots with leafy young seedlings. BOTH golden paws naturally grip the SAME small handlebar, connected forearms with comfortable gently bent elbows. The handle is close to waist and cart rests on ground; torso remains relaxed, no extreme twisting, floating cart, detached paws or long handle into neighbor. Keep full vest, shorts, legs and shoes visible. Do not make the cart oversized. Happy helpful nursery worker.\n\nBOTTOM CENTER — 小猪桃桃, STRAWBERRY PICKER:\nSame pale PINK PIG with triangular ears, rosy cheeks and round pink snout. Juicy STRAWBERRY-CORAL garden pinafore/smock with small bright strawberry embroidery and pockets, over CREAMY-LEMON puff-sleeved blouse, mint-green trim and neat small mint bow, softly flared checked skirt and coral/cream garden boots. Pale cream lightweight sunbonnet with strawberry-red ribbon and one strawberry accent, leave BOTH pink pig ears visible. BOTH pink paws naturally support opposite sides of ONE small shallow pale woven picking basket at waist holding several clearly recognizable ripe RED STRAWBERRIES with fresh green tops. Fruit rests inside basket, no floating berries or extra arms. Basket not so big it conceals dress. Bright playful strawberry-farm outfit, not chef garb or winter pajamas.\n\nBOTTOM RIGHT — 熊猫竹竹, BAMBOO GARDENER:\nSame fluffy PANDA: round ivory-white head, TWO round dark ears, BLACK paws, and TWO FULL SOLID DARK BLACK-BROWN EYE PATCHES surrounding BOTH naturally OPEN eyes. Keep patches complete, even and clearly visible. Fresh light APPLE/BAMBOO-GREEN short gardening overalls with simple warm-white topstitching, over a clean WARM-WHITE short-sleeved shirt with SUNNY PALE-YELLOW collar/cuffs, tiny bamboo-leaf pocket motif, light sky-blue/cream garden clogs. A petite pale-cream gardening bucket hat with bright green band and small bamboo-leaf accent; both dark ears exposed, hat never obscures patches. No dark-green beret or brown barista apron. BOTH black paws securely cradle ONE compact pale-turquoise rectangular planter at waist. Planter holds three slender small bamboo canes with fresh light-green leaf clusters, visibly rooted in soil; keep plant positioned to side so it does not cover panda face, eyes or hat. Natural supported grip under planter, exactly two black paws. Joyful calm face, BOTH eyes open and matched.\n\nFINAL QUALITY: a polished charming storybook fashion collection, memorable individual gardening roles and practical playful clothing. BRIGHT spring apparel first, not dark greens/browns. Natural precise grips and visible botanical props in ALL seven characters. Full-body separate silhouettes, consistent original models. Do not imitate any existing commercial character outfits or logos.\nAVOID: school uniforms, chefs, food utensils, winter scarves, chef hats, all-green matching uniforms, brown/khaki/olive-heavy garments, muted sepia filter, gray muddy pastel wash, neon saturation, missing props, extra animals, human anatomy/fingers, third hands, two cat tails, missing panda eye patches, winks, plant stems through faces, overlapping characters, giant cart, cut-off ears/feet, 3D plastic, photographic rendering. Exactly seven."
+}

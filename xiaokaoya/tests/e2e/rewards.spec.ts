@@ -78,13 +78,13 @@ test('phase 1: new study earns coins, costume and background exchange independen
   const before = await timerRows()
   await page.getByRole('button', { name: '奖励与纪念', exact: true }).click()
   await page.getByRole('tab', { name: '搭配衣橱', exact: true }).click()
-  await page.getByRole('button', { name: '预览阿鸭 · 星星睡衣', exact: true }).click()
+  await page.getByRole('button', { name: '预览阿鸭 · 晚安软梦 · 云朵晚安', exact: true }).click()
   await page.getByLabel('试穿背景', { exact: true }).selectOption('free-bg:summer')
   await page.getByRole('button', { name: '应用这套搭配', exact: true }).click()
   expect(await timerRows()).toEqual(before)
   await expect(page.locator('.hero-pet>.companion-art')).toHaveAttribute(
     'data-wardrobe',
-    'pajamas-duck-v1',
+    'cozy-pajamas-duck-v1',
   )
   await page.getByRole('button', { name: '奖励与纪念', exact: true }).click()
   await page.getByRole('tab', { name: '搭配衣橱', exact: true }).click()
@@ -96,7 +96,7 @@ test('phase 1: new study earns coins, costume and background exchange independen
   await expect(page.locator('.reward-home-background img')).toBeVisible()
   await expect(page.locator('.hero-pet>.companion-art')).toHaveAttribute(
     'data-wardrobe',
-    'pajamas-duck-v1',
+    'cozy-pajamas-duck-v1',
   )
   const after = await timerRows()
   expect(after).toHaveLength(1)

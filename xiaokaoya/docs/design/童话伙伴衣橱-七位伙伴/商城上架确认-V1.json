@@ -1,0 +1,10 @@
+{
+  "sourceVersion": 1,
+  "seriesName": "童话奇遇",
+  "approvedAt": "2026-11-23T14:36:31.322Z",
+  "artApproved": true,
+  "price": 100,
+  "userInstruction": "将此套装取名并上架商城，价格标记为100币",
+  "sourceManifestSha256": "069bd3145358ce60a768cf939f5130cf1c376f5f2c540b36d04993607b3bce21",
+  "preserveApprovedTimings": true
+}

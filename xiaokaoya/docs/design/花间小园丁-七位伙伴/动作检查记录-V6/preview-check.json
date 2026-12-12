@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "scope": "鞋子素材与页面显示核对，未重复V5完整播放功能检查。",
+  "otherSixExactlyPreserved": true,
+  "duckPlaybackTimingsPreserved": true,
+  "duckFourStatesRendered": true,
+  "homeFrames": 8,
+  "entryFrames": 8,
+  "studyFrames": 12,
+  "loopEndsMatch": true,
+  "mobileNoOverflow": true,
+  "offline": true,
+  "errors": []
+}

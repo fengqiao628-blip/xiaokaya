@@ -151,10 +151,10 @@ test('rabbit shop and home states, special exchange, running clock, old ownershi
   await shop()
   await page.getByRole('button', { name: '去衣橱搭配', exact: true }).click()
   await page.getByRole('button', { name: '应用这套搭配', exact: true }).click()
-  await expect(hero()).toHaveAttribute('data-wardrobe', 'pajamas-duck-v1')
+  await expect(hero()).toHaveAttribute('data-wardrobe', 'cozy-pajamas-duck-v1')
   await applyRabbit()
   await expect(hero()).toHaveAttribute('data-state', 'study')
-  await expect(hero().locator('svg')).toHaveAttribute('data-frames', '8')
+  await expect(hero().locator('svg')).toHaveAttribute('data-frames', '17')
   await expect.poll(async () => elapsed(await timer())).toBeGreaterThan(elapsed(runningBefore))
   const runningAfter = await timer()
   expect(runningAfter.status).toBe('running')
@@ -186,7 +186,7 @@ test('rabbit shop and home states, special exchange, running clock, old ownershi
       timeout: 2000,
     })
     .toBe('2')
-  await expect(hero().locator('svg')).toHaveAttribute('viewBox', '1024 1536 512 512')
+  await expect(hero().locator('svg')).toHaveAttribute('viewBox', '0 0 512 512')
   await page.locator('.hero-card').screenshot({ path: dir + '/home-celebrate.png' })
   await expect
     .poll(() => hero().locator('svg').getAttribute('data-frame'), {
@@ -194,14 +194,19 @@ test('rabbit shop and home states, special exchange, running clock, old ownershi
       timeout: 2500,
     })
     .toBe('7')
-  await expect(hero().locator('svg')).toHaveAttribute('viewBox', '3584 1536 512 512')
+  await expect(hero().locator('svg')).toHaveAttribute('viewBox', '0 0 512 512')
   await expect(hero()).toHaveAttribute('data-state', 'idle')
   const stopped = await timer()
   expect(stopped.status).toBe('review')
   expect(stopped.reason).toBe('stopped')
   await rabbit()
   await page.getByRole('button', { name: '去衣橱搭配', exact: true }).click()
-  await page.getByRole('button', { name: '应用这套搭配', exact: true }).click()
+  const applyAgain = page.getByRole('button', { name: '应用这套搭配', exact: true })
+  if (await applyAgain.count()) await applyAgain.click()
+  else {
+    await expect(page.getByRole('button', { name: '这套搭配使用中', exact: true })).toBeDisabled()
+    await page.getByRole('button', { name: '学习总览', exact: true }).click()
+  }
   for (const width of [1440, 390]) {
     await app.evaluate(
       ({ BrowserWindow }, width) =>

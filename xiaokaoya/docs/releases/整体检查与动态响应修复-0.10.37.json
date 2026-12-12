@@ -1,0 +1,19 @@
+{
+  "completedAt": "2026-12-12T07:12:43.985Z",
+  "version": "0.10.37",
+  "databaseVersion": 9,
+  "installedVersion": "0.10.37.0",
+  "feature": "系统减少动态设置改变时，服装动画立即停止或恢复",
+  "unitChecks": 315,
+  "uniqueDesktopFlows": 51,
+  "fixBuildDesktopFlows": 8,
+  "packagedFiles": 884,
+  "desktopProfileIndependentlyVerified": true,
+  "tableCount": 41,
+  "recordCount": 567,
+  "allTablesExactMatch": true,
+  "formalDatabaseRestoredOrSeeded": false,
+  "musicFilesUnchanged": 5,
+  "shortcutsVerified": 2,
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.36"
+}

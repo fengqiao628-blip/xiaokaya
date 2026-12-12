@@ -71,7 +71,7 @@
   width: 180px;
   height: 14px;
   border-radius: 50%;
-  background: #78906e26;
+  background: var(--surface-soft);
 }
 .companion-preview-stage > .companion-art {
   width: 260px;

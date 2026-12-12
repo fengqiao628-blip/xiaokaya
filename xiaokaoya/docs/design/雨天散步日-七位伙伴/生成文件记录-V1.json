@@ -1,0 +1,21 @@
+{
+  "mode": "内置 image_gen",
+  "version": 1,
+  "series": "雨天散步日",
+  "file": "雨天散步日-七位伙伴-服装设计V1.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-18dbbd64-2c07-486c-9bd8-8b7343e9fb0b.png",
+  "sha256": "4003e88970fc826994c429607db5e592f0175af360ca65005fb3d7889e091377",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewNotes": [
+    "七位角色与四上三下排版完整，姓名文字正确",
+    "雨衣、雨披、雨靴与雨伞均完整可见，道具有自然握持或地面支撑",
+    "奶糖为一条尾巴，竹竹双眼周围保留完整黑眼圈",
+    "本轮为服装概念图，后续动态动作另行制作"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V1.json"
+}

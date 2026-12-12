@@ -1,0 +1,40 @@
+{
+  "completedAt": "2026-12-10T16:20:12.236Z",
+  "version": "0.10.33",
+  "installedVersion": "0.10.33.0",
+  "feature": "敦煌流彩七套服装与流彩月泉台动态背景",
+  "outfits": 7,
+  "outfitPriceEach": 150,
+  "backgroundName": "流彩月泉台",
+  "backgroundPrice": 80,
+  "backgroundEffects": [
+    "两条轻摆丝带",
+    "六枚金色微光"
+  ],
+  "approvedOutfitSourceVersion": 1,
+  "sourceAtlases": 14,
+  "approvedStates": 28,
+  "loopPositions": 280,
+  "learningEntryPositions": 56,
+  "sourcePixelsModified": false,
+  "unitChecks": 310,
+  "desktopFlowsPassed": 2,
+  "packagedFiles": 854,
+  "installedPackageMatches": true,
+  "shortcutsVerified": 2,
+  "backupReadbackValidated": true,
+  "toolVisibleStorage": {
+    "tableCount": 41,
+    "recordCount": 563,
+    "allTablesExactMatch": true,
+    "datasetIdPreserved": true,
+    "formalDatabaseWritten": false,
+    "desktopProfileIndependentlyVerified": false
+  },
+  "musicFilesUnchanged": 5,
+  "formalDataUsedInTests": false,
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.32",
+  "previousInstallerArchive": "D:\\小考鸭安装包归档",
+  "beforeBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-敦煌流彩上架前-0.10.32到0.10.33-2026-12-10T16-07-25-894Z.json",
+  "afterBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-敦煌流彩上架后-0.10.33-2026-12-10T16-19-25-945Z.json"
+}

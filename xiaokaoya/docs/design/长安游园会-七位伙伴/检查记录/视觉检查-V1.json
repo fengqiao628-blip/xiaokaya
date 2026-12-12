@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "reviewer": "当前主代理视觉检查",
+  "independent": false,
+  "scope": {
+    "characters": 7,
+    "states": 28,
+    "sourceAtlases": 14,
+    "drawnSourcePoses": 308,
+    "loopPositions": 277,
+    "learningEntryPositions": 56
+  },
+  "sourcePixelsModified": false,
+  "headAndBodyRegistration": "整帧以腰部、衣料、椅座与足部定位，未锁死或拼接面部",
+  "checks": {
+    "allSevenHomePropsPresent": true,
+    "visibleConnectedReturningHands": true,
+    "pageTurnStagesReviewedForAllSeven": true,
+    "oneTurningHandAndOneSupportingHand": true,
+    "catExactlyOneTail": true,
+    "restEyesConsistentlyClosed": true,
+    "pandaDarkPatchesInOpenBlinkClosedAndHappyEyes": true,
+    "expressionsPreserved": true,
+    "fullBodiesAndShoesVisible": true,
+    "lightAndDarkEdgesClean": true
+  },
+  "corrections": [
+    "奶糖基础图由内置imagegen去除半透明底色，保留透明PNG原件",
+    "竹竹两帧笑眼的缺失黑眼圈由内置imagegen补回",
+    "栗子休息排除睁眼帧、糯糯和奶糖休息排除双眼弧线不一致帧"
+  ],
+  "sourceRestSelections": {
+    "cat": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "bear": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "rabbit": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "evidence": {
+    "realTimePlayback": ".runtime/changan-garden-v1/playback-check.json",
+    "finalCatRest": ".runtime/changan-garden-v1/final-rest-verification.json",
+    "restEyes": ".runtime/changan-garden-v1/screenshots/rest-eyes.png",
+    "pageTurns": ".runtime/changan-garden-v1/screenshots/{duck,cat,bear,rabbit,dog,pig,panda}-study-hands.png"
+  },
+  "published": false,
+  "formalCatalogUnchanged": true,
+  "userAnimationApprovalPending": true
+}

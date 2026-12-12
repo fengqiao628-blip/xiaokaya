@@ -1,0 +1,21 @@
+{
+  "completedAt": "2026-12-12T10:19:42.583Z",
+  "version": "0.10.38",
+  "databaseVersion": 9,
+  "feature": "备考纪念册第一版：手动珍藏、成长时间线、详情与PNG导出",
+  "installedVersion": "0.10.38.0",
+  "unitChecks": 322,
+  "desktopFlows": 17,
+  "finalBuildFlows": 4,
+  "packagedFiles": 884,
+  "tableCount": 41,
+  "recordCount": 567,
+  "allTablesExactMatch": true,
+  "desktopProfileIndependentlyVerified": true,
+  "formalDataSeededOrRestored": false,
+  "musicFilesUnchanged": 5,
+  "shortcutsVerified": 2,
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.37",
+  "visualReview": "存量扩展，只读不打分；P2与P3已修正",
+  "uxReview": "隔离实际操作完成，未观察到关键障碍"
+}

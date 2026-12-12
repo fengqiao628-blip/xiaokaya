@@ -1,0 +1,25 @@
+{
+  "seriesName": "晴日运动会",
+  "sourceVersion": 1,
+  "artApproved": true,
+  "approvedAt": "2026-12-03",
+  "price": 100,
+  "userInstruction": "可以，给服装命名并上架程序，100币一套",
+  "titles": {
+    "duck": "轻羽出击",
+    "cat": "晴风挥拍",
+    "bear": "篮下小将",
+    "rabbit": "跃动云朵",
+    "dog": "滑行橘风",
+    "pig": "彩带飞扬",
+    "panda": "青风接力"
+  },
+  "sourceManifestSha256": "93cb99dc7496106f96470a5b0b8807378bb89749429fb9c004e1308288fc9825",
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true,
+  "sourceCostumeVersion": 1
+}

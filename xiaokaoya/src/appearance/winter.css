@@ -21,12 +21,12 @@ html[data-season='winter'][data-color-mode='night'] {
   --text: #f4ded6;
   --text-strong: #fff0e5;
   --muted: #dfb4ad;
-  --green: #f0bc99;
+  --green: #f4a8ae;
   --line: #76464a;
   --accent-soft: #62363a;
   --hero: #321f2e;
   --blush: #62343b;
-  --focus: #f0bc99;
+  --focus: #f4a8ae;
   --sidebar: #3a2025;
 }
 html[data-season='winter'] .sidebar {
@@ -57,18 +57,18 @@ html[data-season='winter'] .toast:not(.error) {
   color: var(--text-strong);
 }
 html[data-season='winter'] .button.primary {
-  background: #9b4638;
-  color: #fff9ef;
+  background: var(--primary);
+  color: var(--on-primary);
 }
 html[data-season='winter'] .button.primary:hover {
-  background: #80392e;
+  background: var(--primary-hover);
 }
 html[data-season='winter'][data-color-mode='night'] .button.primary {
-  background: #d5b281;
-  color: #34262a;
+  background: var(--primary);
+  color: var(--on-primary);
 }
 html[data-season='winter'][data-color-mode='night'] .button.primary:hover {
-  background: #e2c394;
+  background: var(--primary-hover);
 }
 html[data-season='winter']
   :is(.home-companion-totals, .companion-card, .encouragement-card, .companion-preview) {

@@ -11,6 +11,7 @@ import { resolve, join } from 'node:path'
 import { mkdir, cp, readFile, writeFile } from 'node:fs/promises'
 import { createRequire } from 'node:module'
 import { parseBackup, inspectBackup } from '../../src/shared/backup'
+import { DATABASE_VERSION } from '../../src/shared/identity'
 import { expectV6Preserved } from './v6-preservation'
 let app: ElectronApplication, page: Page
 async function launch(profile: string, root = resolve('.')) {
@@ -132,7 +133,7 @@ test('practice counts, partial mistakes, immutable review snapshots, frozen repo
   await page.getByRole('button', { name: '导出完整 JSON', exact: true }).click()
   await expect(page.locator('.backup-result')).toContainText('已导出')
   const inspection = await inspectBackup(await parseBackup(await readFile(file, 'utf8')))
-  expect(inspection.envelope.schemaVersion).toBe(7)
+  expect(inspection.envelope.schemaVersion).toBe(DATABASE_VERSION)
   expect(inspection.counts.mistakeReviews).toBe(1)
   expect(inspection.counts.reportSnapshots).toBe(2)
   await close()

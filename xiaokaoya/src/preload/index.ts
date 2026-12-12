@@ -2,6 +2,12 @@ import { contextBridge, ipcRenderer } from 'electron'
 import type { DesktopBridge } from '../shared/identity'
 
 const bridge: DesktopBridge = Object.freeze({
+  memories: Object.freeze({ exportImage: (content:string,name:string) => ipcRenderer.invoke('memories:export-image',content,name) }),
+  music: Object.freeze({
+    list: () => ipcRenderer.invoke('music:list'),
+    importFile: (season: import('../appearance/seasons').Season) => ipcRenderer.invoke('music:import',season),
+    openFolder: () => ipcRenderer.invoke('music:open-folder'),
+  }),
   visibility: Object.freeze({
     isVisible: () => ipcRenderer.invoke('desktop:visible'),
     listen: (listener: (visible: boolean) => void) => {
@@ -18,6 +24,7 @@ const bridge: DesktopBridge = Object.freeze({
   }),
   openDataFolder: () => ipcRenderer.invoke('desktop:open-data'),
   speech: Object.freeze({
+    isSpeaking: () => ipcRenderer.invoke('speech:busy'),
     claimStartupGreeting: () => ipcRenderer.invoke('speech:startup-greeting'),
     canPlay: () => ipcRenderer.invoke('speech:can-play'),
     onCancel: (listener: () => void) => {

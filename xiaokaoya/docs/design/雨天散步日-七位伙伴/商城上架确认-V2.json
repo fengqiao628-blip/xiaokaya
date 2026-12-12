@@ -1,0 +1,27 @@
+{
+  "seriesName": "雨天散步日",
+  "sourceVersion": 2,
+  "sourceCostumeVersion": 1,
+  "artApproved": true,
+  "approvedAt": "2026-12-03",
+  "price": 100,
+  "userInstruction": "现在没问题了，快命名上架小程序商城吧，100一套",
+  "sourceManifestSha256": "912152215d7f0f97da62a3139238a08e66f4dd94b975e13757b9cdd50e432d57",
+  "titles": {
+    "duck": "晴黄听雨",
+    "cat": "紫铃雨滴",
+    "bear": "海盐雨信",
+    "rabbit": "云朵轻步",
+    "dog": "蓝湾漫游",
+    "pig": "桃花雨语",
+    "panda": "竹叶听雨"
+  },
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true,
+  "preserveRabbitHandReturn": true,
+  "rabbitHomeSha256": "a24a631cbbff4852036f7affc8675574ff8a4f67783c5bd31bc4b5188b31453a"
+}

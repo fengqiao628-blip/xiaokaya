@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "seriesName": "城市小店员",
+  "purpose": "七位伙伴城市小店职业主题服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "generatedWith": "built-in image_gen",
+  "referenceImage": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/校园好朋友-七位伙伴/校园好朋友-七位伙伴-服装设计V1.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晨光面包铺",
+      "role": "面包店店员",
+      "outfit": "珊瑚红与奶油白横纹短袖、天蓝色短背带裤、芥末黄小报童帽、白蓝圆头鞋",
+      "prop": "双翅托稳小藤篮，装一只牛角包和一根短法棍"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "墨香书屋",
+      "role": "书店店员",
+      "outfit": "淡紫卷袖衬衫、鹅黄短针织背心、蓝绿色A字裙、莓红系带鞋、珊瑚红小发结",
+      "prop": "双爪拿稳一本奶油白封面、莓红书脊的小精装书，单尾"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "街角便利店",
+      "role": "便利店店员",
+      "outfit": "薄荷绿拼天蓝POLO衫、珊瑚色领边、深蓝直筒工装裤、橘白运动鞋、橘色小遮阳帽",
+      "prop": "双爪托稳小号黄色购物篮，篮内一盒浅蓝包装饮品和一颗橘子"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花语小铺",
+      "role": "花店店员",
+      "outfit": "奶油白泡泡短袖衬衫、蜜桃粉百褶裙、矢车菊蓝短围裙、薄荷绿玛丽珍鞋、浅蓝耳边小发结",
+      "prop": "双爪在腰前捧稳一小束包装好的粉黄郁金香，绿色茎露出，花束不挡脸"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "橙风快递站",
+      "role": "快递驿站店员",
+      "outfit": "亮橘色多口袋工装马甲、海军蓝与奶油白细横纹T恤、浅卡其工装短裤、蓝白运动鞋、深蓝小鸭舌帽",
+      "prop": "双爪从底部托稳一只小牛皮纸包裹，贴无字爪印标签"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "糖果玩具屋",
+      "role": "玩具店店员",
+      "outfit": "明黄色泡泡袖T恤、淡紫背带裙、珊瑚红细发箍蝴蝶结、白袜与天蓝圆头鞋",
+      "prop": "双爪托稳一辆小巧的红黄蓝木质玩具火车，双耳协调完整"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "巷口文具铺",
+      "role": "文具店店员",
+      "outfit": "鲜钴蓝卷袖翻领衬衫、姜黄口袋短围裙、奶油白长裤、红白圆头帆布鞋",
+      "prop": "双黑爪托稳一个浅黄色敞口文具盒，内有三支粗彩铅；双侧完整黑眼圈"
+    }
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: one polished seven-character costume concept board for the established cozy Chinese study companion app 小考鸭.\nPrimary request: Design a NEW CITY LITTLE SHOPKEEPERS clothing collection for these SAME seven animals. Image1 is ONLY an IDENTITY, plush watercolor STYLE and FOUR ABOVE / THREE BELOW COMPOSITION reference. Preserve the seven animals' round faces, species, head-to-body ratio and warm handpainted rendering; REPLACE all school uniforms, backpacks, school props and satchels with the distinct small-shop workwear and props specified below.\n\nComposition/framing: landscape3:2, ideally1536x1024 or larger. EXACTLY seven complete full-body figures. TOP ROW left-to-right DUCK,CAT,BEAR,RABBIT; BOTTOM ROW centered DOG,PIG,PANDA. Match reference spacious clear layout. All ears, two shoes per animal, tails, hats and held props fully INSIDE image, ample clear separation, no overlapping another figure or nameplate. Keep costumes large and readable. Mostly front-facing, upright, feet grounded, relaxed balanced stances, quiet heads with gentle natural smiles and BOTH EYES OPEN together. Every animal exactly TWO attached arms/wings/paws and TWO legs; rounded animal paws, no human hands. BOTH paws AND forearms visible and logically connected to sleeves. Each main prop visibly held/supported by both hands below chin with natural wrist and elbow placement, no floating baskets or boxes.\n\nStyle/medium: same warm delicate watercolor picture-book illustration and plush soft animal textures as reference. Friendly bustling neighborhood retail feeling, LIGHT and FRESH lively colors, soft daylight, careful fabric pockets, knits, cotton and modest stitching. Clean ivory watercolor paper backdrop with tiny understated colorful shop-awning/paper-bag accents only at outer corners; no actual shop counters, buildings or scenes behind figures. Fresh saturated-but-gentle coral, skyblue, lemon, lavender, mint, teal and mustard accents. Do not muddy all clothes into brown/beige/gray. DIFFERENT garment silhouettes across seven: short overalls, knit layers/skirt, colorblock polo/work trousers, floral shop short apron/skirt, utility vest/shorts, toyshop pinafore, stationery short apron/trousers. Avoid making seven identical aprons, chef uniforms or school outfits. Each character's prop must stay smaller than head and below face so outfit details remain visible.\n\nTOP ROW:\n1. 小鸭阿鸭, SAME golden yellow fluffy DUCK, original round face and orange bill. BAKERY COUNTER CLERK: coral-red/ivory horizontal-striped short-sleeve tee, SKYBLUE cotton short bib overalls with little pockets and brass buttons, small MUSTARD-YELLOW soft newsboy cap. TWO white/blue rounded shoes fitted to duck feet, no bare orange feet. BOTH yellow wings support bottom/sides of ONE small shallow wicker bakery basket at lower belly, containing EXACTLY ONE small golden croissant and ONE short baguette. Friendly standing bakery retail clerk, no chef toque, oven gloves or kitchen apron.\n2. 小猫奶糖, SAME ORANGE TABBY CAT with clear forehead stripes, cream muzzle/pinknose, TWO complete ears and EXACTLY ONE connected orange tail curving on one side. BOOKSHOP CLERK: pale LAVENDER rolled-sleeve blouse, light BUTTER-YELLOW short knitted vest, TEAL long A-line skirt that ends ABOVE ankles, white ankle socks and BERRY-RED rounded lace-up shoes, small coral-red hair bow at one ear base without covering ears. BOTH paws naturally hold ONE small cream hardback book with a BERRY-RED spine at lower belly, one supports base and other supports side. No other book, backpack or duplicated tail.\n3. 小熊栗子, SAME cinnamon BEAR with TWO round visible ears and ivory muzzle. CORNER CONVENIENCE SHOP CLERK: fresh MINT/skyblue colorblock short-sleeve POLO with coral collar piping, NAVY straight-leg cargo trousers, orange/ivory rounded sneakers and small ORANGE visor, both ears fully visible above visor. Simple small oval employee badge WITHOUT text/logo. Both brown paws support ONE SMALL YELLOW shopping basket at waist; inside EXACTLY ONE small skyblue drink carton and ONE orange fruit, simple anonymous packaging without any words. No overalls, cardigan, chef hat or huge grocery pile.\n4. 小兔糯糯, SAME ivory RABBIT with TWO complete tall pink-inner ears, both OPEN brown dot eyes and calm smile. FLOWER SHOP CLERK: ivory puff-short-sleeve blouse, PEACH-PINK pleated skirt, CORNFLOWER-BLUE SHORT WAIST APRON with two small pockets, mint-green rounded Mary Jane shoes/ivory socks, tiny pale-blue bow clipped low at one ear base. BOTH ivory paws gently and visibly hold wrapped stems/base of ONE compact pink/yellow tulip bouquet at belly, flower heads BELOW mouth, bouquet wrapper soft cream, fresh green stems. No gardening hat, watering can or flowers hiding face/entire shirt; no giant head tilt.\n\nBOTTOM ROW:\n5. 小狗布丁, SAME golden DOG with original cream muzzle and TWO long floppy ears fully shown. PARCEL SHOP CLERK: bright ORANGE multi-pocket utility vest, NAVY/IVORY fine-striped tee, LIGHT KHAKI cargo shorts, blue/ivory rounded sneakers and small navy short-brim baseball cap worn BETWEEN ear bases, ears not hidden. BOTH connected golden paws under the base/sides support ONE small kraft parcel at belly. Simple one cream label with tiny pawprint icon only, NO barcode words, brand or English. Parcel below chest, small enough that orange vest pockets remain visible. Balanced standing pose, no running, extra satchel or huge box.\n6. 小猪桃桃, SAME soft round PINK PIG with original snout and TWO naturally balanced fully visible triangular pig ears. TOY SHOP CLERK: bright BUTTER-YELLOW puff-sleeve tee, LILAC short bib pinafore dress with white buttons, one small simple multicolor pocket patch, white socks and SKYBLUE rounded shoes; CORAL-RED small bow on narrow headband BETWEEN ear bases, both ears intact, natural similarly sized ear shapes. BOTH pink paws support ONE small RED/YELLOW/BLUE WOODEN TOY TRAIN at lower belly; rounded wheels and engine all attached, no floating toy parts. Toy looks like a little wooden object, no extra plush animal figure. No pink school blazer or beret.\n7. 熊猫竹竹, SAME ivory/black PANDA with TWO round black ears, BLACK PAWS, and TWO COMPLETE DARK BLACK-BROWN OVAL EYE PATCHES enclosing BOTH OPEN eyes. STATIONERY SHOP CLERK: fresh COBALT-BLUE collared overshirt with rolled sleeves, MUSTARD-YELLOW SHORT WAIST APRON with one roomy pocket, CREAM straight long trousers, RED/IVORY rounded canvas shoes. BOTH connected black paws support ONE SMALL pastel-YELLOW open-topped pencil box at lower belly, EXACTLY THREE chunky colored pencils sticking out and no floating pencil; top of pencils stays BELOW chin. Preserve full dark eye patches on both sides, both eyes matching open with highlights. No eyeglasses, wink, one fading eye patch, school backpack or extra notebook.\n\nText (verbatim): top centered warm ivory banner in friendly dark warm-brown Chinese hand lettering EXACTLY “城市小店员”. One small rounded ivory nameplate below EACH figure's shoes, thin orange-brown border. Top row exact names “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”. Bottom row exact names “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. Accurate clear readable Chinese, no other text. NO role subtitles, prices, app buttons, logos, watermarks, slogans or English.\nConstraints: exactly ONE of each animal/seven total, no extra animal silhouettes or toys shaped like new animals. Preserve faces/proportions/style, ALL seven have footwear. All arms/paws physically coherent with full visible forearms and real prop support. ONE cat tail. TWO pig ears. Panda BOTH full dark patches. No chefs' tall hats, costumes copied from source campus uniforms, rainwear, graduation clothes, crowns, medals or holiday accessories. Show only this first COSTUME CONCEPT BOARD, no animation grid.",
+  "createdAt": "2026-12-04",
+  "file": "城市小店员-七位伙伴-服装设计V1.png"
+}

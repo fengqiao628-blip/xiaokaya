@@ -1,0 +1,99 @@
+{
+  "revision": 4,
+  "mode": "内置 imagegen",
+  "targetIds": [
+    "duck",
+    "rabbit",
+    "dog"
+  ],
+  "approvedIds": [
+    "cat",
+    "bear",
+    "pig",
+    "panda"
+  ],
+  "assumption": "根据上一轮反馈，优先改善三位伙伴的头姿、眼神和双眼协调；保留原手部和翻页设计。",
+  "preservation": "其他四位完整沿用V3，三位伙伴的休息和结束也沿用V3。",
+  "edits": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-base-neutral-v3.png",
+      "replaces": "assets/duck-base-neutral-v3.png",
+      "target": "assets/duck-base-focus-v4.png",
+      "prompt": "Use case: precise-object-edit. Refine ONLY eye gaze / eyelid expression and tiny head alignment in this exact character animation atlas. Input image 1 is the edit target. Preserve the exact identity, facial proportions, cute watercolor linework, bright gardening outfit, hat/accessories, body silhouette and every prop/hand/page pose. Same canvas 1024x1536 and unchanged grid. Transparent alpha with empty gutters; no matte, labels or new items. Do not enlarge eyes or add conspicuous whites. Do not change hand actions, tool contacts, reading book or right-to-left page-turn. Keep the duck's beak centered and eye centers level; remove the residual diagonal head tilt. Both dot eyes round and OPEN, no pinched half-eye. Layout 4 columns x6 rows. EDIT ONLY top two rows (8 gardening cells). Keep ALL lower 16 rest and applause cells unchanged. The character should be looking toward the watering stream and soil at viewer-left through pupil placement, without conspicuous head movement. Head nearly frontal, upright and LEVEL, face center over torso; both eyes fully visible, no downward bow, no sideways roll. At most a very subtle turn toward the nearby work, constant over the sequence. Keep eyes calm and clearly OPEN together in all 8 gardening cells. DO NOT look at viewer while doing the task. Keep original hand, water/mist/plant/cart/wrapping motion absolutely intact."
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-study-neutral-v3.png",
+      "replaces": "assets/duck-study-neutral-v3.png",
+      "target": "assets/duck-study-focus-v4.png",
+      "prompt": "Use case: precise-object-edit. Refine ONLY eye gaze / eyelid expression and tiny head alignment in this exact character animation atlas. Input image 1 is the edit target. Preserve the exact identity, facial proportions, cute watercolor linework, bright gardening outfit, hat/accessories, body silhouette and every prop/hand/page pose. Same canvas 1024x1536 and unchanged grid. Transparent alpha with empty gutters; no matte, labels or new items. Do not enlarge eyes or add conspicuous whites. Do not change hand actions, tool contacts, reading book or right-to-left page-turn. Keep the duck's beak centered and eye centers level; remove the residual diagonal head tilt. Both dot eyes round and OPEN, no pinched half-eye. Layout 4 columns x5 rows: first8 cells putting away tools/opening book, bottom12 cells one right-to-left page-turn. Keep head perfectly UPRIGHT, FRONTAL, LEVEL and stable in all20 cells, both eye centers level and nose centered, absolutely no head yaw, bow, tilt or nod. Eye gaze ONLY: first6 cells gently attend near hands/tool landing, last14 gently look down at book/paper. Small dark pupils within the same open eye shapes should be biased slightly downward, optionally a thin pale rim above iris for readability, not exaggerated eye whites. Eyes must stay clearly OPEN and matched in every cell, no half-lowered lids, no sleepy face, no asymmetry, no blinking during this sequence. Pupils follow raised page minimally through the middle frames without changing head pose. Preserve every existing hand/paw contact and sequential page angle exactly."
+    },
+    {
+      "id": "rabbit",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/rabbit-base-neutral-v3.png",
+      "replaces": "assets/rabbit-base-neutral-v3.png",
+      "target": "assets/rabbit-base-focus-v4.png",
+      "prompt": "Use case: precise-object-edit. Refine ONLY eye gaze / eyelid expression and tiny head alignment in this exact character animation atlas. Input image 1 is the edit target. Preserve the exact identity, facial proportions, cute watercolor linework, bright gardening outfit, hat/accessories, body silhouette and every prop/hand/page pose. Same canvas 1024x1536 and unchanged grid. Transparent alpha with empty gutters; no matte, labels or new items. Do not enlarge eyes or add conspicuous whites. Do not change hand actions, tool contacts, reading book or right-to-left page-turn. Keep both long ears and the same hat. Both eyes soft, round and OPEN together, no blank stare past the bouquet. Layout 4 columns x6 rows. EDIT ONLY top two rows (8 gardening cells). Keep ALL lower 16 rest and applause cells unchanged. The character should be looking toward the bouquet wrapping and ribbon directly in front, slightly viewer-right through pupil placement, without conspicuous head movement. Head nearly frontal, upright and LEVEL, face center over torso; both eyes fully visible, no downward bow, no sideways roll. At most a very subtle turn toward the nearby work, constant over the sequence. Keep eyes calm and clearly OPEN together in all 8 gardening cells. DO NOT look at viewer while doing the task. Keep original hand, water/mist/plant/cart/wrapping motion absolutely intact."
+    },
+    {
+      "id": "rabbit",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/rabbit-study-neutral-v3.png",
+      "replaces": "assets/rabbit-study-neutral-v3.png",
+      "target": "assets/rabbit-study-focus-v4.png",
+      "prompt": "Use case: precise-object-edit. Refine ONLY eye gaze / eyelid expression and tiny head alignment in this exact character animation atlas. Input image 1 is the edit target. Preserve the exact identity, facial proportions, cute watercolor linework, bright gardening outfit, hat/accessories, body silhouette and every prop/hand/page pose. Same canvas 1024x1536 and unchanged grid. Transparent alpha with empty gutters; no matte, labels or new items. Do not enlarge eyes or add conspicuous whites. Do not change hand actions, tool contacts, reading book or right-to-left page-turn. Keep both long ears and the same hat. Both eyes soft, round and OPEN together, no blank stare past the bouquet. Layout 4 columns x5 rows: first8 cells putting away tools/opening book, bottom12 cells one right-to-left page-turn. Keep head perfectly UPRIGHT, FRONTAL, LEVEL and stable in all20 cells, both eye centers level and nose centered, absolutely no head yaw, bow, tilt or nod. Eye gaze ONLY: first6 cells gently attend near hands/tool landing, last14 gently look down at book/paper. Small dark pupils within the same open eye shapes should be biased slightly downward, optionally a thin pale rim above iris for readability, not exaggerated eye whites. Eyes must stay clearly OPEN and matched in every cell, no half-lowered lids, no sleepy face, no asymmetry, no blinking during this sequence. Pupils follow raised page minimally through the middle frames without changing head pose. Preserve every existing hand/paw contact and sequential page angle exactly."
+    },
+    {
+      "id": "dog",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/dog-base-neutral-v3.png",
+      "replaces": "assets/dog-base-neutral-v3.png",
+      "target": "assets/dog-base-focus-v4.png",
+      "prompt": "Use case: precise-object-edit. Refine ONLY eye gaze / eyelid expression and tiny head alignment in this exact character animation atlas. Input image 1 is the edit target. Preserve the exact identity, facial proportions, cute watercolor linework, bright gardening outfit, hat/accessories, body silhouette and every prop/hand/page pose. Same canvas 1024x1536 and unchanged grid. Transparent alpha with empty gutters; no matte, labels or new items. Do not enlarge eyes or add conspicuous whites. Do not change hand actions, tool contacts, reading book or right-to-left page-turn. The dog should look alert and engaged, NEVER sleepy, squinting, half-closed, one-eye blinking or angry. Both eyes clearly and equally OPEN, with small round dark pupils and a delicate warm expression. Layout 4 columns x6 rows. EDIT ONLY top two rows (8 gardening cells). Keep ALL lower 16 rest and applause cells unchanged. The character should be looking toward the cart and the path just ahead at viewer-left through pupil placement, without conspicuous head movement. Head nearly frontal, upright and LEVEL, face center over torso; both eyes fully visible, no downward bow, no sideways roll. At most a very subtle turn toward the nearby work, constant over the sequence. Keep eyes calm and clearly OPEN together in all 8 gardening cells. DO NOT look at viewer while doing the task. Keep original hand, water/mist/plant/cart/wrapping motion absolutely intact."
+    },
+    {
+      "id": "dog",
+      "kind": "study",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/dog-study-neutral-v3.png",
+      "replaces": "assets/dog-study-neutral-v3.png",
+      "target": "assets/dog-study-focus-v4.png",
+      "prompt": "Use case: precise-object-edit. Refine ONLY eye gaze / eyelid expression and tiny head alignment in this exact character animation atlas. Input image 1 is the edit target. Preserve the exact identity, facial proportions, cute watercolor linework, bright gardening outfit, hat/accessories, body silhouette and every prop/hand/page pose. Same canvas 1024x1536 and unchanged grid. Transparent alpha with empty gutters; no matte, labels or new items. Do not enlarge eyes or add conspicuous whites. Do not change hand actions, tool contacts, reading book or right-to-left page-turn. The dog should look alert and engaged, NEVER sleepy, squinting, half-closed, one-eye blinking or angry. Both eyes clearly and equally OPEN, with small round dark pupils and a delicate warm expression. Layout 4 columns x5 rows: first8 cells putting away tools/opening book, bottom12 cells one right-to-left page-turn. Keep head perfectly UPRIGHT, FRONTAL, LEVEL and stable in all20 cells, both eye centers level and nose centered, absolutely no head yaw, bow, tilt or nod. Eye gaze ONLY: first6 cells gently attend near hands/tool landing, last14 gently look down at book/paper. Small dark pupils within the same open eye shapes should be biased slightly downward, optionally a thin pale rim above iris for readability, not exaggerated eye whites. Eyes must stay clearly OPEN and matched in every cell, no half-lowered lids, no sleepy face, no asymmetry, no blinking during this sequence. Pupils follow raised page minimally through the middle frames without changing head pose. Preserve every existing hand/paw contact and sequential page angle exactly."
+    }
+  ],
+  "alphaCorrections": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/duck-base-focus-v4.png",
+      "replaces": "assets/duck-base-focus-v4.png",
+      "target": "assets/duck-base-focus-v4-alpha.png",
+      "prompt": "Use case: background-extraction. Remove ONLY the colored background, translucent matte, gradient and haze from this 1024x1536 4-column by 6-row character sprite atlas. Return TRUE transparent PNG alpha: every pixel outside the 24 separate full character/prop groups must have alpha exactly zero, especially all corners, outer borders, and empty horizontal/vertical cell gutters. There must be clean EMPTY transparent strips between every cell. DO NOT replace the background with white, gray, brown or a checkerboard image. Keep every existing character, facial expression, eye gaze, head angle, costume, tiny hair/ear edges, hands, book, page, plant, water stream, cart, stool, prop, warm color and position exactly unchanged. Do not redraw the artwork or move, crop, scale, rearrange or duplicate any cell. Preserve all 24 poses and only remove the unwanted backdrop/haze.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0 as C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-8ec63bcf-276b-44d4-8a62-3401810d5562.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-8ec63bcf-276b-44d4-8a62-3401810d5562.png"
+    },
+    {
+      "id": "rabbit",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/rabbit-base-focus-v4.png",
+      "replaces": "assets/rabbit-base-focus-v4.png",
+      "target": "assets/rabbit-base-focus-v4-alpha.png",
+      "prompt": "Use case: background-extraction. Remove ONLY the colored background, translucent matte, gradient and haze from this 1024x1536 4-column by 6-row character sprite atlas. Return TRUE transparent PNG alpha: every pixel outside the 24 separate full character/prop groups must have alpha exactly zero, especially all corners, outer borders, and empty horizontal/vertical cell gutters. There must be clean EMPTY transparent strips between every cell. DO NOT replace the background with white, gray, brown or a checkerboard image. Keep every existing character, facial expression, eye gaze, head angle, costume, tiny hair/ear edges, hands, book, page, plant, water stream, cart, stool, prop, warm color and position exactly unchanged. Do not redraw the artwork or move, crop, scale, rearrange or duplicate any cell. Preserve all 24 poses and only remove the unwanted backdrop/haze.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0 as C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-744f7d28-9f56-472a-b325-58f08cf3bd22.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-744f7d28-9f56-472a-b325-58f08cf3bd22.png"
+    },
+    {
+      "id": "dog",
+      "kind": "base",
+      "editTarget": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/花间小园丁-七位伙伴/assets/dog-base-focus-v4.png",
+      "replaces": "assets/dog-base-focus-v4.png",
+      "target": "assets/dog-base-focus-v4-alpha.png",
+      "prompt": "Use case: background-extraction. Remove ONLY the colored background, translucent matte, gradient and haze from this 1024x1536 4-column by 6-row character sprite atlas. Return TRUE transparent PNG alpha: every pixel outside the 24 separate full character/prop groups must have alpha exactly zero, especially all corners, outer borders, and empty horizontal/vertical cell gutters. There must be clean EMPTY transparent strips between every cell. DO NOT replace the background with white, gray, brown or a checkerboard image. Keep every existing character, facial expression, eye gaze, head angle, costume, tiny hair/ear edges, hands, book, page, plant, water stream, cart, stool, prop, warm color and position exactly unchanged. Do not redraw the artwork or move, crop, scale, rearrange or duplicate any cell. Preserve all 24 poses and only remove the unwanted backdrop/haze.",
+      "hint": "Generated images are saved to C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0 as C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-4bd0069e-3aa5-476d-9b74-4748bfa40d27.png by default.\nIf you need to use a generated image at another path, copy it and leave the original in place unless the user explicitly asks you to delete it.\nThe generated image is already displayed to the user. There is no need to render it in the final response as a Markdown image or file link.",
+      "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-4bd0069e-3aa5-476d-9b74-4748bfa40d27.png"
+    }
+  ]
+}

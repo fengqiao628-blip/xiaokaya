@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "theme": "中世纪小王国",
+  "mode": "built-in imagegen",
+  "request": "糯糯得服装可以就跟第一稿一样，颜色和第2稿一样，奶糖的服装颜色和第一稿一样但是饱和度更高些即可",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "role": "小国王",
+      "design": "宝蓝修身分片罩衣、象牙白泡袖、珊瑚红短披风、淡金腰带和蓝宝石权杖。",
+      "title": "曙光小王冠"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "role": "宫廷乐师",
+      "design": "采用第一稿的莓紫裙与上身、翠绿肩巾和鞋、奶油色内裙及绿色额饰，提高颜色饱和度，保留第二稿层叠裙摆剪裁、鲁特琴与单尾。",
+      "title": "蔷薇鲁特曲"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "role": "小骑士",
+      "design": "珍珠银甲、浅青碧分叉罩袍、珊瑚短披风、青碧圆盾与入鞘木剑。",
+      "title": "银盾晨曦"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "role": "小公主",
+      "design": "恢复第一稿的公主裙剪裁、层叠蓝色罩裙与双侧轻纱，采用第二稿的晴蓝、浅紫、象牙白和粉色袖部配色，保留花束与蓝金鞋。",
+      "title": "铃兰小公主"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "role": "绿林游侠",
+      "design": "鲜亮薄荷兜帽、天蓝内衬、祖母绿短披风、象牙白系带短上衣与绿靴，保留地图和指南针。",
+      "title": "绿林寻路记"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "role": "宫廷点心师",
+      "design": "蜜桃珊瑚系带裙、奶油黄泡袖、薄荷侧裙片与精巧樱桃刺绣围裙，双爪稳托樱桃挞，双耳保持一致自然形状。",
+      "title": "蜜桃王国甜心"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "role": "城堡守护者",
+      "design": "晴蓝分片罩衣、象牙白绗缝内衫、奶油黄短披风和蓝金靴，握大铜钥匙，保留两块完整黑眼圈。",
+      "title": "金钥守城人"
+    }
+  ],
+  "prompt": "Use case: precise-object-edit / identity-preserve costume revision.\nINPUT IMAGE1 is the VERSION2 MEDIEVAL WARDROBE BOARD TO EDIT. INPUT IMAGE2 is VERSION1, reference ONLY for the two requested details below.\nThe user wants exactly TWO local clothing changes. Keep the same seven animal models, faces, fur, eyes, ears, head sizes, hand/prop poses, full-body proportions, positions, nameplates, header, white background, bright V2 lighting and ALL FIVE OTHER CHARACTERS as close to image1 as possible. Same1536x1024 landscape4top3bottom board, no new characters or props.\n\nEDIT A: RABBIT 糯糯 at TOP RIGHT:\nRestore the EXACT VERSION1 COSTUME SHAPES AND CONSTRUCTION from image2: the V1 princess bodice, V1 rounded puff sleeves, slim V1 waist, tiered scalloped blue OVER-SKIRT over the wider lavender/lilac and cream under-skirt, original V1 hem outlines, delicate gold ornamental embroidery, the slim V1 gold/blue-jewel tiara and the V1 translucent veil draping on BOTH sides BEHIND the head and shoulders. V1 ears remain fully visible; don't cover them. Restore the actual V1 silhouette, seams, layered panels and veil, not the V2 dress with extra ribbons.\nBUT COLOR IT WITH VERSION2'S BRIGHT PALETTE from image1: clear luminous SKY/CORNFLOWER BLUE main bodice and over-skirt, vivid light LILAC under-skirt, luminous IVORY/CREAM panels, soft BLUSH-PINK accents on the sleeves, bright pale GOLD embroidery and tiny PEARL highlights, clear blue jeweled tiara, blue/ivory slippers. V1 translucent veil stays light translucent ivory/pale blue (use the pale blue-white of V2 rear ribbons). Remove V2's two free blue ribbon bows/tails and replace them with V1's veil shape. Do not preserve V2's wide large central triangular dress panel/side-pearl-chains if they differ from the V1 construction; copy V1 construction with V2 colors.\nKeep rabbit's exact gentle matched closed-eye smile, TWO long pink-lined ears, attached paws holding SAME SMALL lily-of-the-valley/pink-rose bouquet and blue bouquet bow, same feet and posture. No new ornaments.\n\nEDIT B: ORANGE CAT 奶糖 at TOP SECOND:\nChange ONLY her CLOTHING COLOR SCHEME back to VERSION1 from image2, with a moderate boost in saturation (about20-30percent richer and cleaner), while KEEPING VERSION2'S CLOTHING CUT, SHAPE, LAYERED HEM, GOLD EMBROIDERY, proportions and POSE from image1. Specifically: V2 rose-pink bodice AND scalloped over-skirt -> rich clear saturated BERRY/PLUM/WINE-PURPLE matching V1's hue; V2 pale-lilac shoulder scarf/cape -> vivid JADE/EMERALD GREEN matching V1's green hue; V2 mint/lilac under-skirt -> warm light IVORY/CREAM as in V1; V2 pink shoes -> JADE/EMERALD GREEN with GOLD trim as in V1; V2 pink center circlet stone -> GREEN stone as in V1. Pearl circlet, ivory puff sleeves, cream lace and GOLD details retained. Retain V2 pretty garment layering and silhouette. Increase COLOR SATURATION, not darken the costume: clear saturated berry-purple and emerald, no dull muddy burgundy, olive, pink/coral substitution, neon, blue-violet or global image color grading. Keep the original orange fur entirely untouched.\nONE orange cat tail on viewer-right, TWO attached paws correctly holding same LUTE: one on neck, one on front strings/soundboard, front circular sound hole visible; do not add another tail or change instrument.\n\nHARD INVARIANTS:\nDuck king, bear knight, dog ranger, pig pastry maker and panda key guardian must keep EXACT VERSION2 clothes, bright colors, poses, props and expressions from image1, not V1 outfits. Panda stays SKY BLUE with BUTTER-YELLOW cape and TWO FULL dark eye patches, black ears/paws. Dog stays mint/emerald/ivory, pig stays coral/peach/mint. No fur-color changes, no global brightness/saturation changes. All seven animal models remain the same.\nKeep exact readable Chinese header \"中世纪小王国衣橱\" and exact nameplates: top \"小鸭阿鸭\",\"小猫奶糖\",\"小熊栗子\",\"小兔糯糯\"; bottom \"小狗布丁\",\"小猪桃桃\",\"熊猫竹竹\". No other text, version labels, watermark or scene.\nMatch the soft watercolor/colored-pencil storybook art and fine warm outlines of V2. All crowns, ears, paws, props, legs, shoes and tail stay complete, relaxed natural anatomy, no duplicate limbs or floating objects. No redesign beyond these two requested edits.",
+  "artApproved": true,
+  "published": true,
+  "price": 150,
+  "status": "concept-preview",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-9380d271-f348-4d2e-80fe-df95a34eb36f.png",
+  "savedImage": "中世纪小王国-七位伙伴-服装设计V3.png",
+  "sha256": "96129644e8245a64ef69b20917cd7cdbea76b57ac10e4b774177cd4131b8a9e7",
+  "width": 1536,
+  "height": 1024,
+  "sourcePixelsModified": false,
+  "visualReview": {
+    "passed": true,
+    "characters": 7,
+    "fullFigures": true,
+    "rabbitV1SilhouetteAndVeil": true,
+    "rabbitV2Palette": true,
+    "catV1ColorsWithHigherSaturation": true,
+    "catSingleTail": true,
+    "pandaCompleteEyePatches": true,
+    "allPropsPresent": true,
+    "otherFiveV2DesignsRetained": true
+  },
+  "baseImage": "中世纪小王国-七位伙伴-服装设计V2.png",
+  "detailReference": "中世纪小王国-七位伙伴-服装设计V1.png",
+  "changes": {
+    "rabbit": "第一稿服装款式与头纱，第二稿的明亮配色",
+    "cat": "保持第二稿剪裁，第一稿莓紫/翠绿/奶油色，适当提高饱和度"
+  },
+  "preserveOtherCharacters": true,
+  "baseImageSha256": "40d2e65574be16da64dbd07f72d57daabd489b593ed17e2289e340661e6dad11",
+  "detailReferenceSha256": "ae5d46b6bb7da14a6261402ad64c0bbce2498e982493ec51a3b4ed59d345a772",
+  "approvedAt": "2026-12-11",
+  "userApproval": "没问题，根据图片的形象和服装为7位小伙伴设计主页，学习，休息，结束的动态动作",
+  "fourStatePreview": "动态预览.html",
+  "animationApprovalPending": false,
+  "installedVersion": "0.10.34.0",
+  "publicationApproval": "商城上架确认-V1.json"
+}

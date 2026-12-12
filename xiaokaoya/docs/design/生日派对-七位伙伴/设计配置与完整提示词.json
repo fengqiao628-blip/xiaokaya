@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "series": "生日派对伙伴衣橱",
+  "createdAt": "2026-11-26T14:15:30.825Z",
+  "tool": "built-in imagegen",
+  "reference": "reference.png",
+  "referenceRole": "角色形象、比例与水彩画风参考；重新设计生日派对服装",
+  "transparentBackground": false,
+  "draft": true,
+  "published": false,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "title": "烛光小寿星",
+      "outfit": "星星派对帽、蓝白条纹衬衫、奶黄背带短裤、珊瑚领结",
+      "prop": "单支蜡烛纸杯蛋糕"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "title": "甜莓马卡龙",
+      "outfit": "草莓粉泡泡袖礼裙、奶油花边领、薄荷腰结、缎带发饰",
+      "prop": "三色马卡龙小盘"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "title": "奶油庆生官",
+      "outfit": "金色生日皇冠、天蓝马甲、奶油衬衫、焦糖格纹短裤",
+      "prop": "单支蜡烛奶油蛋糕托盘"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "title": "星愿气球裙",
+      "outfit": "金星发箍、淡紫泡泡袖纱裙、星星裙边、奶油小鞋",
+      "prop": "粉色和薄荷绿气球"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "title": "彩纸派对长",
+      "outfit": "淡紫派对帽、薄荷礼服外套、珊瑚领结、深蓝短裤",
+      "prop": "条纹彩纸礼花筒"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "title": "糖果甜心",
+      "outfit": "爱心蝴蝶结头带、奶黄彩点礼裙、珊瑚腰带、奶油鞋",
+      "prop": "彩色糖果罐"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "title": "惊喜礼物盒",
+      "outfit": "薄荷派对帽和马甲、奶油衬衫与短裤、淡紫领结",
+      "prop": "金黄缎带紫色礼盒",
+      "eyePatches": "两块固定深色眼圈保持清晰"
+    }
+  ],
+  "prompt": "Use case: illustration-story / stylized-concept.\nAsset type: a polished seven-character BIRTHDAY PARTY COSTUME DESIGN SHEET for the 小考鸭 companion wardrobe, a single finished illustration.\nImage1 is the user's ANIMAL IDENTITY, PROPORTIONS, WATERCOLOR STYLE and CHARACTER ORDER reference. Preserve the seven specific animals, not their winter/New Year clothing. Redesign ALL seven outfits for a cheerful birthday party, light party clothes rather than winter garments.\nCreate a high-resolution LANDSCAPE poster, ideally 1536x1024 or larger, same balanced presentation as reference: FOUR full-body animals on the top row (yellow duck, orange kitten, brown bear, white rabbit), THREE full-body animals centered on the bottom row (tan floppy-eared dog, pink pig, panda). EXACTLY SEVEN main animals, one design per animal, no duplicate character and no extra guests. Keep every ear, hat, sleeve, paw, hem and shoe completely visible with generous space between characters. Soft small ground shadows, no scenery or furniture, no cropped bodies.\nVisual style: match the attached warm, cute, detailed watercolor storybook illustration, round plush heads, small shiny brown eyes, tiny noses, rosy cheeks, gentle smiling expressions, fluffy texture, fine warm orange-brown outlines, subtle paper texture. Background warm ivory with a faint peach watercolor wash. Harmonious BIRTHDAY palette of butter yellow, cream, dusty pink, baby blue, mint and lavender, restrained warm gold accents. Carefully drawn ribbons, collars, cuffs and fabric folds. Outfit details must be coherent and distinct for each character.\nHeader: one cream parchment ribbon near top, exact Chinese title \"生日派对伙伴衣橱\", dark warm brown hand-lettered Chinese, matching the reference's typography. Small pastel bunting, stars and a few confetti pieces around the border; tasteful and spacious, no New Year characters, red envelopes, 福 knots, winter scarves, earmuffs or holiday fir.\nCharacter designs in this EXACT order:\nTOP LEFT — 小鸭阿鸭: same fluffy yellow duck, orange bill and orange webbed feet. Baby-blue-and-cream striped short-sleeve shirt, butter-yellow suspender shorts with small gold star buttons, small coral bow tie, pale blue conical BIRTHDAY HAT with gold stars and cream pompom. Both TWO connected yellow wing-arms hold ONE small cream-frosted cupcake in a pink wrapper with ONE birthday candle. Clearly trace wings to shirt sleeves; no human fingers.\nTOP SECOND — 小猫奶糖: same round orange tabby kitten with forehead stripes, pointed ears, cream muzzle, pink nose, whiskers and curled tail. Strawberry-pink party dress with cream scalloped Peter Pan collar, short puff sleeves, layered soft ruffled hem and small mint ribbon at waist; one peach-pink satin bow beside ear. Both TWO orange paws hold ONE little oval plate with three pastel macarons, each arm clearly attached to its sleeve. Cream little Mary Jane shoes.\nTOP THIRD — 小熊栗子: same warm brown teddy bear with round ears, cream muzzle and small brown nose. Cream collared shirt, sky-blue waistcoat with tiny gold star buttons, small golden bow tie, caramel-and-cream checked shorts and warm brown party shoes; little soft GOLD PAPER BIRTHDAY CROWN between ears, both ears visible. Both TWO brown paws support ONE small round tray carrying a petite pastel-blue-and-cream birthday cake with a SINGLE candle; cake must not obscure the bear's face or connected forearms.\nTOP RIGHT — 小兔糯糯: same cream-white rabbit, TWO fully visible long upright pink-lined ears and tiny coral nose. Soft lavender party dress with cream neckline, short puff sleeves, delicate dotted tulle overlay and little warm-gold star trim at hem, lavender waist bow and cream shoes; a small gold-star headband sits between ears. One connected cream paw visibly grips the strings of TWO small pastel balloons (pink and mint) to the side, the other paw rests naturally at waist. Both eyes may be closed in a matching happy smile. Balloons do not cover ears, title or adjacent animals.\nBOTTOM LEFT — 小狗布丁: same golden-tan dog with long brown floppy ears, cream muzzle and brown nose. Mint party-host jacket with cream piping over cream shirt, coral bow tie, navy shorts and cream sneakers with mint accents; small lilac dotted cone party hat between ears. One attached tan paw holds a small pink-and-cream striped CONFETTI PARTY POPPER angled gently outward, a few tiny pastel paper pieces near its opening; the other paw relaxed at side. No goggles, aviator cap or winter coat.\nBOTTOM CENTER — 小猪桃桃: same round pink pig, soft triangular pink ears, rosy cheeks, round pink snout with two nostrils. Butter-yellow party dress with cream ruffle collar and scalloped hem, small pastel confetti dots, a wide coral ribbon bow at waist and little cream shoes; coral ribbon headband with a small heart ornament, ears visible. Both TWO connected pink paws hold ONE small clear candy jar with cream ribbon and pastel sweets inside. Clothes and jar do not hide the shoulder-to-arm connection. Cute gentle open-eyed smile.\nBOTTOM RIGHT — 熊猫竹竹: same cream-white panda with rounded DARK BROWN ears, DARK BROWN paws, nose and TWO LARGE SOLID DARK BROWN/CHARCOAL EYE PATCHES. Eye patches are PERMANENT FUR and remain full and equally dark whether eyes open or smiling/closed; NEVER put bare thin eyelids on a white face, never omit either patch. Cream shirt with short sleeves, mint-green waistcoat with golden star buttons, muted-lavender bow tie, cream party shorts and soft cream shoes; mint conical birthday hat with lavender pompom, both dark ears visible. Both TWO connected dark paws hold ONE lavender gift box tied with butter-yellow satin ribbon and a neat bow, face and both complete eye patches unobstructed.\nNameplates: below EACH animal, its OWN rounded cream label with thin warm orange outline and exact dark brown Chinese name, matching the reference style. EXACT text in order:\n\"小鸭阿鸭\", \"小猫奶糖\", \"小熊栗子\", \"小兔糯糯\"; bottom \"小狗布丁\", \"小猪桃桃\", \"熊猫竹竹\".\nAnatomy invariant: each animal has one coherent head/body and EXACTLY TWO arms/wing-arms and TWO paws total; every shoulder -> sleeve -> forearm -> paw is continuous. Props are physically held, no detached paws, no third hand, no old New Year accessories. Show full outfit silhouette clearly. Each is an original birthday-themed ensemble within the user's established animal style.\nNo watermark, English text, price tags, product interface or additional captions. Only title and seven nameplates."
+}

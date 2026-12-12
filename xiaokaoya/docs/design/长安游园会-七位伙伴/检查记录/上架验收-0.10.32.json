@@ -1,0 +1,40 @@
+{
+  "completedAt": "2026-12-10T11:55:00.281Z",
+  "version": "0.10.32",
+  "installedVersion": "0.10.32.0",
+  "feature": "长安游园会七套服装与长安春游园动态背景",
+  "outfits": 7,
+  "outfitPriceEach": 100,
+  "backgroundName": "长安春游园",
+  "backgroundPrice": 80,
+  "backgroundEffects": [
+    "两只轻摆纸鸢",
+    "六片缓慢飘落花瓣"
+  ],
+  "approvedOutfitSourceVersion": 1,
+  "sourceAtlases": 14,
+  "approvedStates": 28,
+  "loopPositions": 277,
+  "learningEntryPositions": 56,
+  "sourcePixelsModified": false,
+  "unitChecks": 308,
+  "desktopFlowsPassed": 2,
+  "packagedFiles": 839,
+  "installedPackageMatches": true,
+  "shortcutsVerified": 2,
+  "backupReadbackValidated": true,
+  "toolVisibleStorage": {
+    "tableCount": 41,
+    "recordCount": 563,
+    "allTablesExactMatch": true,
+    "datasetIdPreserved": true,
+    "formalDatabaseWritten": false,
+    "desktopProfileIndependentlyVerified": false
+  },
+  "musicFilesUnchanged": 5,
+  "formalDataUsedInTests": false,
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.31",
+  "previousInstallerArchive": "D:\\小考鸭安装包归档",
+  "beforeBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-长安游园会上架前-0.10.31到0.10.32-2026-12-10T11-43-45-171Z.json",
+  "afterBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-长安游园会上架后-0.10.32-2026-12-10T11-53-58-877Z.json"
+}

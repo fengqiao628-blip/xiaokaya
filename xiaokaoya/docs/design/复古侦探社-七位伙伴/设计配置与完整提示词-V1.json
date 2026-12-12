@@ -1,0 +1,94 @@
+{
+  "theme": "复古侦探社",
+  "revision": "服装设计V1",
+  "status": "costume-concept-review",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "role": "主侦探",
+      "outfit": "蜂蜜黄短风衣、海军蓝短裤、格纹猎鹿帽、棕色小皮靴",
+      "props": [
+        "放大镜",
+        "证物小皮箱"
+      ]
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "role": "线索记录员",
+      "outfit": "薰衣草紫双层披肩、格纹裙、奶油蕾丝领、梅子色贝雷帽",
+      "props": [
+        "线索本",
+        "铅笔"
+      ]
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "role": "地图分析员",
+      "outfit": "湖绿马甲、奶油卷袖衬衫、驼色人字纹长裤、报童帽",
+      "props": [
+        "折叠街区地图"
+      ]
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "role": "摄影调查员",
+      "outfit": "珊瑚粉风衣裙、薄荷绿领结、奶油蝴蝶结小帽、丁字小皮鞋",
+      "props": [
+        "复古相机"
+      ]
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "role": "踪迹追寻员",
+      "outfit": "矢车菊蓝灯芯绒猎装、暖棕肩饰、橘色领结、灯笼短裤、鸭舌帽",
+      "props": [
+        "黄铜双筒望远镜"
+      ]
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "role": "证物管理员",
+      "outfit": "薄荷绿百褶背心裙、奶油泡泡袖衬衫、珊瑚发箍与钥匙饰物",
+      "props": [
+        "封蜡证物夹",
+        "木柄印章"
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "role": "夜巡探员",
+      "outfit": "酒红短斗篷、开心果绿马甲、细条纹短裤、苔绿礼帽",
+      "props": [
+        "黄铜提灯",
+        "钥匙串"
+      ]
+    }
+  ],
+  "generation": {
+    "mode": "built-in imagegen",
+    "initialReference": "C:\\Users\\ADMIN\\Desktop\\服装素材\\现代新年.png",
+    "initialPrompt": "Use case: illustration-story / identity-preserve costume concept.\nCreate a beautiful finished SEVEN-CHARACTER OUTFIT DESIGN BOARD for the user's original cute animal friends, theme “复古侦探社” (Vintage Detective Club). Use the attached image ONLY as the character identity, body proportions, watercolor illustration style and layout reference. Replace EVERY winter/New Year outfit and held prop with the brand-new detective costumes described below.\n\nCOMPOSITION: high-resolution landscape 3:2 illustration, approximately 1536x1024 or larger. Seven complete full-body chibi animals, no extras: top row LEFT TO RIGHT yellow duck, orange tabby cat, golden brown bear, ivory rabbit; bottom row LEFT TO RIGHT floppy-eared golden dog, pink pig, panda. Four above, three evenly centered below. Similar scale and balanced height as reference, every ear, tail, shoe and prop entirely visible. Warm clean ivory paper background, extremely subtle watercolor texture, tasteful small footprint/key/envelope motifs only in outer margins. A single elegant cream ribbon at top with exact clear Chinese title “复古侦探社”. Under each animal a restrained cream label with its exact name: “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”, “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. No extra text, no price, no logos.\n\nSTYLE AND FASHION: preserve the reference's soft hand-painted children's-book watercolor, warm fine orange-brown outlines, plush fur, round chubby bodies, short limbs, warm expressive faces and rosy cheeks. Cute original storybook detective fashion inspired by vintage tailoring, highly charming and polished. BRIGHT attractive colors: honey yellow, rich cornflower blue, lavender, coral pink, seafoam mint, teal, cream, burgundy as an accent. Each animal has a DISTINCT garment silhouette and accessories: a short trench, a small cape-and-dress, a waistcoat-and-trousers, an A-line coat dress, a field jacket, a pinafore dress, a short Inverness cape. The seven outfits should look individually styled and collectible, with matching vintage leather/brass details. Fabrics can include tiny tasteful herringbone, plaid, corduroy, pleats and velvet. Clear colored fabric, avoid muddy/desaturated brown-grey dominance. Natural comfortable standing poses, tiny rounded attached animal paws, grounded feet, believable relaxed elbows. Every animal visibly holds its own detective prop; no floating objects, disconnected hands, oversized props obscuring the face, or stiff outstretched arms.\n\nEXACT SEVEN DESIGNS:\n1. Yellow duck “小鸭阿鸭”, team detective. Round pale-yellow duck with orange bill. Honey-yellow SHORT belted trench coat with dark navy lapels, ivory shirt, little teal bow tie, navy tailored shorts. A jaunty navy-and-honey small-check deerstalker cap. TWO brown lace-up ankle boots covering his feet. One yellow wing-paw naturally holds a small brass magnifying glass at chest height, other wing-paw carries a small cognac leather evidence case down by the side. Warm curious open eyes, friendly slight smile. Magnifying glass is NOT placed over an eye.\n2. Orange tabby cat “小猫奶糖”, clue writer. Preserve orange forehead stripes, two triangular ears, exactly ONE orange tail. A stylish LAVENDER short double-layer scalloped shoulder cape over an ivory/lilac small-check A-line dress, neat cream lace collar, deep plum ribbon at neck, cream stockings, plum Mary Jane shoes. Petite plum beret with a cream bow, placed so both cat ears remain clearly visible. One paw supports a little OPEN cream clue notebook at waist, other paw holds a short pencil poised above it, natural writing grip with rounded paws. Two consistent expressive brown eyes, tender smile.\n3. Golden brown bear “小熊栗子”, map analyst. Fluffy rounded bear. Saturated teal tailored waistcoat over a cream rolled-sleeve shirt, warm camel high-waisted cuffed trousers with subtle brown herringbone, brown Oxford shoes. Small light camel newsboy cap, modest brass pocket-watch chain at vest. Both paws hold a compact partially unfolded vintage STREET MAP at waist, map fold edges believable, map and hands do not hide waistcoat entirely. Friendly focused expression.\n4. Ivory rabbit “小兔糯糯”, photographic investigator. Preserve TWO long peach-lined upright rabbit ears and the original soft rounded rabbit face. CORAL-ROSE fitted A-LINE trench DRESS with little cream collar and cuffs, mint ribbon tie at throat, cream belt, gently flared pleated hem, cream ankle socks and coral T-strap shoes. A tiny cream pillbox hat with coral bow rests between ear bases, NEVER hides or bends ears. BOTH connected paws cradle a small attractive vintage cream-and-brass CAMERA at chest/waist height, visible round lens. Natural sweet TWO-eye crescent smile or matching bright open eyes, never a wink.\n5. Golden floppy-eared dog “小狗布丁”, trail scout. Preserve the golden spaniel face and TWO long floppy ears. Rich CORNFLOWER-BLUE belted corduroy field jacket with camel shoulder yoke, cream shirt and tiny burnt-orange neckerchief, charcoal vintage knee trousers, cream long socks, sturdy brown lace-up boots. Soft cognac flat cap with both ears completely free. Both paws hold small brass BINOCULARS comfortably at upper waist, binocular lenses visible and not covering his eyes. Warm alert eyes, gentle smile. Different silhouette from duck's trench.\n6. Pink pig “小猪桃桃”, evidence archivist. Preserve round pink pig, oval pink snout, TWO balanced symmetrical soft triangular pig ears. Seafoam-MINT pinafore DRESS with a pleated skirt, apricot buttons and small tailored patch pockets, ivory puff-sleeved blouse, a narrow coral velvet bow at collar. Coral velvet headband with a tiny brass key brooch, no bulky hat. Cream stockings, mint-and-coral Mary Jane shoes. One paw carries a small tied cream evidence FILE FOLDER with one red wax seal; other paw holds a petite wooden evidence STAMP naturally near folder. Elegant charming coordinated girl outfit, playful bright colors. No mismatched ears, no third ear, no oversized snout.\n7. Panda “熊猫竹竹”, evening investigator. Preserve the panda's TWO clear black eye patches ALWAYS, black round ears, black paws and white muzzle/forehead; both expressive eyes open consistently within patches. A short BURGUNDY Inverness shoulder CAPE with warm gold clasp over a light pistachio waistcoat and cream shirt, little moss-green bow tie, slate pinstripe knee trousers, brown vintage ankle boots. Small moss-green homburg hat perched so both round black ears show. One BLACK paw holds a petite BRASS LANTERN with cozy warm light, other BLACK paw holds a little brass key ring at waist. Cheerful patient expression, obvious panda identity.\n\nQUALITY: seven distinct beautiful complete outfits and seven distinct held tool choices, coherent character models and refined fabric construction. Hands and sleeves connected, exactly two arms/paws each. Preserve recognizable faces and fur colors rather than copying the winter outfits. Friendly cozy mystery atmosphere. No weapons, no smoking pipe, no Halloween costumes, no police uniforms, no monochrome uniform outfits, no heavy black/gray edge shadows. Full-body fashion concept presentation, not an animation sheet.",
+    "initialSource": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-b043ea2e-02ed-46c6-aae3-b5312e907692.png",
+    "localCorrection": {
+      "prompt": "Use case: precise-object-edit / identity-preserve.\nMake ONE tightly localized correction to this finished seven-character Vintage Detective Club board: ONLY edit the HEAD ACCESSORY AND EAR ANATOMY of the PINK PIG in the BOTTOM CENTER, above the label “小猪桃桃”.\nThe pig currently has one large upright triangular ear on viewer-left and a sideways small ear on viewer-right. Correct this into TWO balanced matching soft triangular PIG EARS of the same size, thickness, pink inner-ear shape and natural gentle outward angle. Her round head should be close to front-facing, so the two ears appear appropriately symmetrical, with no floppy/flattened ear and no extra ear. Keep her exact round pink pig identity, cute snout, brown eyes, rosy cheeks, sweet smile and original head/body proportions.\nReplace ONLY her red beret with a THIN CORAL VELVET HEADBAND bearing the same tiny BRASS KEY BROOCH. The headband sits between/behind the two ears and leaves both ears completely visible, without covering or distorting either ear. No hat on the pig. This makes her accessory distinct from the cat's beret.\nPRESERVE EVERYTHING ELSE exactly: the entire other SIX characters, their facial features, costumes, hands and tools, title “复古侦探社”, seven Chinese name labels, ivory paper, decorative border, composition, lighting, watercolor and warm fine outlines. On the pig preserve the mint pleated pinafore dress, ivory puff sleeves, coral neck bow, shoes, the folder with wax seal in her viewer-left paw and the wooden stamp in her viewer-right paw. No other outfit or prop changes. Keep the same canvas and crisp finished illustration quality.",
+      "reference": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-b043ea2e-02ed-46c6-aae3-b5312e907692.png"
+    },
+    "selectedSource": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-697fe8e8-7661-41b1-8038-c3f3b6ed7f8d.png",
+    "savedImage": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\复古侦探社-七位伙伴\\复古侦探社-七位伙伴-服装设计V1.png"
+  },
+  "review": {
+    "sevenCharacters": true,
+    "fullBodyAndProps": true,
+    "oneCatTail": true,
+    "pigEarsBalanced": true,
+    "pandaEyePatchesPresent": true,
+    "duckWearsBoots": true
+  }
+}

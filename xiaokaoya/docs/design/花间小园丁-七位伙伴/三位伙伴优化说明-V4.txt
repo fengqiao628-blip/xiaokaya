@@ -1,0 +1,9 @@
+花间小园丁 · 三位伙伴细调 V4
+
+双击动态预览.html可离线播放七位伙伴四态，支持暂停、慢放、重播、逐帧和深色背景。
+本版只修改阿鸭、糯糯、布丁的主页与学习图。其他四位完整保留V3，全部休息与结束也保留V3。
+主页眼神轻看操作目标，头部接近正面；学习头部端正，双眼自然睁开、轻看书页，避免眯眼或大幅低头。保留原工具握持和从右向左翻页动作。
+
+6张完整图集通过内置imagegen修正并逐字节保存，11张原图继续使用。代码只处理整帧取景、定位和播放时序，没有拼接头部、眼睛或手臂。提示词见三位伙伴优化提示词-V4.json，17张使用中源图的文件记录和哈希见生成动作文件记录-V4.json。动作检查记录-V4包含播放、源图及主代理目视核对范围，自动检查不判断眼神。
+
+当前为预览修正版，尚未定价或上架。生成：node scripts/build-garden-focus-preview.mjs；检查：scripts/check-garden-focus-preview.mjs、scripts/check-garden-focus-performance.mjs；打包：scripts/pack-garden-focus-preview.ps1。

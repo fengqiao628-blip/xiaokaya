@@ -1,3 +1,18 @@
+:root {
+  --primary: var(--green);
+  --primary-hover: color-mix(in srgb, var(--primary) 88%, black);
+  --on-primary: #fff;
+  --focus-ring: color-mix(in srgb, var(--focus) 24%, transparent);
+}
+html[data-color-mode='night'] {
+  --primary-hover: color-mix(in srgb, var(--primary) 90%, white);
+  --on-primary: var(--page);
+}
+html[data-color-mode='night']
+  :is(.cycle-choice.selected, .subject-option.chosen, .companion-option.chosen) {
+  background: var(--accent-soft);
+  border-color: var(--focus);
+}
 .appearance-controls {
   flex-wrap: wrap;
 }

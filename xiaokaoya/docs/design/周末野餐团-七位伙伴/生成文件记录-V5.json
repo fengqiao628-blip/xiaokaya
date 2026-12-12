@@ -1,0 +1,24 @@
+{
+  "mode": "内置 image_gen",
+  "version": 5,
+  "series": "周末野餐团",
+  "file": "周末野餐团-七位伙伴-服装设计V5.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-d3bc40d2-5936-4dd3-ab04-598714ef8d91.png",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewedAt": "2026-12-04",
+  "userFeedback": "女生和布丁保留，优化阿鸭、栗子和竹竹；V5已确认并要求设计配套动作",
+  "reviewNotes": [
+    "保留V4女生三位与布丁的服装、帽子及道具",
+    "阿鸭改为蓝白条纹POLO衫与杏橘短裤，栗子改为绿色露营衬衫与橙色短裤，竹竹改为奶油竹青条纹亚麻衬衫与浅蓝短裤",
+    "七件野餐道具保持握持支撑，奶糖单尾，竹竹双侧黑眼圈完整"
+  ],
+  "artApproved": true,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V5.json",
+  "sha256": "69481b8656cf7a838992ff9e097a883408fcc72230e7e74e3d519c79abad58f4",
+  "width": 1536,
+  "height": 1024
+}

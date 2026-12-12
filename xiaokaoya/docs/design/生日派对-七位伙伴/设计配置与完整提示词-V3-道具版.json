@@ -1,0 +1,54 @@
+{
+  "name": "奶油花园生日会",
+  "version": "V3-道具版",
+  "generatedDate": "2026-11-26",
+  "request": "服装和人物模型不错，但是少了手里的道具",
+  "mode": "built-in image_gen",
+  "intent": "precise-object-edit",
+  "sourceImage": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-33a58e23-b723-4f80-a132-f374b632863f.png",
+  "editTarget": "xiaokaoya/docs/design/生日派对-七位伙伴/生日派对-七位伙伴-服装设计V2.png",
+  "transparentBackground": false,
+  "artifact": "生日派对-七位伙伴-服装设计V3-道具版.png",
+  "changes": [
+    "在已认可的V2服装及人物基础上，为七位伙伴补充生日手持道具。",
+    "调整前臂及爪子以握持或承托道具，保持人物身份、服装风格、表情及排版。",
+    "熊猫闭眼微笑时保留双侧完整深色眼斑。"
+  ],
+  "props": [
+    {
+      "name": "小鸭阿鸭",
+      "prop": "单烛纸杯蛋糕与小碟"
+    },
+    {
+      "name": "小猫奶糖",
+      "prop": "奶油粉色生日花束"
+    },
+    {
+      "name": "小熊栗子",
+      "prop": "小生日蛋糕与蓝色托盘"
+    },
+    {
+      "name": "小兔糯糯",
+      "prop": "莓粉爱心气球"
+    },
+    {
+      "name": "小狗布丁",
+      "prop": "条纹彩纸礼花筒"
+    },
+    {
+      "name": "小猪桃桃",
+      "prop": "奶油色生日礼盒"
+    },
+    {
+      "name": "熊猫竹竹",
+      "prop": "金色星星派对棒"
+    }
+  ],
+  "visualReview": {
+    "characters": 7,
+    "eachCharacterHasHandheldProp": true,
+    "previousClothesRetained": true,
+    "pandaEyePatchesRetained": true
+  },
+  "prompt": "Use case: precise-object-edit\nAsset type: revised birthday wardrobe character sheet, V3 with handheld birthday props.\nInput image: the provided image is the EDIT TARGET, the accepted V2 \"奶油花园生日会\". Treat it as a locked finished design. The user specifically likes these clothes and animal models, but requests the missing HANDHELD PROPS.\n\nPrimary edit:\n在这张已确认的七位伙伴服装图上，仅为每个小动物补上合适的生日派对手持道具，并在必要范围内自然调整前臂与爪子，以可信的握持姿势拿稳道具。保持现有七套服装、面部、动物体型、毛色、饰品、表情、站姿、原图精致水彩画风、背景、所有文字和排版一致。不要换装，不要重设计人物，不要放大头部或缩短身体。\n\nSeven additions, all props are petite and coordinated with the existing cream/blue/berry palette:\n1. TOP LEFT 小鸭阿鸭: add one small cream-and-berry cupcake with a single tiny candle. The cupcake sits on a shallow ivory saucer just in front of the lower waist, below the sailor collar and neck bow. Both yellow wings gently support the small saucer at its left and right bottom edges. Low relaxed elbows, forearms naturally rotated inward, two distinct wing tips contacting saucer. The saucer/cupcake is smaller than the torso width so jacket lapels and sides remain visible. Keep cake-shaped hat unchanged.\n2. TOP SECOND 小猫奶糖: add a petite bouquet of cream and pink birthday flowers wrapped in dusty-blue paper tied with a thin berry ribbon. Place it beside the image-right hip, angled gently outward so it does not cover the pinafore bodice and lace skirt. The image-right paw gently wraps around the narrow lower bouquet handle, continuous sleeve-to-forearm-to-paw. Other paw remains relaxed beside body. Bouquet is a real handheld object, not an embroidery print or flowers growing out of sleeve.\n3. TOP THIRD 小熊栗子: add a small round ivory birthday cake with berry icing and one petite candle on a thin dusty-blue tray, held low at the waist. Two brown paws support the tray from below at its edges, palms naturally facing upward, with short relaxed forearms and elbows close to body. Cake is modest size, below bow tie, leaving jacket lapels, shoulders and most waistcoat visible. Exactly two paws, no additional claws under the tray. Crown unchanged.\n4. TOP RIGHT 小兔糯糯: add one small translucent berry-pink heart-shaped balloon floating beside the image-right shoulder, outside the face and ears. A thin continuous golden string travels down to the image-right paw at hip level; the string is visibly secured inside the softly closed paw, not floating through an open hand. One relaxed slight bend in elbow, other paw remains low at opposite side. Balloon stays inside this character's own space, does not overlap text, ears, banner or another animal. Keep blue star dress and pearl ribbon unchanged.\n5. BOTTOM LEFT 小狗布丁: add a short striped cream-and-berry party confetti cone, held in the image-right paw slightly beside the hip, pointing gently up and outward. Paw clearly grips the cone's narrow base; the existing arm only needs a small comfortable elbow bend. A few tiny blue/rose confetti pieces can float just above it, restrained and not obscuring anything. Other paw keeps its relaxed pose beside the pocket. Keep original ivory jacket, cake pocket embroidery and long floppy ears unchanged.\n6. BOTTOM CENTER 小猪桃桃: add a SMALL cream gift box with berry ribbon and a neat blue ribbon bow, held at the lower waist with two pink paws supporting opposite lower corners. Keep elbows comfortably low, short forearms curve naturally into the paws. Gift box is no wider than half the skirt width and sits above the lower scalloped tiers so dress shape and floral embroidery remain readable. Keep face, strawberry headband, back bow and shoes unchanged.\n7. BOTTOM RIGHT 熊猫竹竹: add a small champagne-gold star party wand with a short slender dusty-blue handle and a little berry ribbon. The image-left dark paw gently grips the lower handle; star is held slightly outside the left side of body, below shoulder level, leaving face, capelet and waistcoat readable. Other dark paw stays relaxed down beside hip. Keep BOTH COMPLETE DARK EYE PATCHES around the smiling closed eyes. Eye patches must NOT vanish, shrink into eyebrows, or turn white.\n\nAnatomical constraints:\nModify only arms/paws needed to grip the props. Every animal still has exactly two arms and two paws/wing ends, with a visible continuous sleeve → forearm → wrist → paw attachment. Short soft animal limbs, no human fingers, no long human wrists. Props have convincing support and contact shadows, fit securely into paws or onto supported trays. No unsupported floating cakes, no disconnected hands, no merged hands, no spare palms, no extra elbows, no arms crossing through objects. Low relaxed shoulder line, natural small bends in elbows. Keep feet, grounded posture, head direction, relative scale and placement unchanged.\n\nPreserve exactly:\nAll seven animal identities, all seven current costume designs and materials, colors, embroidery, hats, hair ribbons, shoes, original head shapes and facial expressions, full-body framing, four top/three bottom layout, paper background, bunting and flowers, warm watercolor-pencil texture, banner title \"奶油花园生日会\" and all seven labels:\n\"小鸭阿鸭\" \"小猫奶糖\" \"小熊栗子\" \"小兔糯糯\"\n\"小狗布丁\" \"小猪桃桃\" \"熊猫竹竹\".\nNo other text or watermark. This is an incremental prop edit of the accepted image, not an alternative clothing design. Landscape 1536 x 1024."
+}

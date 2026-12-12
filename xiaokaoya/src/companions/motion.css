@@ -2,6 +2,10 @@
   display: block;
   position: relative;
 }
+/* These sprites retain their own painted outline instead of the scene's extra rim shadow. */
+.companion-art[data-clean-outline='true'] {
+  filter: none !important;
+}
 .pet-motion {
   display: block;
   position: relative;

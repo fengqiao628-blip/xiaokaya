@@ -11,6 +11,7 @@ import type { ExperienceSettings } from '../domain/experience'
 import type { LocalVoice } from '../shared/speech'
 import { clearSpeechMute, speechAllowed } from './speech-policy'
 import { SERENA_VOICE, SERENA_PREVIEW, SerenaPlayer } from './serena-audio'
+import { voiceActivity } from './audio-focus'
 
 type Mode = 'manual' | 'events' | 'all'
 interface SpeechContextValue {
@@ -68,6 +69,7 @@ export function SpeechProvider({
     seen = useRef(new Set<string>()),
     timers = useRef(new Set<number>())
   const player = useRef<SerenaPlayer | null>(null)
+  const nativeSpeechTimer=useRef<ReturnType<typeof setTimeout>|undefined>(undefined)
   if (!player.current)
     player.current = new SerenaPlayer(
       undefined,
@@ -75,8 +77,11 @@ export function SpeechProvider({
       async () =>
         window.desktop.speech?.canPlay ? window.desktop.speech.canPlay() : document.hasFocus(),
       setError,
+      busy=>voiceActivity('serena',busy),
     )
   function stop() {
+    if(nativeSpeechTimer.current!==undefined)clearTimeout(nativeSpeechTimer.current)
+    voiceActivity('windows',false)
     cancelledAt.current = Date.now()
     generation.current++
     for (const timer of timers.current) window.clearTimeout(timer)
@@ -226,18 +231,30 @@ export function SpeechProvider({
           return
         try {
           const speechKey = automatic ? key : `manual:${crypto.randomUUID()}`
-          const result =
-            current.current.voice === SERENA_VOICE.id
-              ? await player.current!.speak(text, speechKey, current.current.rate)
-              : await window.desktop.speech?.speak({
+          let result
+          if(current.current.voice===SERENA_VOICE.id) result=await player.current!.speak(text,speechKey,current.current.rate)
+          else {
+            voiceActivity('windows',true)
+            result=await window.desktop.speech?.speak({
                   text,
                   key: speechKey,
                   voiceId: current.current.voice,
                   rate: current.current.rate,
                 })
+            const observe=async()=>{
+              if(token!==generation.current)return
+              const busy=await window.desktop.speech?.isSpeaking?.().catch(()=>false)
+              if(token!==generation.current)return
+              if(busy)nativeSpeechTimer.current=setTimeout(()=>void observe(),250)
+              else voiceActivity('windows',false)
+            }
+            if(result?.started&&token===generation.current)nativeSpeechTimer.current=setTimeout(()=>void observe(),100)
+            else voiceActivity('windows',false)
+          }
           if (token === generation.current)
             setError(result?.message ?? (result ? '' : '当前版本不支持系统语音'))
         } catch {
+          voiceActivity('windows',false)
           setError('本机朗读未能启动，请检查中文声音和系统输出设备；学习与计时不受影响。')
         }
       },

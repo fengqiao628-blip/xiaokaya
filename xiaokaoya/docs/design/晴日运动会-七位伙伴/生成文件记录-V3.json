@@ -1,0 +1,26 @@
+{
+  "version": 3,
+  "seriesName": "晴日运动会",
+  "file": "晴日运动会-七位伙伴-服装设计V3-桃桃双耳修正.png",
+  "sha256": "0231814fd0ccd10c44480df0964141d518de1886b66b79bf69f1c7dd268a1dfc",
+  "width": 1536,
+  "height": 1024,
+  "generatedWith": "built-in image_gen",
+  "sourcePixelsModifiedByCode": false,
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "plannedPrice": 100,
+  "promptFile": "桃桃耳朵修正提示词-V3.json",
+  "visualReview": {
+    "reviewer": "主代理",
+    "independent": false,
+    "passed": true,
+    "checks": [
+      "桃桃正面平视，两耳呈一对同型圆角三角形软耳，大小及外展折角相称",
+      "两侧内耳形状相称，杏色发饰位于双耳之间且不挡耳形",
+      "运动服、手持彩带、七位布局和文字沿用原设计，奶糖单尾与竹竹完整眼圈保留"
+    ],
+    "scope": "V3整图与桃桃双耳目视核对"
+  }
+}

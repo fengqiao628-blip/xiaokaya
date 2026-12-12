@@ -12,5 +12,8 @@ export function expectV6Preserved(before: Record<string, any[]>, after: Record<s
     } else expect(after[name]).toEqual(before[name])
   }
   for (const name of TABLES.filter((name) => !V6_TABLES.includes(name as never)))
-    expect(after[name]).toEqual([])
+    if (name === 'rewardPolicy') {
+      expect(after[name]).toHaveLength(1)
+      expect(after[name][0]).toMatchObject({ id: 'policy', revision: 1 })
+    } else expect(after[name]).toEqual([])
 }

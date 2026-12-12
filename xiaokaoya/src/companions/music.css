@@ -1,0 +1,13 @@
+.music-settings { margin-top:24px;padding-top:22px;border-top:1px solid var(--line); }
+.music-library { display:grid;gap:10px;margin:18px 0; }
+.music-track { display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--surface-soft); }
+.music-track>div { min-width:0; }
+.music-track strong,.music-track small { display:block;overflow-wrap:anywhere; }
+.music-track strong { font-size:13px;line-height:1.6; }
+.music-track small { color:var(--muted);margin-top:5px;font-size:12px;line-height:1.6; }
+.music-track button { flex-shrink:0; }
+.music-mini { display:flex;align-items:center;gap:8px;flex-wrap:wrap; }
+.music-mini>span { color:var(--muted);font-size:12px;max-width:300px; }
+.music-mini button { display:inline-flex;align-items:center;gap:5px; }
+.music-settings input[type='range'] { width:100%;min-height:36px;accent-color:var(--green); }
+@media(max-width:650px) { .music-track{align-items:flex-start;gap:10px;padding:12px}.music-track .button{padding:8px 10px;font-size:12px}.music-settings .form-columns{grid-template-columns:1fr} }

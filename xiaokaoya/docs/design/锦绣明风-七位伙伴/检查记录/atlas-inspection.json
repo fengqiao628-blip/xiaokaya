@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "sourceAtlases": 14,
+  "drawnPoses": 308,
+  "transparentAtEstablishedDisplayFloor": true,
+  "displayAlphaFloor": 0.03137254901960784,
+  "maxRawCornerAlpha": 1,
+  "sourceHashesMatch": true,
+  "sourcePixelsModified": false
+}

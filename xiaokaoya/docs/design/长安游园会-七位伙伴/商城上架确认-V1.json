@@ -1,0 +1,26 @@
+{
+  "approvedAt": "2026-12-10",
+  "userApproval": "做一个合适的主题背景上架吧，100一套，背景80",
+  "seriesName": "长安游园会",
+  "artApproved": true,
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userPreviewApproval": false,
+  "sourceManifestSha256": "eba6b1c10dee9996de0af38890a8525b7241f576eab58a19dd5fcae84f74359a",
+  "outfitPriceEach": 100,
+  "backgroundPrice": 80,
+  "titles": {
+    "duck": "锦鲤游灯",
+    "cat": "杏雨绮罗",
+    "bear": "青衫赏春",
+    "rabbit": "海棠踏歌",
+    "dog": "纸鸢追风",
+    "pig": "榴花春宴",
+    "panda": "竹泉点茶"
+  },
+  "backgroundName": "长安春游园",
+  "backgroundSha256": "7c23c85d720e06264121197a4e8e95a31f4002a9fdb5aae294e512cfd678875a",
+  "sourcePixelsModified": false,
+  "published": true,
+  "installedVersion": "0.10.32.0",
+  "publicationVerification": ".runtime/update-0.10.32/release-complete.json"
+}

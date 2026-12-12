@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "series": "晴日运动会",
+  "reference": "晴日运动会-七位伙伴-服装设计V1.png",
+  "sourceDesignVersion": 1,
+  "revision": "运动四态预览 V1",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "plannedPrice": 100,
+  "introFrames": 8,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "轻羽出击",
+      "sport": "羽毛球",
+      "colors": [
+        "湖蓝",
+        "柠檬黄",
+        "奶油白"
+      ],
+      "prop": "羽毛球拍和一只羽毛球",
+      "instrument": "羽毛球",
+      "home": "握拍小幅前挥、随挥并收回，另一翅始终捧住羽毛球，练习羽毛球挥拍。",
+      "identity": "TOP LEFT fluffy YELLOW DUCK with orange bill. Exact V1 sky/lake-blue sleeveless sports tank with lemon-yellow side panels and ivory piping, ivory shorts with blue/yellow side stripes, thin YELLOW headband, white-blue-yellow rounded SNEAKERS covering both duck feet. Two yellow wings only.",
+      "entry": "1 seated holding SAME racket and SAME shuttlecock, ONE CLOSED blue book on lap;2 guide racket toward a stable hook on LEFT sports stand;3 racket supported by hook, wing still touching handle;4 release racket handle while other wing still holds shuttlecock;5 place shuttlecock into the shallow cup on same stand;6 both empty wings withdraw toward lap;7 touch the single closed blue book;8 open it. Props never duplicate or disappear.",
+      "parking": "ONE blue badminton racket supported vertically by a hook and ONE white shuttlecock supported in its shallow cup on a tiny stable wooden sports stand at VIEWER-LEFT",
+      "homeEn": "BADMINTON forehand form practice. Viewer-left wing grips ONE blue badminton racket handle throughout; other wing keeps ONE white shuttlecock securely held near belly. Poses1..8: racket beside hip; draw racket slightly back; elbow leads racket forward; racket face passes before waist; gentle follow-through outward below chin; draw handle back; ease to start; exact first pose. Genuine connected wrist/elbow swing, no swapping grip, no flying shuttlecock. Small body turn at most3degrees, head quiet, eyes naturally attend racket, no deep bow.",
+      "itemId": "sunny-sports-duck-v1",
+      "baseFile": "assets/duck-base-alpha-v2.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220
+      ]
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "晴风挥拍",
+      "sport": "网球",
+      "colors": [
+        "珊瑚粉",
+        "薄荷绿",
+        "象牙白"
+      ],
+      "prop": "一支网球拍和一只网球",
+      "instrument": "网球",
+      "home": "握稳网球拍，连续轻颠同一只网球，视线自然跟随球的小幅升降。",
+      "identity": "TOP SECOND ORANGE TABBY CAT with forehead stripes and cream muzzle. Exact coral-pink short-sleeve tennis polo with mint collar, ivory pleated short skirt with coral trim, MINT visor exposing two ears, white-pink sneakers and white socks. EXACTLY ONE orange tail attached at VIEWER-RIGHT hip; no second orange curl behind opposite arm.",
+      "entry": "1 seated after catching SAME tennis ball in free paw while other paw grips SAME racket, ONE CLOSED blue book on lap;2 lower ball into LEFT stand shallow bowl;3 ball supported by bowl, release ball;4 guide racket handle toward hook on same stand;5 racket fully supported by hook;6 release racket and withdraw BOTH empty paws toward lap;7 touch the single closed blue book;8 open it. One ball and one racket throughout.",
+      "parking": "ONE mint tennis racket on a stable hook and ONE lime tennis ball in a shallow bowl on the same tiny wooden sports stand at VIEWER-LEFT",
+      "homeEn": "TENNIS gentle racket-bounce practice. Viewer-left paw grips ONE mint-green tennis racket handle, racket face nearly horizontal before waist. Other paw relaxed free for balance. Exactly ONE lime tennis ball:1 ball just touching strings;2 ball rises10cm;3 rises18cm;4 near highest point20cm BELOW face;5 descends14cm;6 descends6cm;7 touches strings as wrist absorbs;8 exact first pose. Real small controlled wrist bounce, ball stays above same racket face; airborne ball is intentional during rise/fall, no duplicated ball. Tail remains ONE, head quiet, pupils follow the ball slightly, no turning or winking.",
+      "itemId": "sunny-sports-cat-v1",
+      "baseFile": "assets/cat-base-alpha-v2.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220,
+        220
+      ]
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "篮下小将",
+      "sport": "篮球",
+      "colors": [
+        "亮钴蓝",
+        "橘黄",
+        "白色"
+      ],
+      "prop": "一只篮球",
+      "instrument": "篮球",
+      "home": "用同一只爪连续运同一只篮球，完成下压、落地反弹和重新控球。",
+      "identity": "TOP THIRD honey-brown round-eared TEDDY BEAR with cream muzzle. Exact bright cobalt-blue basketball jersey with orange/yellow neck trim and ivory side panels, orange-yellow basketball shorts with blue stripes, blue wristbands, orange-blue-white high-top rounded sneakers. No jersey numbers or logos.",
+      "entry": "1 seated securely holding ONE basketball with BOTH paws, ONE CLOSED blue book on lap;2 move ball toward LEFT low cradle;3 lower ball into cradle;4 ball bottom touches cradle;5 ball securely supported with paws still touching sides;6 release and withdraw both empty paws;7 touch the single blue closed book;8 open it. No ball floating or rolling away.",
+      "parking": "ONE orange basketball in a low secure round ball cradle at VIEWER-LEFT, no table or second ball",
+      "homeEn": "BASKETBALL stationary low dribble. Viewer-right paw controls ONE orange basketball; other paw relaxed bent beside torso. Poses1..8: ball at hip with controlling paw on top;2 paw pushes same ball downward;3 ball descends to knee while hand follows then releases;4 same ball reaches floor beside shoe, slight squash;5 same ball rebounds upward to knee;6 rises toward hip and palm meets top;7 palm regains control at hip;8 exact first. Only ONE ball, no passing through hands/body, no multiple basketballs or huge arms. Knees flex slightly, feet stay comfortably planted, head steady and eyes follow ball with a small downward glance.",
+      "itemId": "sunny-sports-bear-v1",
+      "baseFile": "assets/bear-base-complete-alpha-v3.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        190,
+        190,
+        190,
+        190,
+        190,
+        190,
+        190,
+        190
+      ]
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "跃动云朵",
+      "sport": "跳绳",
+      "colors": [
+        "浅紫罗兰",
+        "天蓝",
+        "奶油白"
+      ],
+      "prop": "一根两端连接手柄的跳绳",
+      "instrument": "跳绳",
+      "home": "双爪持续握住跳绳手柄，小幅转腕并配合轻轻跳起、落地。",
+      "identity": "TOP RIGHT IVORY WHITE RABBIT with TWO complete long pink-inner ears. Exact V1 lavender short zip-up track jacket with sky-blue side panels and cream piping, purple-blue athletic shorts, thin purple headband at ear bases, white-lavender sneakers. Keep original round head and short limbs.",
+      "entry": "1 seated holding both handles of ONE rope, rope lowered in front, ONE CLOSED blue book on lap;2 bring handles gently together;3 fold same rope into a small coil with both paws;4 lower coil and handles toward LEFT stand hook;5 coil supported by hook and handles resting together;6 release both handles and withdraw empty paws;7 touch single closed blue book;8 open it. The same rope stays parked and coiled after support.",
+      "parking": "ONE neatly coiled coral jump rope with exactly TWO matching handles on a hook of a tiny wooden stand at VIEWER-LEFT",
+      "homeEn": "JUMP ROPE gentle single-bounce cycle. EACH paw continuously grips one handle of the SAME ONE coral rope; both ends visibly join handles.1 rope in front near floor, both feet planted;2 rotate wrists, rope rises in front;3 rope arches above long ears with safe clearance, knees begin bending;4 rope passes behind body, small toe push-off;5 both shoes lift a little as SAME rope passes below them in front, knees gently bent;6 rope comes forward, animal descends;7 both shoes land softly and wrists return;8 exact first pose. Draw actual successive connected rope positions and knee/ankle poses. The rope never cuts through head, neck, arms or legs. No extra handles, detached rope fragments or huge jumps. Upright head and matching eyelids, no head tilting. Full rope and ears remain inside EVERY cell.",
+      "itemId": "sunny-sports-rabbit-v1",
+      "baseFile": "assets/rabbit-base-alpha-v2.png",
+      "studyFile": "assets/rabbit-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        170,
+        170,
+        170,
+        170,
+        170,
+        170,
+        170,
+        170
+      ],
+      "homeDy": [
+        0,
+        0,
+        -5,
+        -12,
+        -16,
+        -9,
+        -2,
+        0
+      ]
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "滑行橘风",
+      "sport": "滑板",
+      "colors": [
+        "橘红",
+        "青绿",
+        "浅靛蓝"
+      ],
+      "prop": "一块滑板，配小头盔和护具",
+      "instrument": "滑板",
+      "home": "一脚踩稳滑板，另一脚轻蹬地、回收，完成小幅滑板蹬行练习。",
+      "identity": "BOTTOM LEFT golden-brown floppy-eared DOG with cream muzzle, TWO long soft ears visible OUTSIDE the teal helmet. Exact V1 orange-red and teal color-block loose sports T-shirt, light-indigo cargo shorts, white-orange flat skate sneakers, teal elbow pads and knee pads, small teal skate helmet with natural chin strap. Preserve all protective gear in every pose.",
+      "entry": "1 seated with ONE board held gently beside body, ONE CLOSED blue book already on lap;2 guide board toward LEFT floor with both paws;3 wheels contact floor;4 guide same board against a tiny wheel stop;5 board securely supported wheels-down;6 release both paws and withdraw;7 touch single closed blue book;8 open it. Helmet and all pads remain worn.",
+      "parking": "ONE orange/teal skateboard with its FOUR wheels resting securely on floor at VIEWER-LEFT against a tiny wheel stop, no table or second skateboard",
+      "homeEn": "SKATEBOARD small controlled push practice, no trick. ONE orange/teal skateboard with two trucks and FOUR connected wheels stays below the dog near the same floor level. Viewer-left/front shoe stays on deck throughout.1 rear shoe rests on ground beside board;2 bend rear knee slightly;3 push rear shoe gently backward along ground while front shoe stays on board;4 rear leg extends a little behind;5 rear shoe lifts just above ground after push;6 draw rear shoe forward beside board;7 lower it to start;8 exact first. Both paws relaxed bent outward for balance, not holding another board. Tiny rolling travel only, fixed frontal/slight3quarter camera, helmet/ears/head quiet and natural shoulders. No airborne stunt, extra leg or flipped skateboard.",
+      "itemId": "sunny-sports-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250,
+        250
+      ]
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "彩带飞扬",
+      "sport": "艺术体操",
+      "colors": [
+        "蜜桃粉",
+        "杏橙",
+        "薄荷蓝"
+      ],
+      "prop": "一根连接完整彩带的体操棒",
+      "instrument": "艺术体操",
+      "home": "握住彩带棒小幅划弧，让同一条彩带顺着手腕动作形成连续波浪。",
+      "identity": "BOTTOM CENTER PINK PIG from the ORIGINAL V1 sports board: round face and snout, original two pig-ear silhouettes, slight original head angle, SMALL APRICOT bow at VIEWER-LEFT ear root. Use V1 ears and side bow EXACTLY, NOT the later front-facing centered-bow correction. Exact V1 peach-pink top, soft apricot A-line sports skirt, mint waist trim and side stripe, white-pink sneakers and white socks.",
+      "entry": "1 seated after slowing wand, SAME attached ribbon lowered, ONE CLOSED blue book already on lap;2 lower wand and ribbon toward LEFT shallow tray;3 ribbon settles into tray as one gentle coil;4 lay mint wand on same tray;5 tray fully supports wand and attached coiled ribbon;6 BOTH empty paws withdraw;7 touch single closed blue book;8 open it. NO extra closed book in hands, no new hair bow or altered V1 ears.",
+      "parking": "ONE mint ribbon wand with SAME attached peach/apricot ribbon coiled neatly inside a shallow tray on a tiny low wooden stand at VIEWER-LEFT",
+      "homeEn": "RHYTHMIC RIBBON practice. Viewer-left paw grips ONE short mint ribbon wand throughout. ONE continuous peach-pink/apricot ribbon is visibly ATTACHED to wand tip and trails on same LEFT side. Other paw relaxed at waist. Poses1..8: wand diagonal upward-left with ribbon in softS-wave;2 wrist traces small upward arc;3 wand moves gently outward;4 wrist guides wand down a little;5 continue small inward arc as same ribbon wave trails behind;6 wand rises toward starting arc;7 ease to start;8 exact first. Connected ribbon forms smooth successive S-waves from same tip, never teleports, tangles with neck or turns into separate ribbons. Head retains quiet original V1 angle, eyes attend ribbon a little without turning head. Whole ribbon stays within own cell and clear of face.",
+      "itemId": "sunny-sports-pig-v1",
+      "baseFile": "assets/pig-base-alpha-v2.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        240,
+        240,
+        240,
+        240,
+        240,
+        240,
+        240,
+        240
+      ]
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "青风接力",
+      "sport": "接力跑",
+      "colors": [
+        "鲜草绿",
+        "柠檬黄",
+        "奶油白"
+      ],
+      "prop": "一根橘黄色接力棒",
+      "instrument": "接力跑",
+      "home": "握稳接力棒，双臂与双腿交替配合，轻快地原地小步跑。",
+      "identity": "BOTTOM RIGHT PANDA with ivory-white face, TWO complete dark round ears, BLACK paws and TWO COMPLETE SOLID DARK BLACK-BROWN oval eye patches. Exact V1 bright grass-green zip sports shirt with ivory diagonal panel and thin yellow stripes, ivory athletic shorts, green-white running sneakers, cream thin headband exposing ears and both full patches. Patches enclose open pupils, closed eyelids and smile-eyes at ALL times; never shrink, pale or disappear.",
+      "entry": "1 seated holding ONE orange baton in original paw, ONE CLOSED blue book already on lap;2 guide baton toward LEFT stand cup;3 lower baton into cup;4 baton bottom contacts cup support;5 cup securely supports baton and paw still touches;6 release baton and withdraw both empty paws;7 touch the single closed blue book;8 open it. Both complete dark eye patches remain.",
+      "parking": "ONE orange relay baton upright in a stable small cup on a tiny low wooden stand at VIEWER-LEFT",
+      "homeEn": "RELAY RUN gentle jogging in place with ONE orange baton in VIEWER-LEFT black paw throughout, never changing hands. Poses1..8: left knee a little forward and right foot supports;2 left shoe rises a little with opposite free arm forward;3 left shoe lowers to ground;4 right knee comes gently forward with baton arm moving modestly;5 right shoe lifts a little;6 right shoe lowers;7 return to first stride;8 exact first pose. Connected short legs and elbows, small safe low-impact running stride, torso upright and head steady facing ahead. Baton stays below face and gripped securely. BOTH eyes OPEN together inside TWO FULL dark patches in ALL home poses. No wink or head shake, black ears and paws remain unchanged.",
+      "itemId": "sunny-sports-panda-v1",
+      "baseFile": "assets/panda-base-v1.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "ready": false,
+      "price": null,
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        170,
+        170,
+        170,
+        170,
+        170,
+        170,
+        170,
+        170
+      ],
+      "homeDy": [
+        0,
+        -3,
+        -1,
+        0,
+        -3,
+        -1,
+        0,
+        0
+      ]
+    }
+  ]
+}

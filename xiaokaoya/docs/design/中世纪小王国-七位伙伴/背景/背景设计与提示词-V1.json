@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "title": "晴光王国庭院",
+  "series": "中世纪小王国",
+  "effect": "kingdom",
+  "status": "published",
+  "published": true,
+  "price": 80,
+  "outfitPriceEach": 150,
+  "mode": "built-in imagegen",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-01c2c656-ac3f-4ce8-8cc3-585ed4a9973e.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\中世纪小王国-七位伙伴\\背景\\晴光王国庭院-背景V1.png",
+  "prompt": "Use case: illustration-story.\nAsset type: an opaque full-bleed wide landscape background for a cozy study app, theme \"中世纪小王国\", scene \"晴光王国庭院\".\nPrimary request: Paint an original beautiful luminous fairytale medieval castle courtyard, matching seven cute animal companions dressed in bright sapphire/cornflower blue, coral red, berry-purple, emerald/mint, lilac, ivory and butter-yellow costumes. A welcoming little kingdom in clear sunny spring light, elegant and cheerful.\nScene: a spacious pale CREAM STONE-PAVED COURTYARD covers the ENTIRE lowest35percent. Behind it, a charming original medieval CASTLE, cream limestone walls and3-4rounded turrets with SKY/CORNFLOWER BLUE conical roofs, tiny pale gold roof finials, soft arched windows and one inviting arched castle gateway at BACK RIGHT/middle-right. On the LEFT a low cream stone arcade with a few simple rounded arches frames soft distant green hills. A few carefully shaped small shrubs at far outer wall edges; a very restrained tiny pink rose accent near a distant wall, not a flower garden. Castle architecture, stone paving and open blue sky are main subjects. No pond or fountain intrudes into standing zone. Soft white clouds, calm and light left-center background for a quote overlay. Bright clean colors and luminous warm cream stone, no dirty parchment cast or dark brown/grey medieval gloom. Layered blue roofs and stone towers clearly readable in the MIDDLE horizontal band so wide hero-banner crops still show a castle.\nComposition: full landscape16:9 e.g.1536x864 or2048x1152, coherent eye-level perspective. Lowest35percent is continuous EMPTY DRY WARM CREAM STONE FLOOR, especially animal standing zone x70-90percent/y70-95percent; NO foreground furniture, plants, water, gates or railings there. Keep upper corners fairly uncluttered so small animated heraldic banner overlays can hang from top frame later. NO painted flags, banners, bunting or floating particles in base image, they are added separately. No decorative border or poster layout. No giant shadow across foreground. No heavy foliage obscuring towers.\nStyle: polished children's-book watercolor and delicate colored pencil, matching soft cute animal companion art; thin warm painted outlines, subtle handcrafted textures, clean airy whites, refined golden trim, soft rounded inviting architecture. Crisp enough to read castle forms, gentle atmospheric depth, bright natural daylight, soft shadows. Not photorealistic, not glossy3D, not neon, not washed-out monotone.\nConstraints: NO people, animals, silhouettes, faces or human hands. No specific existing movie/game castle; original friendly medieval kingdom. No characters, clothing board, text, shop signs, lettering, logos, watermark, UI. No modern buildings, Chinese garden pavilion, desert/oasis or large floral wallpaper. No gloomy stone dungeon, burnt brown stone or jagged fortress. Castle courtyard remains a practical empty companion stage.",
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userApproval": "直接上架商城吧，150一套，顺便做一个适配此套装的背景，80一个背景",
+  "userPreviewApproval": false,
+  "animation": {
+    "effects": [
+      "三面纹章旗轻轻摆动",
+      "六枚金色微光缓慢明灭"
+    ],
+    "backgroundMotionToggle": true,
+    "reducedMotion": true,
+    "hiddenWindowPause": true
+  },
+  "outfitSource": "../manifest.json",
+  "outfitSourceModified": false,
+  "sha256": "1e3e9a991c85567b8fa01c0afad139b535930aa3e57a64e05c11f8d015c418ea",
+  "width": 1672,
+  "height": 941,
+  "sourceManifestSha256": "ac42124e0290fcc32cbb784e600e09f6c2a6feac113fa327fabb6e1b0a115f13",
+  "agentVisualReviewPassed": true,
+  "installedVersion": "0.10.34.0",
+  "publicationApproval": "../商城上架确认-V1.json"
+}

@@ -1,0 +1,21 @@
+{
+  "sourceVersion": 1,
+  "seriesName": "奶油花园生日会",
+  "titles": {
+    "duck": "奶油烛光",
+    "cat": "莓语花笺",
+    "bear": "星冠小绅士",
+    "rabbit": "蓝纱星愿",
+    "dog": "庆生小礼宾",
+    "pig": "莓莓奶油花",
+    "panda": "星光小披肩"
+  },
+  "approvedAt": "2026-11-27T08:10:38.205Z",
+  "artApproved": true,
+  "price": 150,
+  "userInstruction": "预览确认，将这个生日派对主题套装取名并上架商城，价格为150一套",
+  "sourceManifestSha256": "668741496d5fc7a510a66f3d97fcb5a7feb51034f8d694be45475a4b25e51bf3",
+  "preserveApprovedTimings": true,
+  "preservePandaEyePatches": true,
+  "preserveStudyIntroduction": true
+}

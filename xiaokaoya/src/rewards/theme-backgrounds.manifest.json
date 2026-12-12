@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "key": "classical-europe",
+      "series": "古典欧洲",
+      "name": "蔷薇宫廷花园",
+      "itemId": "theme-bg-classical-europe-v1",
+      "effect": "petals",
+      "image": "rewards/backgrounds/v1/classical-europe.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "wedding-flower",
+      "series": "婚礼花童",
+      "name": "花语婚礼庭院",
+      "itemId": "theme-bg-wedding-flower-v1",
+      "effect": "petals",
+      "image": "rewards/backgrounds/v1/wedding-flower.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "fairytale",
+      "series": "童话奇遇",
+      "name": "童话花园",
+      "itemId": "fairy-garden-v1",
+      "effect": "fireflies",
+      "image": "rewards/backgrounds/v1/fairytale.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "modern-newyear",
+      "series": "新岁暖绒",
+      "name": "橘暖新年街",
+      "itemId": "theme-bg-modern-newyear-v1",
+      "effect": "lanterns",
+      "image": "rewards/backgrounds/v1/modern-newyear.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "christmas",
+      "series": "圣诞暖愿",
+      "name": "暖灯圣诞小镇",
+      "itemId": "theme-bg-christmas-v1",
+      "effect": "snow",
+      "image": "rewards/backgrounds/v1/christmas.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "dragonboat",
+      "series": "端午安康",
+      "name": "河畔龙舟",
+      "itemId": "dragon-river-v1",
+      "effect": "ripples",
+      "image": "rewards/backgrounds/v1/dragonboat.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "birthday-garden",
+      "series": "奶油花园生日会",
+      "name": "奶油生日花园",
+      "itemId": "theme-bg-birthday-garden-v1",
+      "effect": "balloons",
+      "image": "rewards/backgrounds/v1/birthday-garden.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "music",
+      "series": "森林小小乐团",
+      "name": "林间音乐台",
+      "itemId": "theme-bg-music-v1",
+      "effect": "notes",
+      "image": "rewards/backgrounds/v1/music.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "chef",
+      "series": "缤纷小厨房",
+      "name": "阳光料理小屋",
+      "itemId": "theme-bg-chef-v1",
+      "effect": "steam",
+      "image": "rewards/backgrounds/v1/chef.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "garden",
+      "series": "花间小园丁",
+      "name": "花蔬温室",
+      "itemId": "theme-bg-garden-v1",
+      "effect": "butterflies",
+      "image": "rewards/backgrounds/v1/garden.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "graduation",
+      "series": "星光毕业季",
+      "name": "星光毕业礼堂",
+      "itemId": "theme-bg-graduation-v1",
+      "effect": "confetti",
+      "image": "rewards/backgrounds/v1/graduation.png",
+      "existing": false,
+      "gate": "tax-all-passed"
+    },
+    {
+      "key": "cpa-honor",
+      "series": "星曜荣誉殿堂",
+      "name": "星曜荣誉花厅",
+      "itemId": "theme-bg-cpa-honor-v1",
+      "effect": "starlight",
+      "image": "rewards/backgrounds/v1/cpa-honor.png",
+      "existing": false,
+      "gate": "cpa-all-passed"
+    },
+    {
+      "key": "sunny-sports",
+      "series": "晴日运动会",
+      "name": "晴日校园操场",
+      "itemId": "theme-bg-sunny-sports-v1",
+      "effect": "pennants",
+      "image": "rewards/backgrounds/v1/sunny-sports.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "rainy-walk",
+      "series": "雨天散步日",
+      "name": "听雨绣球小径",
+      "itemId": "theme-bg-rainy-walk-v1",
+      "effect": "rain",
+      "image": "rewards/backgrounds/v1/rainy-walk.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "campus-friends",
+      "series": "校园好朋友",
+      "name": "铃响校园庭院",
+      "itemId": "theme-bg-campus-friends-v1",
+      "effect": "leaves",
+      "image": "rewards/backgrounds/v1/campus-friends.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "city-shopkeepers",
+      "series": "城市小店员",
+      "name": "彩虹街角小店",
+      "itemId": "theme-bg-city-shopkeepers-v1",
+      "effect": "bubbles",
+      "image": "rewards/backgrounds/v1/city-shopkeepers.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "weekend-picnic",
+      "series": "周末野餐团",
+      "name": "风吹野餐草坡",
+      "itemId": "theme-bg-weekend-picnic-v1",
+      "effect": "dandelions",
+      "image": "rewards/backgrounds/v1/weekend-picnic.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "halloween",
+      "series": "万圣奇妙夜",
+      "name": "南瓜灯奇妙庭院",
+      "itemId": "theme-bg-halloween-v1",
+      "effect": "lanterns",
+      "image": "rewards/backgrounds/v1/halloween.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "cozy-pajamas",
+      "series": "晚安软梦",
+      "name": "月光卧室",
+      "itemId": "moon-bedroom-v1",
+      "effect": "dreams",
+      "image": "rewards/tryon/moon-bedroom-tryon-v1.png",
+      "existing": true,
+      "gate": null
+    },
+    {
+      "key": "midautumn",
+      "series": "中秋赏月",
+      "name": "桂月流光庭院",
+      "itemId": "theme-bg-midautumn-v1",
+      "effect": "osmanthus",
+      "image": "rewards/backgrounds/v1/midautumn.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "vintage-detectives",
+      "series": "复古侦探社",
+      "name": "暖灯侦探事务所",
+      "itemId": "theme-bg-vintage-detectives-v1",
+      "effect": "detective",
+      "image": "rewards/backgrounds/v1/vintage-detectives.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "changan-garden",
+      "series": "长安游园会",
+      "name": "长安春游园",
+      "itemId": "theme-bg-changan-garden-v1",
+      "effect": "changan",
+      "image": "rewards/backgrounds/v1/changan-garden.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "dunhuang-flow",
+      "series": "敦煌流彩",
+      "name": "流彩月泉台",
+      "itemId": "theme-bg-dunhuang-flow-v1",
+      "effect": "dunhuang",
+      "image": "rewards/backgrounds/v1/dunhuang-flow.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "medieval-kingdom",
+      "series": "中世纪小王国",
+      "name": "晴光王国庭院",
+      "itemId": "theme-bg-medieval-kingdom-v1",
+      "effect": "kingdom",
+      "image": "rewards/backgrounds/v1/medieval-kingdom.png",
+      "existing": false,
+      "gate": null
+    },
+    {
+      "key": "jinxiu-ming",
+      "series": "锦绣明风",
+      "name": "晴锦书院",
+      "itemId": "theme-bg-jinxiu-ming-v1",
+      "effect": "ming",
+      "image": "rewards/backgrounds/v1/jinxiu-ming.png",
+      "existing": false,
+      "gate": null
+    }
+  ],
+  "seasons": [
+    {
+      "key": "spring",
+      "series": "春日",
+      "itemId": "free-bg:spring",
+      "existing": true,
+      "effect": "petals"
+    },
+    {
+      "key": "summer",
+      "series": "夏日",
+      "itemId": "free-bg:summer",
+      "existing": true,
+      "effect": "ripples"
+    },
+    {
+      "key": "autumn",
+      "series": "秋日",
+      "itemId": "free-bg:autumn",
+      "existing": true,
+      "effect": "leaves"
+    },
+    {
+      "key": "winter",
+      "series": "新岁汉服",
+      "itemId": "free-bg:winter",
+      "existing": true,
+      "effect": "snow"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "reviewer": "主代理",
+  "method": "检查生成图集、真实浏览器四态、学习12帧检查图和主页8帧检查图；自动检查记录真实播放帧序，未把帧序检查作为手部物理正确性的自动判断。",
+  "independentReview": false,
+  "checkedCharacters": 7,
+  "checkedStates": 28,
+  "pandaEyePatchesAllExpressions": true,
+  "homeUsesInstrumentPlaying": true,
+  "studyTurnsPageRightToLeft": true,
+  "repairs": [
+    {
+      "character": "bear",
+      "state": "study",
+      "file": "assets/bear-study-v2.png",
+      "fix": "入场放琴与阅读循环保持同一侧，修正原稿的乐器跳位。"
+    },
+    {
+      "character": "duck",
+      "state": "study",
+      "file": "assets/duck-study-v2.png",
+      "fix": "去除翻书时的单眼眨动，保留手与书页动作。"
+    },
+    {
+      "character": "cat",
+      "states": [
+        "rest",
+        "celebrate"
+      ],
+      "file": "assets/cat-rest-end-v2.png",
+      "fix": "去除坐姿左侧多出的尾巴，16个源姿势均保留右侧唯一一条尾巴。"
+    },
+    {
+      "character": "cat",
+      "state": "rest",
+      "fix": "固定同一完整闭眼、头部端正的姿势，取消换眼型和歪头；仅保留512舞台上不超过0.35像素的缓慢垂直呼吸。"
+    }
+  ],
+  "remainingBlockingIssues": [],
+  "catSingleTailSourcePosesReviewed": 16,
+  "otherStatesUnchanged": 26,
+  "catRestOtherStatesUnchanged": 27
+}

@@ -1,0 +1,99 @@
+{
+  "theme": "长安游园会",
+  "version": 1,
+  "status": "costume-concept-review",
+  "draft": true,
+  "published": false,
+  "artApproved": true,
+  "price": null,
+  "mode": "built-in imagegen",
+  "intent": "edit identity reference board; replace clothing and props",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-53bb5e62-bb61-4848-a70c-471c8d42d371.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\长安游园会-七位伙伴\\长安游园会-七位伙伴-服装设计V1.png",
+  "referenceImages": [
+    {
+      "path": "参考-现代新年.png",
+      "role": "七位伙伴模型、脸部、物种、身体比例与四上三下布局"
+    },
+    {
+      "path": "参考-复古侦探社.png",
+      "role": "水彩细描风格与服装细节参考，不沿用侦探服装道具"
+    }
+  ],
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "title": "锦鲤游灯",
+      "outfit": "朱砂红圆领袍，湖蓝滚边，青玉色腰带，奶油长裤、靛蓝布靴，深靛软脚幞头",
+      "props": "小巧锦鲤灯笼"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "title": "杏雨绮罗",
+      "outfit": "杏桃色小袖衫、桃粉高腰长裙，浅紫披帛、小珠花发饰，桃色绣鞋；一条橘色尾巴",
+      "props": "莲纹团扇"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "title": "青衫赏春",
+      "outfit": "青碧翻领窄袖长袍，橘金几何织纹边、赭色革带、杏色长裤、棕色软靴，米色软巾帽",
+      "props": "卷起的游园图"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "title": "海棠踏歌",
+      "outfit": "奶白小袖衫、珊瑚半臂、湖蓝高腰裙、鹅黄窄披帛、珊瑚绣鞋，耳根处小巧花饰",
+      "props": "小藤花篮"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "title": "纸鸢追风",
+      "outfit": "宝蓝翻领窄袖短袍、杏色长裤、橘金织纹边、焦糖革带、棕色软靴、朱红细额带",
+      "props": "小燕子纸鸢和木线轮"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "title": "榴花春宴",
+      "outfit": "奶白小袖衫、榴红半臂、薄荷绿与鹅黄间色长裙、淡金小花簪、青绿绣鞋",
+      "props": "小巧圆形朱红食盒"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "title": "竹泉点茶",
+      "outfit": "丁香紫圆领袍、浅青半臂、象牙色腰带与青玉坠、墨绿布靴；黑耳黑爪与完整黑眼圈",
+      "props": "小青瓷茶壶和小茶杯"
+    }
+  ],
+  "prompt": "Use case: precise-object-edit / identity-preserve\nAsset type: seven-character illustrated wardrobe concept board for a cozy animal study companion app.\nPrimary request: Transform the reference wardrobe board into a NEW Tang-dynasty-inspired spring garden outing collection titled \"长安游园会\". Replace every modern/winter/detective outfit, hat and prop. Preserve the seven established animal identities, cute proportions, facial structure and watercolor storybook quality. Give every companion a distinctive, individually designed costume and a clearly held outing prop. Lively elegant colors and beautiful clothing, not a matching uniform.\nInput images: Image 1 is the primary edit target and identity/4+3 layout reference (the modern New Year animal board). Image 2 is a supporting reference for delicate colored-pencil watercolor rendering and refined clothing detail ONLY; do not reuse its detective garments or props.\nComposition: exactly SEVEN separate full-body characters, FOUR evenly spaced in the top row (duck, cat, bear, rabbit), THREE evenly spaced in the lower row (dog, pig, panda). Entire hats, ears, hands, outfits, props and shoes visible, no cropping. All similar visual scale. Thin warm-brown painted outlines, soft fur, round expressive eyes, blush cheeks, plush rounded short bodies, short natural limbs, gentle grounded shadows. Cream paper background with generous quiet space, only a few tiny cloud/lantern corner ornaments. No detailed scene behind them.\nExact heading on a simple scroll at top: \"长安游园会\". Exact name plaques beneath the matching characters: \"小鸭阿鸭\", \"小猫奶糖\", \"小熊栗子\", \"小兔糯糯\", \"小狗布丁\", \"小猪桃桃\", \"熊猫竹竹\". No extra text.\nCharacter designs:\n1 TOP LEFT, DUCK BOY 阿鸭: same golden yellow duck, orange beak and feet. Vermilion-red Tang-style round-collar robe with azure edging, a pale jade-colored belt, cream trousers, deep blue cloth boots. Small soft indigo futou-style knotted cloth headwear, not a stiff wide winged official hat; keep the round duck head readable. Subtle gold cloud embroidery at the robe hem. One rounded paw clearly grips a SHORT wooden handle supporting a small ornamental koi-fish paper lantern at his side; other paw relaxed. No modern cap.\n2 TOP SECOND, ORANGE CAT GIRL 奶糖: same orange tabby kitten, cream muzzle, forehead stripes, exactly ONE orange tail visible to one side. Apricot-peach short-sleeved shan blouse, rosy-pink high-waisted long skirt with tiny refined floral-roundel embroidery and gold hem, a narrow translucent pale-lilac pibo draped gently over her forearms. Small pearl-and-blossom hair ornament between the natural cat ears, NO human hair or wig. Peach embroidered shoes visible. One paw holds the wooden handle of a delicate round silk fan with a small lotus design, the other lightly supports the fan near its lower rim. Comfortable elbows and wrists, fan beside the body so the costume is visible.\n3 TOP THIRD, BROWN BEAR BOY 栗子: same warm caramel teddy bear with round ears. Fresh jade-teal Tang/Silk Road-inspired narrow-sleeved lapel robe, warm orange-gold small geometric woven edging, russet leather belt, apricot trousers, soft brown boots. Modest cream cloth cap/headwrap, ears remain visible; not a winter knit hat. Both paws naturally support a single rolled garden-map scroll horizontally at waist height. Rounded friendly calm expression.\n4 TOP RIGHT, WHITE RABBIT GIRL 糯糯: same cream-white rabbit with long pink-lined upright ears. Ivory small-sleeved blouse, coral-red short banbi overlayer, flowing lake-blue high-waisted skirt, narrow golden-yellow pibo, coral embroidered shoes. Tiny understated blossom ornament at the base of one ear, no human hairstyle. One paw clearly wraps around the curved handle of a SMALL woven flower basket held beside her hip, containing only two or three spring blossoms; the other gently gathers the pibo. Both eyes consistently happy closed arcs, no wink. Let this outfit differ clearly in silhouette and colors from the cat's.\n5 LOWER LEFT, FLOPPY-EARED DOG BOY 布丁: same golden-tan puppy, two natural long floppy brown ears. Bright cobalt-blue knee-length narrow-sleeved lapel tunic with orange-gold woven geometric edging, cream trousers, caramel belt and brown cloth/leather boots, a slim vermilion cloth forehead band with short ties. Lively adventurous but balanced standing pose. One paw holds the bamboo spar of a small traditional swallow-shaped paper kite close beside him; the other holds its little wooden string reel. Short coherent visible kite string between reel and kite, no floating unheld objects, no string crossing a neighboring character. No aviator goggles, hoodie, Western jacket or sneakers.\n6 LOWER CENTER, PINK PIG GIRL 桃桃: same round pale pink piglet, pink snout, two coherent triangular pig ears of the same anatomy and size, naturally angled. Cream small-sleeved blouse with a pomegranate-red short banbi, a high-waisted softly pleated Tang-style alternating-color skirt of fresh mint green and golden butter-yellow panels. Delicate gold waist detail, tiny gilded blossom hairpin, jade-green embroidered shoes. Both paws clearly support a small round red lacquer picnic sweet-box at belly height, its neat lid tipped slightly open to show a few tiny pastries. One simple box, no extra arms. Natural relaxed shoulders and sweet bright expression.\n7 LOWER RIGHT, PANDA BOY 竹竹: same white panda with black round ears and black paws. TWO full dark black-brown eye patches must always remain visibly painted around the eyes, intact and symmetrical; small friendly open eyes inside both patches. Elegant lilac-purple round-collar robe, pale celadon short banbi overlayer, ivory woven belt, small green jade pendant and dark moss cloth boots. Small decorative woven cap optional only if it leaves both black ears visible. One black paw grips the handle of a small celadon teapot; the other clearly holds a matching small teacup at comfortable waist height. Teapot and cup both supported, no floating cup, no pouring water. Gentle natural smile.\nDesign constraints: recognizable Tang-inspired shan/skirt/pibo/round-collar/lapel/banbi silhouettes adapted to the same adorable animals. Visually individual costumes, distinct cuts and accessories, bright rich but tasteful palettes. Keep paws exposed at sleeve openings and logically connected to arms, exactly two arms per animal, natural comfortable hand/prop contact. Sleeves and pibo should be manageable for later reading animations, no oversized sleeves swallowing paws. Small animal feet in appropriate shoes, NOT bare duck feet. No copied modern garments, winter scarves, knitwear, fur trims, detective coats, denim, Western hats, Qing imperial hats/dragon robes/mandarin-square badges, no uniform seven identical robes, no all-brown muted palette, no human hair, no duplicate tails/ears/arms, no heavy black halo. Full polished illustrated board, landscape 1536x1024 or larger, not a UI screenshot.",
+  "futureMotionConstraints": [
+    "保留设计图中的服装、帽饰与手持道具身份",
+    "学习应先稳妥安置随身道具，再一手扶书、一手连贯翻书",
+    "手臂、手掌、道具接触与归位必须连续",
+    "学习、休息、结束避免不必要的转头或过度低头",
+    "奶糖只保留一条尾巴",
+    "竹竹在睁眼、眨眼、闭眼和笑眼时均保留完整黑眼圈",
+    "休息时双眼一致闭合，保持自然微表情"
+  ],
+  "visualReview": {
+    "reviewedBy": "当前主代理",
+    "independent": false,
+    "characters": 7,
+    "fullBodyAndShoesVisible": true,
+    "allSevenPropsPresent": true,
+    "catOneTail": true,
+    "pandaBothEyePatches": true,
+    "nameLabelsCorrect": true,
+    "modernClothingReplaced": true,
+    "brightIndividualColorSchemes": true
+  },
+  "approvedAt": "2026-12-10",
+  "userApproval": "没问题，根据图片的形象和服装为7位小伙伴设计主页，学习，休息，结束的动态动作",
+  "sha256": "234e3599d39736ec6853e4a3ccd1d86beb6c018f2829ef3d963d018021655039"
+}

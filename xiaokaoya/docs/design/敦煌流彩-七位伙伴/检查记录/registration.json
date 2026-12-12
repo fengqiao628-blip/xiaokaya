@@ -1,0 +1,7646 @@
+{
+  "duck/idle": {
+    "scale": 1.7647058823529411,
+    "anchorX": 267.47058823529414,
+    "anchorY": 422.8235294117647,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 39,
+          "top": 13,
+          "right": 218,
+          "bottom": 250,
+          "opaque": 25257,
+          "transparent": 38897
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            135,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 42,
+          "top": 13,
+          "right": 219,
+          "bottom": 250,
+          "opaque": 24379,
+          "transparent": 39198
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            391,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 10.380983772096867,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 42,
+          "top": 13,
+          "right": 219,
+          "bottom": 250,
+          "opaque": 24264,
+          "transparent": 39990
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            644,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 14.718921556144812,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 39,
+          "top": 13,
+          "right": 218,
+          "bottom": 250,
+          "opaque": 24143,
+          "transparent": 41827
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            898,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 14.416937402420126,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 40,
+          "top": 7,
+          "right": 218,
+          "bottom": 243,
+          "opaque": 24317,
+          "transparent": 38719
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            135,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 13.51201046051263,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 42,
+          "top": 8,
+          "right": 219,
+          "bottom": 244,
+          "opaque": 24052,
+          "transparent": 39070
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            391,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 13.006154741502556,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 43,
+          "top": 7,
+          "right": 220,
+          "bottom": 243,
+          "opaque": 24658,
+          "transparent": 38660
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            645,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 12.483223898797975,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 41,
+          "top": 8,
+          "right": 219,
+          "bottom": 244,
+          "opaque": 25295,
+          "transparent": 39690
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            899,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 15.645754214864226,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "duck/study": {
+    "scale": 1.596958174904943,
+    "anchorX": 299.91634980988596,
+    "anchorY": 422.89733840304183,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 26,
+          "top": 8,
+          "right": 252,
+          "bottom": 260,
+          "opaque": 30302,
+          "transparent": 41671
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            166,
+            230
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 21,
+          "top": 8,
+          "right": 247,
+          "bottom": 260,
+          "opaque": 30405,
+          "transparent": 40628
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            434,
+            230
+          ],
+          "offsetX": 0,
+          "rms": 13.25253307738995,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 20,
+          "top": 8,
+          "right": 246,
+          "bottom": 260,
+          "opaque": 30558,
+          "transparent": 40689
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            704,
+            230
+          ],
+          "offsetX": 0,
+          "rms": 14.721518690448223,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 22,
+          "top": 8,
+          "right": 245,
+          "bottom": 260,
+          "opaque": 30678,
+          "transparent": 51977
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            973,
+            230
+          ],
+          "offsetX": 0,
+          "rms": 14.199011642304491,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 24,
+          "top": 12,
+          "right": 250,
+          "bottom": 270,
+          "opaque": 32192,
+          "transparent": 42322
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            166,
+            511
+          ],
+          "offsetX": 0,
+          "rms": 35.23995033130958,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 20,
+          "top": 13,
+          "right": 245,
+          "bottom": 270,
+          "opaque": 32394,
+          "transparent": 40802
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            435,
+            511
+          ],
+          "offsetX": 0,
+          "rms": 14.885729034940706,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 20,
+          "top": 12,
+          "right": 247,
+          "bottom": 269,
+          "opaque": 32817,
+          "transparent": 40478
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            704,
+            511
+          ],
+          "offsetX": 0,
+          "rms": 13.30958244316556,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 21,
+          "top": 13,
+          "right": 247,
+          "bottom": 269,
+          "opaque": 32610,
+          "transparent": 52451
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            974,
+            511
+          ],
+          "offsetX": 0,
+          "rms": 15.381896458567168,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 23,
+          "top": 12,
+          "right": 249,
+          "bottom": 270,
+          "opaque": 32949,
+          "transparent": 40792
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            165,
+            794
+          ],
+          "offsetX": 0,
+          "rms": 15.101953636921863,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 20,
+          "top": 12,
+          "right": 246,
+          "bottom": 270,
+          "opaque": 32827,
+          "transparent": 40059
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            434,
+            794
+          ],
+          "offsetX": 0,
+          "rms": 13.769082677948113,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 21,
+          "top": 12,
+          "right": 246,
+          "bottom": 269,
+          "opaque": 32697,
+          "transparent": 39744
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            704,
+            794
+          ],
+          "offsetX": 0,
+          "rms": 14.586597462852302,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 22,
+          "top": 12,
+          "right": 248,
+          "bottom": 270,
+          "opaque": 33043,
+          "transparent": 51511
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            974,
+            794
+          ],
+          "offsetX": 0,
+          "rms": 14.071220597566292,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 23,
+          "top": 11,
+          "right": 249,
+          "bottom": 271,
+          "opaque": 33293,
+          "transparent": 40926
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            165,
+            1075
+          ],
+          "offsetX": 0,
+          "rms": 14.686082849814566,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 20,
+          "top": 11,
+          "right": 247,
+          "bottom": 271,
+          "opaque": 33116,
+          "transparent": 40258
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            435,
+            1074
+          ],
+          "offsetX": 0,
+          "rms": 15.981547854637848,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 21,
+          "top": 11,
+          "right": 247,
+          "bottom": 271,
+          "opaque": 32867,
+          "transparent": 40683
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            704,
+            1074
+          ],
+          "offsetX": 0,
+          "rms": 16.276798160175723,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 22,
+          "top": 11,
+          "right": 248,
+          "bottom": 271,
+          "opaque": 32999,
+          "transparent": 52537
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            974,
+            1074
+          ],
+          "offsetX": 0,
+          "rms": 15.508782535443533,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 23,
+          "top": 12,
+          "right": 249,
+          "bottom": 273,
+          "opaque": 32914,
+          "transparent": 42637
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            165,
+            1359
+          ],
+          "offsetX": 0,
+          "rms": 14.473947325753281,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 20,
+          "top": 11,
+          "right": 246,
+          "bottom": 272,
+          "opaque": 33060,
+          "transparent": 41169
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            435,
+            1359
+          ],
+          "offsetX": 0,
+          "rms": 13.438692326298275,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 21,
+          "top": 12,
+          "right": 247,
+          "bottom": 272,
+          "opaque": 33311,
+          "transparent": 40770
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            705,
+            1359
+          ],
+          "offsetX": 0,
+          "rms": 14.90010109380961,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 22,
+          "top": 12,
+          "right": 248,
+          "bottom": 272,
+          "opaque": 33366,
+          "transparent": 52771
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            975,
+            1359
+          ],
+          "offsetX": 0,
+          "rms": 15.007498102711489,
+          "half": [
+            20,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "duck/rest": {
+    "scale": 1.7543859649122806,
+    "anchorX": 320.9122807017544,
+    "anchorY": 423.1228070175439,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 24,
+          "top": 12,
+          "right": 226,
+          "bottom": 237,
+          "opaque": 26377,
+          "transparent": 35904
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            164,
+            724
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 25,
+          "top": 11,
+          "right": 227,
+          "bottom": 237,
+          "opaque": 26303,
+          "transparent": 35694
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            419,
+            724
+          ],
+          "offsetX": 0,
+          "rms": 13.505242718379877,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 25,
+          "top": 11,
+          "right": 228,
+          "bottom": 235,
+          "opaque": 26196,
+          "transparent": 35948
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            671,
+            721
+          ],
+          "offsetX": 0,
+          "rms": 15.634298869799013,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 25,
+          "top": 11,
+          "right": 228,
+          "bottom": 236,
+          "opaque": 26300,
+          "transparent": 37934
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            925,
+            721
+          ],
+          "offsetX": 0,
+          "rms": 16.364073092724556,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 24,
+          "top": 15,
+          "right": 225,
+          "bottom": 240,
+          "opaque": 26249,
+          "transparent": 36187
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            163,
+            979
+          ],
+          "offsetX": 0,
+          "rms": 16.56966746358847,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 25,
+          "top": 15,
+          "right": 227,
+          "bottom": 240,
+          "opaque": 26152,
+          "transparent": 36081
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            419,
+            979
+          ],
+          "offsetX": 0,
+          "rms": 15.470025700733032,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 26,
+          "top": 16,
+          "right": 228,
+          "bottom": 241,
+          "opaque": 26051,
+          "transparent": 37101
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            672,
+            978
+          ],
+          "offsetX": 0,
+          "rms": 17.2557444535854,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 25,
+          "top": 16,
+          "right": 227,
+          "bottom": 241,
+          "opaque": 26088,
+          "transparent": 38640
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            926,
+            979
+          ],
+          "offsetX": 0,
+          "rms": 18.554325321325102,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "duck/celebrate": {
+    "scale": 1.8103448275862069,
+    "anchorX": 309.4051724137931,
+    "anchorY": 421.5,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 24,
+          "top": 12,
+          "right": 225,
+          "bottom": 243,
+          "opaque": 26963,
+          "transparent": 36012
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            158,
+            1234
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 25,
+          "top": 12,
+          "right": 227,
+          "bottom": 243,
+          "opaque": 25998,
+          "transparent": 37133
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            413,
+            1234
+          ],
+          "offsetX": 0,
+          "rms": 11.423746101589975,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 27,
+          "top": 12,
+          "right": 228,
+          "bottom": 243,
+          "opaque": 25923,
+          "transparent": 37659
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            667,
+            1234
+          ],
+          "offsetX": 0,
+          "rms": 12.896619640609554,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 26,
+          "top": 12,
+          "right": 233,
+          "bottom": 242,
+          "opaque": 26999,
+          "transparent": 38163
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            921,
+            1234
+          ],
+          "offsetX": 0,
+          "rms": 12.978361944582131,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 24,
+          "top": 13,
+          "right": 226,
+          "bottom": 243,
+          "opaque": 25846,
+          "transparent": 39060
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            158,
+            1490
+          ],
+          "offsetX": 0,
+          "rms": 12.139577128250759,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 25,
+          "top": 14,
+          "right": 227,
+          "bottom": 242,
+          "opaque": 25866,
+          "transparent": 38537
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            413,
+            1490
+          ],
+          "offsetX": 0,
+          "rms": 13.484807696921958,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 25,
+          "top": 13,
+          "right": 230,
+          "bottom": 242,
+          "opaque": 26794,
+          "transparent": 37925
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            666,
+            1490
+          ],
+          "offsetX": 0,
+          "rms": 13.987954774755213,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 26,
+          "top": 13,
+          "right": 231,
+          "bottom": 242,
+          "opaque": 26786,
+          "transparent": 39798
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            921,
+            1490
+          ],
+          "offsetX": 0,
+          "rms": 12.618862018789072,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "cat/idle": {
+    "scale": 1.7796610169491525,
+    "anchorX": 266.6779661016949,
+    "anchorY": 422.3898305084746,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 23,
+          "top": 13,
+          "right": 225,
+          "bottom": 248,
+          "opaque": 30240,
+          "transparent": 35043
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            131,
+            220
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 23,
+          "top": 14,
+          "right": 224,
+          "bottom": 248,
+          "opaque": 30137,
+          "transparent": 34608
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            387,
+            220
+          ],
+          "offsetX": 0,
+          "rms": 9.83153728471651,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 24,
+          "top": 13,
+          "right": 225,
+          "bottom": 248,
+          "opaque": 30187,
+          "transparent": 35067
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            643,
+            220
+          ],
+          "offsetX": 0,
+          "rms": 9.579196676185882,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 23,
+          "top": 13,
+          "right": 225,
+          "bottom": 248,
+          "opaque": 30210,
+          "transparent": 34586
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            899,
+            220
+          ],
+          "offsetX": 0,
+          "rms": 9.912435434635773,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 23,
+          "top": 11,
+          "right": 225,
+          "bottom": 245,
+          "opaque": 30202,
+          "transparent": 34087
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            131,
+            476
+          ],
+          "offsetX": 0,
+          "rms": 13.04779635165128,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 23,
+          "top": 10,
+          "right": 224,
+          "bottom": 245,
+          "opaque": 30034,
+          "transparent": 33722
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            387,
+            476
+          ],
+          "offsetX": 0,
+          "rms": 11.936885696425854,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 24,
+          "top": 11,
+          "right": 225,
+          "bottom": 245,
+          "opaque": 30102,
+          "transparent": 33905
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            643,
+            476
+          ],
+          "offsetX": 0,
+          "rms": 13.01184654873222,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 23,
+          "top": 11,
+          "right": 225,
+          "bottom": 245,
+          "opaque": 30131,
+          "transparent": 33424
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            899,
+            476
+          ],
+          "offsetX": 0,
+          "rms": 13.929680598184756,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "cat/study": {
+    "scale": 1.6216216216216217,
+    "anchorX": 235.72972972972974,
+    "anchorY": 423.72972972972974,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 14,
+          "top": 15,
+          "right": 254,
+          "bottom": 269,
+          "opaque": 37415,
+          "transparent": 37687
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            121,
+            239
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 15,
+          "top": 11,
+          "right": 251,
+          "bottom": 269,
+          "opaque": 37820,
+          "transparent": 37290
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            397,
+            239
+          ],
+          "offsetX": 0,
+          "rms": 20.8800948571762,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 257,
+          "bottom": 269,
+          "opaque": 38685,
+          "transparent": 37664
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            673,
+            239
+          ],
+          "offsetX": 0,
+          "rms": 20.431164576925912,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 14,
+          "top": 12,
+          "right": 258,
+          "bottom": 268,
+          "opaque": 39305,
+          "transparent": 41652
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            950,
+            239
+          ],
+          "offsetX": 0,
+          "rms": 18.408094599420327,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 15,
+          "top": 12,
+          "right": 260,
+          "bottom": 269,
+          "opaque": 39462,
+          "transparent": 35919
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            127,
+            520
+          ],
+          "offsetX": 0,
+          "rms": 23.299899672535517,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 19,
+          "top": 14,
+          "right": 255,
+          "bottom": 268,
+          "opaque": 38337,
+          "transparent": 36533
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            399,
+            521
+          ],
+          "offsetX": 0,
+          "rms": 22.955930416959532,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 14,
+          "top": 13,
+          "right": 258,
+          "bottom": 268,
+          "opaque": 38872,
+          "transparent": 37044
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            676,
+            520
+          ],
+          "offsetX": 0,
+          "rms": 28.874916864751917,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 14,
+          "top": 14,
+          "right": 257,
+          "bottom": 268,
+          "opaque": 39004,
+          "transparent": 41687
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            952,
+            520
+          ],
+          "offsetX": 0,
+          "rms": 25.792922908030146,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 15,
+          "top": 13,
+          "right": 258,
+          "bottom": 264,
+          "opaque": 38977,
+          "transparent": 35611
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            126,
+            798
+          ],
+          "offsetX": 0,
+          "rms": 25.61367774329295,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 17,
+          "top": 13,
+          "right": 259,
+          "bottom": 264,
+          "opaque": 38644,
+          "transparent": 35609
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            400,
+            798
+          ],
+          "offsetX": 0,
+          "rms": 25.96687619894909,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 20,
+          "top": 13,
+          "right": 262,
+          "bottom": 264,
+          "opaque": 38795,
+          "transparent": 36831
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            677,
+            798
+          ],
+          "offsetX": 0,
+          "rms": 26.7249645158549,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 21,
+          "top": 13,
+          "right": 263,
+          "bottom": 264,
+          "opaque": 38961,
+          "transparent": 41183
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            953,
+            799
+          ],
+          "offsetX": 0,
+          "rms": 27.261787793730857,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 17,
+          "top": 14,
+          "right": 260,
+          "bottom": 265,
+          "opaque": 38907,
+          "transparent": 35838
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            127,
+            1077
+          ],
+          "offsetX": 0,
+          "rms": 23.487038710371195,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 17,
+          "top": 14,
+          "right": 259,
+          "bottom": 265,
+          "opaque": 38803,
+          "transparent": 35763
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            401,
+            1077
+          ],
+          "offsetX": 0,
+          "rms": 24.362729195386162,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 20,
+          "top": 15,
+          "right": 264,
+          "bottom": 264,
+          "opaque": 38742,
+          "transparent": 36771
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            678,
+            1077
+          ],
+          "offsetX": 0,
+          "rms": 24.199450935260682,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 16,
+          "top": 14,
+          "right": 262,
+          "bottom": 265,
+          "opaque": 38649,
+          "transparent": 41707
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            954,
+            1077
+          ],
+          "offsetX": 0,
+          "rms": 23.2089673009486,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 16,
+          "top": 15,
+          "right": 260,
+          "bottom": 266,
+          "opaque": 38602,
+          "transparent": 36268
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            128,
+            1358
+          ],
+          "offsetX": 0,
+          "rms": 26.627812967619747,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 20,
+          "top": 15,
+          "right": 258,
+          "bottom": 266,
+          "opaque": 38139,
+          "transparent": 36269
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            1358
+          ],
+          "offsetX": 0,
+          "rms": 26.251956575695218,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 17,
+          "top": 14,
+          "right": 260,
+          "bottom": 265,
+          "opaque": 38636,
+          "transparent": 36790
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            676,
+            1358
+          ],
+          "offsetX": 0,
+          "rms": 25.019210567972358,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 15,
+          "top": 15,
+          "right": 260,
+          "bottom": 266,
+          "opaque": 38923,
+          "transparent": 41583
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            954,
+            1358
+          ],
+          "offsetX": 0,
+          "rms": 28.792414765264112,
+          "half": [
+            21,
+            13
+          ]
+        }
+      }
+    ]
+  },
+  "cat/rest": {
+    "scale": 1.7094017094017093,
+    "anchorX": 230.35897435897436,
+    "anchorY": 424.42735042735046,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 18,
+          "top": 9,
+          "right": 238,
+          "bottom": 241,
+          "opaque": 31474,
+          "transparent": 32472
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            114,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 9,
+          "right": 237,
+          "bottom": 241,
+          "opaque": 31374,
+          "transparent": 32060
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            370,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 13.624679918218071,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 18,
+          "top": 9,
+          "right": 238,
+          "bottom": 242,
+          "opaque": 31441,
+          "transparent": 32788
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            626,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 10.377973888573385,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 18,
+          "top": 9,
+          "right": 238,
+          "bottom": 242,
+          "opaque": 31441,
+          "transparent": 32232
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            882,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 15.803250645638014,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31312,
+          "transparent": 33112
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            114,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 13.557337463281547,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 31265,
+          "transparent": 32669
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            370,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 14.630716735026052,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31276,
+          "transparent": 33207
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            626,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 15.23510255408205,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 31231,
+          "transparent": 32705
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            882,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 16.970183469910836,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "cat/celebrate": {
+    "scale": 1.8103448275862069,
+    "anchorX": 229.75,
+    "anchorY": 421.5,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31302,
+          "transparent": 33096
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            114,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 31210,
+          "transparent": 32751
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            370,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 11.330714907561942,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31251,
+          "transparent": 33180
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            626,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 12.583611032348097,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 31264,
+          "transparent": 32676
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            882,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 14.22456689584754,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31195,
+          "transparent": 33216
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            114,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 11.510877797871052,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 31188,
+          "transparent": 32735
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            370,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 12.468603310874094,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31193,
+          "transparent": 33223
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            626,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 12.439336084248984,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 31233,
+          "transparent": 32685
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            882,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 14.265843384749072,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "bear/idle": {
+    "scale": 1.7647058823529411,
+    "anchorX": 256.88235294117646,
+    "anchorY": 421.05882352941177,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 40,
+          "top": 14,
+          "right": 222,
+          "bottom": 247,
+          "opaque": 31237,
+          "transparent": 32796
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            132,
+            219
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 44,
+          "top": 13,
+          "right": 225,
+          "bottom": 247,
+          "opaque": 31155,
+          "transparent": 33868
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            388,
+            219
+          ],
+          "offsetX": 0,
+          "rms": 11.640624013402626,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 44,
+          "top": 11,
+          "right": 225,
+          "bottom": 247,
+          "opaque": 31193,
+          "transparent": 33890
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            644,
+            219
+          ],
+          "offsetX": 0,
+          "rms": 14.011588450952932,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 44,
+          "top": 11,
+          "right": 225,
+          "bottom": 247,
+          "opaque": 30995,
+          "transparent": 34871
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            900,
+            219
+          ],
+          "offsetX": 0,
+          "rms": 13.471359101046112,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 41,
+          "top": 10,
+          "right": 222,
+          "bottom": 246,
+          "opaque": 31021,
+          "transparent": 33201
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            132,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 14.64973985076082,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 45,
+          "top": 11,
+          "right": 225,
+          "bottom": 245,
+          "opaque": 31051,
+          "transparent": 33783
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            388,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 15.439696421203347,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 44,
+          "top": 11,
+          "right": 225,
+          "bottom": 245,
+          "opaque": 31120,
+          "transparent": 33454
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            645,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 17.577364777497785,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 44,
+          "top": 11,
+          "right": 225,
+          "bottom": 245,
+          "opaque": 31064,
+          "transparent": 34250
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            900,
+            474
+          ],
+          "offsetX": 0,
+          "rms": 16.239244035086763,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "bear/study": {
+    "scale": 1.6470588235294117,
+    "anchorX": 222.23529411764707,
+    "anchorY": 422.94117647058823,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 29,
+          "top": 18,
+          "right": 264,
+          "bottom": 267,
+          "opaque": 39288,
+          "transparent": 39487
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            128,
+            237
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 19,
+          "top": 15,
+          "right": 254,
+          "bottom": 267,
+          "opaque": 40502,
+          "transparent": 35426
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            400,
+            237
+          ],
+          "offsetX": 0,
+          "rms": 10.835551644308673,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 20,
+          "top": 15,
+          "right": 255,
+          "bottom": 267,
+          "opaque": 40882,
+          "transparent": 35648
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            673,
+            237
+          ],
+          "offsetX": 0,
+          "rms": 11.81614943745522,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 19,
+          "top": 13,
+          "right": 253,
+          "bottom": 267,
+          "opaque": 41323,
+          "transparent": 39393
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            946,
+            237
+          ],
+          "offsetX": 0,
+          "rms": 12.872225917470631,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 30,
+          "top": 15,
+          "right": 264,
+          "bottom": 263,
+          "opaque": 41351,
+          "transparent": 36667
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            128,
+            517
+          ],
+          "offsetX": 0,
+          "rms": 17.158700998687284,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 20,
+          "top": 16,
+          "right": 253,
+          "bottom": 262,
+          "opaque": 41307,
+          "transparent": 33628
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            400,
+            517
+          ],
+          "offsetX": 0,
+          "rms": 17.13092386642541,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 21,
+          "top": 17,
+          "right": 254,
+          "bottom": 262,
+          "opaque": 41215,
+          "transparent": 33867
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            673,
+            517
+          ],
+          "offsetX": 0,
+          "rms": 15.33503565422509,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 20,
+          "top": 17,
+          "right": 253,
+          "bottom": 262,
+          "opaque": 41146,
+          "transparent": 38444
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            947,
+            516
+          ],
+          "offsetX": 0,
+          "rms": 18.715039528189884,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 30,
+          "top": 17,
+          "right": 264,
+          "bottom": 263,
+          "opaque": 41348,
+          "transparent": 35822
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            128,
+            797
+          ],
+          "offsetX": 0,
+          "rms": 14.771809203148374,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 21,
+          "top": 17,
+          "right": 253,
+          "bottom": 262,
+          "opaque": 41080,
+          "transparent": 32964
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            401,
+            797
+          ],
+          "offsetX": 0,
+          "rms": 14.942474854809708,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 21,
+          "top": 18,
+          "right": 254,
+          "bottom": 263,
+          "opaque": 41131,
+          "transparent": 33794
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            673,
+            797
+          ],
+          "offsetX": 0,
+          "rms": 15.062016561456392,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 20,
+          "top": 18,
+          "right": 253,
+          "bottom": 262,
+          "opaque": 41125,
+          "transparent": 37679
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            947,
+            797
+          ],
+          "offsetX": 0,
+          "rms": 15.233957120439092,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 31,
+          "top": 16,
+          "right": 264,
+          "bottom": 263,
+          "opaque": 41522,
+          "transparent": 36518
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            128,
+            1075
+          ],
+          "offsetX": 0,
+          "rms": 14.263466399210111,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 21,
+          "top": 16,
+          "right": 253,
+          "bottom": 262,
+          "opaque": 41372,
+          "transparent": 33276
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            401,
+            1075
+          ],
+          "offsetX": 0,
+          "rms": 16.321024486033973,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 21,
+          "top": 16,
+          "right": 254,
+          "bottom": 262,
+          "opaque": 40879,
+          "transparent": 34304
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            674,
+            1075
+          ],
+          "offsetX": 0,
+          "rms": 15.827592952257547,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 20,
+          "top": 17,
+          "right": 253,
+          "bottom": 262,
+          "opaque": 40724,
+          "transparent": 38721
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            947,
+            1075
+          ],
+          "offsetX": 0,
+          "rms": 15.429552281634678,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 31,
+          "top": 17,
+          "right": 264,
+          "bottom": 263,
+          "opaque": 41363,
+          "transparent": 36158
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            127,
+            1357
+          ],
+          "offsetX": 0,
+          "rms": 15.27659750852457,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 21,
+          "top": 17,
+          "right": 253,
+          "bottom": 263,
+          "opaque": 41244,
+          "transparent": 33145
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            400,
+            1357
+          ],
+          "offsetX": 0,
+          "rms": 15.494377144580811,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 21,
+          "top": 18,
+          "right": 254,
+          "bottom": 263,
+          "opaque": 41320,
+          "transparent": 33650
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            673,
+            1357
+          ],
+          "offsetX": 0,
+          "rms": 15.346984178288395,
+          "half": [
+            21,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 20,
+          "top": 17,
+          "right": 253,
+          "bottom": 263,
+          "opaque": 41349,
+          "transparent": 37700
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            947,
+            1357
+          ],
+          "offsetX": 0,
+          "rms": 15.38190079597269,
+          "half": [
+            21,
+            13
+          ]
+        }
+      }
+    ]
+  },
+  "bear/rest": {
+    "scale": 1.7241379310344827,
+    "anchorX": 206.86206896551724,
+    "anchorY": 425.7241379310345,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 14,
+          "top": 12,
+          "right": 236,
+          "bottom": 240,
+          "opaque": 34082,
+          "transparent": 28536
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            97,
+            728
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 239,
+          "bottom": 240,
+          "opaque": 34269,
+          "transparent": 29379
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            353,
+            728
+          ],
+          "offsetX": 0,
+          "rms": 14.976022290323517,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 18,
+          "top": 11,
+          "right": 239,
+          "bottom": 241,
+          "opaque": 34570,
+          "transparent": 29576
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            609,
+            728
+          ],
+          "offsetX": 0,
+          "rms": 12.937758449512684,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 18,
+          "top": 11,
+          "right": 239,
+          "bottom": 241,
+          "opaque": 34552,
+          "transparent": 30440
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            865,
+            728
+          ],
+          "offsetX": 0,
+          "rms": 21.90730541945726,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 15,
+          "top": 12,
+          "right": 236,
+          "bottom": 243,
+          "opaque": 34510,
+          "transparent": 28925
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            97,
+            984
+          ],
+          "offsetX": 0,
+          "rms": 15.034145730237256,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 13,
+          "right": 239,
+          "bottom": 242,
+          "opaque": 34182,
+          "transparent": 29720
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            353,
+            984
+          ],
+          "offsetX": 0,
+          "rms": 15.848264314108098,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 17,
+          "top": 14,
+          "right": 239,
+          "bottom": 241,
+          "opaque": 33924,
+          "transparent": 29782
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            609,
+            984
+          ],
+          "offsetX": 0,
+          "rms": 14.438928313951843,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 18,
+          "top": 14,
+          "right": 239,
+          "bottom": 241,
+          "opaque": 33795,
+          "transparent": 30669
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            865,
+            984
+          ],
+          "offsetX": 0,
+          "rms": 18.141091162918364,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "bear/celebrate": {
+    "scale": 1.8025751072961373,
+    "anchorX": 207.3304721030043,
+    "anchorY": 421.725321888412,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 14,
+          "top": 11,
+          "right": 236,
+          "bottom": 243,
+          "opaque": 34836,
+          "transparent": 28594
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            98,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 34613,
+          "transparent": 29531
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            354,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 13.465445108123875,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 34400,
+          "transparent": 29783
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            610,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 13.339582210046158,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 34826,
+          "transparent": 30177
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            866,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 17.43623207393754,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 14,
+          "top": 12,
+          "right": 236,
+          "bottom": 243,
+          "opaque": 34521,
+          "transparent": 28885
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            98,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 15.705460112991874,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 34370,
+          "transparent": 29830
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            354,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 16.729430965764887,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 34781,
+          "transparent": 29452
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            610,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 13.957461627112204,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 34580,
+          "transparent": 30404
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            867,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 17.867389586146405,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "rabbit/idle": {
+    "scale": 1.6666666666666667,
+    "anchorX": 263.5,
+    "anchorY": 420.6666666666667,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 28,
+          "top": 10,
+          "right": 241,
+          "bottom": 259,
+          "opaque": 27334,
+          "transparent": 39850
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            140,
+            229
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 25,
+          "top": 10,
+          "right": 236,
+          "bottom": 259,
+          "opaque": 27163,
+          "transparent": 39086
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            396,
+            229
+          ],
+          "offsetX": 0,
+          "rms": 10.366052738056265,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 25,
+          "top": 10,
+          "right": 236,
+          "bottom": 259,
+          "opaque": 27266,
+          "transparent": 39122
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            652,
+            229
+          ],
+          "offsetX": 0,
+          "rms": 12.500624218260443,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 24,
+          "top": 10,
+          "right": 234,
+          "bottom": 259,
+          "opaque": 27290,
+          "transparent": 37490
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            908,
+            228
+          ],
+          "offsetX": 0,
+          "rms": 13.365707829343638,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 27,
+          "top": 6,
+          "right": 240,
+          "bottom": 255,
+          "opaque": 27264,
+          "transparent": 38086
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            139,
+            492
+          ],
+          "offsetX": 0,
+          "rms": 14.445910609691289,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 25,
+          "top": 6,
+          "right": 237,
+          "bottom": 255,
+          "opaque": 27153,
+          "transparent": 37115
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            395,
+            492
+          ],
+          "offsetX": 0,
+          "rms": 15.187045263204455,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 24,
+          "top": 6,
+          "right": 237,
+          "bottom": 255,
+          "opaque": 27062,
+          "transparent": 37555
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            652,
+            491
+          ],
+          "offsetX": 0,
+          "rms": 13.640315094441004,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 23,
+          "top": 5,
+          "right": 234,
+          "bottom": 255,
+          "opaque": 27193,
+          "transparent": 35887
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            908,
+            491
+          ],
+          "offsetX": 0,
+          "rms": 13.52566719199285,
+          "half": [
+            20,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "rabbit/study": {
+    "scale": 1.627906976744186,
+    "anchorX": 278.7906976744186,
+    "anchorY": 421.90697674418607,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 37,
+          "top": 6,
+          "right": 265,
+          "bottom": 262,
+          "opaque": 31029,
+          "transparent": 44208
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            168,
+            231
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 23,
+          "top": 6,
+          "right": 248,
+          "bottom": 262,
+          "opaque": 30982,
+          "transparent": 39558
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            437,
+            231
+          ],
+          "offsetX": 0,
+          "rms": 15.602143203522822,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 24,
+          "top": 7,
+          "right": 246,
+          "bottom": 262,
+          "opaque": 31152,
+          "transparent": 39511
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            706,
+            231
+          ],
+          "offsetX": 0,
+          "rms": 12.549544877196187,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 25,
+          "top": 6,
+          "right": 246,
+          "bottom": 262,
+          "opaque": 31304,
+          "transparent": 45295
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            976,
+            231
+          ],
+          "offsetX": 0,
+          "rms": 15.009551353492828,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 38,
+          "top": 12,
+          "right": 265,
+          "bottom": 269,
+          "opaque": 31521,
+          "transparent": 44693
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            165,
+            512
+          ],
+          "offsetX": 0,
+          "rms": 15.521598966805898,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 22,
+          "top": 12,
+          "right": 249,
+          "bottom": 267,
+          "opaque": 31401,
+          "transparent": 39630
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            437,
+            512
+          ],
+          "offsetX": 0,
+          "rms": 16.151073622297048,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 20,
+          "top": 12,
+          "right": 248,
+          "bottom": 268,
+          "opaque": 31531,
+          "transparent": 39283
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            707,
+            512
+          ],
+          "offsetX": 0,
+          "rms": 15.432467865161355,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 22,
+          "top": 11,
+          "right": 249,
+          "bottom": 268,
+          "opaque": 32127,
+          "transparent": 45595
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            976,
+            512
+          ],
+          "offsetX": 0,
+          "rms": 15.850942969456112,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 38,
+          "top": 13,
+          "right": 264,
+          "bottom": 266,
+          "opaque": 31954,
+          "transparent": 44191
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            164,
+            790
+          ],
+          "offsetX": 0,
+          "rms": 16.695385723889906,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 22,
+          "top": 14,
+          "right": 248,
+          "bottom": 265,
+          "opaque": 31721,
+          "transparent": 38838
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            437,
+            790
+          ],
+          "offsetX": 0,
+          "rms": 16.58675284992903,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 22,
+          "top": 14,
+          "right": 246,
+          "bottom": 265,
+          "opaque": 31525,
+          "transparent": 38757
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            706,
+            790
+          ],
+          "offsetX": 0,
+          "rms": 16.55711916043617,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 22,
+          "top": 13,
+          "right": 246,
+          "bottom": 265,
+          "opaque": 31675,
+          "transparent": 44946
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            976,
+            790
+          ],
+          "offsetX": 0,
+          "rms": 17.43021792880892,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 38,
+          "top": 12,
+          "right": 265,
+          "bottom": 263,
+          "opaque": 31655,
+          "transparent": 43948
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            165,
+            1066
+          ],
+          "offsetX": 0,
+          "rms": 17.6646995571143,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 23,
+          "top": 12,
+          "right": 250,
+          "bottom": 263,
+          "opaque": 31459,
+          "transparent": 38786
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            441,
+            1066
+          ],
+          "offsetX": 0,
+          "rms": 19.529497280693114,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 22,
+          "top": 12,
+          "right": 244,
+          "bottom": 263,
+          "opaque": 30927,
+          "transparent": 39506
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            706,
+            1066
+          ],
+          "offsetX": 0,
+          "rms": 18.36206344598309,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 22,
+          "top": 13,
+          "right": 248,
+          "bottom": 264,
+          "opaque": 31270,
+          "transparent": 46087
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            977,
+            1066
+          ],
+          "offsetX": 0,
+          "rms": 19.320328699609373,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 38,
+          "top": 14,
+          "right": 266,
+          "bottom": 266,
+          "opaque": 31434,
+          "transparent": 47830
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            165,
+            1348
+          ],
+          "offsetX": 0,
+          "rms": 17.52332733408977,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 23,
+          "top": 15,
+          "right": 250,
+          "bottom": 266,
+          "opaque": 31264,
+          "transparent": 42631
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            439,
+            1347
+          ],
+          "offsetX": 0,
+          "rms": 16.447169457224692,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 22,
+          "top": 14,
+          "right": 248,
+          "bottom": 266,
+          "opaque": 31432,
+          "transparent": 42411
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            706,
+            1347
+          ],
+          "offsetX": 0,
+          "rms": 16.510966202892934,
+          "half": [
+            22,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 22,
+          "top": 15,
+          "right": 250,
+          "bottom": 265,
+          "opaque": 31640,
+          "transparent": 48794
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            977,
+            1347
+          ],
+          "offsetX": 0,
+          "rms": 15.983471249116773,
+          "half": [
+            22,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "rabbit/rest": {
+    "scale": 1.6877637130801688,
+    "anchorX": 288.0675105485232,
+    "anchorY": 421.67932489451476,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 22,
+          "top": 3,
+          "right": 240,
+          "bottom": 237,
+          "opaque": 27659,
+          "transparent": 32811
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            152,
+            734
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 18,
+          "top": 3,
+          "right": 236,
+          "bottom": 237,
+          "opaque": 27806,
+          "transparent": 31942
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            408,
+            734
+          ],
+          "offsetX": 0,
+          "rms": 12.595456401433745,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 18,
+          "top": 4,
+          "right": 236,
+          "bottom": 237,
+          "opaque": 27843,
+          "transparent": 32138
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            664,
+            734
+          ],
+          "offsetX": 0,
+          "rms": 15.047430269250736,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 17,
+          "top": 4,
+          "right": 238,
+          "bottom": 237,
+          "opaque": 28176,
+          "transparent": 30220
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            920,
+            732
+          ],
+          "offsetX": 0,
+          "rms": 20.034108647820034,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 22,
+          "top": 5,
+          "right": 241,
+          "bottom": 239,
+          "opaque": 28022,
+          "transparent": 33406
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            152,
+            977
+          ],
+          "offsetX": 0,
+          "rms": 13.863742634445066,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 18,
+          "top": 5,
+          "right": 238,
+          "bottom": 239,
+          "opaque": 27769,
+          "transparent": 32759
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            408,
+            977
+          ],
+          "offsetX": 0,
+          "rms": 15.302008520957395,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 18,
+          "top": 6,
+          "right": 238,
+          "bottom": 238,
+          "opaque": 27486,
+          "transparent": 33124
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            664,
+            977
+          ],
+          "offsetX": 0,
+          "rms": 15.289447583481163,
+          "half": [
+            20,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 17,
+          "top": 6,
+          "right": 237,
+          "bottom": 238,
+          "opaque": 27438,
+          "transparent": 31609
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            920,
+            978
+          ],
+          "offsetX": 0,
+          "rms": 16.956088528405264,
+          "half": [
+            20,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "rabbit/celebrate": {
+    "scale": 1.75,
+    "anchorX": 277.875,
+    "anchorY": 421.5,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 22,
+          "top": 6,
+          "right": 240,
+          "bottom": 245,
+          "opaque": 28470,
+          "transparent": 35946
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            146,
+            1228
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 18,
+          "top": 6,
+          "right": 236,
+          "bottom": 244,
+          "opaque": 27829,
+          "transparent": 35004
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            1228
+          ],
+          "offsetX": 0,
+          "rms": 11.639216795813585,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 18,
+          "top": 7,
+          "right": 237,
+          "bottom": 244,
+          "opaque": 27687,
+          "transparent": 35715
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            658,
+            1228
+          ],
+          "offsetX": 0,
+          "rms": 14.346959263029666,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 17,
+          "top": 7,
+          "right": 236,
+          "bottom": 244,
+          "opaque": 28224,
+          "transparent": 33403
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            914,
+            1228
+          ],
+          "offsetX": 0,
+          "rms": 11.223928048258234,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 22,
+          "top": 11,
+          "right": 241,
+          "bottom": 246,
+          "opaque": 27674,
+          "transparent": 39226
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            146,
+            1486
+          ],
+          "offsetX": 0,
+          "rms": 14.532618376333732,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 18,
+          "top": 11,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 27528,
+          "transparent": 38551
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            1486
+          ],
+          "offsetX": 0,
+          "rms": 15.223738216361395,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 240,
+          "bottom": 246,
+          "opaque": 27939,
+          "transparent": 37943
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            658,
+            1486
+          ],
+          "offsetX": 0,
+          "rms": 15.290266631279202,
+          "half": [
+            20,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 237,
+          "bottom": 247,
+          "opaque": 28311,
+          "transparent": 36418
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            914,
+            1486
+          ],
+          "offsetX": 0,
+          "rms": 16.851942577800266,
+          "half": [
+            20,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "dog/idle": {
+    "scale": 1.7872340425531914,
+    "anchorX": 267.6170212765957,
+    "anchorY": 422.17021276595744,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 32,
+          "top": 8,
+          "right": 227,
+          "bottom": 242,
+          "opaque": 29264,
+          "transparent": 34075
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            136,
+            214
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 35,
+          "top": 8,
+          "right": 230,
+          "bottom": 242,
+          "opaque": 29175,
+          "transparent": 34885
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            392,
+            214
+          ],
+          "offsetX": 0,
+          "rms": 11.858540652857808,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 35,
+          "top": 9,
+          "right": 230,
+          "bottom": 242,
+          "opaque": 29308,
+          "transparent": 34763
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            649,
+            214
+          ],
+          "offsetX": 0,
+          "rms": 11.987683210165201,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 35,
+          "top": 8,
+          "right": 231,
+          "bottom": 242,
+          "opaque": 29374,
+          "transparent": 35464
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            905,
+            214
+          ],
+          "offsetX": 0,
+          "rms": 11.533761708025324,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 32,
+          "top": 11,
+          "right": 227,
+          "bottom": 244,
+          "opaque": 29182,
+          "transparent": 33919
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            136,
+            470
+          ],
+          "offsetX": 0,
+          "rms": 11.250542150919067,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 35,
+          "top": 12,
+          "right": 230,
+          "bottom": 244,
+          "opaque": 28946,
+          "transparent": 35137
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            392,
+            470
+          ],
+          "offsetX": 0,
+          "rms": 14.100421320222756,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 35,
+          "top": 12,
+          "right": 230,
+          "bottom": 244,
+          "opaque": 28945,
+          "transparent": 34910
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            649,
+            470
+          ],
+          "offsetX": 0,
+          "rms": 14.919336485347262,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 35,
+          "top": 12,
+          "right": 230,
+          "bottom": 244,
+          "opaque": 28908,
+          "transparent": 35676
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            905,
+            470
+          ],
+          "offsetX": 0,
+          "rms": 12.71083152218573,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "dog/study": {
+    "scale": 1.6470588235294117,
+    "anchorX": 304.5882352941176,
+    "anchorY": 422.94117647058823,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 21,
+          "top": 8,
+          "right": 256,
+          "bottom": 261,
+          "opaque": 37440,
+          "transparent": 36544
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            170,
+            231
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 18,
+          "top": 8,
+          "right": 253,
+          "bottom": 261,
+          "opaque": 38130,
+          "transparent": 35084
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            444,
+            232
+          ],
+          "offsetX": 0,
+          "rms": 14.97156905821685,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 247,
+          "bottom": 262,
+          "opaque": 38496,
+          "transparent": 34906
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            232
+          ],
+          "offsetX": 0,
+          "rms": 19.785490268791378,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 17,
+          "top": 10,
+          "right": 248,
+          "bottom": 261,
+          "opaque": 38121,
+          "transparent": 42105
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            991,
+            232
+          ],
+          "offsetX": 0,
+          "rms": 20.61293054158975,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 22,
+          "top": 13,
+          "right": 257,
+          "bottom": 263,
+          "opaque": 37988,
+          "transparent": 37586
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            171,
+            509
+          ],
+          "offsetX": 0,
+          "rms": 20.919415714458264,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 18,
+          "top": 13,
+          "right": 251,
+          "bottom": 264,
+          "opaque": 37674,
+          "transparent": 36947
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            444,
+            509
+          ],
+          "offsetX": 0,
+          "rms": 34.31923495053907,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 18,
+          "top": 13,
+          "right": 252,
+          "bottom": 264,
+          "opaque": 38340,
+          "transparent": 36053
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            509
+          ],
+          "offsetX": 0,
+          "rms": 15.783193527126702,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 18,
+          "top": 13,
+          "right": 252,
+          "bottom": 264,
+          "opaque": 38541,
+          "transparent": 43240
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            991,
+            509
+          ],
+          "offsetX": 0,
+          "rms": 20.34495281423387,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 22,
+          "top": 15,
+          "right": 260,
+          "bottom": 263,
+          "opaque": 38077,
+          "transparent": 36824
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            171,
+            788
+          ],
+          "offsetX": 0,
+          "rms": 19.49685177695467,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 18,
+          "top": 16,
+          "right": 255,
+          "bottom": 264,
+          "opaque": 37793,
+          "transparent": 36208
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            444,
+            788
+          ],
+          "offsetX": 0,
+          "rms": 21.753520323926132,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 18,
+          "top": 15,
+          "right": 255,
+          "bottom": 263,
+          "opaque": 38080,
+          "transparent": 35795
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            788
+          ],
+          "offsetX": 0,
+          "rms": 19.182955019029592,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 18,
+          "top": 15,
+          "right": 256,
+          "bottom": 262,
+          "opaque": 38213,
+          "transparent": 42155
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            992,
+            788
+          ],
+          "offsetX": 0,
+          "rms": 21.103872185847482,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 22,
+          "top": 14,
+          "right": 260,
+          "bottom": 258,
+          "opaque": 37680,
+          "transparent": 36409
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            170,
+            1060
+          ],
+          "offsetX": 0,
+          "rms": 20.320030344246724,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 19,
+          "top": 14,
+          "right": 256,
+          "bottom": 259,
+          "opaque": 37627,
+          "transparent": 35947
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            444,
+            1060
+          ],
+          "offsetX": 0,
+          "rms": 21.179706351200323,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 18,
+          "top": 13,
+          "right": 255,
+          "bottom": 259,
+          "opaque": 37533,
+          "transparent": 35802
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            1060
+          ],
+          "offsetX": 0,
+          "rms": 19.982770408062063,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 19,
+          "top": 14,
+          "right": 256,
+          "bottom": 259,
+          "opaque": 37677,
+          "transparent": 42538
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            992,
+            1060
+          ],
+          "offsetX": 0,
+          "rms": 18.48191347425351,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 22,
+          "top": 16,
+          "right": 258,
+          "bottom": 267,
+          "opaque": 38555,
+          "transparent": 41880
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            171,
+            1342
+          ],
+          "offsetX": 0,
+          "rms": 18.948374703794116,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 19,
+          "top": 15,
+          "right": 255,
+          "bottom": 266,
+          "opaque": 38242,
+          "transparent": 41118
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            444,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 19.66514670958409,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 18,
+          "top": 16,
+          "right": 255,
+          "bottom": 266,
+          "opaque": 38520,
+          "transparent": 40521
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 19.70653611321089,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 19,
+          "top": 17,
+          "right": 255,
+          "bottom": 266,
+          "opaque": 38276,
+          "transparent": 48219
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            992,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 20.385000729275927,
+          "half": [
+            21,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "dog/rest": {
+    "scale": 1.6597510373443984,
+    "anchorX": 291.6846473029046,
+    "anchorY": 424.20746887966806,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 14,
+          "top": 10,
+          "right": 234,
+          "bottom": 249,
+          "opaque": 32727,
+          "transparent": 31230
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            147,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 238,
+          "bottom": 248,
+          "opaque": 32768,
+          "transparent": 31795
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            403,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 10.71685133228677,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 17,
+          "top": 9,
+          "right": 238,
+          "bottom": 249,
+          "opaque": 32851,
+          "transparent": 31925
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            659,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 9.649699890780917,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 17,
+          "top": 9,
+          "right": 238,
+          "bottom": 249,
+          "opaque": 32793,
+          "transparent": 32765
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            915,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 12.737895874904408,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 14,
+          "top": 8,
+          "right": 235,
+          "bottom": 247,
+          "opaque": 32757,
+          "transparent": 30706
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            147,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 10.05943009146741,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32678,
+          "transparent": 31577
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            403,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 11.86824606259796,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32608,
+          "transparent": 31643
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            659,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 9.97849692347217,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 239,
+          "bottom": 247,
+          "opaque": 32565,
+          "transparent": 32443
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            915,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 10.314225163385975,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "dog/celebrate": {
+    "scale": 1.75,
+    "anchorX": 294.5,
+    "anchorY": 421.5,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 14,
+          "top": 8,
+          "right": 235,
+          "bottom": 247,
+          "opaque": 32678,
+          "transparent": 30782
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            147,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32346,
+          "transparent": 31890
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            403,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 8.718930445566746,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32169,
+          "transparent": 32105
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            659,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 8.877943331565032,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 17,
+          "top": 8,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32550,
+          "transparent": 32482
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            915,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 11.200047087269157,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 14,
+          "top": 9,
+          "right": 235,
+          "bottom": 247,
+          "opaque": 32303,
+          "transparent": 31869
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            147,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 9.751617598183836,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 9,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32104,
+          "transparent": 32920
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            403,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 12.099317208717288,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 17,
+          "top": 9,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32499,
+          "transparent": 32542
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            659,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 11.55745395742236,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 17,
+          "top": 9,
+          "right": 238,
+          "bottom": 247,
+          "opaque": 32481,
+          "transparent": 33329
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            915,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 12.695148603534854,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "pig/idle": {
+    "scale": 1.7073170731707317,
+    "anchorX": 269.6585365853659,
+    "anchorY": 422.780487804878,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 37,
+          "top": 6,
+          "right": 218,
+          "bottom": 251,
+          "opaque": 30766,
+          "transparent": 33466
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            136,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 41,
+          "top": 7,
+          "right": 221,
+          "bottom": 251,
+          "opaque": 30712,
+          "transparent": 34227
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            392,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 10.699753046563533,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 41,
+          "top": 7,
+          "right": 221,
+          "bottom": 251,
+          "opaque": 30730,
+          "transparent": 34243
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            648,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 10.807455625984383,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 42,
+          "top": 7,
+          "right": 221,
+          "bottom": 251,
+          "opaque": 30694,
+          "transparent": 34985
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            904,
+            222
+          ],
+          "offsetX": 0,
+          "rms": 13.399229976295256,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 38,
+          "top": 6,
+          "right": 218,
+          "bottom": 249,
+          "opaque": 30620,
+          "transparent": 32366
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            136,
+            478
+          ],
+          "offsetX": 0,
+          "rms": 11.17945223452037,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 41,
+          "top": 6,
+          "right": 221,
+          "bottom": 249,
+          "opaque": 30550,
+          "transparent": 32922
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            392,
+            478
+          ],
+          "offsetX": 0,
+          "rms": 13.231381994862883,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 41,
+          "top": 6,
+          "right": 221,
+          "bottom": 249,
+          "opaque": 30595,
+          "transparent": 32867
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            648,
+            478
+          ],
+          "offsetX": 0,
+          "rms": 11.981894939727683,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 42,
+          "top": 6,
+          "right": 221,
+          "bottom": 249,
+          "opaque": 30577,
+          "transparent": 33646
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            904,
+            478
+          ],
+          "offsetX": 0,
+          "rms": 13.415894171125833,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "pig/study": {
+    "scale": 1.5555555555555556,
+    "anchorX": 308.1111111111111,
+    "anchorY": 410.22222222222223,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 19,
+          "top": 7,
+          "right": 260,
+          "bottom": 266,
+          "opaque": 35969,
+          "transparent": 38165
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            174,
+            235
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 17,
+          "top": 6,
+          "right": 257,
+          "bottom": 265,
+          "opaque": 36123,
+          "transparent": 37388
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            449,
+            235
+          ],
+          "offsetX": 0,
+          "rms": 13.537335600918466,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 19,
+          "top": 7,
+          "right": 257,
+          "bottom": 265,
+          "opaque": 35992,
+          "transparent": 38299
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            725,
+            235
+          ],
+          "offsetX": 0,
+          "rms": 13.773182344653742,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 19,
+          "top": 9,
+          "right": 259,
+          "bottom": 265,
+          "opaque": 35684,
+          "transparent": 42785
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            1001,
+            235
+          ],
+          "offsetX": 0,
+          "rms": 16.61133509252209,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 19,
+          "top": 10,
+          "right": 259,
+          "bottom": 268,
+          "opaque": 36016,
+          "transparent": 38631
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            174,
+            514
+          ],
+          "offsetX": 0,
+          "rms": 18.49848676052514,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 17,
+          "top": 10,
+          "right": 257,
+          "bottom": 268,
+          "opaque": 35883,
+          "transparent": 38018
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            450,
+            514
+          ],
+          "offsetX": 0,
+          "rms": 17.015327372271948,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 19,
+          "top": 10,
+          "right": 257,
+          "bottom": 268,
+          "opaque": 36415,
+          "transparent": 37771
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            725,
+            513
+          ],
+          "offsetX": 0,
+          "rms": 28.51134615103327,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 19,
+          "top": 11,
+          "right": 259,
+          "bottom": 269,
+          "opaque": 36662,
+          "transparent": 42791
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            1002,
+            510
+          ],
+          "offsetX": 0,
+          "rms": 30.316002984251465,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 19,
+          "top": 10,
+          "right": 258,
+          "bottom": 267,
+          "opaque": 36520,
+          "transparent": 38224
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            174,
+            785
+          ],
+          "offsetX": 0,
+          "rms": 35.407587724277754,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 255,
+          "bottom": 267,
+          "opaque": 36167,
+          "transparent": 37624
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            450,
+            785
+          ],
+          "offsetX": 0,
+          "rms": 35.90795797387069,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 18,
+          "top": 10,
+          "right": 255,
+          "bottom": 267,
+          "opaque": 36322,
+          "transparent": 37898
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            725,
+            785
+          ],
+          "offsetX": 0,
+          "rms": 34.93075626841417,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 19,
+          "top": 10,
+          "right": 258,
+          "bottom": 267,
+          "opaque": 36736,
+          "transparent": 42098
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            1001,
+            784
+          ],
+          "offsetX": 0,
+          "rms": 36.419109398789665,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 19,
+          "top": 12,
+          "right": 259,
+          "bottom": 268,
+          "opaque": 36757,
+          "transparent": 38891
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            173,
+            1064
+          ],
+          "offsetX": 0,
+          "rms": 37.244309866375055,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 256,
+          "bottom": 268,
+          "opaque": 36262,
+          "transparent": 38172
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            450,
+            1065
+          ],
+          "offsetX": 0,
+          "rms": 37.49718654868739,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 19,
+          "top": 12,
+          "right": 257,
+          "bottom": 269,
+          "opaque": 35756,
+          "transparent": 39057
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            726,
+            1064
+          ],
+          "offsetX": 0,
+          "rms": 36.76356182506242,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 20,
+          "top": 12,
+          "right": 258,
+          "bottom": 268,
+          "opaque": 35907,
+          "transparent": 43798
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            1002,
+            1065
+          ],
+          "offsetX": 0,
+          "rms": 35.44162534699267,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 19,
+          "top": 11,
+          "right": 258,
+          "bottom": 268,
+          "opaque": 35704,
+          "transparent": 40699
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            173,
+            1346
+          ],
+          "offsetX": 0,
+          "rms": 37.03340502734506,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 256,
+          "bottom": 269,
+          "opaque": 35869,
+          "transparent": 40075
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            449,
+            1346
+          ],
+          "offsetX": 0,
+          "rms": 36.52664374820568,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 18,
+          "top": 12,
+          "right": 257,
+          "bottom": 269,
+          "opaque": 36239,
+          "transparent": 39943
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            725,
+            1348
+          ],
+          "offsetX": 0,
+          "rms": 37.11171450720653,
+          "half": [
+            21,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 20,
+          "top": 12,
+          "right": 258,
+          "bottom": 269,
+          "opaque": 36419,
+          "transparent": 44755
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            1002,
+            1346
+          ],
+          "offsetX": 0,
+          "rms": 36.39478764126176,
+          "half": [
+            21,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "pig/rest": {
+    "scale": 1.6129032258064515,
+    "anchorX": 305.19354838709677,
+    "anchorY": 422.38709677419354,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 10,
+          "top": 2,
+          "right": 239,
+          "bottom": 248,
+          "opaque": 31658,
+          "transparent": 31257
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            156,
+            729
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 13,
+          "top": 3,
+          "right": 242,
+          "bottom": 249,
+          "opaque": 31735,
+          "transparent": 32228
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            412,
+            729
+          ],
+          "offsetX": 0,
+          "rms": 18.947712639105895,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 13,
+          "top": 2,
+          "right": 242,
+          "bottom": 249,
+          "opaque": 31761,
+          "transparent": 32229
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            668,
+            728
+          ],
+          "offsetX": 0,
+          "rms": 16.173936909916577,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 13,
+          "top": 2,
+          "right": 243,
+          "bottom": 249,
+          "opaque": 31828,
+          "transparent": 32950
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            924,
+            728
+          ],
+          "offsetX": 0,
+          "rms": 18.834880693239487,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 10,
+          "top": 6,
+          "right": 239,
+          "bottom": 250,
+          "opaque": 31619,
+          "transparent": 31842
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            156,
+            985
+          ],
+          "offsetX": 0,
+          "rms": 12.454555533759885,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 13,
+          "top": 6,
+          "right": 242,
+          "bottom": 250,
+          "opaque": 31477,
+          "transparent": 32687
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            412,
+            986
+          ],
+          "offsetX": 0,
+          "rms": 15.63551924465103,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 13,
+          "top": 6,
+          "right": 242,
+          "bottom": 250,
+          "opaque": 31432,
+          "transparent": 32763
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            668,
+            986
+          ],
+          "offsetX": 0,
+          "rms": 16.650189195234045,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 13,
+          "top": 6,
+          "right": 243,
+          "bottom": 250,
+          "opaque": 31429,
+          "transparent": 33577
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            924,
+            986
+          ],
+          "offsetX": 0,
+          "rms": 20.53513402944335,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "pig/celebrate": {
+    "scale": 1.7073170731707317,
+    "anchorX": 304.6585365853658,
+    "anchorY": 422.780487804878,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 10,
+          "top": 5,
+          "right": 239,
+          "bottom": 250,
+          "opaque": 31985,
+          "transparent": 31475
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            154,
+            1242
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 13,
+          "top": 5,
+          "right": 242,
+          "bottom": 250,
+          "opaque": 31401,
+          "transparent": 33031
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            410,
+            1242
+          ],
+          "offsetX": 0,
+          "rms": 14.539960670641051,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 13,
+          "top": 6,
+          "right": 242,
+          "bottom": 250,
+          "opaque": 31121,
+          "transparent": 33136
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            666,
+            1242
+          ],
+          "offsetX": 0,
+          "rms": 15.06263911152726,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 13,
+          "top": 5,
+          "right": 243,
+          "bottom": 250,
+          "opaque": 31637,
+          "transparent": 33597
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            922,
+            1242
+          ],
+          "offsetX": 0,
+          "rms": 16.950816559840618,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 10,
+          "top": 6,
+          "right": 239,
+          "bottom": 250,
+          "opaque": 31238,
+          "transparent": 32965
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            154,
+            1498
+          ],
+          "offsetX": 0,
+          "rms": 16.49833688268956,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 13,
+          "top": 5,
+          "right": 242,
+          "bottom": 249,
+          "opaque": 31039,
+          "transparent": 33709
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            410,
+            1499
+          ],
+          "offsetX": 0,
+          "rms": 17.578754696675468,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 13,
+          "top": 6,
+          "right": 242,
+          "bottom": 250,
+          "opaque": 31452,
+          "transparent": 33584
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            666,
+            1498
+          ],
+          "offsetX": 0,
+          "rms": 19.33777000130342,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 13,
+          "top": 5,
+          "right": 243,
+          "bottom": 249,
+          "opaque": 31461,
+          "transparent": 34087
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            922,
+            1499
+          ],
+          "offsetX": 0,
+          "rms": 18.389474004109335,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "panda/idle": {
+    "scale": 1.7721518987341771,
+    "anchorX": 249.79746835443038,
+    "anchorY": 419.0632911392405,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 45,
+          "top": 12,
+          "right": 233,
+          "bottom": 246,
+          "opaque": 29493,
+          "transparent": 35163
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            136,
+            218
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 46,
+          "top": 11,
+          "right": 231,
+          "bottom": 244,
+          "opaque": 28975,
+          "transparent": 35095
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            393,
+            215
+          ],
+          "offsetX": 0,
+          "rms": 25.93401669765697,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 47,
+          "top": 10,
+          "right": 232,
+          "bottom": 244,
+          "opaque": 29094,
+          "transparent": 34978
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            649,
+            215
+          ],
+          "offsetX": 0,
+          "rms": 25.40594520171573,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 47,
+          "top": 10,
+          "right": 232,
+          "bottom": 244,
+          "opaque": 28932,
+          "transparent": 34956
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            905,
+            214
+          ],
+          "offsetX": 0,
+          "rms": 26.485305297680146,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 47,
+          "top": 10,
+          "right": 233,
+          "bottom": 244,
+          "opaque": 29072,
+          "transparent": 35314
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            136,
+            473
+          ],
+          "offsetX": 0,
+          "rms": 24.9211809203673,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 47,
+          "top": 12,
+          "right": 232,
+          "bottom": 245,
+          "opaque": 29098,
+          "transparent": 34907
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            392,
+            473
+          ],
+          "offsetX": 0,
+          "rms": 17.575320700256203,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 47,
+          "top": 12,
+          "right": 233,
+          "bottom": 245,
+          "opaque": 29085,
+          "transparent": 35014
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            649,
+            473
+          ],
+          "offsetX": 0,
+          "rms": 14.83555509724279,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 47,
+          "top": 12,
+          "right": 233,
+          "bottom": 245,
+          "opaque": 29110,
+          "transparent": 34375
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            905,
+            473
+          ],
+          "offsetX": 0,
+          "rms": 15.177664348504301,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  "panda/study": {
+    "scale": 1.6535433070866141,
+    "anchorX": 294.0314960629921,
+    "anchorY": 421.0866141732283,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 31,
+          "top": 14,
+          "right": 275,
+          "bottom": 266,
+          "opaque": 37431,
+          "transparent": 42004
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            179,
+            236
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 12,
+          "top": 15,
+          "right": 248,
+          "bottom": 266,
+          "opaque": 38220,
+          "transparent": 35933
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            446,
+            236
+          ],
+          "offsetX": 0,
+          "rms": 18.007842094618823,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 12,
+          "top": 16,
+          "right": 244,
+          "bottom": 266,
+          "opaque": 38135,
+          "transparent": 36072
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            717,
+            236
+          ],
+          "offsetX": 0,
+          "rms": 17.809296543870488,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 12,
+          "top": 17,
+          "right": 240,
+          "bottom": 266,
+          "opaque": 37715,
+          "transparent": 42959
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            987,
+            236
+          ],
+          "offsetX": 0,
+          "rms": 18.826245366419492,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 31,
+          "top": 15,
+          "right": 271,
+          "bottom": 262,
+          "opaque": 38817,
+          "transparent": 40365
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            178,
+            513
+          ],
+          "offsetX": 0,
+          "rms": 19.016160512199896,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 13,
+          "top": 15,
+          "right": 252,
+          "bottom": 261,
+          "opaque": 38590,
+          "transparent": 34925
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            449,
+            513
+          ],
+          "offsetX": 0,
+          "rms": 20.826142279458278,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 12,
+          "top": 15,
+          "right": 251,
+          "bottom": 261,
+          "opaque": 38574,
+          "transparent": 34882
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            512
+          ],
+          "offsetX": 0,
+          "rms": 21.291261228271654,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 12,
+          "top": 16,
+          "right": 258,
+          "bottom": 261,
+          "opaque": 39302,
+          "transparent": 40331
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            988,
+            512
+          ],
+          "offsetX": 0,
+          "rms": 19.836190935555408,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": {
+          "left": 31,
+          "top": 17,
+          "right": 273,
+          "bottom": 260,
+          "opaque": 38972,
+          "transparent": 39126
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            178,
+            789
+          ],
+          "offsetX": 0,
+          "rms": 18.92597934328271,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": {
+          "left": 13,
+          "top": 17,
+          "right": 253,
+          "bottom": 259,
+          "opaque": 38492,
+          "transparent": 34309
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            448,
+            789
+          ],
+          "offsetX": 0,
+          "rms": 19.23277685328703,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": {
+          "left": 12,
+          "top": 18,
+          "right": 254,
+          "bottom": 260,
+          "opaque": 38602,
+          "transparent": 34191
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            790
+          ],
+          "offsetX": 0,
+          "rms": 20.226850684081306,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": {
+          "left": 12,
+          "top": 17,
+          "right": 258,
+          "bottom": 261,
+          "opaque": 39188,
+          "transparent": 40175
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            988,
+            789
+          ],
+          "offsetX": 0,
+          "rms": 19.479346421393092,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": {
+          "left": 31,
+          "top": 16,
+          "right": 276,
+          "bottom": 259,
+          "opaque": 39271,
+          "transparent": 38922
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            178,
+            1065
+          ],
+          "offsetX": 0,
+          "rms": 17.036093953652813,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": {
+          "left": 13,
+          "top": 16,
+          "right": 257,
+          "bottom": 259,
+          "opaque": 38818,
+          "transparent": 34158
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            449,
+            1065
+          ],
+          "offsetX": 0,
+          "rms": 18.10594278382686,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": {
+          "left": 12,
+          "top": 16,
+          "right": 257,
+          "bottom": 259,
+          "opaque": 38495,
+          "transparent": 34534
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            1065
+          ],
+          "offsetX": 0,
+          "rms": 17.089087849955625,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": {
+          "left": 12,
+          "top": 17,
+          "right": 259,
+          "bottom": 259,
+          "opaque": 38849,
+          "transparent": 40472
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            988,
+            1065
+          ],
+          "offsetX": 0,
+          "rms": 19.19892068955728,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": {
+          "left": 31,
+          "top": 17,
+          "right": 275,
+          "bottom": 260,
+          "opaque": 38530,
+          "transparent": 43141
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            178,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 18.24262565794739,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": {
+          "left": 13,
+          "top": 17,
+          "right": 257,
+          "bottom": 260,
+          "opaque": 38408,
+          "transparent": 37750
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            449,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 18.47521829067575,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": {
+          "left": 13,
+          "top": 17,
+          "right": 258,
+          "bottom": 260,
+          "opaque": 38900,
+          "transparent": 37357
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            718,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 19.09008614507013,
+          "half": [
+            22,
+            13
+          ]
+        }
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": {
+          "left": 13,
+          "top": 18,
+          "right": 260,
+          "bottom": 260,
+          "opaque": 39000,
+          "transparent": 43931
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            988,
+            1343
+          ],
+          "offsetX": 0,
+          "rms": 18.725698249052535,
+          "half": [
+            22,
+            13
+          ]
+        }
+      }
+    ]
+  },
+  "panda/rest": {
+    "scale": 1.702127659574468,
+    "anchorX": 285.78723404255317,
+    "anchorY": 424.63829787234044,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 17,
+          "top": 11,
+          "right": 239,
+          "bottom": 242,
+          "opaque": 31383,
+          "transparent": 31598
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            146,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 15,
+          "top": 11,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 31593,
+          "transparent": 31719
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 14.197187465143053,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 16,
+          "top": 10,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 31530,
+          "transparent": 31495
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            658,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 16.489736012890866,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 16,
+          "top": 10,
+          "right": 238,
+          "bottom": 244,
+          "opaque": 31453,
+          "transparent": 31659
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            914,
+            727
+          ],
+          "offsetX": 0,
+          "rms": 17.35958037942262,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 16,
+          "top": 12,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 31406,
+          "transparent": 31521
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            146,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 17.104776379245074,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 15,
+          "top": 13,
+          "right": 239,
+          "bottom": 242,
+          "opaque": 31092,
+          "transparent": 31540
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 14.827579177694284,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 16,
+          "top": 14,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 31096,
+          "transparent": 31806
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            658,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 15.31017918724279,
+          "half": [
+            19,
+            11
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 16,
+          "top": 14,
+          "right": 239,
+          "bottom": 242,
+          "opaque": 31046,
+          "transparent": 31211
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            914,
+            983
+          ],
+          "offsetX": 0,
+          "rms": 17.245724190867907,
+          "half": [
+            19,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  "panda/celebrate": {
+    "scale": 1.794871794871795,
+    "anchorX": 287.4102564102564,
+    "anchorY": 421.94871794871796,
+    "faceRegistration": false,
+    "sourcePixelsModified": false,
+    "frames": [
+      {
+        "sourceFrame": 0,
+        "bounds": {
+          "left": 17,
+          "top": 12,
+          "right": 240,
+          "bottom": 245,
+          "opaque": 31897,
+          "transparent": 31829
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            146,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 0,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": {
+          "left": 15,
+          "top": 13,
+          "right": 237,
+          "bottom": 244,
+          "opaque": 31078,
+          "transparent": 32505
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 12.432378598589557,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": {
+          "left": 16,
+          "top": 13,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 30778,
+          "transparent": 32554
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            658,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 12.160023159354326,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": {
+          "left": 16,
+          "top": 12,
+          "right": 239,
+          "bottom": 244,
+          "opaque": 31447,
+          "transparent": 31669
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            914,
+            1239
+          ],
+          "offsetX": 0,
+          "rms": 17.102003932892977,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": {
+          "left": 17,
+          "top": 13,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 30920,
+          "transparent": 32637
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            146,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 11.888891229759603,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": {
+          "left": 15,
+          "top": 13,
+          "right": 237,
+          "bottom": 243,
+          "opaque": 30563,
+          "transparent": 32598
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            402,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 14.58220384335338,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": {
+          "left": 16,
+          "top": 12,
+          "right": 238,
+          "bottom": 243,
+          "opaque": 31261,
+          "transparent": 31651
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            658,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 13.182563588244529,
+          "half": [
+            19,
+            12
+          ]
+        }
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": {
+          "left": 16,
+          "top": 13,
+          "right": 239,
+          "bottom": 243,
+          "opaque": 31337,
+          "transparent": 31301
+        },
+        "landmark": {
+          "part": "下身衣料/椅座与足部；保留表情",
+          "point": [
+            915,
+            1495
+          ],
+          "offsetX": 0,
+          "rms": 14.881846494481863,
+          "half": [
+            19,
+            12
+          ]
+        }
+      }
+    ]
+  }
+}

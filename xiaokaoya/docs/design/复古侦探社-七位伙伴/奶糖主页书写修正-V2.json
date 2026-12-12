@@ -1,0 +1,44 @@
+{
+  "id": "cat",
+  "kind": "idle",
+  "target": "assets/cat-home-pencil-v2.png",
+  "reference": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\复古侦探社-七位伙伴\\assets\\cat-base-v1.png",
+  "prompt": "Use case: precise-object-edit / identity-preserve animation correction.\nCorrect ONLY the ORANGE CAT'S HOME WRITING ACTION from the top8 poses of the supplied atlas. The current pencil tip is visibly on the OUTSIDE BACK COVER of the upright notebook. This is the defect to fix.\n\nOUTPUT: ONE genuinely transparent RGBA sprite sheet, EXACTLY4 columns x2 rows =8 full-body HOME poses, landscape2:1. ONLY this same orange cat, no other animals, NO rest/sleep/clap poses. Follow current first8 poses for exact character identity, scale, clothing, warm children's-book watercolor, original plush face, short body, lavender scalloped double cape, cream/lilac checked dress, lace collar, plum neck ribbon, plum beret with large cream bow, cream socks, plum Mary Janes, orange forehead stripes and EXACTLY ONE orange tail on viewer-RIGHT. Do not redesign any costume/face/hat/tail. Only notebook orientation, pencil tip placement and the small connected writing-hand motion need correction.\n\nCRITICAL SPATIAL FIX:\nRotate the SAME small cream clue notebook DOWN into a NEARLY HORIZONTAL OPEN WRITING POSITION at upper waist, like a small open tray held comfortably, about20-30 degrees above horizontal. The two INNER IVORY PAPER PAGES must face UPWARD toward the cat and be clearly visible to the viewer as a shallow open-book plane. The outside cream cover/paw emblem is only a narrow underside rim; it MUST NOT be the surface being written on. Show the center spine crease and a few faint short gray note lines INSIDE the left paper page. SAME book angle and width throughout all8.\nViewer-RIGHT paw supports the underside/lower-right corner of the notebook throughout all8; visible arm attached to sleeve. Viewer-LEFT paw holds ONE short ochre-yellow pencil with coral/red end in a natural small writing grip ABOVE the inner LEFT page. Pencil graphite tip points DOWN and physically TOUCHES the visible TOP SURFACE OF THE INNER PAPER PAGE on a gray note line, well inside the page boundary. The shaft and writing paw are ABOVE the page plane, never behind the book cover. Make the graphite contact point unambiguous in every writing pose.\nNo pencil on the exterior paw-print cover, fore-edge, spine, underside, empty air, cat's clothes, or THROUGH a page. No pencil poking out from the back of the notebook. One pencil, one notebook, two attached paws, one tail.\n\nEIGHT CONSECUTIVE POSES, read left-to-right then next row:\n1: pencil tip resting on a faint line in the visible inner LEFT page, attentive eyes gently down toward the contact point, small soft smile.\n2: connected LEFT wrist makes a tiny2mm rightward writing stroke ON that inner page.\n3: continue another tiny2mm curved stroke on same page; RIGHT support paw and book stay steady.\n4: brief simultaneous BOTH-eye blink, pencil tip still resting ON the inner paper at same height.\n5: resume a tiny downward curved stroke inside same page, no book flipping.\n6: lift pencil tip only2mm straight above that same inner-page point for a thoughtful warm smile, NEVER behind the cover.\n7: lower graphite tip visibly BACK ONTO the inner page at start of the line.\n8: ease to frame1 writing pose and original gentle expression.\nKeep body/feet stable, no head rocking or ear flops. Natural matching eyelids and warm expressions. Both connected forearms/paws visible every pose including lift/lower. Entire hat/ears/shoes/tail/notebook fit each equally sized cell with generous transparent gutters.\nReal alpha0 background and gutters. No painted background, shadow, outline halo, text, labels, grids, extra props or animation symbols. Preserve opaque white paper/fur/lace; never erase the page.",
+  "columns": 4,
+  "rows": 2,
+  "path": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-0645d0d2-cbaa-4e05-9951-2388dbabe277.png",
+  "mode": "built-in imagegen",
+  "scope": "cat/idle only",
+  "unusedSourceFrames": [
+    6
+  ],
+  "frameSelection": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    0
+  ],
+  "reason": "修正铅笔写在书背面的问题；内页朝上可见，笔尖在内页写字，排除单眼眨眼姿势。",
+  "sourcePixelsModified": false,
+  "savedImage": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\复古侦探社-七位伙伴\\assets\\cat-home-pencil-v2.png",
+  "sha256": "8e581c46541fbaf5e1fbe201f84611bb325ce2de620a443dde085eeeb2a0e68e",
+  "width": 1774,
+  "height": 887,
+  "visualInspection": {
+    "reviewer": "主代理，非独立评审",
+    "pencilTouchesVisibleInnerPage": true,
+    "bookHeldInOpenWritingPlane": true,
+    "writeLiftAndLowerContinuous": true,
+    "oneTail": true,
+    "matchingEyesInPlayback": true,
+    "evidence": [
+      ".runtime/vintage-detectives-cat-pencil-v2/pencil-page-closeups.png",
+      ".runtime/vintage-detectives-cat-pencil-v2/cat-home-light.png",
+      ".runtime/vintage-detectives-cat-pencil-v2/cat-home-dark.png"
+    ]
+  }
+}

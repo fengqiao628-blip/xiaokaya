@@ -1,0 +1,16 @@
+{
+  "mode": "内置 imagegen",
+  "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-4d130ec9-6a0a-4169-821c-4a6577717757.png",
+  "target": "缤纷小厨房-七位伙伴-服装设计V1.png",
+  "sourcePixelsModified": false,
+  "previewOnly": true,
+  "review": {
+    "characters": 7,
+    "fullBody": true,
+    "culinaryPropsPresent": true,
+    "catSingleTail": true,
+    "pandaEyePatchesIntact": true,
+    "brighterClothingPalette": true
+  },
+  "promptFile": "设计说明与生成提示词-V1.json"
+}

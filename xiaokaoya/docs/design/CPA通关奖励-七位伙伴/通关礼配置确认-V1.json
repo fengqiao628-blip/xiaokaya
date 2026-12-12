@@ -1,0 +1,35 @@
+{
+  "seriesName": "星曜荣誉殿堂",
+  "artApproved": true,
+  "approvedAt": "2026-12-02",
+  "price": null,
+  "giftOnly": true,
+  "unlockGate": "cpa-all-passed",
+  "bundleSize": 7,
+  "requiredSubjectIds": [
+    "cpa-1",
+    "cpa-2",
+    "cpa-3",
+    "cpa-4",
+    "cpa-5",
+    "cpa-6",
+    "cpa-comprehensive"
+  ],
+  "crossYear": true,
+  "permanent": true,
+  "userRequest": "请给7套服装命名，并作为cpa考试的通过奖励上架小程序",
+  "sourceManifestSha256": "392af841446217cd13ba942a8c1db64e3908705bf1c87d0cd2b450219bd3926f",
+  "titles": {
+    "duck": "曙光领航",
+    "cat": "绯霞礼赞",
+    "bear": "琥珀功勋",
+    "rabbit": "紫晶星愿",
+    "dog": "青岚逐梦",
+    "pig": "蜜桃华章",
+    "panda": "翡翠桂冠"
+  },
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveStudyIntroduction": 8,
+  "preservePigEntrySelection": true
+}

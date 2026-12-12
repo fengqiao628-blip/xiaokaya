@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "seriesName": "校园好朋友",
+  "purpose": "七位伙伴日常校园主题服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "plannedPrice": 100,
+  "generatedWith": "built-in image_gen",
+  "referenceImage": "C:/Users/ADMIN/Desktop/服装素材/现代新年.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晨光领读",
+      "role": "早读小伙伴",
+      "outfit": "湖蓝V领针织背心、奶油白衬衫、小黄领结、海军蓝短裤、白蓝校园鞋",
+      "prop": "一本蓝色课本，配柠檬黄小书包"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "书香同桌",
+      "role": "图书角小伙伴",
+      "outfit": "珊瑚粉薄针织开衫、奶油白衬衫、薄荷小领结、蓝绿色百褶裙、莓粉玛丽珍鞋",
+      "prop": "一本薄荷绿精装书，配薄荷色书包"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "暖阳值日",
+      "role": "班级护绿小伙伴",
+      "outfit": "暖橘针织开衫、奶油白衬衫、靛蓝卷边背带裤、橘蓝圆头校园鞋",
+      "prop": "一盆小小的班级绿植，配深蓝小书包"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "薄荷课间",
+      "role": "课间补水小伙伴",
+      "outfit": "薄荷绿背带裙、奶油白短袖衬衫、淡紫小领结与短袜、白紫校园鞋",
+      "prop": "一只珊瑚盖小水壶，配淡紫书包"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "操场拍档",
+      "role": "课间球场小伙伴",
+      "outfit": "珊瑚红棒球校服外套、白色POLO衫、浅蓝灰短裤、白蓝橘运动鞋",
+      "prop": "一只橘色篮球，配宝蓝书包"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "彩绘同窗",
+      "role": "绘画小伙伴",
+      "outfit": "蜜桃粉短款校园西装、奶油白衬衫、薄荷领结、莓红与海军蓝格纹A字裙、白粉校园鞋",
+      "prop": "一本小画本和一支黄色粗蜡笔，配奶油粉小书包"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹影探知",
+      "role": "自然观察小伙伴",
+      "outfit": "鲜玉绿针织背心、浅黄细包边、奶油白衬衫、海军蓝卷边长裤、绿白校园鞋",
+      "prop": "一只小放大镜和一本观察手册，配棕色斜挎书包"
+    }
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: one polished seven-character CAMPUS FRIENDS costume concept board for the established cozy Chinese study companion app 小考鸭.\nImage1 is ONLY the reference for the SAME seven animal identities, plush rounded childlike proportions, fine warm-brown watercolor drawing and four-above-three-below arrangement. Replace ALL winter/New Year clothing and holiday props with NEW bright everyday school outfits and appropriate school belongings. Same yellow duck, orange tabby cat, cinnamon bear, ivory rabbit, golden floppy-eared dog, pink pig, black/ivory panda, exactly ONE of each, seven total.\n\nComposition: landscape3:2, ideally1536x1024 or larger. Four complete figures across upper row, three evenly centered below, same species order as reference. Large clear characters with generous separation; BOTH shoes, ears, backpacks, tails and all hand-held props completely inside canvas, nothing overlaps another character or nameplate. Warm creamy ivory watercolor paper with very faint notebook rules and a few small pencil/leaf accents ONLY at outer corners. Cheerful soft daylight, fresh and lively saturated-but-gentle colors, not gray/dingy or brown-dominated. Readable costume silhouettes with simple realistic knit, cotton, plaid and backpack materials. Warm hand-painted watercolor plush storybook rendering, no photorealism or plastic3D. Each character has a DIFFERENT recognizable student outfit and a simple campus role; coordinated as good friends, not identical uniforms.\n\nTOP ROW LEFT TO RIGHT:\n1. 小鸭阿鸭, yellow fluffy DUCK, original orange bill and round face. LEAD READING FRIEND: lake-blue V-neck KNITTED SWEATER VEST with fine lemon trim, ivory short-sleeve collared shirt, tiny yellow bow tie, NAVY shorts, TWO white/blue rounded campus shoes suited to duck feet. Lemon-yellow small SCHOOL BACKPACK worn normally with two straps. Both yellow wings naturally support ONE CLOSED BLUE textbook at lower belly, book below collar and not hiding entire outfit. Cozy upright stance, same short limbs and round head.\n2. 小猫奶糖, ORANGE TABBY CAT, forehead stripes, cream muzzle and pink nose, TWO full ears. LIBRARY FRIEND: CORAL-PINK lightweight button cardigan over ivory collared blouse, tiny mint neck bow, TEAL pleated school skirt, white ankle socks and BERRY-PINK Mary Jane shoes, mint-green small school backpack worn with straps. One paw supports bottom of ONE MINT hardback book against lower tummy, other paw touches book side, no floating books or human fingers. EXACTLY ONE orange tail visibly connected to ONE hip, gently curving on one side; no second tail behind other arm.\n3. 小熊栗子, cinnamon-brown round-eared BEAR with ivory muzzle. KIND CLASSROOM HELPER: warm TANGERINE knitted cardigan, ivory shirt, INDIGO short bib-overall trousers, ivory/blue/orange rounded campus shoes. Small navy school backpack worn on back, simple straps. Both rounded paws visibly support ONE small cream plant pot holding a compact leafy classroom green plant, kept at belly level BELOW face. Plant has a few fresh green leaves, no flowers or garden tools. Clear school cardigan/bib look, no gardener apron or chef hat.\n4. 小兔糯糯, ivory-white RABBIT with TWO complete long pink-inner ears. RECESS FRIEND: MINT GREEN pinafore school dress over an ivory puff-short-sleeve blouse, small lavender neck bow, white/lavender ankle socks and white/lavender campus shoes, small lavender school backpack worn naturally. NO hat hiding ears. One paw naturally grips side handle of ONE little ivory water bottle with coral cap at waist, other paw lightly rests on shoulder strap. Both eyes naturally OPEN together like friendly little brown dots with highlights, gentle closed-mouth smile, not sleepy eyes or a wink.\n\nBOTTOM ROW LEFT TO RIGHT:\n5. 小狗布丁, golden floppy-eared DOG, original cream muzzle and TWO long soft ears fully visible, no helmet or hat. PLAYGROUND FRIEND: CORAL RED varsity-style school jacket with navy/cream ribbed collar/cuffs, plain ivory polo, LIGHT BLUE-GRAY school shorts, white/blue/orange rounded sneakers, small ROYAL BLUE school backpack. One paw/forearm gently cradles ONE orange basketball against hip with real support; other paw holds backpack shoulder strap. Basketball below face and shoulders, not an oversized ball blocking outfit. Feet grounded, comfortable balanced stance, no athletic jump or twist.\n6. 小猪桃桃, round PINK PIG with original snout, TWO complete similar triangular pig ears, calm front-facing head. ART CLASS FRIEND: PEACH PINK cropped school blazer, ivory blouse, little MINT bow tie, BERRY RED/NAVY small-check A-line school skirt, white socks and white/pink campus shoes. Tiny mint hair bow sits on a narrow headband BETWEEN ear bases, both pig ears fully exposed and naturally coordinated, not one drooping huge ear. Small ivory-pink school backpack worn normally. One paw supports ONE little closed cream sketchbook at lower tummy, other paw holds ONE chunky yellow crayon resting next to book, both paws rounded and naturally attached. Cute practical student clothes, no artist apron, beret or costume hat.\n7. 熊猫竹竹, ivory/black PANDA with TWO full BLACK ROUND EARS, BLACK PAWS, and TWO COMPLETE DARK BLACK-BROWN OVAL EYE PATCHES enclosing BOTH open eyes. NATURE OBSERVATION FRIEND: fresh JADE GREEN knitted V-neck vest with thin lemon binding, ivory rolled-short-sleeve collared shirt, NAVY cuffed long school trousers and green/ivory rounded shoes. Small warm tan crossbody school SATCHEL with one continuous natural shoulder strap, resting at one hip. One black paw naturally holds ONE little magnifying glass by its short handle at belly height BELOW mouth, other black paw supports ONE slim closed green observation notebook. Magnifier never touches or covers face, doesn't distort eyes or add a third paw. Both eyes OPEN together inside FULL dark patches; patches, ears and black paws remain deep and clear. No eyeglasses hiding patches or one-eye wink.\n\nAll seven have relaxed age-appropriate student poses, upright mostly-front-facing heads, same chubby short-body proportions as reference. Natural little smiles and matching open eyes, no big head tilts or bows. Exactly TWO attached arms/wings/paws and TWO legs per animal; rounded paws rather than human fingers. Each hand-held object is visibly supported or gripped, straps connect logically, no extra books, floating props, extra hands, duplicate tail or missing foot. Keep outfits and accessories readable, all shoes fully visible, all props below faces. No graduation caps/gowns/medals/crowns, no raincoats/umbrellas/rain boots, no winter scarves/earmuffs, no chef aprons, no official school or brand logos, English or jersey numbers. No extra animals or classmate silhouettes.\n\nText: top centered small cream banner with warm-brown Chinese handwritten title EXACTLY “校园好朋友”. Each character has ONE small ivory rounded nameplate with thin warm-brown line below their feet. Upper names left-to-right EXACTLY “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”. Lower names left-to-right EXACTLY “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. Clear accurate Chinese. No outfit-title labels, prices, app buttons, slogans, watermark or other text."
+}

@@ -4,6 +4,7 @@ import { todayKey } from '../domain/dates'
 import { rewardItem } from './catalog'
 import { rewardStamp, type RewardMilestone } from './models'
 import { grant } from './service'
+import { isPersonalMemory } from './memory-kind'
 export const STAGES = {
   professional: 'CPA 专业阶段',
   comprehensive: 'CPA 综合阶段',
@@ -69,7 +70,7 @@ export async function putMilestone(
     })
 }
 export async function syncCoupons(d: StudyDatabase) {
-  const milestones = await d.rewardMilestones.toArray()
+  const milestones = (await d.rewardMilestones.toArray()).filter(m => !isPersonalMemory(m.id))
   for (const c of await d.rewardCoupons.toArray()) {
     if (c.status === 'redeemed' || c.matchKind === 'manual') continue
     const match = milestones.find(

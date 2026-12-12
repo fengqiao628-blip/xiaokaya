@@ -1,0 +1,25 @@
+{
+  "mode": "内置 image_gen",
+  "version": 4,
+  "series": "周末野餐团",
+  "file": "周末野餐团-七位伙伴-服装设计V4.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-f744643d-98b2-485f-97b7-49fe12e8e65f.png",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewedAt": "2026-12-04",
+  "userFeedback": "还是不好看呢，感觉女孩子也可以戴草帽的",
+  "reviewNotes": [
+    "重做奶糖、糯糯、桃桃的穿搭，分别为粉色格纹茶歇裙、蓝色水手领雏菊裙和黄色衬衫配绿色短背带裤",
+    "三位女生分别搭配平顶丝带草帽、柔软宽檐草帽和小花圆顶草帽，耳朵自然可见",
+    "保留其余四位伙伴的独立穿搭与七件野餐道具",
+    "双爪与前臂相连，握持道具自然，鞋子完整可见；奶糖单尾，桃桃双耳，竹竹双侧完整黑眼圈"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V4.json",
+  "sha256": "45675837684c1a5ca952bab7c1c7db94e8637a8bf15d9fbec8d706d17edde5f6",
+  "width": 1536,
+  "height": 1024
+}

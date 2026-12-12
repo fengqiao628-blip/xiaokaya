@@ -2,6 +2,9 @@ import { z } from 'zod'
 import { validDate } from '../domain/dates'
 import { rewardItem, ownsItem, itemPrice } from './catalog'
 import type { RewardPolicy } from './models'
+import { TAX_GRADUATION_ITEMS, graduationReceiptId } from './graduation'
+import { CPA_HONOR_ITEMS, cpaHonorReceiptId } from './cpa-honor'
+import { isPersonalMemory } from './memory-kind'
 const id = z.string().min(1).max(250),
   date = z.string().refine(validDate),
   at = z.iso.datetime({ offset: true })
@@ -127,12 +130,37 @@ export function validateRewards(data: Record<string, Record<string, unknown>[]>)
     }[]
   if (data.rewardPolicy.length !== 1) throw Error('奖励规则配置缺失或重复')
   if (ledger.reduce((n, x) => n + Number(x.amount), 0) < 0) throw Error('小鸭币余额不能为负')
+  const graduationOwned = owned.filter((o) => TAX_GRADUATION_ITEMS.includes(o.itemId))
+  if (graduationOwned.length !== 0 && graduationOwned.length !== TAX_GRADUATION_ITEMS.length)
+    throw Error('毕业通关礼必须完整包含七套学士服')
+  const cpaOwned = owned.filter((o) => CPA_HONOR_ITEMS.includes(o.itemId))
+  if (cpaOwned.length !== 0 && cpaOwned.length !== CPA_HONOR_ITEMS.length)
+    throw Error('CPA通关礼必须完整包含七套荣誉礼服')
   const ownedIds = new Set<string>()
   for (const o of owned) {
     const item = rewardItem(o.itemId)
     if (!item || !item.ready || item.free || ownedIds.has(o.itemId))
       throw Error('兑换所有权无效或重复')
     ownedIds.add(o.itemId)
+    if (
+      item.unlockGate === 'cpa-all-passed' &&
+      (o.origin !== 'gift' ||
+        o.sourceId !== cpaHonorReceiptId(o.itemId) ||
+        !data.rewardMilestones.some(
+          (m) =>
+            m.id === o.sourceId &&
+            m.kind === 'stage' &&
+            m.system === 'cpa' &&
+            m.pool === 'graduation' &&
+            m.claimedItemId === o.itemId,
+        ))
+    )
+      throw Error('CPA荣誉礼服须来自CPA全科通关礼')
+    if (
+      item.unlockGate === 'tax-all-passed' &&
+      (o.origin !== 'gift' || o.sourceId !== graduationReceiptId(o.itemId))
+    )
+      throw Error('毕业学士服须来自全科通关礼')
     if (
       o.origin === 'purchase' &&
       !ledger.some(
@@ -178,6 +206,11 @@ export function validateRewards(data: Record<string, Record<string, unknown>[]>)
     check(String(m.outfitId), String(m.companionId), m.backgroundId as string | null)
     if (!data.rewardMilestones.some((x) => x.id === m.sourceId)) throw Error('纪念卡来源缺失')
   }
+  for (const m of data.rewardMilestones)
+    if (isPersonalMemory(String(m.id)) && (m.kind !== 'sticker' || m.pool !== null || m.claimedItemId !== null))
+      throw Error('手动纪念不能作为奖励或通关资格')
+  if (data.rewardCoupons.some(c => typeof c.matchedId === 'string' && isPersonalMemory(c.matchedId)))
+    throw Error('手动纪念不能解锁现实奖励券')
   for (const m of data.rewardMilestones)
     if (m.claimedItemId && !owned.some((x) => x.itemId === m.claimedItemId))
       throw Error('领取记录缺少衣橱物品')

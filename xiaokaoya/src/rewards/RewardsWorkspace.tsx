@@ -13,6 +13,7 @@ import { Coupons } from './Coupons'
 import { Shop } from './Shop'
 import { useRewardArtResolver } from './RewardArt'
 import { useAppearance } from '../appearance/AppearanceProvider'
+import { ThemeBackground } from './ThemeBackground'
 type Tab = 'wallet' | 'shop' | 'wardrobe' | 'memories' | 'gifts' | 'coupons'
 export const useRewards = () =>
   useLiveQuery(
@@ -70,6 +71,7 @@ export function RewardScene({
           : undefined
       }
     >
+      {art?.image && <ThemeBackground item={art} still={still} />}
       <Companion id={pet} outfitId={outfitId} state={state} preview still={still} />
     </div>
   )
@@ -121,7 +123,7 @@ export function RewardsWorkspace(props: RewardProps) {
       ) : tab === 'memories' ? (
         <Memories {...props} result={result} />
       ) : tab === 'gifts' ? (
-        <Gifts {...props} result={result} />
+        <Gifts {...props} result={result} onWardrobe={() => setTab('wardrobe')} />
       ) : tab === 'coupons' ? (
         <Coupons {...props} result={result} />
       ) : (

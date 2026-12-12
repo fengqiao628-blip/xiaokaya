@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "series": "万圣奇妙夜",
+  "reference": "万圣节-七位伙伴-服装参考V1.png",
+  "sourceDesignVersion": 1,
+  "revision": "万圣节四态预览 V1",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "introFrames": 8,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "南瓜糖果夜",
+      "role": "南瓜糖果小伙伴",
+      "identity": "TOP LEFT fluffyYELLOW DUCK/orangebill. EXACTORANGE roundJACK-O-LANTERN PUMPKIN COSTUME withsimpleblacktriangleeyes/smilingpumpkinmouthonbelly, GREEN LEAF COLLAR, tiltedORANGEpumpkinBERET/shortbrownstem/greenleaf, TWOorangeWEBBEDFEET asreference(noaddedshoes). ONEsmallORANGEPUMPKIN candyPail withdarkBROWNarchedHANDLE andsamefewPURPLE/ORANGE wrappedcandiesINSIDE. Yellowwingsattachedvisible.",
+      "prop": "ONEsmallORANGEPUMPKINcandyPAIL withBROWNarchedhandle andPURPLE/ORANGEwrappedcandiesinside",
+      "home": "一翅提稳南瓜糖果篮，另一翅轻扶篮沿，微微转向查看糖果后摆正。",
+      "motion": "VIEWER-RIGHTwingKEEPSGRIPonPAILHANDLE atwaist ALL8; OTHERwingvisible.1 otherwingatbelly;2 otherwingapproachesbasketRIM;3 touchrim;4 gentlyturnsupportedpail5degreesTOWARDself;5 inspectsamecandiesinside;6 easepailfront;7 freewingVISIBLYwithdrawsfromrimtobelly;8EXACTfirst. Handlealwaysattached,no hand-switch/extractedcandy/duplicatepail. BothOPENeyes/slightdownwardpupilgazeatpail,headquiet/feetgrounded.",
+      "ms": 470,
+      "instrument": "南瓜糖果小伙伴",
+      "homeEn": "VIEWER-RIGHTwingKEEPSGRIPonPAILHANDLE atwaist ALL8; OTHERwingvisible.1 otherwingatbelly;2 otherwingapproachesbasketRIM;3 touchrim;4 gentlyturnsupportedpail5degreesTOWARDself;5 inspectsamecandiesinside;6 easepailfront;7 freewingVISIBLYwithdrawsfromrimtobelly;8EXACTfirst. Handlealwaysattached,no hand-switch/extractedcandy/duplicatepail. BothOPENeyes/slightdownwardpupilgazeatpail,headquiet/feetgrounded.",
+      "book": "ONE BLUE side-boundreadingtextbookwithCREAMpages",
+      "entry": "1 seatedBOTHpawsSECURELYholdSAME ONEsmallORANGEPUMPKINcandyPAIL withBROWNarchedhandle andPURPLE/ORANGEwrappedcandiesinside,ONECLOSEDBLUEbookaloneHORIZONTALonlap,SAMEEMPTYlefttablevisible;2 BOTHpawskeepgrip/moveSAMEproptotable;3 lowerbaseclosetotable;4 baseCONTACTStable;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbook. No hand-switch/teleport/duplicateprop/secondbook.",
+      "parking": "ONEsame ONEsmallORANGEPUMPKINcandyPAIL withBROWNarchedhandle andPURPLE/ORANGEwrappedcandiesinside standingSECURELYonONEtinyLOWwoodentableatVIEWER-LEFT,stationarybelowfaceALLstudy/rest/end",
+      "itemId": "halloween-duck-v1",
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "双爪拿稳原有道具",
+        "保持握持移近支撑处",
+        "慢慢放下道具",
+        "道具接触支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "一翅提稳南瓜糖果篮，另一翅轻扶篮沿，微微转向查看糖果后摆正。",
+        "study": "先安置好随身道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "星糖小女巫",
+      "role": "星星小女巫",
+      "identity": "TOPSECOND ORANGETABBYCAT/creammuzzle/foreheadstripes,TWOears,EXACTLYONEorangetailviewer-right. EXACTdeepPURPLE WITCHDRESS withivoryruffledcollar/cuffs/hem,lavenderCHESTBOW,ochreWAISTBELT/GOLDcrescentBUCKLE/goldstarpendant, PURPLEbentPOINTEDWITCHHAT withochreband/GOLDSTAR,catEARSvisible. TWOsmallcreampaws/feet asreference. ONEbrownWAND withGOLDSTARtop.",
+      "prop": "ONEsameBROWNshortWAND withattachedGOLDSTARtop",
+      "home": "握稳星星魔杖，用手腕轻轻画一道小弧，再沿原路收回。",
+      "motion": "VIEWER-RIGHTpawKEEPSGRIPonONEwandHANDLE ALL8;OTHERpawrestsvisibleatwaist. WandstarALWAYSattachedandBELOWeyes/notcoverface.1 starbesidechest;2 wristtilt4degreesoutward;3 tilt8;4 tilt12;5 ease8;6 ease4;7 neutral;8EXACTfirst. Connectedforearm/wristmovewithwand,smallarcONLY,noheadshake,nofloatingstars/particles/newobjects. BOTHOPENeyesnaturaltogether,pupilsglanceatwandtipwithoutheadturn.",
+      "parking": "ONEsamewandUPRIGHT inONEsmallWIDE-SLOTTEDWOODENholderonONEtinyLOWwoodentableatVIEWER-LEFT;wandhandlefirmlyheld,starbelowfaceALLstudy/rest/end",
+      "entry": "1 seatedoriginalRIGHTpawgripswandhandle,LEFTpawsteadieslowerwand,ONECLOSEDBLUEbookaloneonlap;SAMEEMPTYslottedholder/LEFTtablevisible;2 BOTHpaws guidewandtowardslot;3 lowerhandleintoslot;4 seatwandhandlefully;5 holderSUPPORTSwandwithbothpawsstilltouching;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 touchSAMEONEbluebook;8 openSAMEbook. Noswitchinghands/duplicatewand/floatingstar/secondbook.",
+      "ms": 440,
+      "instrument": "星星小女巫",
+      "homeEn": "VIEWER-RIGHTpawKEEPSGRIPonONEwandHANDLE ALL8;OTHERpawrestsvisibleatwaist. WandstarALWAYSattachedandBELOWeyes/notcoverface.1 starbesidechest;2 wristtilt4degreesoutward;3 tilt8;4 tilt12;5 ease8;6 ease4;7 neutral;8EXACTfirst. Connectedforearm/wristmovewithwand,smallarcONLY,noheadshake,nofloatingstars/particles/newobjects. BOTHOPENeyesnaturaltogether,pupilsglanceatwandtipwithoutheadturn.",
+      "book": "ONE BLUE side-boundreadingtextbookwithCREAMpages",
+      "itemId": "halloween-cat-v1",
+      "baseFile": "assets/cat-base-v1.png",
+      "studyFile": "assets/cat-study-v2.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        440,
+        440,
+        440,
+        440,
+        440,
+        440,
+        440,
+        440
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "双爪拿稳原有道具",
+        "保持握持移近支撑处",
+        "慢慢放下道具",
+        "道具接触支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "握稳星星魔杖，用手腕轻轻画一道小弧，再沿原路收回。",
+        "study": "先安置好随身道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "伯爵糖果罐",
+      "role": "糖果小伯爵",
+      "identity": "TOPTHIRD cinnamonBEAR/roundears/creammuzzle. EXACTBLACK/burgundyVAMPIRECAPEwithREDlining/HIGHcollarandredBOWTIE,IVORYpuffsleeveSHIRT,BLACKwaistcoat/GOLDbuttons/binding,DARKBROWNshorttrousers/IVORYcuffs,BROWNroundedshoes,bothBEARearsvisible. ONEclearCANDYJAR withochreCORKLIDandredRIBBONBOW,containingPURPLE/ORANGEwrappedcandies.",
+      "prop": "ONEsameCLOSEDclearCANDYJAR withCORKlid/REDbow andPURPLE/ORANGEwrappedcandiesinside",
+      "home": "双爪托稳糖果罐，小幅转动展示彩色糖果，再慢慢摆正。",
+      "motion": "BOTHbrownpawsSECURELYholdsameCLOSEDjaratbellyALL8.1 neutral;2 rotatejar2degrees;3 rotate4;4 rotate6withuprightjar;5 pause;6 easeback4;7 easeback2;8EXACTfirst. CorkandbowSTAYattached,contentsINSIDE, no removing/eatingcandy, noairbornejar. Bothforearmsvisiblethroughcapeopening. EyesBOTHOPEN,pupilslookslightlyatjar,quiethead.",
+      "ms": 480,
+      "instrument": "糖果小伯爵",
+      "homeEn": "BOTHbrownpawsSECURELYholdsameCLOSEDjaratbellyALL8.1 neutral;2 rotatejar2degrees;3 rotate4;4 rotate6withuprightjar;5 pause;6 easeback4;7 easeback2;8EXACTfirst. CorkandbowSTAYattached,contentsINSIDE, no removing/eatingcandy, noairbornejar. Bothforearmsvisiblethroughcapeopening. EyesBOTHOPEN,pupilslookslightlyatjar,quiethead.",
+      "book": "ONE BLUE side-boundreadingtextbookwithCREAMpages",
+      "entry": "1 seatedBOTHpawsSECURELYholdSAME ONEsameCLOSEDclearCANDYJAR withCORKlid/REDbow andPURPLE/ORANGEwrappedcandiesinside,ONECLOSEDBLUEbookaloneHORIZONTALonlap,SAMEEMPTYlefttablevisible;2 BOTHpawskeepgrip/moveSAMEproptotable;3 lowerbaseclosetotable;4 baseCONTACTStable;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbook. No hand-switch/teleport/duplicateprop/secondbook.",
+      "parking": "ONEsame ONEsameCLOSEDclearCANDYJAR withCORKlid/REDbow andPURPLE/ORANGEwrappedcandiesinside standingSECURELYonONEtinyLOWwoodentableatVIEWER-LEFT,stationarybelowfaceALLstudy/rest/end",
+      "itemId": "halloween-bear-v1",
+      "baseFile": "assets/bear-base-v1.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "双爪拿稳原有道具",
+        "保持握持移近支撑处",
+        "慢慢放下道具",
+        "道具接触支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "双爪托稳糖果罐，小幅转动展示彩色糖果，再慢慢摆正。",
+        "study": "先安置好随身道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "幽灵夜游灯",
+      "role": "幽灵提灯小伙伴",
+      "identity": "TOPRIGHT IVORYWHITE RABBIT/TWOcompleteLONGPINK-INNEREARS. EXACTivoryFLOWINGGHOSTHOOD-PONCHO withsmallgentleghostfaceONTOPofhood,softwavyhem,PURPLEneckBOW,diagonalbrownthinSTRAPwithONEGOLDSTARsatchelatviewer-rightHIP.STARsatchelremainWORN. TWOwhitePAWSandSHORTFOREARMSvisiblyemergefromponchosides(openings),NOTlostinsidecloth. TWOoriginalwhiteFEETvisible. ONEcreamGHOSTLANTERN withfriendlyface/brownrim/ARCHEDBROWNhandle,notseparatecreature.",
+      "prop": "ONEsamecreamGHOSTLANTERN withBROWNarchedhandle/brownrim andfriendlyface",
+      "home": "一爪提稳幽灵灯，缓缓抬高一点，再轻轻放回身侧。",
+      "motion": "VIEWER-LEFTWHITEpawKEEPSGRIPontopoflanternHANDLE ALL8; OTHERWHITEpawrestsvisiblebesideGOLDSTARsatchel.ALL8drawBOTHpawsANDattachedforearmsclearlyoutsidethecloth.1 lanternatlowhip;2 lift1cm;3 lift2cm;4 lift3cmstillBELOWchin;5 pause;6 lower2cm;7 lower1cm;8EXACTfirst. Lanternstaysvertical,handleattached,nofloat/pendulumswing/switchinghands. BothOPENeyescalm/pupilsglanceslightlyatlight,headquiet. PreserveTWOtallears.",
+      "ms": 500,
+      "instrument": "幽灵提灯小伙伴",
+      "homeEn": "VIEWER-LEFTWHITEpawKEEPSGRIPontopoflanternHANDLE ALL8; OTHERWHITEpawrestsvisiblebesideGOLDSTARsatchel.ALL8drawBOTHpawsANDattachedforearmsclearlyoutsidethecloth.1 lanternatlowhip;2 lift1cm;3 lift2cm;4 lift3cmstillBELOWchin;5 pause;6 lower2cm;7 lower1cm;8EXACTfirst. Lanternstaysvertical,handleattached,nofloat/pendulumswing/switchinghands. BothOPENeyescalm/pupilsglanceslightlyatlight,headquiet. PreserveTWOtallears.",
+      "book": "ONE BLUE side-boundreadingtextbookwithCREAMpages",
+      "entry": "1 seatedBOTHpawsSECURELYholdSAME ONEsamecreamGHOSTLANTERN withBROWNarchedhandle/brownrim andfriendlyface,ONECLOSEDBLUEbookaloneHORIZONTALonlap,SAMEEMPTYlefttablevisible;2 BOTHpawskeepgrip/moveSAMEproptotable;3 lowerbaseclosetotable;4 baseCONTACTStable;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbook. No hand-switch/teleport/duplicateprop/secondbook.",
+      "parking": "ONEsame ONEsamecreamGHOSTLANTERN withBROWNarchedhandle/brownrim andfriendlyface standingSECURELYonONEtinyLOWwoodentableatVIEWER-LEFT,stationarybelowfaceALLstudy/rest/end",
+      "itemId": "halloween-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v2.png",
+      "studyFile": "assets/rabbit-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "双爪拿稳原有道具",
+        "保持握持移近支撑处",
+        "慢慢放下道具",
+        "道具接触支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "一爪提稳幽灵灯，缓缓抬高一点，再轻轻放回身侧。",
+        "study": "先安置好随身道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "星页小巫师",
+      "role": "魔法书小巫师",
+      "identity": "BOTTOMLEFTgoldenFLOPPY-EARED DOG/creammuzzle/TWOlongears. EXACTNAVY-PURPLEWIZARDROBEwithGOLDbinding/starembroidery,widegoldlinedsleeves,BROWNwaistBELT/GOLDrectangularbuckle,matchingBENTPOINTEDHATwithgoldband/stars/tinyhangingstar,BROWNshoes. ONEBROWNsideboundGRIMOIRE withGOLDborders/goldstarcoverandCREAMpages. ORIGINALgrimoireistheSINGLEworkingreadingbookALLstates,NOextraBLUEbook.",
+      "prop": "ONEsameBROWN/GOLDSTARsideboundmagicBOOKwithCREAMpages",
+      "book": "ONEoriginalBROWN/GOLDSTARside-boundmagicBOOKwithCREAMpages",
+      "home": "双爪扶稳魔法书，一爪轻轻抚平页边，再回到书沿继续阅读。",
+      "motion": "StandingwithSAMEONEOPENBROWN/GOLDbookatLOWERchest,facevisible. VIEWER-LEFTpawanchorsLEFTbookbaseALL8. VIEWER-RIGHTpaw1 supportsRIGHTedge;2 slidesontolowerRIGHTpageedge;3 moves1cmalongpageedge;4 gentlypressespageflat2cm;5 pause;6 returns1cm;7 returnstoRIGHTedge;8EXACTfirst. Bothshortforearmsvisiblecomingfromrobesleeves,noextra/floatingpages,ONEbookonly. BothOPENeyeswithslightdownwardpupilgaze,quietuprighthead.",
+      "parking": "NOsidetable/NOparkedprop,originalBROWN/GOLDSTARgrimoireistheSINGLEreadingbook,NOBLUEbookanywhere",
+      "entry": "1 SEATEDholdingSAMEONECLOSEDBROWN/GOLDSTARgrimoireatbelly;2 lowerSAMEbookHORIZONTALontoEMPTYlap;3 leftpawsteadiesLEFTedge;4 rightpawtouchescovercorner;5 liftSAMEcover30degrees;6 lift60;7 spreadSAMEbookOPEN;8 readyreading. NOside table/secondbook inANY20cells;closedbookOPENSintoSAMEbook,neverstackclosedbookunderopenbook.",
+      "ms": 470,
+      "instrument": "魔法书小巫师",
+      "homeEn": "StandingwithSAMEONEOPENBROWN/GOLDbookatLOWERchest,facevisible. VIEWER-LEFTpawanchorsLEFTbookbaseALL8. VIEWER-RIGHTpaw1 supportsRIGHTedge;2 slidesontolowerRIGHTpageedge;3 moves1cmalongpageedge;4 gentlypressespageflat2cm;5 pause;6 returns1cm;7 returnstoRIGHTedge;8EXACTfirst. Bothshortforearmsvisiblecomingfromrobesleeves,noextra/floatingpages,ONEbookonly. BothOPENeyeswithslightdownwardpupilgaze,quietuprighthead.",
+      "itemId": "halloween-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有魔法书",
+        "将同一本书放到膝上",
+        "扶稳左侧书沿",
+        "另一爪触到封面",
+        "轻轻翻开封面",
+        "继续翻开",
+        "双爪扶稳同一本书",
+        "开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "双爪扶稳魔法书，一爪轻轻抚平页边，再回到书沿继续阅读。",
+        "study": "将原有魔法书放稳在膝上再翻开；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "焦糖棒棒糖",
+      "role": "糖果派对小伙伴",
+      "identity": "BOTTOMCENTERpinkPIG/originalsnout/TWObalancedtriangularears. EXACTorange/creamSTRIPEDWRAPPED-CANDYtinyHAT,scallopedivorycollar/ORANGEbow,BROWNshortJACKETwithcreamruffledcuffs/hem/PURPLE-ORANGEroundCANDYbuttons,creamBLOOMERshorts,pinkbareFEETasreference. DiagonalbrownSTRAPandPURPLE/CREAMroundSWIRLCANDYsatchelremainWORNatviewer-rightHIP. ONEORANGE/CREAM/PURPLEspiralLOLLIPOPonstickwithORANGEsmallbow.",
+      "prop": "ONEsameORANGE/CREAM/PURPLEspiralLOLLIPOPonBROWNstickwithattachedORANGEbow",
+      "home": "握稳棒棒糖，用手腕慢慢转动一点，再转回原位展示。",
+      "motion": "VIEWER-LEFTpinkpawKEEPSgripoflollipopSTICK ALL8;OTHERpawvisibleatHIPbesidewornroundsatchel.LollipopBELOWfaceandbesidebody.1 spiralfront;2 wristturnstick4degreesclockwise;3 turn8;4 turn12;5 return8;6 return4;7 neutral;8EXACTfirst. SAMEONElollipophead/bowremainattached,no detachedcandy/spinningair/eating. Bothforearmsvisible/attached,headquiet,eyesBOTHOPENslightlylookingatlollipop.",
+      "parking": "ONEsamelollipopUPRIGHTinONEsmallWIDE-SLOTTEDWOODENholderonONEtinyLOWwoodentableatVIEWER-LEFT,stickfirmlyheld,candybelowfaceALLstudy/rest/end",
+      "entry": "1 seatedoriginalLEFTpawholdslollipopstick,OTHERpawsteadieslowerstick,ONECLOSEDBLUEbookaloneonlap,SAMEEMPTYslottedholder/lefttablevisible;2 BOTHpaws guidesticktowardslot;3 insertstick;4 loweruntilfullyseated;5 holderfullySUPPORTSlollipop,pawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 touchSAMEONEbluebook;8 openSAMEbook. CANDYsatchelstaysWORN/noextra sweets/book.",
+      "ms": 480,
+      "instrument": "糖果派对小伙伴",
+      "homeEn": "VIEWER-LEFTpinkpawKEEPSgripoflollipopSTICK ALL8;OTHERpawvisibleatHIPbesidewornroundsatchel.LollipopBELOWfaceandbesidebody.1 spiralfront;2 wristturnstick4degreesclockwise;3 turn8;4 turn12;5 return8;6 return4;7 neutral;8EXACTfirst. SAMEONElollipophead/bowremainattached,no detachedcandy/spinningair/eating. Bothforearmsvisible/attached,headquiet,eyesBOTHOPENslightlylookingatlollipop.",
+      "book": "ONE BLUE side-boundreadingtextbookwithCREAMpages",
+      "itemId": "halloween-pig-v1",
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "双爪拿稳原有道具",
+        "保持握持移近支撑处",
+        "慢慢放下道具",
+        "道具接触支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "握稳棒棒糖，用手腕慢慢转动一点，再转回原位展示。",
+        "study": "先安置好随身道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "蝠翼南瓜灯",
+      "role": "蝙蝠斗篷小伙伴",
+      "identity": "BOTTOMRIGHTivory/blackPANDAwithTWOblackroundEARS/BLACKpawsandTWO FULLDARKBLACK-BROWN EYE PATCHESsurroundingBOTHeyes inEVERYOPEN/CLOSEDpose. EXACTPURPLEHOODEDSHORTCAPEwithGOLDbinding/PURPLEbow/GOLDroundclasp,HOODwornwithBOTHblackearsvisible;TWOsmallPURPLEBATWINGcostumePANELSattachedbehindshoulders(noextraarms),BLACKtee/ORANGEsmilingPUMPKINprint,LAVENDERcuffedshorttrousers,BLACKroundedshoes. ONEORANGEJACK-O-LANTERNlampwithattachedarchedBROWNhandle,warmyellowinsideface.",
+      "prop": "ONEsameORANGEJACK-O-LANTERNLAMPwithBROWNarchedhandle,warmyellowinsideface",
+      "home": "一爪提稳南瓜灯，另一爪扶住灯身，轻轻向前展示后收回。",
+      "motion": "VIEWER-LEFTBLACKpawKEEPSGRIPonlampHANDLE ALL8. VIEWER-RIGHTBLACKpaw1 atbelly;2 approacheslampBASE;3 supportsBASE;4 BOTHpaws presentlamp1cmforward;5 present2cmforwardBELOWface;6 return1cm;7 returnoriginalpositionandfreepawVISIBLYwithdrawstobelly;8EXACTfirst. Lampfacewarmgold,butNOouterglow/background; handlealwaysattached,no airborneobjects/noextrawingarms. BOTHOPENeyesmatchingINSIDETWOfullDARKpatches,quiethead/hood,wingsATTACHEDandstationary.",
+      "ms": 470,
+      "instrument": "蝙蝠斗篷小伙伴",
+      "homeEn": "VIEWER-LEFTBLACKpawKEEPSGRIPonlampHANDLE ALL8. VIEWER-RIGHTBLACKpaw1 atbelly;2 approacheslampBASE;3 supportsBASE;4 BOTHpaws presentlamp1cmforward;5 present2cmforwardBELOWface;6 return1cm;7 returnoriginalpositionandfreepawVISIBLYwithdrawstobelly;8EXACTfirst. Lampfacewarmgold,butNOouterglow/background; handlealwaysattached,no airborneobjects/noextrawingarms. BOTHOPENeyesmatchingINSIDETWOfullDARKpatches,quiethead/hood,wingsATTACHEDandstationary.",
+      "book": "ONE BLUE side-boundreadingtextbookwithCREAMpages",
+      "entry": "1 seatedBOTHpawsSECURELYholdSAME ONEsameORANGEJACK-O-LANTERNLAMPwithBROWNarchedhandle,warmyellowinsideface,ONECLOSEDBLUEbookaloneHORIZONTALonlap,SAMEEMPTYlefttablevisible;2 BOTHpawskeepgrip/moveSAMEproptotable;3 lowerbaseclosetotable;4 baseCONTACTStable;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbook. No hand-switch/teleport/duplicateprop/secondbook.",
+      "parking": "ONEsame ONEsameORANGEJACK-O-LANTERNLAMPwithBROWNarchedhandle,warmyellowinsideface standingSECURELYonONEtinyLOWwoodentableatVIEWER-LEFT,stationarybelowfaceALLstudy/rest/end",
+      "itemId": "halloween-panda-v1",
+      "baseFile": "assets/panda-base-v1.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "双爪拿稳原有道具",
+        "保持握持移近支撑处",
+        "慢慢放下道具",
+        "道具接触支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "一爪提稳南瓜灯，另一爪扶住灯身，轻轻向前展示后收回。",
+        "study": "先安置好随身道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "合好同一本书放在膝上，双爪放松，全程双眼闭合小憩。双侧完整黑眼圈保留。",
+        "celebrate": "书本合好放在膝上，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    }
+  ]
+}

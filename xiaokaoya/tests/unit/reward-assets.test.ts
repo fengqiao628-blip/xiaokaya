@@ -14,6 +14,261 @@ import companions from '../../src/companions/catalog.json'
 import catRepair from '../../src/rewards/midautumn-cat.manifest.json'
 import midautumnFour from '../../src/rewards/midautumn-four.manifest.json'
 import classicalEurope from '../../src/rewards/classical-europe.manifest.json'
+import weddingFlower from '../../src/rewards/wedding-flower.manifest.json'
+import fairytale from '../../src/rewards/fairytale.manifest.json'
+import modernNewyear from '../../src/rewards/modern-newyear.manifest.json'
+import christmas from '../../src/rewards/christmas.manifest.json'
+import dragonboat from '../../src/rewards/dragonboat.manifest.json'
+import cozyPajamas from '../../src/rewards/cozy-pajamas.manifest.json'
+import birthdayGarden from '../../src/rewards/birthday-garden.manifest.json'
+it('published birthday-garden outfits retain the approved V1 poses and timing at a fixed 150 coins', async () => {
+  const { inspectBirthdayGarden } = await import(
+    new URL('../../scripts/check-birthday-garden.mjs', import.meta.url).href
+  )
+  const report = inspectBirthdayGarden()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+    price: 150,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(252)
+  expect(report.uniqueFiles).toBe(14)
+  for (const c of birthdayGarden.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 奶油花园生日会 · ${c.title}`,
+      series: '奶油花园生日会',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 150,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 999,
+        specialPrice: 888,
+      }),
+    ).toBe(150)
+  }
+})
+
+it('published cozy-pajamas outfits retain the approved V1 poses and timing at a fixed 100 coins', async () => {
+  const { inspectCozyPajamas } = await import(
+    new URL('../../scripts/check-cozy-pajamas.mjs', import.meta.url).href
+  )
+  const report = inspectCozyPajamas()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+    price: 100,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(252)
+  expect(report.uniqueFiles).toBe(14)
+  for (const c of cozyPajamas.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 晚安软梦 · ${c.title}`,
+      series: '晚安软梦',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 100,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 999,
+        specialPrice: 888,
+      }),
+    ).toBe(100)
+  }
+})
+
+it('published dragonboat outfits retain the approved V1 poses and timing at a fixed 150 coins', async () => {
+  const { inspectDragonboat } = await import(
+    new URL('../../scripts/check-dragonboat.mjs', import.meta.url).href
+  )
+  const report = inspectDragonboat()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+    price: 150,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(252)
+  expect(report.uniqueFiles).toBe(14)
+  for (const c of dragonboat.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 端午安康 · ${c.title}`,
+      series: '端午安康',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 150,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 999,
+        specialPrice: 888,
+      }),
+    ).toBe(150)
+  }
+})
+
+it('published christmas outfits retain the approved V1 poses and timing at a fixed 150 coins', async () => {
+  const { inspectChristmas } = await import(
+    new URL('../../scripts/check-christmas.mjs', import.meta.url).href
+  )
+  const report = inspectChristmas()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+    price: 150,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(252)
+  expect(report.uniqueFiles).toBe(14)
+  for (const c of christmas.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 圣诞暖愿 · ${c.title}`,
+      series: '圣诞暖愿',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 150,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 999,
+        specialPrice: 888,
+      }),
+    ).toBe(150)
+  }
+})
+
+it('published modern-newyear outfits retain the approved V1 poses and timing at a fixed 150 coins', async () => {
+  const { inspectModernNewyear } = await import(
+    new URL('../../scripts/check-modern-newyear.mjs', import.meta.url).href
+  )
+  const report = inspectModernNewyear()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+    price: 150,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(252)
+  expect(report.uniqueFiles).toBe(14)
+  for (const c of modernNewyear.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 新岁暖绒 · ${c.title}`,
+      series: '新岁暖绒',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 150,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 999,
+        specialPrice: 888,
+      }),
+    ).toBe(150)
+  }
+})
+
+it('published fairytale outfits retain the approved V1 poses and timing at a fixed 100 coins', async () => {
+  const { inspectFairytale } = await import(
+    new URL('../../scripts/check-fairytale.mjs', import.meta.url).href
+  )
+  const report = inspectFairytale()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+    price: 100,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(252)
+  expect(report.uniqueFiles).toBe(14)
+  for (const c of fairytale.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 童话奇遇 · ${c.title}`,
+      series: '童话奇遇',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 100,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 999,
+        specialPrice: 888,
+      }),
+    ).toBe(100)
+  }
+})
+it('published wedding outfits preserve all V5 artwork, poses, timings and fixed 300 prices', async () => {
+  const { inspectWeddingFlower } = await import(
+    new URL('../../scripts/check-wedding-flower.mjs', import.meta.url).href
+  )
+  const report = inspectWeddingFlower()
+  expect(report).toMatchObject({
+    artApproved: true,
+    originalPixelsPreserved: true,
+    previewTimingsPreserved: true,
+    previewRegistrationPreserved: true,
+  })
+  expect(report.sheets).toHaveLength(28)
+  expect(report.frames).toHaveLength(260)
+  for (const c of weddingFlower.characters) {
+    const item = rewardItem(c.itemId)!
+    expect(item).toMatchObject({
+      name: `${c.name} · 婚礼花童 · ${c.title}`,
+      series: '婚礼花童',
+      companionId: c.id,
+      kind: 'outfit',
+      ready: true,
+      price: 300,
+      stateAtlases: c.states,
+    })
+    expect(
+      itemPrice(item, {
+        ...initialPolicy('2026-11-23T00:00:00Z'),
+        regularPrice: 1,
+        specialPrice: 999,
+      }),
+    ).toBe(300)
+  }
+})
 it('approved European outfits use the final whole-character art and fixed 300 prices', async () => {
   const { inspectClassicalEurope } = await import(
     new URL('../../scripts/check-classical-europe.mjs', import.meta.url).href
@@ -69,8 +324,20 @@ it('all ready rewards have real local independent backgrounds or complete four-s
         expect(b.readUInt32BE(16)).toBe(s.width)
         expect(b.readUInt32BE(20)).toBe(s.height)
         expect(b[25]).toBe(6)
-        expect(s.columns * s.rows).toBe(s.framesPerState)
+        // Registered loops may revisit a complete drawing for a smooth return/hold.
+        expect(
+          new Set(s.frames?.map((frame) => frame.sourceClip.join(','))).size,
+        ).toBeLessThanOrEqual(s.columns * s.rows)
         expect(s.frames).toHaveLength(s.framesPerState)
+        for (const frame of s.frames!) {
+          const [x, y, w, h] = frame.sourceClip
+          expect(x).toBeGreaterThanOrEqual(0)
+          expect(y).toBeGreaterThanOrEqual(0)
+          expect(w).toBeGreaterThan(0)
+          expect(h).toBeGreaterThan(0)
+          expect(x + w).toBeLessThanOrEqual(s.width)
+          expect(y + h).toBeLessThanOrEqual(s.height)
+        }
       }
     } else if (item.atlas) {
       const s = item.atlas,
@@ -112,7 +379,7 @@ it('approved art is the production default and keeps issued IDs, ownership keys,
   expect(resolveRewardArt(outfit, false)?.atlas?.path).toBe('rewards/pajamas-duck-v1.png')
   expect(resolveRewardArt(background, false)?.image).toBe('rewards/moon-bedroom-v1.png')
   expect(rewardCatalog).toEqual(before)
-  expect(rewardCatalog.filter((i) => !i.free && i.ready)).toHaveLength(16)
+  expect(rewardCatalog.filter((i) => !i.free && i.ready)).toHaveLength(201)
 })
 it('trial ZIP art has four distinct complete frames per state, consistent baselines and no edge contamination', async () => {
   const moduleUrl = new URL('../../scripts/check-reward-tryon.mjs', import.meta.url).href

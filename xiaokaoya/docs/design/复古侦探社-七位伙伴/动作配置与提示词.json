@@ -1,0 +1,285 @@
+{
+  "version": 2,
+  "series": "复古侦探社",
+  "reference": "复古侦探社-七位伙伴-桃桃初版V2.png",
+  "sourceDesignVersion": 2,
+  "revision": "侦探四态预览V2",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "role": "主侦探",
+      "outfit": "蜂蜜黄短风衣、海军蓝短裤、格纹猎鹿帽、棕色小皮靴",
+      "props": [
+        "放大镜",
+        "证物小皮箱"
+      ],
+      "fullName": "小鸭阿鸭",
+      "title": "主侦探",
+      "instrument": "主侦探",
+      "home": "一翅托稳证物箱，另一翅缓缓移动放大镜查看箱面线索。",
+      "identity": "TOP LEFT YELLOW DUCK, orange bill, original honey-yellow short belted trench with navy lapels, cream shirt/teal bow, navy shorts, navy/honey checked deerstalker and TWO brown lace-up boots. Exactly one brass magnifier in viewer-RIGHT wing-paw and one small cognac evidence case in viewer-LEFT wing-paw.",
+      "book": "ONE cream hardback reading book with a dark teal spine and a little brass key motif",
+      "parking": "the same case firmly stands on a tiny stable side table on viewer-LEFT; the SAME magnifier lies securely on case lid, handle visible, no objects in the air",
+      "entry": "1 seated, closed book on lap, LEFT wing holds small case and RIGHT wing magnifier;2 lower case and magnifier toward side table;3 case base fully contacts tabletop, magnifier still gripped above its lid;4 lay magnifier on case lid, both objects supported;5 visibly withdraw BOTH EMPTY wings to body, forearms connected;6 touch same closed lap book;7 open cover halfway;8 same book fully open for reading",
+      "itemId": "vintage-detectives-duck-v1",
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一翅托稳证物箱，另一翅缓缓移动放大镜查看箱面线索。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null,
+      "introFrameSelection": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "introSelectionReason": "跳过膝上课本暂时缺失的入场姿势，保持同一书本。"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "role": "线索记录员",
+      "outfit": "薰衣草紫双层披肩、格纹裙、奶油蕾丝领、梅子色贝雷帽",
+      "props": [
+        "线索本",
+        "铅笔"
+      ],
+      "fullName": "小猫奶糖",
+      "title": "线索记录员",
+      "instrument": "线索记录员",
+      "home": "托平线索本，在朝上的内页轻轻书写，短暂停笔后再落笔。",
+      "identity": "TOP SECOND ORANGE TABBY CAT with cream muzzle, forehead stripes, two triangular ears and exactly ONE orange tail on viewer-RIGHT. Original plum beret with cream bow, lavender scalloped double cape, ivory/lilac checked dress, lace collar, plum neck bow, cream stockings and plum Mary Janes. Cream clue notebook with gold/paw design and short pencil.",
+      "book": "the SAME original cream clue notebook with its gold/paw cover design, no second book",
+      "parking": "the short pencil rests securely in a small wooden groove on viewer-LEFT side table; SAME ONE cream clue notebook is closed on lap in rest/end and is the working reading book in study",
+      "entry": "1 seated, SAME ONE open notebook on lap, viewer-RIGHT paw supports book, LEFT paw holds pencil;2 LEFT paw moves pencil toward groove on left table;3 pencil touches groove;4 table supports pencil, paw still touching;5 EMPTY left paw visibly withdraws toward book edge;6 both paws support SAME open notebook;7 settle into reading;8 same first reading pose. Notebook stays OPEN throughout all20, no second book and no closed book beneath it",
+      "itemId": "vintage-detectives-cat-v1",
+      "baseFile": "assets/cat-base-v1.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "stateDescriptions": {
+        "idle": "托平线索本，在朝上的内页轻轻书写，短暂停笔后再落笔。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null,
+      "restFrameSelection": [
+        0,
+        4,
+        5,
+        6,
+        7
+      ],
+      "restSelectionReason": "复核放大图后，排除左右眼弧度不同和非安睡表情，保留五个左右一致闭合的完整姿势。",
+      "idleFile": "assets/cat-home-pencil-v2.png",
+      "idleColumns": 4,
+      "idleRows": 2,
+      "idleFrameSelection": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        0
+      ],
+      "idleFrameDurationsMs": [
+        650,
+        180,
+        180,
+        100,
+        160,
+        240,
+        350,
+        350
+      ]
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "role": "地图分析员",
+      "outfit": "湖绿马甲、奶油卷袖衬衫、驼色人字纹长裤、报童帽",
+      "props": [
+        "折叠街区地图"
+      ],
+      "fullName": "小熊栗子",
+      "title": "地图分析员",
+      "instrument": "地图分析员",
+      "home": "一爪托住地图，另一爪沿着路线轻轻查看，再回到地图边缘。",
+      "identity": "TOP THIRD cinnamon BEAR with round ears and cream muzzle. Original camel newsboy cap, deep teal tailored waistcoat, cream rolled-sleeve shirt, tiny rust tie, brass pocket watch chain, warm camel herringbone cuffed trousers and brown Oxford shoes. One partially unfolded cream street map, recognizably paper not a second book.",
+      "book": "ONE cream hardback reading book with a dark teal spine and a little brass key motif",
+      "parking": "the same paper street map lies partly unfolded, firmly supported on the tiny viewer-LEFT side table, visibly separate from the SINGLE lap reading book",
+      "entry": "1 seated with paper map in both paws and one closed reading book alone on lap;2 guide paper map to table;3 map bottom touches table;4 table fully supports same partly unfolded map while paws still touch;5 BOTH EMPTY paws visibly return along same paths;6 touch closed lap book;7 open its cover halfway;8 same book fully open for reading",
+      "itemId": "vintage-detectives-bear-v1",
+      "baseFile": "assets/bear-base-v2.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪托住地图，另一爪沿着路线轻轻查看，再回到地图边缘。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null,
+      "restFrameSelection": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "restSelectionReason": "排除原休息第7帧的单眼睁开姿态，保留双眼一致闭合。"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "role": "摄影调查员",
+      "outfit": "珊瑚粉风衣裙、薄荷绿领结、奶油蝴蝶结小帽、丁字小皮鞋",
+      "props": [
+        "复古相机"
+      ],
+      "fullName": "小兔糯糯",
+      "title": "摄影调查员",
+      "instrument": "摄影调查员",
+      "home": "双爪托稳相机，一爪轻按快门，随后带着笑意放松手指。",
+      "identity": "TOP RIGHT IVORY RABBIT with two complete upright peach-lined ears and same round face. Original cream tilted little boater hat/coral bow between ear bases, CORAL-ROSE A-line double-breasted trench dress with cream collar/cuffs, mint throat bow, cream socks and coral T-strap shoes. One small cream/brass vintage camera with round black lens.",
+      "book": "ONE cream hardback reading book with a dark teal spine and a little brass key motif",
+      "parking": "the SAME vintage camera rests flat and stable on the tiny viewer-LEFT side table, lens visible below face height",
+      "entry": "1 seated, both paws hold camera at lap above one closed reading book;2 move camera toward table;3 camera base touches table;4 table fully supports camera, both paws still touch sides;5 BOTH EMPTY paws visibly return to lap;6 touch same closed book;7 open cover halfway;8 same book fully open for reading",
+      "itemId": "vintage-detectives-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v1.png",
+      "studyFile": "assets/rabbit-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪托稳相机，一爪轻按快门，随后带着笑意放松手指。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "role": "踪迹追寻员",
+      "outfit": "矢车菊蓝灯芯绒猎装、暖棕肩饰、橘色领结、灯笼短裤、鸭舌帽",
+      "props": [
+        "黄铜双筒望远镜"
+      ],
+      "fullName": "小狗布丁",
+      "title": "踪迹追寻员",
+      "instrument": "踪迹追寻员",
+      "home": "一爪托稳望远镜，另一爪缓缓调焦，再回到两侧握稳。",
+      "identity": "BOTTOM LEFT GOLDEN SPANIEL DOG with cream muzzle and two complete floppy ears. Original cognac flat cap, rich cornflower-blue belted corduroy field jacket with camel shoulder yoke, ivory shirt/orange bow, charcoal knee trousers, cream socks and brown lace-up boots. One small brass binocular with TWO connected lens barrels.",
+      "book": "ONE cream hardback reading book with a dark teal spine and a little brass key motif",
+      "parking": "the SAME brass binocular rests securely on the tiny viewer-LEFT side table with both barrels supported, lenses visible",
+      "entry": "1 seated, both paws hold binocular above one closed lap book;2 guide binocular toward table;3 barrels bottom contacts table;4 table fully supports binocular while paws still touch;5 BOTH EMPTY paws visibly withdraw toward body;6 touch same closed book;7 open cover halfway;8 same book fully open for reading",
+      "itemId": "vintage-detectives-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪托稳望远镜，另一爪缓缓调焦，再回到两侧握稳。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "role": "证物管理员",
+      "outfit": "薄荷绿百褶背心裙、奶油泡泡袖衬衫、红色贝雷帽与钥匙饰物",
+      "props": [
+        "封蜡证物夹",
+        "木柄印章"
+      ],
+      "fullName": "小猪桃桃",
+      "title": "证物管理员",
+      "instrument": "证物管理员",
+      "home": "一爪托稳证物夹，另一爪轻轻盖章、提起，再回到原位。",
+      "identity": "BOTTOM CENTER PINK PIG in the USER-CHOSEN FIRST VERSION: original RED BERET with tiny brass key brooch, same gently tilted head, original natural asymmetrical soft pig ears, round snout, mint pleated pinafore, cream puff sleeves, coral neck bow, cream stockings and mint/coral Mary Janes. Preserve that beret and ORIGINAL EAR SHAPES, do NOT replace with headband, do NOT make cat ears or redesign ears. One cream evidence folder with red wax seal in viewer-LEFT paw and one little wooden stamp in viewer-RIGHT paw.",
+      "book": "ONE deep-teal hardback reading book with a little brass key motif and cream pages",
+      "parking": "the SAME folder rests securely on the tiny viewer-LEFT table and the SAME wooden stamp stands upright beside it, both firmly supported and not floating",
+      "entry": "1 seated, original folder in LEFT paw and stamp in RIGHT paw, one closed lap book;2 guide both original props toward table;3 folder contacts table, stamp still gripped above tabletop;4 folder lies flat and stamp stands stable on table, paws still touch;5 BOTH EMPTY paws visibly return toward body;6 touch same closed lap book;7 open cover halfway;8 same book fully open for reading",
+      "itemId": "vintage-detectives-pig-v1",
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪托稳证物夹，另一爪轻轻盖章、提起，再回到原位。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null,
+      "introFrameSelection": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "introSelectionReason": "从道具握持方向与后续一致的姿势开始，避免入场中途换手。"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "role": "夜巡探员",
+      "outfit": "酒红短斗篷、开心果绿马甲、细条纹短裤、苔绿礼帽",
+      "props": [
+        "黄铜提灯",
+        "钥匙串"
+      ],
+      "fullName": "熊猫竹竹",
+      "title": "夜巡探员",
+      "instrument": "夜巡探员",
+      "home": "一爪提稳小灯，另一爪把钥匙稍稍移近灯光查看，再轻轻收回。",
+      "identity": "BOTTOM RIGHT BLACK/IVORY PANDA with TWO full DARK BLACK-BROWN OVAL EYE PATCHES around eyes ALWAYS, BOTH black round ears and BLACK paws. Original moss-green homburg, short burgundy Inverness cape with gold clasp, pistachio waistcoat, cream shirt, moss bow tie, slate pinstripe knee trousers and brown boots. One brass lantern in viewer-LEFT BLACK paw and one brass key ring in viewer-RIGHT BLACK paw. DARK EYEPATCHES are permanent FUR MARKINGS, NOT eyelids, so they remain around BOTH open eyes, blinks, crescent smiles and fully closed sleeping lids.",
+      "book": "ONE cream hardback reading book with a dark teal spine and a little brass key motif",
+      "parking": "the SAME brass lantern stands securely on the tiny viewer-LEFT table and SAME key ring lies flat beside lantern; warm light steady, not a dark shadow",
+      "entry": "1 seated, LEFT black paw holds lantern handle, RIGHT black paw keys, one closed lap book;2 guide lantern and keys toward table;3 lantern base fully contacts table, keys still held above tabletop;4 set keys beside lantern, both objects supported while paws still touch;5 BOTH EMPTY BLACK paws visibly return toward lap;6 touch same closed book;7 open cover halfway;8 same book fully open for reading. BOTH FULL DARK EYEPATCHES remain around open eyes and any blinks in ALL20",
+      "itemId": "vintage-detectives-panda-v1",
+      "baseFile": "assets/panda-base-v1.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪提稳小灯，另一爪把钥匙稍稍移近灯光查看，再轻轻收回。",
+        "study": "放稳随身道具并收回双爪，读书、眨眼、捏页、抬页、越过书脊、压平后沿书边收回。",
+        "rest": "闭眼放松，保留轻柔呼吸，头部和耳朵安稳。双眼闭合时仍保留完整黑眼圈。",
+        "celebrate": "道具放稳，双爪靠近、接触、分开，带着笑眼轻轻鼓掌。"
+      },
+      "ready": false,
+      "price": null,
+      "introFrameSelection": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ],
+      "introSelectionReason": "跳过膝上课本缺失的原入场第5帧；道具放稳后连到双爪扶住同一课本。"
+    }
+  ],
+  "previewFile": "动态预览-V2.html",
+  "defaultPet": "cat"
+}

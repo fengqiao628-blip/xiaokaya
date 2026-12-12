@@ -34,11 +34,13 @@ export function Modal({
   children,
   onClose,
   busy,
+  className = '',
 }: {
   title: string
   children: ReactNode
   onClose: () => void
   busy: boolean
+  className?: string
 }) {
   const ref = useRef<HTMLDialogElement>(null)
   useEffect(() => {
@@ -48,7 +50,7 @@ export function Modal({
   }, [])
   return (
     <dialog
-      className="modal"
+      className={`modal ${className}`}
       ref={ref}
       aria-label={title}
       onCancel={(event) => {

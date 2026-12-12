@@ -59,12 +59,12 @@ html[data-season='summer'] .toast:not(.error) {
   background: var(--cream);
 }
 html[data-season='summer'] .button.primary {
-  background: #347aaf;
-  color: #fff;
+  background: var(--primary);
+  color: var(--on-primary);
 }
 html[data-season='summer'][data-color-mode='night'] .button.primary {
-  background: #d8e7fc;
-  color: #173451;
+  background: var(--primary);
+  color: var(--on-primary);
 }
 html[data-season='summer'] .companion-preview {
   background:

@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "reviewer": "当前主代理视觉检查",
+  "independent": false,
+  "background": "暖灯侦探事务所-无花版V2.png",
+  "observations": [
+    "画面为有暖灯、书桌、线索地图板和档案书柜的室内侦探事务所",
+    "未见花卉、植物或花瓣",
+    "奶糖笔尖在朝上的书本内页；沿用已确认图集，未改人物",
+    "桌面位于后景，前景保留站立空间",
+    "桌面版和390像素移动版无水平溢出"
+  ],
+  "animation": [
+    "两处灯光轻微变化",
+    "窗边光线缓慢变化",
+    "10个微小金色尘粒"
+  ],
+  "verificationReport": ".runtime/vintage-detectives-background-v2/verification.json",
+  "published": false,
+  "formalCatalogUnchanged": true,
+  "installedProgramUpdated": false,
+  "archiveScriptExecuted": false,
+  "prices": {
+    "outfitEach": 100,
+    "background": 80
+  }
+}

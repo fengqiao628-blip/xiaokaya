@@ -1,0 +1,165 @@
+{
+  "passed": true,
+  "mode": "内置 imagegen",
+  "sourcePixelsModified": false,
+  "atlases": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "path": "assets/duck-base-v2.png",
+      "sha256": "eb4dbf8c6443a6efcefe6bb73a2bfbebed858a24f56fc37f196cd48a40e76fea",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "cat",
+      "kind": "base",
+      "path": "assets/cat-base-v1.png",
+      "sha256": "ddb140ddde83e0dc72aa301beaa45ff42a0d60dfa4f84378de70d9327d01c7b0",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "bear",
+      "kind": "base",
+      "path": "assets/bear-base-v1.png",
+      "sha256": "c2e640d70fe032622b85f3c16bc69a166fbd3bfe57bf43af3ce42a4bff3ae1b6",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "rabbit",
+      "kind": "base",
+      "path": "assets/rabbit-base-v2.png",
+      "sha256": "483c5dbec44e8e13fa9aa06487bfdb63be1518fdb39ca1a831f0cc4059cada60",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "dog",
+      "kind": "base",
+      "path": "assets/dog-base-v1.png",
+      "sha256": "0c046510a2961c871889a4a127ad6b77567645fdf218bedeb52a46f5a514b5a3",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "pig",
+      "kind": "base",
+      "path": "assets/pig-base-v1.png",
+      "sha256": "257e6091e09e1fbed7ece2f8d3d7ac9d8b5628271e155b9abae6a1d1b7f0161e",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "panda",
+      "kind": "base",
+      "path": "assets/panda-base-v2.png",
+      "sha256": "3403627edfba780aa092ac0a509de81c04116405a6d97d216fbf09c8b33b3b0c",
+      "width": 1024,
+      "height": 1536,
+      "sourcePoses": 24,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "path": "assets/duck-study-v1.png",
+      "sha256": "5a9c4e5f0f84e50ca9272c0dfc93ebdecf17d85019616f970b1bfb10f4890fcd",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "cat",
+      "kind": "study",
+      "path": "assets/cat-study-v1.png",
+      "sha256": "08a30926143122c975a1f275cea5e75662281f0f180f9b129e649535acf3b1be",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "bear",
+      "kind": "study",
+      "path": "assets/bear-study-v2.png",
+      "sha256": "7dfbd2f29069e89fa326669317f0bf6b5167aa1d0f68fc0ae53f19bfa1554c1f",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "rabbit",
+      "kind": "study",
+      "path": "assets/rabbit-study-v2.png",
+      "sha256": "62aafee62a73795dde609cafcda38089666f5cf55ea6c2b475cd8d6704407850",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "dog",
+      "kind": "study",
+      "path": "assets/dog-study-v1.png",
+      "sha256": "5474110888a8aba85251513d558c0cf34bbc223d6ca6f5c1b20f6fe163323efc",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "pig",
+      "kind": "study",
+      "path": "assets/pig-study-v2.png",
+      "sha256": "82c18c7cb4be5ac8f1330158bdc7b4cb4274b4e4db7504c272c514a0e2e0415f",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    },
+    {
+      "id": "panda",
+      "kind": "study",
+      "path": "assets/panda-study-v1.png",
+      "sha256": "94830d428f873856610a48dbec174e441a6ef24f5c5e3ad5d2d7c30822458b19",
+      "width": 1122,
+      "height": 1402,
+      "sourcePoses": 20,
+      "originalPixelsPreserved": true,
+      "transparentCorner": true
+    }
+  ],
+  "sourcePoses": 308,
+  "loopPositions": 252,
+  "studyEntryPositions": 56,
+  "quietRest": "七位伙伴各自复用一张核对过的双眼闭合姿势，只有不超过0.35像素的整体纵向位移。"
+}

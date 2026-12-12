@@ -1,0 +1,89 @@
+{
+  "version": 4,
+  "seriesName": "周末野餐团",
+  "purpose": "七位伙伴明亮日常野餐服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "generatedWith": "built-in image_gen",
+  "createdAt": "2026-12-04",
+  "referenceImage": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/周末野餐团-七位伙伴/周末野餐团-七位伙伴-服装设计V3.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴风野餐篮",
+      "role": "野餐篮小伙伴",
+      "outfit": "珊瑚红大叶纹开领度假衬衫、薄荷绿抽绳短裤、蓝带平顶草帽、蓝白包头编织凉鞋",
+      "prop": "双翅托稳一只带盖小藤编野餐篮，篮沿露出少量珊瑚红格纹衬布",
+      "style": "海岛度假风"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓莓晴野",
+      "role": "草莓分享小伙伴",
+      "outfit": "玫瑰粉细格纹方领泡泡短袖茶歇裙、奶油白窄刺绣领边、莓红玛丽珍鞋；奶油色平顶草帽配玫瑰粉长丝带，两只猫耳自然露出",
+      "prop": "双爪托稳一盒有透明卡扣盖的草莓盒，保持一条橘色尾巴",
+      "style": "法式田园甜美风"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "檬檬补给",
+      "role": "柠檬水小伙伴",
+      "outfit": "明亮湖蓝轻机能背心、柠檬黄T恤、炭灰束脚徒步裤、橘白徒步鞋，双耳露出",
+      "prop": "一爪握壶把、一爪托底，拿稳一只浅蓝盖透明柠檬水壶",
+      "style": "轻机能户外风"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花影餐垫",
+      "role": "餐垫小伙伴",
+      "outfit": "晴空蓝轻盈短袖连衣裙、白色小水手领、裙摆少量白色小花刺绣、蓝白平底鞋；浅麦色柔软宽檐草帽配淡紫丝带，完整长耳自然穿过帽顶耳孔",
+      "prop": "双爪托住一卷奶油黄格纹野餐垫，薄荷色绑带固定",
+      "style": "清新海风郊游风"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "晴野快门",
+      "role": "拍照小伙伴",
+      "outfit": "奶油白卷袖衬衫、焦糖色细格纹马甲、珊瑚小领结、海军蓝高腰及膝短裤、燕麦色报童帽、棕色圆头鞋",
+      "prop": "双爪在腹前拿稳一台奶油黄小相机，只有一条松垂的短腕带",
+      "style": "英伦复古摄影风"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃香便当",
+      "role": "便当小伙伴",
+      "outfit": "柠檬黄泡泡短袖衬衫、青草绿阔腿短背带裤、奶油色小贴袋、橘棕包头凉鞋；圆顶编织草帽配小雏菊与浅绿窄带，双耳自然露出",
+      "prop": "双爪托稳一只薄荷绿透明盖小便当盒，里面有两块三角三明治；双耳自然协调",
+      "style": "活泼乡野工装风"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹风纳凉",
+      "role": "微风小伙伴",
+      "outfit": "鲜紫色宽松短袖连帽卫衣、柠檬黄宽松短裤、橘色反戴鸭舌帽、薄荷白厚底运动鞋",
+      "prop": "一只带竹叶纹的奶油色小团扇，一爪握竹柄、一爪轻托扇面下沿；双侧完整黑眼圈",
+      "style": "明快街头风"
+    }
+  ],
+  "prompt": "Use case: identity-preserve.\nAsset type: seven animal friends picnic clothing concept board V4.\nInput Image 1: EDIT TARGET. Preserve the seven animal identities, rounded plush face/body proportions, warm watercolor storybook illustration, picnic props, supported two-paw poses, four-top / three-bottom layout, ivory paper background, title and Chinese nameplates. Redesign the THREE GIRLS' COMPLETE OUTFITS AND HEADWEAR: cat, rabbit and pig, with beautiful considered summer picnic outfits and STRAW HATS FOR ALL THREE. The previous version was disliked; the girls need a much prettier fresh-air picnic feeling, not simply pasted hats on the old outfits. The four boys keep their existing independent outfits, headwear and props.\nDesign judgment: charming wearable summer clothes, light breathable cotton and woven straw, clean silhouettes, one focal detail per garment, fresh lively pink/blue/yellow/green, restrained ornament, soft flowing hems. Each girl has her OWN outfit and her OWN hat shape. Keep individuality across all seven. No matching uniform, repeated identical dresses, heavy crochet cardigan or sporty visor on the girls.\n\nTOP ROW:\n1. 小鸭阿鸭 — preserve reference outfit: coral tropical-print camp shirt, mint shorts, blue-ribbon straw boater and woven closed-toe blue summer shoes. Both wings support closed wicker picnic basket.\n2. 小猫奶糖 — FULL NEW GIRL LOOK: a neat romantic ROSE-PINK SMALL GINGHAM tea dress with short delicate puff sleeves, modest square neckline edged with a narrow IVORY embroidered cotton trim, naturally gathered skirt below knees but feet visible, a small ivory waist bow. NO giant layered lace/frills. A pretty IVORY WOVEN FLAT-CROWN STRAW BOATER with a ROSE-PINK ribbon tied in one graceful SIDE BOW, two short flowing ribbon tails. Cat's TWO triangular orange ears remain fully recognizable and naturally visible above/behind hat brim, hat does not cover eyes. Berry-red rounded Mary Jane shoes, ivory socks. Both paws still hold the same closed clear strawberry box below chest. EXACTLY ONE orange cat tail.\n3. 小熊栗子 — preserve lake-blue technical vest, lemon tee, charcoal tapered trousers, orange hiking sneakers, both round ears visible. One paw holds handle of same blue-lidded clear lemonade pitcher, the other supports base.\n4. 小兔糯糯 — FULL NEW GIRL LOOK: an airy SKY-BLUE cotton summer dress with short flowing sleeves, one small crisp WHITE SAILOR COLLAR with fine blue edge, gentle A-line gathered skirt ending above ankles, a few tiny WHITE DAISY EMBROIDERIES ONLY near lower hem. White and blue rounded flat summer shoes. A natural PALE-WHEAT SOFT WIDE-BRIM STRAW SUNHAT, elegantly curved brim and LAVENDER ribbon bow at one side. TWO full long white/pink ears rise naturally through two discreet ear openings in crown, entire ears intact and unobscured; the hat is sized to her head, NOT floating or bending ears. Both paws support same rolled yellow-gingham picnic mat with mint strap at belly.\n\nBOTTOM ROW:\n5. 小狗布丁 — preserve cream rolled-sleeve shirt, brown vintage waistcoat, coral bowtie, navy tailored shorts, oatmeal newsboy cap, brown shoes. Both paws hold same small yellow camera with one short wristloop.\n6. 小猪桃桃 — FULL NEW GIRL LOOK: cheerful LEMON-YELLOW short puff-sleeve cotton BLOUSE under fresh GRASS-GREEN SHORT DUNGAREES with a clean square bib, two slender straps and wide gently flared short legs, tiny ivory patch pockets, simple apricot buttons. This is a cute summer playsuit, visibly different silhouette from the two dresses. No long tiered skirt, no orange crochet cardigan. A SMALL ROUND-CROWN WOVEN STRAW HAT trimmed with a few tiny white DAISIES and one SAGE narrow ribbon; TWO naturally balanced pink ears visible beside crown, no extra ears. Orange-brown closed-toe woven sandals. Both paws support same mint closed clear-lid sandwich lunchbox below chest.\n7. 熊猫竹竹 — preserve purple short-sleeve hoodie, lemon shorts, orange backward cap and mint sneakers. Both black ears and BOTH COMPLETE DARK EYE PATCHES around two OPEN eyes. Both black paws hold/support same bamboo-leaf round fan BELOW mouth, face visible.\n\nAll seven have natural matching open eyes, gentle smiles, mostly-front-facing heads. All props remain small, BELOW faces, with BOTH ATTACHED PAWS/FOREARMS naturally gripping or supporting each item. No extra/missing hands, no extra tails, no merged props. Preserve all seven complete bodies, footwear and ears, generous spacing, no overlap between hats and neighboring characters. More breathing room if needed for girls' hats. Consistent hand-painted soft warm watercolor rendering; do not change animal models.\nExact title: “周末野餐团”.\nExact top nameplates left-to-right: “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”.\nExact bottom nameplates left-to-right: “小狗布丁”, “小猪桃桃”, “熊猫竹竹”.\nNo other words, prices, brand, watermark, extra characters, animation states or app UI. Landscape 1536x1024 or larger 3:2.",
+  "file": "周末野餐团-七位伙伴-服装设计V4.png",
+  "userFeedback": "还是不好看呢，感觉女孩子也可以戴草帽的",
+  "direction": "重做三位女生的夏日野餐穿搭，分别搭配不同造型的草帽；七位保持各自风格"
+}
+

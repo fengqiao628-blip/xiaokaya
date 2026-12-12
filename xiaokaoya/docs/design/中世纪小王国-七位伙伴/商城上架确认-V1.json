@@ -1,0 +1,26 @@
+{
+  "approvedAt": "2026-12-11",
+  "userApproval": "直接上架商城吧，150一套，顺便做一个适配此套装的背景，80一个背景",
+  "seriesName": "中世纪小王国",
+  "artApproved": true,
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userPreviewApproval": false,
+  "sourceManifestSha256": "ac42124e0290fcc32cbb784e600e09f6c2a6feac113fa327fabb6e1b0a115f13",
+  "outfitPriceEach": 150,
+  "backgroundPrice": 80,
+  "titles": {
+    "duck": "曙光小王冠",
+    "cat": "蔷薇鲁特曲",
+    "bear": "银盾晨曦",
+    "rabbit": "铃兰小公主",
+    "dog": "绿林寻路记",
+    "pig": "蜜桃王国甜心",
+    "panda": "金钥守城人"
+  },
+  "backgroundName": "晴光王国庭院",
+  "backgroundSha256": "1e3e9a991c85567b8fa01c0afad139b535930aa3e57a64e05c11f8d015c418ea",
+  "sourcePixelsModified": false,
+  "published": true,
+  "installedVersion": "0.10.34.0",
+  "publicationVerification": ".runtime/update-0.10.34/release-complete.json"
+}

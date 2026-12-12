@@ -1,0 +1,91 @@
+{
+  "tool": "built-in imagegen",
+  "transparentBackground": true,
+  "generatedAt": "2026-11-24T04:33:54.277Z",
+  "assets": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-5959b089-9023-43f1-a570-b7041452da0e.png",
+      "output": "assets/duck-base-v1.png"
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-b41d2d04-0ce2-48bd-88a2-a20f4d743a4b.png",
+      "output": "assets/duck-study-v1.png"
+    },
+    {
+      "id": "cat",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-b6e84ae7-89b2-4629-9eef-851ca843b6e6.png",
+      "output": "assets/cat-base-v1.png"
+    },
+    {
+      "id": "cat",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-59c89514-18a3-43de-b2cc-9eef19f00f9f.png",
+      "output": "assets/cat-study-v1.png"
+    },
+    {
+      "id": "bear",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-bf558fb6-9eab-4da2-b12c-2da451f9f7db.png",
+      "output": "assets/bear-base-v1.png"
+    },
+    {
+      "id": "bear",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-9aa75996-7766-468f-b532-46cbec9d072f.png",
+      "output": "assets/bear-study-v1.png"
+    },
+    {
+      "id": "rabbit",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-2fc5d21e-8f25-474f-82aa-afd23c090f02.png",
+      "output": "assets/rabbit-base-v1.png"
+    },
+    {
+      "id": "rabbit",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-ffe8e884-1c26-430e-83ea-40e1d46eadce.png",
+      "output": "assets/rabbit-study-v1.png"
+    },
+    {
+      "id": "dog",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-341f40d5-4e22-43b5-a873-b4a539ca67dd.png",
+      "output": "assets/dog-base-v1.png"
+    },
+    {
+      "id": "dog",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-3c45e0a7-5be7-490f-9b0a-6bd93a6453be.png",
+      "output": "assets/dog-study-v1.png"
+    },
+    {
+      "id": "pig",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-0ef5d133-757f-43d1-aae8-17702a7b8443.png",
+      "output": "assets/pig-base-v1.png"
+    },
+    {
+      "id": "pig",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-be825fa0-fc48-4997-8a8a-a5e868fc5f72.png",
+      "output": "assets/pig-study-v1.png"
+    },
+    {
+      "id": "panda",
+      "kind": "base",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-55e35ce8-f161-426a-9cc7-410fca1268c5.png",
+      "output": "assets/panda-base-v1.png"
+    },
+    {
+      "id": "panda",
+      "kind": "study",
+      "source": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-3086a759-1dcc-40b5-aaaf-becae21b8b93.png",
+      "output": "assets/panda-study-v1.png"
+    }
+  ]
+}

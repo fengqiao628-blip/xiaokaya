@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "changedIds": [
+    "duck"
+  ],
+  "preservedOtherSix": true,
+  "activeAtlases": 14,
+  "updatedAtlases": 2,
+  "updatedKeyPoses": 1,
+  "sourcePixelsModifiedByCode": false,
+  "catalogUnchanged": true,
+  "sourceValidation": "源PNG哈希、透明角像素、24/20个完整姿势分隔已在保存时核对；鞋子一致性由主代理查看。"
+}

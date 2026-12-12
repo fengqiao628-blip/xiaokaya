@@ -1,0 +1,27 @@
+{
+  "completedAt": "2026-12-12T05:36:34.056Z",
+  "version": "0.10.36",
+  "installedVersion": "0.10.36.0",
+  "feature": "从商城移除阿鸭·星星睡衣，保留旧持有与备份兼容",
+  "removedItem": "阿鸭 · 星星睡衣",
+  "removedId": "pajamas-duck-v1",
+  "hiddenFromReadyAllWishlistAndTryon": true,
+  "replacementId": "cozy-pajamas-duck-v1",
+  "legacyOwnershipAndArtPreserved": true,
+  "unitChecks": 315,
+  "desktopFlowsPassed": 2,
+  "packagedFiles": 884,
+  "installedPackageMatches": true,
+  "musicFilesUnchanged": 5,
+  "shortcutsVerified": 2,
+  "toolVisibleStorage": {
+    "tableCount": 41,
+    "recordCount": 567,
+    "allTablesExactMatch": true,
+    "formalDatabaseWritten": false,
+    "desktopProfileIndependentlyVerified": false
+  },
+  "beforeBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-星星睡衣商城移除上架前-0.10.35到0.10.36-2026-12-12T05-32-12-179Z.json",
+  "afterBackup": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\私人备份\\小考鸭-星星睡衣商城移除上架后-0.10.36-2026-12-12T05-35-14-700Z.json",
+  "programRollback": "D:\\小考鸭安装包归档\\程序回退副本\\0.10.35"
+}

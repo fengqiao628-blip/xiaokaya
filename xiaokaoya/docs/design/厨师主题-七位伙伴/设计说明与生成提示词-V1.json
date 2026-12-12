@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "series": "缤纷小厨房",
+  "status": "服装设计预览",
+  "published": false,
+  "price": null,
+  "userRequest": "请以厨师为主题，可以是甜点师，咖啡师，川菜师傅等角色，为7位小动物设计7套衣服。颜色可以稍微鲜亮活泼点",
+  "referenceImage": "C:/Users/ADMIN/Desktop/服装素材/现代新年.png",
+  "generationMode": "内置 imagegen",
+  "image": "缤纷小厨房-七位伙伴-服装设计V1.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "小鸭阿鸭",
+      "role": "面包师",
+      "title": "金麦晨香",
+      "colors": [
+        "钴蓝",
+        "奶油白",
+        "橘黄"
+      ],
+      "prop": "木烤盘、可颂和圆面包"
+    },
+    {
+      "id": "cat",
+      "name": "小猫奶糖",
+      "role": "草莓甜点师",
+      "title": "莓莓奶油",
+      "colors": [
+        "草莓粉",
+        "薄荷绿",
+        "奶油白"
+      ],
+      "prop": "白瓷盘上的草莓奶油小蛋糕"
+    },
+    {
+      "id": "bear",
+      "name": "小熊栗子",
+      "role": "川菜师傅",
+      "title": "椒香小厨",
+      "colors": [
+        "椒红",
+        "黑红格纹",
+        "深青绿"
+      ],
+      "prop": "小炒锅和木炒勺"
+    },
+    {
+      "id": "rabbit",
+      "name": "小兔糯糯",
+      "role": "冰淇淋师",
+      "title": "冰甜小铺",
+      "colors": [
+        "浅紫蓝",
+        "柠檬黄",
+        "绿松石"
+      ],
+      "prop": "双球冰淇淋甜筒和冰淇淋勺"
+    },
+    {
+      "id": "dog",
+      "name": "小狗布丁",
+      "role": "披萨师",
+      "title": "番茄披萨",
+      "colors": [
+        "番茄珊瑚红",
+        "松石蓝",
+        "靛蓝"
+      ],
+      "prop": "木披萨铲和小披萨"
+    },
+    {
+      "id": "pig",
+      "name": "小猪桃桃",
+      "role": "中式点心师",
+      "title": "桃香蒸笼",
+      "colors": [
+        "金盏橘",
+        "翡翠绿",
+        "奶油白"
+      ],
+      "prop": "竹蒸笼和三枚寿桃包"
+    },
+    {
+      "id": "panda",
+      "name": "熊猫竹竹",
+      "role": "咖啡师",
+      "title": "竹间拿铁",
+      "colors": [
+        "鲜翠绿",
+        "肉桂棕",
+        "橘黄"
+      ],
+      "prop": "咖啡杯、杯碟和拉花奶缸"
+    }
+  ],
+  "prompt": "Use case: identity-preserve / stylized-concept.\nCreate a delightful polished NEW SEVEN-ANIMAL culinary costume collection illustration for a cozy Chinese study-companion app. The reference image supplies ONLY the exact seven animal identities, plush round-head/short-limb proportions, warm colored-pencil and watercolor storybook rendering, and tidy collection-sheet composition. Replace ALL winter/New Year clothing and props with thoughtfully designed CHEF, BAKER and CAFE work outfits. Do not reuse winter scarves, red packets, earmuffs or winter pompom hats.\n\nPrimary request: seven DIFFERENT chef-related professions with recognizably different outfits and hand-held culinary props. Colors should be a LITTLE BRIGHTER, FRESHER and MORE PLAYFUL than the reference: clear strawberry pink, mint, cobalt blue, tomato coral, paprika red, lemon yellow, jade/emerald green and marigold, balanced with plenty of ivory cotton. Rich cheerful textile colors, NOT neon, fluorescent, plastic, excessively pastel-washed or garish. One clear main color plus a supporting accent for each outfit, with cohesive warm cream details.\n\nComposition: high-quality landscape 3:2, target1536x1024. Exactly seven complete full-body animals in the SAME order as reference: top row DUCK CAT BEAR RABBIT, bottom row DOG PIG PANDA evenly centered. All hats, ears, paws, utensils, trays and feet fit in frame. Generous separation between silhouettes and props; no overlaps between different characters. Warm light ivory paper with very faint watercolor grain, tiny fruit/leaf/pastry motifs only in corners, soft small ground shadows. NO kitchen room, counter hiding legs or big scenery. The outfits themselves are the subject. Central upper cream ribbon with neat warm-brown Chinese lettering reads EXACTLY “缤纷小厨房”. A separate warm cream rounded nameplate below each character reads EXACTLY: “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”, “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. No other text, brand names or logos.\n\nKeep the exact lovable reference animal models: soft fluffy matte fur, rounded faces, shiny brown eyes, short natural connected forearms and cute animal paws/wings, two arms and two legs each. No human model legs or human fingers. Friendly natural attentive expressions, both eyes coordinated, no strange winks. Tools and food MUST be present and physically supported by paws or trays, with plausible grip, balance, wrist and elbow connection. Never add a third hand to support a prop. Props sit at chest/waist height so the face, outfit details and feet remain clear. Do NOT enlarge every chef hat so much that it erases animal identity; show cat, bear, rabbit, dog, pig and panda ears clearly.\n\nTOP LEFT — 小鸭阿鸭, BREAD BAKER:\nThe same fluffy round YELLOW DUCK, small orange bill, two orange webfeet. Fresh IVORY double-breasted baker's jacket with COBALT BLUE buttons/piping, sunny TANGERINE neckerchief, COBALT BLUE apron with one small embroidered croissant badge, blue-and-ivory narrow striped cropped trousers, orange webfeet visible. A soft pleated ivory baker's toque with a cobalt band, proportional and a little tilted. BOTH yellow wings naturally hold opposite sides of ONE small light-wood baking tray at waist height. Tray contains TWO warm golden croissants and ONE small round scored bread roll. Food rests on tray, tray is level and supported continuously by both wings. Proud cheerful little baker.\n\nTOP SECOND — 小猫奶糖, STRAWBERRY PATISSIER:\nThe same peach-orange TABBY CAT with three tiny forehead stripes, pink nose, cream muzzle, triangular ears and EXACTLY ONE single continuous fluffy orange tail. No second tail, no orange tail-like tuft behind the other arm. Strawberry-ROSE PINK short pastry-chef coat with IVORY puff sleeves and scalloped collar, bright MINT GREEN neck ribbon and waist bow, ivory scalloped apron over a ROSE PINK gingham skirt, cream socks and brown Mary Jane shoes. A petite ivory-and-pink pastry cap/bow between the two clearly visible ears, tiny embroidered strawberry detail. BOTH short orange paws gently support ONE small white cake plate from the sides, holding ONE petite strawberry-and-cream cake with fresh berries. Plate centered below face; no extra hand, no separate piping bag held by a nonexistent hand. A closed pastry piping bag may sit neatly tucked in an apron pocket. Delicate, practical and adorable, clearly a pastry maker.\n\nTOP THIRD — 小熊栗子, SICHUAN CUISINE CHEF:\nThe same honey-brown round-eared TEDDY BEAR with cream muzzle. Vibrant PAPRIKA RED mandarin-style short chef jacket with ivory rolled cuffs, neat gold buttons and ivory piping, a BLACK-and-RED gingham half apron with tiny CHILI PEPPER embroidery, dark TEAL trousers and brown work shoes. Small fitted black chef work cap with red trim, BOTH round bear ears visible. Left brown paw firmly grips the wooden handle of ONE compact black round-bottom WOK supported close to waist; right paw holds ONE short wooden stir-frying ladle over the wok. Wok contains a modest colorful cooked stir-fry with red chili pieces and green vegetables, food fully resting in wok, NO flame and no flying food. Natural gently bent elbows, exactly two paws. A warm confident Sichuan master, not a costume caricature.\n\nTOP RIGHT — 小兔糯糯, GELATO / ICE-CREAM MAKER:\nThe same ivory-white RABBIT with two long upright ears, pink inner ears and tiny pink nose. Fresh PERIWINKLE-LAVENDER short puff-sleeved ice-cream uniform dress with ivory collar and clean cuffs, LEMON YELLOW waist bow and scalloped apron, tiny ice-cream embroidery on apron, cream ballet shoes. A small lavender soft shop cap fitted BETWEEN the long ears and a small turquoise ribbon, both ears complete and visible. Left paw naturally grips ONE waffle cone holding TWO neat gelato scoops, strawberry pink and pistachio green. Right paw holds ONE small silver ice-cream scoop by its short handle at waist, metal bowl points gently upward. Exactly two connected arms, no spoon through paw or face, no dripping mess. Cheerful relaxed expression, both eyes equally smiling or open, no asymmetric wink.\n\nBOTTOM LEFT — 小狗布丁, PIZZA MAKER:\nThe same golden floppy-eared DOG with cream muzzle and two long soft ears. Bright TOMATO-CORAL short chef jacket with cream rolled cuffs, TURQUOISE apron with sturdy straps, a small tomato-and-basil patch, deep indigo cropped trousers, coral-and-cream sneakers, a red soft chef cap or bandana that leaves both floppy ears clearly visible. BOTH golden paws naturally support ONE short wooden PIZZA PEEL: one paw securely grips its handle while the other supports the board near its underside. The peel holds ONE small golden baked pizza with mozzarella, tomato slices and a few basil leaves. Tilt board slightly toward viewer to show pizza, but keep the pizza resting securely on it. Peel modestly sized, does not hide the outfit, face or shoes, no dangerously long handle across neighbors. Friendly enthusiastic pizza chef.\n\nBOTTOM CENTER — 小猪桃桃, CHINESE DIM-SUM / BUN CHEF:\nThe same pale-pink PIG with triangular ears, rosy cheeks and round pink snout. Cheerful MARIGOLD-ORANGE short Chinese-style chef blouse with ivory piping and small JADE GREEN frog buttons, bright mint-jade apron tied with a neat side bow over a pleated ivory skirt, brown Mary Jane shoes. Petite jade-and-ivory bun-maker chef cap with a small peach-bun motif, ears remain visible. BOTH pink paws support opposite sides of ONE shallow BAMBOO STEAMER at lower chest/waist height. Inside are THREE pretty peach-shaped steamed buns with subtle pink tips and tiny green leaf details. Bamboo basket and buns clearly distinct from pig's hands and ears. No floating lid, extra chopsticks or extra hands. A tidy playful dim-sum maker with a sweet natural face.\n\nBOTTOM RIGHT — 熊猫竹竹, COFFEE BARISTA:\nThe same fluffy PANDA with ivory-white round head, TWO dark round ears, BLACK paws and **TWO COMPLETE SOLID DARK BLACK-BROWN EYE PATCHES surrounding BOTH eyes**. Pupils clearly visible within the patches. Eye patches must remain intact at full size; do not erase, lighten, split or turn them into makeup. Vibrant EMERALD GREEN barista shirt with cream rolled cuffs, warm CINNAMON-COGNAC apron with cross-back-style straps and brass buckles, small bright TANGERINE neckerchief, cream trousers and brown shoes, small emerald beret leaving BOTH dark ears visible. Left black paw steadily holds ONE small WHITE COFFEE CUP on its saucer close to waist, right black paw grips the handle of ONE small STAINLESS MILK PITCHER tilted above the cup in a natural latte-art pouring pose. A thin SHORT milk stream reaches INTO cup with a simple heart foam motif. Exactly two connected arms, plausible pitcher handle grip and cup support, no third hand, no floating cup or detached saucer. Warm focused happy face, both dark eye patches completely visible and not covered by beret.\n\nRendering quality: sophisticated yet cute children's illustrated apparel collection, visible cotton seams, sturdy aprons, fine gingham, matte ceramic, warm wood/bamboo and soft stainless highlights. Vary the profession silhouettes, headwear and palette so all seven are distinct while clearly belonging together. Make them a little more colorful and lively than reference without losing the soft watercolor identity.\nAvoid: winter clothes, holidays, musical instruments, academic gowns, uniform identical white chef suits for all, missing culinary props, missing ears, extra tails especially cat, duplicate characters, floating food, extra arms/fingers, detached paws, utensils through faces, giant cookware hiding clothing, flames, text besides the requested heading and seven names, photorealism or 3D plastic. Seven animals exactly."
+}

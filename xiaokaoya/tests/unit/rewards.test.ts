@@ -139,7 +139,7 @@ it('rolls back the entire exchange on ownership write failure, rejects insuffici
   add.mockRestore()
   expect(await walletBalance(ctx.database)).toBe(200)
   expect(await ctx.database.rewardOwnership.count()).toBe(0)
-  await expect(rewards.buy('dragon-river-v1')).rejects.toThrow('尚未就绪')
+  await expect(rewards.buy('alice-tea-v1')).rejects.toThrow('尚未就绪')
 })
 it('Mid-Autumn rabbit costs the existing special price once and preserves old ownership, prices and policy', async () => {
   await fund()

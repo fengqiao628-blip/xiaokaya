@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "seriesName": "周末野餐团",
+  "purpose": "七位伙伴明亮日常野餐服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "generatedWith": "built-in image_gen",
+  "createdAt": "2026-12-04",
+  "referenceImage": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/城市小店员-七位伙伴/城市小店员-七位伙伴-服装设计V1.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴风野餐篮",
+      "role": "野餐篮小伙伴",
+      "outfit": "天蓝与奶油白格纹短袖衬衫、奶油色短裤、珊瑚红小方巾、浅麦色平顶草帽、白蓝圆头鞋",
+      "prop": "双翅托稳一只带盖小藤编野餐篮，篮沿露出少量珊瑚红格纹衬布"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓莓晴野",
+      "role": "草莓分享小伙伴",
+      "outfit": "薄荷绿泡泡短袖上衣、草莓粉轻便吊带裙、白粉帆布鞋、耳边草莓小发夹",
+      "prop": "双爪托稳一盒有透明卡扣盖的草莓盒，保持一条橘色尾巴"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "檬檬补给",
+      "role": "柠檬水小伙伴",
+      "outfit": "鲜薄荷绿轻薄拉链外套、鹅黄T恤、奶油色工装短裤、蓝黄圆头运动鞋，双耳完整露出",
+      "prop": "一爪握壶把、一爪托底，拿稳一只浅蓝盖透明柠檬水壶"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花影餐垫",
+      "role": "餐垫小伙伴",
+      "outfit": "奶油白短袖衬衫、淡紫格纹背带裙、柠檬黄短袜、白紫玛丽珍鞋、耳边淡紫小蝴蝶结",
+      "prop": "双爪托住一卷奶油黄格纹野餐垫，薄荷色绑带固定"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "晴野快门",
+      "role": "拍照小伙伴",
+      "outfit": "珊瑚红与奶油白插肩短袖T恤、天蓝工装短裤、奶油色渔夫帽、红白圆头运动鞋",
+      "prop": "双爪在腹前拿稳一台奶油黄小相机，只有一条松垂的短腕带"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃香便当",
+      "role": "便当小伙伴",
+      "outfit": "蓝白小格纹泡泡袖衬衫、鲜杏橘背带短裤、珊瑚红细发箍蝴蝶结、白袜、橙白帆布鞋",
+      "prop": "双爪托稳一只薄荷绿透明盖小便当盒，里面有两块三角三明治；双耳自然协调"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹风纳凉",
+      "role": "微风小伙伴",
+      "outfit": "浅草绿短袖开领衬衫、奶油白T恤、淡紫休闲短裤、绿白圆头帆布鞋",
+      "prop": "一只带竹叶纹的奶油色小团扇，一爪握竹柄、一爪轻托扇面下沿；双侧完整黑眼圈"
+    }
+  ],
+  "prompt": "Use case: stylized-concept.\nAsset type: one polished seven-character WEEKEND PICNIC FRIENDS clothing concept board for the established cozy Chinese study companion app 小考鸭.\nPrimary request: create a NEW bright casual picnic clothing collection for the SAME SEVEN animals.\nInput image1: REFERENCE ONLY for animal identities, plush face/body proportions, fine warm watercolor storybook rendering, readable Chinese nameplates and FOUR ABOVE / THREE BELOW layout. Replace ALL shop workwear, aprons, employee badges, shop props and shop decorations with the new casual weekend picnic outfits below.\n\nComposition/framing: landscape3:2, ideally1536x1024 or larger. Exactly SEVEN complete figures: TOP ROW DUCK,CAT,BEAR,RABBIT; BOTTOM ROW DOG,PIG,PANDA. Match reference generous spacing and figure sizes. Every animal full body, BOTH shoes, ears, hat, tail and prop completely inside canvas. Mostly front-facing calm heads and comfortable grounded standing stances. Natural little smiles, BOTH eyes OPEN together with matching friendly expressions. Exactly TWO attached arms/wings/paws and TWO legs each. BOTH rounded paws and short attached forearms clearly visible, props physically gripped/supported below chin. No human fingers, missing paws, floating objects or extreme torso/head turns.\n\nScene/backdrop: warm ivory watercolor paper with a tiny coral gingham cloth corner and a few tiny grass/daisy doodles ONLY at outer corners. Soft clear spring/summer daylight. Focus on outfits, no actual meadow panorama, shop counters, buildings or extra figures. Pleasant fresh lively colors: skyblue, coral, mint, strawberrypink, lavender and sunshineyellow. Keep outfits distinctly DIFFERENT across seven while sharing a casual sunny picnic mood. Fine cotton/linen/gingham/soft straw textures, soft warm-brown outlines, plush animal fur. No muddy gray-brown palette, photorealism or plastic3D. No uniforms, aprons, employee badges, thick winter clothes, gowns, crowns, camping survival gear or elaborate costumes.\n\nTOP ROW LEFT TO RIGHT:\n1. 小鸭阿鸭: same yellow fluffy DUCK with original orange bill and round face. SKYBLUE/IVORY GINGHAM short-sleeve collared shirt, CREAM casual shorts, a tiny CORAL-RED neckerchief, small natural PALE-WHEAT STRAW BOATER HAT with thin coral ribbon. TWO white/blue rounded shoes fitted to duck feet, no bare orange feet. BOTH yellow wings support ONE small CLOSED-LID WICKER PICNIC BASKET at lower belly, one wing under base and the other supports side. A little coral gingham lining visible at basket rim; lid resting closed, single handle folded to side, no bread sticking out or loose food. NOT bib overalls or a bakery clerk costume.\n2. 小猫奶糖: same ORANGE TABBY CAT with forehead stripes, cream muzzle/pink nose, TWO full ears and EXACTLY ONE attached orange tail on one side. Fresh MINT puff-short-sleeve blouse, light STRAWBERRY-PINK simple cotton pinafore sundress with one tiny strawberry pocket detail, white ankle socks and white/pink rounded canvas shoes. Small strawberry HAIR CLIP low at one ear base, ears fully exposed. BOTH paws support ONE small clear rectangular STRAWBERRY BOX with its clear snap LID CLOSED, a few red strawberries visibly INSIDE. One paw under base, other at side; box below chest and smaller than head. No extra books, second tail, apron or employee uniform.\n3. 小熊栗子: same cinnamon BEAR, TWO round ears fully exposed, cream muzzle. Fresh MINT lightweight open ZIP JACKET over a pale LEMON-YELLOW tee, CREAM cargo shorts, BLUE/YELLOW rounded sneakers. No hat or visor, two full bear ears easy to see. ONE small clear LEMONADE PITCHER with PALE-BLUE CLOSED LID and small handle, two lemon slices visible inside. One brown paw securely grips handle, OTHER paw supports pitcher bottom, both attached forearms clearly seen. Pitcher at lower belly, below chin, no pouring, extra cup, floating lemons or shopping basket.\n4. 小兔糯糯: same ivory RABBIT with TWO tall pink-inner ears, both OPEN small brown dot eyes. IVORY soft short-sleeve blouse, LAVENDER GINGHAM pinafore picnic dress, lemon-yellow ankle socks and white/lavender rounded Mary Jane shoes. Tiny lavender bow low at one ear base, no hat hiding ears. BOTH ivory paws support ONE neatly ROLLED PICNIC MAT horizontally across lower belly. Mat is CREAM-YELLOW GINGHAM fabric, secured by ONE mint strap around middle; visible soft rolled end, not a bag, log or food. Paws support underneath/ends naturally, forearms visible, roll small enough to show collar/bodice and skirt. No flower bouquet or shop apron.\n\nBOTTOM ROW LEFT TO RIGHT:\n5. 小狗布丁: same golden DOG, original cream muzzle and TWO long floppy ears fully visible. CORAL-RED/IVORY RAGLAN short-sleeve tee, SKYBLUE cargo shorts, small CREAM cotton BUCKET HAT worn between ear bases, RED/IVORY rounded sneakers. BOTH golden paws naturally hold ONE small BUTTER-YELLOW COMPACT CAMERA at lower belly, below face; one paw supports base, other grips camera side near shutter, no human fingers. One little DARK ROUND LENS faces viewer. Only ONE short slack wrist-loop attached to camera and hanging beside it; NO neck strap or crossbody strap. Relaxed ready-to-photograph stance without lifting camera to eyes, no parcel or work vest.\n6. 小猪桃桃: same round PINK PIG with original snout and TWO naturally balanced complete triangular pig ears. SKYBLUE/IVORY small GINGHAM puff-sleeve blouse, bright APRICOT-ORANGE short bib OVERALL SHORTS with simple pocket, white ankle socks, orange/ivory rounded canvas shoes. Small CORAL bow on NARROW HEADBAND BETWEEN ear bases; BOTH ears fully visible, naturally coordinated shapes/sizes, not one enlarged/drooping ear. BOTH pink paws support ONE small MINT-GREEN LUNCHBOX with transparent snap LID CLOSED at lower belly; EXACTLY TWO triangular sandwiches visible INSIDE, nothing floating. One paw supports base, other side. No wooden train, skirt apron or chef uniform.\n7. 熊猫竹竹: same ivory/black PANDA with TWO full dark round ears, BLACK paws and TWO COMPLETE DARK BLACK-BROWN OVAL EYE PATCHES enclosing BOTH OPEN eyes, matching natural highlights. Light GRASS-GREEN short-sleeve open-collar overshirt over CREAM tee, LAVENDER casual shorts, tiny LEMON-YELLOW neckerchief, green/ivory rounded canvas shoes. No hat, both ears clear. ONE small CREAM ROUND HAND FAN with a subtle GREEN BAMBOO-LEAF motif and short natural bamboo handle, held at belly BELOW mouth. One black paw grips handle, OTHER black paw gently supports bottom edge of fan. Entire fan and both attached black paws visible; fan never covers face/eye patches. No pencil box, apron, backpack, magnifying glass or extra book.\n\nConstraints: preserve same gentle rounded animal faces/proportions and established watercolor style; only outfits/props/theme change. All seven have TWO visible shoes. Both eyes open naturally together; panda FULL dark patches on both sides, no glasses/wink/fading. Cat EXACTLY ONE orange tail. Pig two balanced original ears. Props BELOW faces, no props obscuring entire costume, all paws genuinely support their object. No additional animals or human silhouettes. All hats/bows/shoes inside canvas with clear margins.\nText (verbatim): warm cream top banner in dark warm-brown friendly Chinese hand lettering EXACTLY “周末野餐团”. One small rounded ivory nameplate below each pair of shoes, thin orange-brown outline. Top names exactly “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”. Bottom names exactly “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. Accurate readable Chinese. No role subtitles, outfit titles, prices, app UI, logos, brands, English, watermarks or other text.\nOutput ONE FIRST COSTUME CONCEPT BOARD, no animation grid.",
+  "file": "周末野餐团-七位伙伴-服装设计V1.png"
+}

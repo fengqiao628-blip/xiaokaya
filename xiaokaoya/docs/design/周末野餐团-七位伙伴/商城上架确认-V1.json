@@ -1,0 +1,25 @@
+{
+  "seriesName": "周末野餐团",
+  "sourceVersion": 1,
+  "sourceCostumeVersion": 5,
+  "artApproved": true,
+  "approvedAt": "2026-12-04",
+  "price": 100,
+  "userInstruction": "帮忙给上线商城，100一套",
+  "sourceManifestSha256": "a5cf79698b013f1dc34f0bb9cb02bd127e4ca1d39ff7e4477e1edba9d2ce4a7d",
+  "titles": {
+    "duck": "晴风野餐篮",
+    "cat": "莓莓晴野",
+    "bear": "檬檬补给",
+    "rabbit": "花影餐垫",
+    "dog": "晴野快门",
+    "pig": "桃香便当",
+    "panda": "竹风纳凉"
+  },
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true,
+  "preserveWholeBodyRegistration": true
+}

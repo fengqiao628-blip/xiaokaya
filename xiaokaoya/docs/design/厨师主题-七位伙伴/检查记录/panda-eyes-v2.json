@@ -1,0 +1,54 @@
+{
+  "passed": true,
+  "revision": "竹竹主页双眼修正 V2",
+  "sourceFramesZeroBased": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    3,
+    1,
+    0
+  ],
+  "excludedWinkFramesZeroBased": [
+    4,
+    5
+  ],
+  "allFramesInOrder": true,
+  "loopsAtLeastTwice": true,
+  "pauseStable": true,
+  "mobileNoOverflow": true,
+  "otherSixCharactersUnchanged": true,
+  "pandaOtherStatesUnchanged": true,
+  "sourcePngsUnchanged": true,
+  "catalogUnchanged": true,
+  "visualEyeCheck": {
+    "passed": true,
+    "reviewer": "主代理",
+    "evidence": "竹竹-主页厨艺8帧检查.png",
+    "bothEyesOpenInAllEightFrames": true,
+    "completeEyePatches": true
+  },
+  "observedFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    0,
+    1
+  ],
+  "errors": []
+}

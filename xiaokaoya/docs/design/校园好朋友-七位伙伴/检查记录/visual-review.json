@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "independent": false,
+  "reviewer": "主代理",
+  "reviewedAt": "2026-12-03",
+  "scope": "校园好朋友七位伙伴独立四态动作预览V1；本轮未修改正式商城。",
+  "method": [
+    "查看已确认的服装设计V1及全部七位基础/学习原始PNG",
+    "查看浏览器渲染的七位四态总览、七位学习翻页逐帧图与关键入场/主页图",
+    "查看深色手机布局、深色主页动作以及最终桃桃蜡笔交接图",
+    "结合playback-check和performance-check确认播放顺序与循环；不将程序检查当作视觉质量判断"
+  ],
+  "checks": {
+    "approvedCampusOutfitsRetained": true,
+    "homeActionsFitRoles": true,
+    "wholeBodyFramesOnly": true,
+    "connectedPawsVisibleDuringSelectedActions": true,
+    "rightToLeftPageTurnWithReturningPaw": true,
+    "propsSupportedBeforeRelease": true,
+    "catSingleTail": true,
+    "pandaBothFullPatchesInAllStates": true,
+    "restEyesClosedTogether": true,
+    "quietRestHead": true,
+    "desktopAndMobileReviewed": true
+  },
+  "roleActions": {
+    "duck": "原有蓝色课本领读",
+    "cat": "原有绿色图书整理",
+    "bear": "双爪托稳班级绿植",
+    "rabbit": "扶稳水壶、轻拧瓶盖、收爪回书包带",
+    "dog": "双爪接稳并转动篮球",
+    "pig": "扶住顶环画本，用单支蜡笔画线",
+    "panda": "托稳绿色观察手册、移动单只放大镜"
+  },
+  "revisions": [
+    "糯糯基础图去除淡色底层，保留全部完整姿势",
+    "布丁入场全程保留篮球承托架，先接稳再放球",
+    "桃桃从双爪接稳同一支蜡笔的姿势开始；排除不连贯的单爪换手姿势，随后安置画本并打开课本"
+  ],
+  "selectionNote": "桃桃入场前两位置复用完整的双爪握笔姿势，其他入场顺序保持；休息各自复用一张完整闭眼姿势，仅做不超过0.35像素整体纵向呼吸位移。",
+  "sourceNote": "生成的PNG原图按字节保存；未用代码去底、改像素或拼接头部/手臂。部分原图角像素alpha为1/255，原样保留；可见边缘与深浅背景检查通过。"
+}

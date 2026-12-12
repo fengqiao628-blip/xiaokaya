@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "changedState": "cat/idle",
+  "unchangedConfirmedStates": 27,
+  "rawSourcePoses": 8,
+  "playbackPositions": 9,
+  "sourceFrames": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    0,
+    0
+  ],
+  "originalTimingPreserved": true,
+  "sourcePngHashMatches": true,
+  "sourcePixelsModified": false,
+  "actualPlayback": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    0,
+    1,
+    2
+  ],
+  "pause": true,
+  "halfSpeed": true,
+  "frameInspector": true,
+  "lightAndDark": true,
+  "mobileNoHorizontalOverflow": true,
+  "offline": true,
+  "errors": [],
+  "visualReview": {
+    "reviewer": "主代理，非独立评审",
+    "pencilTouchesVisibleInnerPage": true,
+    "bookHeldInOpenWritingPlane": true,
+    "writeLiftAndLowerContinuous": true,
+    "oneTail": true,
+    "matchingEyesInPlayback": true,
+    "evidence": [
+      ".runtime/vintage-detectives-cat-pencil-v2/pencil-page-closeups.png",
+      ".runtime/vintage-detectives-cat-pencil-v2/cat-home-light.png",
+      ".runtime/vintage-detectives-cat-pencil-v2/cat-home-dark.png"
+    ]
+  }
+}

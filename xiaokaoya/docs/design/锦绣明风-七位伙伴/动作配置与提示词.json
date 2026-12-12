@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "revision": "锦绣明风四态预览V1",
+  "reference": "锦绣明风-七位伙伴-服装设计V1.png",
+  "sourceDesignVersion": 1,
+  "defaultPet": "duck",
+  "previewFile": "动态预览.html",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴蓝锦扇",
+      "role": "锦扇迎风",
+      "identity": "TOP LEFT golden yellow DUCK boy. Exact approved bright sapphire/cornflower BLUE round-collar robe with fine gold cloud/ruyi embroidery, cream inner cuffs/trousers, CORAL RED belt, jade pendant/tassel, dark BLUE rounded cloth cap with coral knotted cord, blue/ivory cloth shoes. Both orange feet wear shoes. ONE half-open ivory folding fan with blue landscape, same fixed fan ribs and artwork. No bare webbed feet.",
+      "parking": "SAME HALF-OPEN ivory landscape folding fan rests supported at BOTH lower ribs and handle by a small wooden fan stand on ONE tiny viewer-LEFT side table. It stays half-open, not another fan. Cap, robe, shoes remain worn.",
+      "itemId": "jinxiu-ming-duck-v1",
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一翼握稳半展开折扇，轻轻扇动，另一翼自然扶在胸前；扇面、袖口与手腕一起连贯移动。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "海棠绮绣",
+      "role": "海棠轻摇扇",
+      "identity": "TOP SECOND orange TABBY CAT girl, cream muzzle, forehead stripes, TWO natural ears and EXACTLY ONE orange tail on viewer-right. Exact coral-RED stand-collar diagonal-front short ao jacket, cream/gold collar/cuff edges, begonia embroidery, lake TURQUOISE mamian skirt with pleated sides and decorated flat front, coral/cream embroidered shoes, red/gold flower and small pearl hairpin at ear. ONE small round ivory silk fan with pink plum flowers and short wooden handle.",
+      "parking": "SAME round plum-blossom fan rests securely with handle and round rim supported by a short wooden fan cradle on ONE tiny viewer-LEFT side table. ONE orange tail stays visible behind same skirt, never duplicates.",
+      "itemId": "jinxiu-ming-cat-v1",
+      "baseFile": "assets/cat-base-v2.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪握住梅花团扇轻轻扇风，另一爪自然停在腰前；眼神随扇面小幅移动，尾巴只有一条。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "青竹文澜",
+      "role": "青竹展卷",
+      "identity": "TOP THIRD warm caramel BROWN BEAR boy with two round ears and cream muzzle. Exact JADE-TEAL crossed-collar straight scholar robe, IVORY broad collar/cuff borders, gold bamboo embroidered hem, coral/plum-red woven waist cord, jade pendant/tassel, small blue square scholar cap between exposed ears, tan/ivory cloth shoes. ONE CLOSED coral-red threadbound book with cream page block and fine gold corner mark. This ORIGINAL CORAL BOOK is the ONLY book in ALL states: never generate a second ivory book.",
+      "parking": "ONE tiny plain viewer-LEFT side table is EMPTY in all poses. No spare book or parked book anywhere: the ONLY original CORAL RED book stays on lap and is used for rest/study/end.",
+      "entryLabels": [
+        "握稳原有红书",
+        "轻放在膝上",
+        "扶住书脊",
+        "托住书缘",
+        "调整双爪位置",
+        "扶稳同一本书",
+        "缓缓打开封面",
+        "进入阅读"
+      ],
+      "itemId": "jinxiu-ming-bear-v1",
+      "baseFile": "assets/bear-base-v1.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪扶住原有红色书册，轻轻打开、扫读，再沿原路合拢；头身保持平稳。",
+        "study": "沿用手里的同一本红色书册，扶稳后打开，连贯捏页、抬页、越过书脊、抚平并收手。",
+        "rest": "双爪轻放在原有红色书册上，双眼一致闭合，坐着安静小憩。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "铃兰紫绡",
+      "role": "铃兰闻香",
+      "identity": "TOP RIGHT WHITE RABBIT girl, TWO tall pink-lined ears upright. Exact IVORY/BLUSH-PINK stand-collar long ao with pipa sleeves, SKY BLUE small cloud-shaped shoulder collar edged cream/pearl, LIGHT LILAC mamian skirt with ivory lily-of-the-valley embroidery and flat front panel, lavender/ivory embroidered shoes. Lilac blossom/pearl hairpin at one ear base, no veil, no crown, no human hair. ONE small rounded light BLUE embroidered fragrance pouch with ivory lily, lilac bow/cord and short tassel.",
+      "parking": "SAME blue fragrance pouch with attached lilac cord/bow/tassel lies securely in ONE shallow small wooden dish on ONE tiny viewer-LEFT table; all of pouch supported, no floating tassel.",
+      "itemId": "jinxiu-ming-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v1.png",
+      "studyFile": "assets/rabbit-study-v2.png",
+      "stateDescriptions": {
+        "idle": "双爪托住绣花香囊，轻轻抬起欣赏，再稳稳放回身前，耳朵与头部保持平稳。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "橙锦逐风",
+      "role": "锦衣戏蹴鞠",
+      "identity": "BOTTOM LEFT golden tan DOG boy with TWO natural long floppy brown ears outside green cap. Exact TANGERINE-ORANGE narrow-sleeved yesa robe, gold clouds, IVORY crossed inner collar, pleated flared lower panels, JADE-TEAL woven sash, ivory trousers, deep teal cloth boots, modest jade green cloth cap between ears. ONE small cuju play ball with jade/ivory/coral leather panels and tiny blossom motif.",
+      "parking": "SAME jade/ivory/coral cuju ball rests securely in ONE shallow circular wooden ring/cup on ONE tiny viewer-LEFT table, ring prevents rolling. Ball seams and color panels consistent.",
+      "itemId": "jinxiu-ming-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪稳扶蹴鞠球，小幅转动球面后轻轻举起展示，再收回腰前，不抛球或突然跳动。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "榴花绣语",
+      "role": "榴花引绣线",
+      "identity": "BOTTOM CENTER soft PINK PIG girl, round pink snout and TWO coherent matching natural pig ears. Exact APRICOT GOLD stand-collar blouse, STRAWBERRY/POMEGRANATE-RED sleeveless long BIJIA with tiny gold/pink floral embroidery along open front, PEACH PINK mamian skirt, IVORY central panel with red pomegranate blossoms, MINT green embroidered shoes, small flower/gold/pearl ornament between ears. ONE small wooden round embroidery hoop with pale-mint silk and a pink peach blossom. No Western apron or bonnet.",
+      "parking": "SAME wood/mint/peach-blossom embroidery hoop rests upright securely in ONE small wooden hoop stand on ONE tiny viewer-LEFT table; SAME tiny needle is safely tucked flat through silk at front edge with short pink thread resting against cloth. No new needle during study/rest/end.",
+      "itemId": "jinxiu-ming-pig-v1",
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v2.png",
+      "stateDescriptions": {
+        "idle": "一爪扶稳绣绷，另一爪始终在绷面正前方轻轻引线、收回，目光跟随绣面与手部。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "玉笛竹风",
+      "role": "玉笛清音",
+      "identity": "BOTTOM RIGHT white/BLACK PANDA boy, TWO full complete DARK BLACK-BROWN oval fur patches permanently around BOTH eyes in EVERY pose including shut lids and happy eye arcs; BLACK round ears, BLACK paws. Exact IVORY Ming-inspired daopao with BAMBOO GREEN broad collar/cuffs/side panels, fine GOLD bamboo hem, LAKE BLUE waist cord, jade pendant and blue tassel, small celadon cloth cap leaving both black ears visible, deep green cloth shoes. ONE short warm bamboo transverse flute with same holes and bindings, TWO BLACK paws hold flute.",
+      "parking": "SAME one bamboo flute lies horizontally fully supported by TWO padded notches of ONE small low wooden flute rack on ONE tiny viewer-LEFT table. BOTH DARK patches remain complete on all closed/smiling eyelids, cap/robe/shoes remain worn.",
+      "itemId": "jinxiu-ming-panda-v1",
+      "baseFile": "assets/panda-base-v2.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪扶笛轻轻吹奏，指位小幅交替，呼吸间自然眨眼；睁眼、闭眼和笑眼都保留完整黑眼圈。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "竹笛放稳在身侧，书本留在膝上，双爪轻轻鼓掌，笑眼内始终保留完整黑眼圈。"
+      }
+    }
+  ]
+}

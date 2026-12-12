@@ -1,0 +1,20 @@
+{
+  "sourceVersion": 1,
+  "seriesName": "圣诞暖愿",
+  "titles": {
+    "duck": "姜饼小厨",
+    "cat": "铃铛颂歌",
+    "bear": "驯鹿可可",
+    "rabbit": "星愿雪绒",
+    "dog": "暖冬信使",
+    "pig": "薄荷小精灵",
+    "panda": "星树守候"
+  },
+  "approvedAt": "2026-11-24T06:38:00.599Z",
+  "artApproved": true,
+  "price": 150,
+  "userInstruction": "预览确认，将这个圣诞主题套装取名并上架商城，价格为150一套",
+  "sourceManifestSha256": "8e36c4b8ec7d7d3b816b30bb18c81c248f6ae4e82eea1ec199e3014ae3bd92e7",
+  "preserveApprovedTimings": true,
+  "preservePandaEyePatches": true
+}

@@ -1,0 +1,78 @@
+{
+  "duck": {
+    "identity": "TOP LEFT golden yellow DUCK boy. Exact approved bright sapphire/cornflower BLUE round-collar robe with fine gold cloud/ruyi embroidery, cream inner cuffs/trousers, CORAL RED belt, jade pendant/tassel, dark BLUE rounded cloth cap with coral knotted cord, blue/ivory cloth shoes. Both orange feet wear shoes. ONE half-open ivory folding fan with blue landscape, same fixed fan ribs and artwork. No bare webbed feet.",
+    "role": "锦扇迎风",
+    "home": "一翼握稳半展开折扇，轻轻扇动，另一翼自然扶在胸前；扇面、袖口与手腕一起连贯移动。",
+    "motion": "1 fan at lower chest, RIGHT attached wing-paw on handle, LEFT wing rests naturally near belt;2 RIGHT wrist rotates fan2degrees outward;3 fan tilts4degrees to gently fan chest;4 matched BOTH-eye blink with fan moving back2degrees;5 fan returns starting angle, small pleased mouth;6 repeat tiny outward2degrees;7 fan returns, gaze gently follows fan;8 near first pose. Fan stays HALF-OPEN, never folds, changes ribs or passes through face. LEFT wing never disappears. Body and cap steady.",
+    "side": "LEFT",
+    "parking": "SAME HALF-OPEN ivory landscape folding fan rests supported at BOTH lower ribs and handle by a small wooden fan stand on ONE tiny viewer-LEFT side table. It stays half-open, not another fan. Cap, robe, shoes remain worn.",
+    "entry": "1 seated holding SAME half-open fan, SAME CLOSED ivory/plum book already visible on lap;2 guide fan with BOTH attached wing-paws to LEFT stand;3 fan handle and lower ribs contact stand while both wings still touch;4 stand fully supports fan, paws still touch;5 BOTH EMPTY visible wings return ABOVE SAME CLOSED lap book;6 both touch same closed book;7 open cover halfway;8 same book fully open"
+  },
+  "cat": {
+    "identity": "TOP SECOND orange TABBY CAT girl, cream muzzle, forehead stripes, TWO natural ears and EXACTLY ONE orange tail on viewer-right. Exact coral-RED stand-collar diagonal-front short ao jacket, cream/gold collar/cuff edges, begonia embroidery, lake TURQUOISE mamian skirt with pleated sides and decorated flat front, coral/cream embroidered shoes, red/gold flower and small pearl hairpin at ear. ONE small round ivory silk fan with pink plum flowers and short wooden handle.",
+    "role": "海棠轻摇扇",
+    "home": "一爪握住梅花团扇轻轻扇风，另一爪自然停在腰前；眼神随扇面小幅移动，尾巴只有一条。",
+    "motion": "RIGHT paw holds SAME round silk fan handle at chest ALL8, LEFT attached paw relaxed before waist:1 fan beside cheek, never covering face;2 fan tilts2degrees away;3 fan moves0.5cm toward chest;4 BOTH eyes blink together;5 fan gently returns0.5cm;6 warm small mouth smile, pupils gently attend fan;7 fan returns original angle;8 first pose. Tail remains ONE orange tail behind skirt, NOT ribbon mistaken for second tail. Head steady, no large turns, ears stay same shape.",
+    "side": "LEFT",
+    "parking": "SAME round plum-blossom fan rests securely with handle and round rim supported by a short wooden fan cradle on ONE tiny viewer-LEFT side table. ONE orange tail stays visible behind same skirt, never duplicates.",
+    "entry": "1 seated holding SAME round fan, SAME CLOSED ivory/plum book already visible on lap;2 guide fan toward LEFT cradle, BOTH paws support;3 fan rim/handle contact cradle with paws still touching;4 table/cradle fully supports fan;5 BOTH EMPTY attached paws retract visibly ABOVE SAME CLOSED lap book, skirt/sleeves never hide hands;6 touch same book;7 open cover halfway;8 same book fully open. ONE tail ALL20"
+  },
+  "bear": {
+    "identity": "TOP THIRD warm caramel BROWN BEAR boy with two round ears and cream muzzle. Exact JADE-TEAL crossed-collar straight scholar robe, IVORY broad collar/cuff borders, gold bamboo embroidered hem, coral/plum-red woven waist cord, jade pendant/tassel, small blue square scholar cap between exposed ears, tan/ivory cloth shoes. ONE CLOSED coral-red threadbound book with cream page block and fine gold corner mark. This ORIGINAL CORAL BOOK is the ONLY book in ALL states: never generate a second ivory book.",
+    "role": "青竹展卷",
+    "home": "双爪扶住原有红色书册，轻轻打开、扫读，再沿原路合拢；头身保持平稳。",
+    "motion": "BOTH paws support SAME CORAL RED book at waist ALL8:1 closed book upright slightly tilted toward self, eyes attend book;2 LEFT paw supports spine/bottom, RIGHT paw lifts front cover20degrees;3 cover opens45degrees, cream page block visible, head upright;4 BOTH eyes blink together, book held steady;5 cover gently closes back20degrees;6 same cover closes fully into same red book, soft satisfied mouth smile;7 both paws settle original support positions;8 first pose. This is a gentle HOME book-opening loop, NOT a page-turn loop; no second book, no large head bow.",
+    "side": "LEFT",
+    "book": "ONE same ORIGINAL CORAL-RED threadbound reading book with cream pages and fine gold corner mark; NOT a new cream-cover book",
+    "parking": "ONE tiny plain viewer-LEFT side table is EMPTY in all poses. No spare book or parked book anywhere: the ONLY original CORAL RED book stays on lap and is used for rest/study/end.",
+    "entry": "1 seated BOTH paws support SAME CLOSED ORIGINAL CORAL RED book already visibly on lap, LEFT side table EMPTY;2 lower same closed book gently flat on lap;3 LEFT paw settles near same book spine;4 RIGHT paw supports same outer cover edge;5 both paws adjust on SAME CLOSED book, no placement onto table;6 both paws touch same closed covers;7 open same book halfway;8 same ORIGINAL CORAL RED book fully open. No second book or discarded closed book anywhere",
+    "entryLabels": [
+      "握稳原有红书",
+      "轻放在膝上",
+      "扶住书脊",
+      "托住书缘",
+      "调整双爪位置",
+      "扶稳同一本书",
+      "缓缓打开封面",
+      "进入阅读"
+    ],
+    "studyDescription": "沿用手里的同一本红色书册，扶稳后打开，连贯捏页、抬页、越过书脊、抚平并收手。"
+  },
+  "rabbit": {
+    "identity": "TOP RIGHT WHITE RABBIT girl, TWO tall pink-lined ears upright. Exact IVORY/BLUSH-PINK stand-collar long ao with pipa sleeves, SKY BLUE small cloud-shaped shoulder collar edged cream/pearl, LIGHT LILAC mamian skirt with ivory lily-of-the-valley embroidery and flat front panel, lavender/ivory embroidered shoes. Lilac blossom/pearl hairpin at one ear base, no veil, no crown, no human hair. ONE small rounded light BLUE embroidered fragrance pouch with ivory lily, lilac bow/cord and short tassel.",
+    "role": "铃兰闻香",
+    "home": "双爪托住绣花香囊，轻轻抬起欣赏，再稳稳放回身前，耳朵与头部保持平稳。",
+    "motion": "BOTH paws cradle SAME blue embroidered pouch at waist ALL8:1 gentle paired eyes softly open at pouch;2 lift pouch0.5cm;3 lift1cm toward upper chest, NOT mouth or nose;4 matched BOTH-eye blink;5 lower0.5cm, small pleased mouth;6 pouch returns waist;7 BOTH eyes same happy closed arcs;8 near first pose. Pouch cord/tassel attached and continuous, no disappearing hand as it returns. Head upright, no ear wagging, no deep head bow.",
+    "side": "LEFT",
+    "parking": "SAME blue fragrance pouch with attached lilac cord/bow/tassel lies securely in ONE shallow small wooden dish on ONE tiny viewer-LEFT table; all of pouch supported, no floating tassel.",
+    "entry": "1 seated BOTH paws cradle SAME pouch, SAME CLOSED ivory/plum book already visible on lap;2 guide pouch toward LEFT dish;3 pouch contacts dish with both paws still supporting;4 dish fully supports pouch, paws still touch;5 BOTH EMPTY attached paws return ABOVE SAME CLOSED lap book, BOTH wrists visible outside pink sleeves;6 touch same book;7 open cover halfway;8 same book fully open. Both tall ears steady"
+  },
+  "dog": {
+    "identity": "BOTTOM LEFT golden tan DOG boy with TWO natural long floppy brown ears outside green cap. Exact TANGERINE-ORANGE narrow-sleeved yesa robe, gold clouds, IVORY crossed inner collar, pleated flared lower panels, JADE-TEAL woven sash, ivory trousers, deep teal cloth boots, modest jade green cloth cap between ears. ONE small cuju play ball with jade/ivory/coral leather panels and tiny blossom motif.",
+    "role": "锦衣戏蹴鞠",
+    "home": "双爪稳扶蹴鞠球，小幅转动球面后轻轻举起展示，再收回腰前，不抛球或突然跳动。",
+    "motion": "BOTH paws securely support SAME cuju ball at waist/side ALL8:1 ball lower waist;2 wrists rotate ball2degrees, panel seams rotate WITH ball;3 rotate4degrees, raise0.5cm;4 BOTH eyes blink, ball stable;5 rotate back2degrees;6 ball returns original seam orientation and height, bright little mouth smile;7 settle;8 first pose. No tossing, flying ball, split ball, extra arms, head shaking or hopping. Fixed balanced stance and consistent ears.",
+    "side": "LEFT",
+    "parking": "SAME jade/ivory/coral cuju ball rests securely in ONE shallow circular wooden ring/cup on ONE tiny viewer-LEFT table, ring prevents rolling. Ball seams and color panels consistent.",
+    "entry": "1 seated BOTH paws support SAME ball, SAME CLOSED ivory/plum book already visible on lap;2 carry ball toward LEFT ring;3 ball bottom contacts ring with both paws still touching;4 ring/table fully supports ball;5 BOTH EMPTY attached paws return ABOVE SAME CLOSED lap book;6 touch same book;7 open cover halfway;8 same book fully open. No ball duplication or disappearance"
+  },
+  "pig": {
+    "identity": "BOTTOM CENTER soft PINK PIG girl, round pink snout and TWO coherent matching natural pig ears. Exact APRICOT GOLD stand-collar blouse, STRAWBERRY/POMEGRANATE-RED sleeveless long BIJIA with tiny gold/pink floral embroidery along open front, PEACH PINK mamian skirt, IVORY central panel with red pomegranate blossoms, MINT green embroidered shoes, small flower/gold/pearl ornament between ears. ONE small wooden round embroidery hoop with pale-mint silk and a pink peach blossom. No Western apron or bonnet.",
+    "role": "榴花引绣线",
+    "home": "一爪扶稳绣绷，另一爪始终在绷面正前方轻轻引线、收回，目光跟随绣面与手部。",
+    "motion": "LEFT paw grips SAME hoop rim at lower LEFT ALL8, RIGHT attached paw performs gentle embroidery on VISIBLE FRONT SURFACE, never behind frame:1 right paw at flower stitch on silk front holding ONE tiny blunt gold needle attached to short pink thread;2 right paw pulls0.5cm outward, continuous thread from SAME stitch point;3 pulls1cm, loose short thread curve remains visible;4 BOTH eyes blink, LEFT support steady;5 RIGHT paw returns along same curve toward silk FRONT;6 needle touches same front stitch, thread gently shortens;7 RIGHT paw settles at original stitch, little pleased smile;8 first pose. Hoop stays stable slightly tilted upward so visible FRONT silk is the work surface. Never draw needle behind hoop, no floating thread, giant needle, long loose loops, changing flower or extra paw. Eyes attend front stitching, head upright.",
+    "side": "LEFT",
+    "parking": "SAME wood/mint/peach-blossom embroidery hoop rests upright securely in ONE small wooden hoop stand on ONE tiny viewer-LEFT table; SAME tiny needle is safely tucked flat through silk at front edge with short pink thread resting against cloth. No new needle during study/rest/end.",
+    "entry": "1 seated LEFT paw holds SAME hoop, RIGHT grips its lower rim with tiny needle already tucked flat in silk; SAME CLOSED ivory/plum book already visible on lap;2 BOTH paws guide hoop to LEFT stand;3 hoop rim contacts stand, both paws still hold;4 stand fully supports hoop with needle/thread secured;5 BOTH EMPTY attached pink paws return ABOVE SAME CLOSED lap book, never vanish in cuffs;6 touch same book;7 open cover halfway;8 same book fully open. Needle never used on book"
+  },
+  "panda": {
+    "identity": "BOTTOM RIGHT white/BLACK PANDA boy, TWO full complete DARK BLACK-BROWN oval fur patches permanently around BOTH eyes in EVERY pose including shut lids and happy eye arcs; BLACK round ears, BLACK paws. Exact IVORY Ming-inspired daopao with BAMBOO GREEN broad collar/cuffs/side panels, fine GOLD bamboo hem, LAKE BLUE waist cord, jade pendant and blue tassel, small celadon cloth cap leaving both black ears visible, deep green cloth shoes. ONE short warm bamboo transverse flute with same holes and bindings, TWO BLACK paws hold flute.",
+    "role": "玉笛清音",
+    "home": "双爪扶笛轻轻吹奏，指位小幅交替，呼吸间自然眨眼；睁眼、闭眼和笑眼都保留完整黑眼圈。",
+    "motion": "SAME short bamboo transverse flute already held near lower lip ALL8, extends across chest sideways and never covers eye patches. BOTH BLACK paws support same positions at tone holes ALL8:1 comfortable playing pose, both eyes softly open;2 minute black paw/finger pad adjustment on one tone hole;3 another tiny grip shift, soft breathing cheeks;4 simultaneous BOTH-eye blink INSIDE TWO FULL DARK PATCHES;5 paws return original hole positions;6 little mouth relaxation between breaths without flute teleport;7 warm attentive paired eyes;8 first playing pose. Flute remains one straight continuous instrument of fixed length/holes, supported by both paws, not floating, no human fingers. Head/ears upright and stable.",
+    "side": "LEFT",
+    "parking": "SAME one bamboo flute lies horizontally fully supported by TWO padded notches of ONE small low wooden flute rack on ONE tiny viewer-LEFT table. BOTH DARK patches remain complete on all closed/smiling eyelids, cap/robe/shoes remain worn.",
+    "entry": "1 seated BOTH BLACK paws hold SAME flute low over SAME CLOSED ivory/plum book already visible on lap;2 guide flute toward LEFT rack;3 flute contacts both padded notches, paws still support;4 rack fully supports flute, both paws still touch;5 BOTH EMPTY BLACK attached paws retract ABOVE SAME CLOSED lap book, full patches unchanged;6 touch same book;7 open cover halfway;8 same book fully open. TWO COMPLETE DARK patches in ALL20"
+  }
+}
+

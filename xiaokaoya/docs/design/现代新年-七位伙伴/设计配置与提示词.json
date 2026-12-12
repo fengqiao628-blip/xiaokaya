@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "series": "现代新年伙伴衣橱",
+  "reference": "reference.png",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "福袋迎春",
+      "identity": "The YELLOW DUCK at TOP LEFT of reference image 1. Keep round yellow fluffy face and body, orange bill and webbed orange feet. Outfit MUST match: RED rib-knit beanie with cream fluffy pompom and small gold rectangular badge; RED hood under a cream-white shaggy fleece coat with red trim; dark chocolate-brown short corduroy OVERALLS with gold buckles and front pouch. Exactly two connected yellow wing-arms protruding from the fleece sleeves. Original prop: ONE small RED lucky envelope with a gold button and the single Chinese character 福. No sailor clothes, no ship wheel.",
+      "idle": "Both attached wings hold the SAME lucky envelope in front of chest. 1 hold envelope facing viewer; 2 gently lift it; 3 look down at the gold 福; 4 small forward presentation of envelope with both grips attached; 5 warm paired-eye smile; 6 bring envelope back toward chest; 7 open eyes; 8 exact initial pose. Torso and feet remain planted, never add a spare wing.",
+      "prop": "the single red lucky envelope with gold 福, leaning safely at the side",
+      "eyes": "paired matching eyes, no winking",
+      "itemId": "modern-newyear-duck-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "橘香红格",
+      "identity": "The ORANGE TABBY KITTEN at TOP ROW SECOND FROM LEFT of reference image 1. Keep forehead stripes, cream muzzle, small pink nose, whiskers, pointed ears, fluffy tail and large RED hair bow. Exact outfit: RED double-breasted wool coat with gold buttons, thick CREAM knitted scarf with fringe, RED/BROWN plaid skirt, brown shearling ankle boots, and a tiny ORANGE-shaped crossbody bag with leaf and golden strap. Exactly two connected orange paws from coat sleeves. Bag is attached by its strap in all states, NOT an additional hand-held orange. No blue dress, black bow or tea cup.",
+      "idle": "ONE continuous pair of arms. Viewer-left paw lightly holds scarf end throughout. Viewer-right paw rests on attached orange bag, lifts the bag a little by its upper edge, then lowers it. 1 neutral; 2 look toward bag; 3 lift bag slightly; 4 warm paired-eye smile; 5 show bag toward viewer; 6 lower bag; 7 look up; 8 exact original stance. Crossbody strap remains attached and bag never duplicates. No hand teleportation between scarf and bag.",
+      "prop": "the orange-shaped crossbody bag staying attached at the same hip by its golden strap; it is never held by an extra paw",
+      "eyes": "paired matching eyes, no winking",
+      "itemId": "modern-newyear-cat-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "曲奇暖冬",
+      "identity": "The warm BROWN BEAR at TOP ROW THIRD FROM LEFT of reference image 1. Keep rounded ears, cream muzzle and round brown nose. Exact outfit: CREAM rib-knit beanie with cream pompom and both ears visible; red-and-cream Fair Isle patterned sweater with red ribbed collar and cuffs, TAN cargo dungarees/overalls with gold strap clasps and large side pockets; reddish-brown sneakers with cream toe caps. Exactly two connected brown furry paws. Original prop ONE red open-top COOKIE GIFT BOX with gold bow, showing one star cookie and one round chocolate-chip cookie. No hoodie, guitar or crown.",
+      "idle": "Both paws continuously support opposite sides of ONE rigid red cookie box. 1 box at waist; 2 look at cookies; 3 gently lift box; 4 present it slightly forward without tipping contents; 5 paired closed-eye friendly smile; 6 lower box; 7 look at viewer; 8 exact original pose. Hands maintain attached contact on box sides and cookies stay inside.",
+      "prop": "the same red cookie gift box standing securely beside the seated bear",
+      "eyes": "paired matching eyes, no winking",
+      "itemId": "modern-newyear-bear-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "橘愿围巾",
+      "identity": "The CREAM WHITE RABBIT at TOP RIGHT of reference image 1. Preserve two long upright ears with pink inner fur, soft cream face and tiny coral nose. Exact outfit: pale peach-pink QUILTED PUFFER JACKET with gold buttons, chunky RED knitted long scarf with fringes and large knot, pale PINK pleated short skirt, cream shearling ankle boots. Exactly two attached cream paws. Original prop ONE orange mandarin with two green leaves. Keep this MODERN WINTER outfit in every pose; no princess dress, headband, glass slipper, veil or tiara. Eyes are always symmetric, never a wink.",
+      "idle": "Both paws hold ONE mandarin securely below scarf. 1 hold at waist; 2 lift it toward chest; 3 lower gaze to the leaves; 4 small paired-eye smiling nod; 5 present mandarin gently forward; 6 lower it; 7 look toward viewer; 8 same starting pose. Preserve two attached puffer sleeves and two paws, no extra hand under scarf.",
+      "prop": "the single mandarin with green leaves resting beside the seated rabbit",
+      "eyes": "paired matching eyes, no winking",
+      "itemId": "modern-newyear-rabbit-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "星愿飞行",
+      "identity": "The TAN FLOPPY-EARED DOG at BOTTOM LEFT of reference image 1. Preserve golden tan face, long brown floppy ears and cream muzzle. Exact outfit: red aviator cap with gold-rimmed pilot goggles worn on forehead, RED varsity jacket with cream striped cuffs/hem and the letter B, cream HOODIE under it with two drawstrings, rolled dark charcoal jeans, red sneakers with cream toe caps, and a cream rectangular crossbody satchel with brown piping and red patch. Exactly two attached tan paws. Original hand-held prop ONE small golden five-pointed STAR WAND on a short handle. No green tunic or lantern.",
+      "idle": "Viewer-left paw rests on satchel edge and stays there. Viewer-right paw holds ONE golden star wand continuously by its handle. 1 wand upright near shoulder; 2 lift it slightly; 3 draw a small outward arc; 4 hold and glance at star; 5 paired-eye warm smile; 6 bring wand inward; 7 lower wand; 8 initial pose. Right elbow remains attached to varsity sleeve. No floating star or spare hand.",
+      "prop": "the small golden star wand laid safely beside the seated dog; satchel remains attached at hip by strap",
+      "eyes": "paired matching eyes, no winking",
+      "itemId": "modern-newyear-dog-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "礼盒暖心",
+      "identity": "The PINK PIG at BOTTOM CENTER of reference image 1. Preserve rounded pink ears, pink snout with exactly two nostrils and rosy cheeks. Exact outfit: RED wool beret, warm coral-red textured knit cardigan with gold buttons and ribbed cuffs, cream high-waisted short skirt with gold buttons and two patch pockets, short cream socks and BROWN Mary Jane shoes. Exactly two attached cream-pink paws. Original prop ONE RED cube gift box wrapped in vertical GOLD ribbon and topped with a gold bow. No yellow ballroom gown or rose.",
+      "idle": "Both paws continuously support opposite sides of SAME red gift box. 1 hold at chest; 2 look down at bow; 3 gently lift box; 4 little forward presentation; 5 paired closed-eye smile; 6 bring box back to chest; 7 open eyes; 8 same initial pose. Keep one box, one coherent torso, two connected cardigan sleeves. No gift opening or duplicate bow.",
+      "prop": "the same red gift box with gold ribbon resting securely beside the seated pig",
+      "eyes": "paired matching eyes, no winking",
+      "itemId": "modern-newyear-pig-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "福结暖绒",
+      "identity": "The GIANT PANDA at BOTTOM RIGHT of reference image 1. Ivory-white face/body, brown-black ears and dark furry paws. TWO LARGE PERMANENT DARK BROWN OVAL EYE PATCHES are fur markings, not eyes or eyelids. BOTH PATCHES MUST REMAIN fully filled and the same size in EVERY open-eyed, blinking, sleeping, smiling and clapping pose. Put the actual open eye or closed curved eyelid INSIDE each dark patch, NEVER replace the patch with a little closed-eye line on white fur. Exact outfit: cream fluffy earmuffs on a RED headband with both dark ears visible above them, chunky RED knit scarf, red textured knit sweater under FOREST GREEN diamond-quilted sleeveless vest with gold buttons and two pockets, TAN cargo trousers and brown cream-soled sneakers. Original prop ONE red-and-gold Chinese lucky knot ornament with 福 at center and a red tassel. Exactly two connected arms ending in DARK BROWN PAWS. No fez, purple vest, harem pants or magic lamp.",
+      "idle": "Viewer-left dark paw holds ONE lucky knot by its loop near shoulder, viewer-right dark paw rests gently against vest and stays attached. 1 ornament hangs vertically; 2 lift it slightly; 3 tiny wrist sway left; 4 wrist returns; 5 small paired closed-eye smile WITH TWO FULL DARK EYE PATCHES; 6 open eyes within patches; 7 lower ornament; 8 initial pose. Ornament and tassel remain connected. Dark paws remain at the ends of red sleeves, no third paw. Eye patches never shrink, lighten, vanish or become eyelids.",
+      "prop": "the same red-and-gold 福 knot with tassel resting safely beside the seated panda",
+      "eyes": "TWO PERMANENT DARK OVAL EYE PATCHES, open eyes or closed eyelids INSIDE dark fur patches",
+      "itemId": "modern-newyear-panda-v1",
+      "ready": false,
+      "price": null
+    }
+  ]
+}

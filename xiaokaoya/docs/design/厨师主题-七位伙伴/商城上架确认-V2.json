@@ -1,0 +1,24 @@
+{
+  "sourceVersion": 2,
+  "seriesName": "缤纷小厨房",
+  "titles": {
+    "duck": "金麦晨香",
+    "cat": "莓莓奶油",
+    "bear": "椒香小厨",
+    "rabbit": "冰甜小铺",
+    "dog": "番茄披萨",
+    "pig": "桃香蒸笼",
+    "panda": "竹间拿铁"
+  },
+  "approvedAt": "2026-12-01",
+  "artApproved": true,
+  "price": 150,
+  "userInstruction": "预览确认，将这个主题套装取名并上架商城，价格为150一套",
+  "sourceManifestSha256": "24fa8045bce1f7dbb3d4fdc6e60e7bd23c1daec76c3a54b696b2bd4fb38c3ad9",
+  "preserveApprovedTimings": true,
+  "preserveStudyIntroduction": 8,
+  "preservePandaEyePatches": true,
+  "preservePandaBothOpenHomeEyes": true,
+  "preserveCatSingleTail": true,
+  "preserveQuietClosedEyeRest": true
+}

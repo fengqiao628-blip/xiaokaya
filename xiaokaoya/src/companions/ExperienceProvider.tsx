@@ -10,8 +10,10 @@ import {
 import type { Snapshot } from '../features/dashboard/readDashboard'
 import type { ExperienceSettings } from '../domain/experience'
 import { SpeechProvider } from './SpeechProvider'
+import { MusicProvider } from './MusicProvider'
 import { useRewardWardrobe } from '../rewards/RewardArt'
 import { rewardItem } from '../rewards/catalog'
+import { celebrationPlaybackMs } from '../rewards/atlas-timing'
 import {
   configurePartnerAudio,
   clearPartnerMuteGuard,
@@ -57,7 +59,7 @@ export function ExperienceProvider({
   const wardrobe = useRewardWardrobe()
   const reactionDuration =
     event && ['complete', 'end', 'due'].includes(event.kind)
-      ? Math.max(2600, (rewardItem(wardrobe?.outfits[event.pet])?.atlas?.duration ?? 0) * 1000)
+      ? celebrationPlaybackMs(rewardItem(wardrobe?.outfits[event.pet]))
       : 2600
   useLayoutEffect(() => {
     clearPartnerMuteGuard()
@@ -135,14 +137,14 @@ export function ExperienceProvider({
         },
       }}
     >
-      <SpeechProvider
+      <MusicProvider data={data} epoch={epoch} suppressed={suppressed}><SpeechProvider
         settings={settings}
         epoch={epoch}
         suppressed={suppressed}
         startupText={startupText}
       >
         {children}
-      </SpeechProvider>
+      </SpeechProvider></MusicProvider>
     </ExperienceContext.Provider>
   )
 }

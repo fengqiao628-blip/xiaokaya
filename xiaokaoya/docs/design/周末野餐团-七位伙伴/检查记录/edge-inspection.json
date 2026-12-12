@@ -1,0 +1,160 @@
+{
+  "passed": true,
+  "visibilityAlphaThreshold": 16,
+  "checks": [
+    {
+      "id": "duck",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "cat",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "bear",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "rabbit",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "dog",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "pig",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "panda",
+      "kind": "base",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "duck",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "cat",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "bear",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "rabbit",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "dog",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "pig",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "visibleEdgePixels": 0
+    },
+    {
+      "id": "panda",
+      "kind": "study",
+      "corners": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "visibleEdgePixels": 0
+    }
+  ]
+}

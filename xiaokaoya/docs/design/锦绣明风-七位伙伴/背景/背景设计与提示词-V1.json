@@ -1,0 +1,28 @@
+{
+  "theme": "锦绣明风",
+  "title": "晴锦书院",
+  "version": 1,
+  "createdAt": "2026-12-12",
+  "mode": "built-in imagegen",
+  "status": "published",
+  "published": true,
+  "price": 80,
+  "outfitPriceEach": 150,
+  "userApproval": "直接上架商城吧，150一套，顺便做一个适配此套装的背景，80一个背景",
+  "backgroundCreationAndPublicationAuthorized": true,
+  "sourcePixelsModified": false,
+  "prompt": "Use case: stylized-concept.\nAsset type: a full-bleed landscape background illustration for the cozy Chinese animal study-companion app 小考鸭, matching the approved Ming-inspired animal clothing collection 锦绣明风.\nPrimary request: Create a bright, beautifully drawn original Ming-inspired Chinese scholar courtyard named 晴锦书院. This is scenery ONLY, with NO characters, NO animals and NO text. Use delicate warm watercolor with fine colored-pencil outlines and softly painted textures, luminous clear colors, a gentle storybook feeling, not photorealistic or 3D.\nComposition: WIDE landscape approximately16:9, like1672x941 or1536x864 or larger. View from a low comfortable courtyard height with an open sunny stone-paved foreground. Broad pale warm-ivory courtyard paving occupies the lower45percent of the entire image, especially CLEAR and UNOBSTRUCTED on the center and viewer-RIGHT for a small animal companion and its study stool/side table. Keep the center-left middle fairly quiet so a UI can overlay motivational text; no painted lettering in scene. Architecture is the subject, not flowers.\nScene: an intimate elegant Ming-inspired private academy courtyard, cream-white plaster walls, refined gray-blue tiled roofs with gently upturned eaves, warm CORAL/VERMILION wooden columns and thin carved wooden window frames, ivory stone steps. On the LEFT, a modest shaded open study room behind a veranda, tasteful lattice windows with an understated begonia-shaped geometric pattern; a tiny distant wooden desk and a couple of CLOSED thread-bound books can be glimpsed deep INSIDE the room, small and secondary. On the RIGHT BACKGROUND, a neat covered walkway and a wall opening framing a glimpse of distant pale hills and fresh blue sky. At the very upper LEFT and RIGHT edges, two short visible eave beams may frame the composition, suitable for small animated jade tassels added later. Do NOT paint any tassels, curtains or falling leaves into the base art.\nVegetation: a SMALL upright bamboo cluster tucked against the far left wall and one small neatly contained pomegranate/begonia accent beside the distant back wall; no mass of flowers, no flower bed foreground, no overflowing blossom arches. A pale green scholar rock or tiny celadon pot at a far side is optional, never on the open foreground. The actual walking/study foreground remains level, spacious and clean, no pond or bridge where the companion will stand.\nPalette and light: airy SKY BLUE, rich but gentle CORAL RED architectural accents, clear JADE/TEAL greenery, luminous ivory/cream stone and walls, a touch of pale gold afternoon daylight. Bright enough to complement sapphire-blue, coral-red, teal, lilac and peach animal garments. Gentle consistent warm light from upper left, soft diffuse shadows, no harsh contrast or dark doorway dominating the composition. Refined silk-brocade-inspired geometry in a few window details, not dense decorative patterns everywhere.\nConstraints: one continuous coherent courtyard scene, pleasing depth, original architecture, full-bleed art with no border, no UI, no title, no signage, no numbers, no logo, no watermark. NO people, NO animal silhouettes, NO character props on the foreground, NO central large furniture, NO modern objects, NO Christmas/Halloween/Western castle motifs, NO imperial palace throne or Qing-style official imagery. No all-brown or olive muddy grade, no gloomy black areas, no heavy black outlines, no floral wallpaper. Preserve large clean ground and calm areas for studying. The final program adds only a few delicate jade-tassel and bamboo-leaf motion effects.",
+  "effects": [
+    "两枚轻摆玉穗",
+    "六片缓缓飘落的竹叶"
+  ],
+  "sourcePath": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-7a64994c-9090-4a73-917a-257911888894.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\锦绣明风-七位伙伴\\背景\\晴锦书院-背景V1.png",
+  "sha256": "bb589eabe1f85ee7fe185ef174fbfba5715dcf6e66939caeeaf802c14fddde30",
+  "width": 1672,
+  "height": 941,
+  "sourceManifestSha256": "51604999ff1d7bf336c9fb55dc5404189b0e4af7e43605d2f6bb1818dd0f2b72",
+  "agentVisualReviewPassed": true,
+  "installedVersion": "0.10.35.0",
+  "publicationApproval": "../商城上架确认-V1.json"
+}

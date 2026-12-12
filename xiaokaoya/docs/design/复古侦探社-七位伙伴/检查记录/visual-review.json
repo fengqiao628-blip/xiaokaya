@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "independent": false,
+  "reviewer": "主代理逐帧视觉核对",
+  "characters": 7,
+  "states": 28,
+  "sourceAtlases": 14,
+  "drawnPoses": 308,
+  "loopPositions": 276,
+  "entryPositions": 53,
+  "checks": {
+    "costumesMatchApprovedBoard": true,
+    "pigOriginalRedBeret": true,
+    "pandaDarkEyePatchesOpenClosedAndSmiling": true,
+    "catSingleTail": true,
+    "restEyesClosedConsistently": true,
+    "connectedHandsAndReturnPoses": true,
+    "pageLiftCrossSpineFlattenAndReturn": true,
+    "sourcePngsUnmodifiedByCode": true,
+    "lightAndDarkBackgroundsReviewed": true
+  },
+  "adjustments": [
+    "栗子移除多余放大镜，保留地图。",
+    "奶糖休息从原八张中选用五个双眼一致闭合的完整姿势，并复用首帧衔接。",
+    "栗子休息排除原第7张单眼睁开的姿势。",
+    "阿鸭与竹竹入场跳过膝上课本缺失的单张；桃桃入场从与后续握持方向一致的姿势开始。"
+  ],
+  "evidence": [
+    "screenshots/rest-heads.png",
+    "screenshots/study-hands.png",
+    "screenshots/panda-final-dark.png",
+    "playback-check.json"
+  ],
+  "scope": "独立四态预览，正式商城与安装版本未修改"
+}

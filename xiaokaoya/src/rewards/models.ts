@@ -128,6 +128,17 @@ export interface RewardAtlasSheet {
   rows: number
   framesPerState: number
   duration: number
+  /** Row-major cells containing an unwanted translucent dark halo; original PNG stays intact. */
+  darkHaloFrames?: number[]
+  /** Suppress near-zero alpha noise from the exported transparent sheet while rendering. */
+  alphaFloor?: number
+  /** Approved per-pose timing; omitted sheets retain their uniform frame rate. */
+  frameDurationsMs?: number[]
+  /** Optional entry poses, played once before the normal loop while animations are enabled. */
+  intro?: {
+    frameDurationsMs: number[]
+    frames: { sourceFrame: number; sourceClip: number[]; x: number; y: number; scale: number }[]
+  }
   /** Optional complete source windows, registered to a 512px stage without editing pixels. */
   frames?: {
     sourceClip: number[]
@@ -144,18 +155,26 @@ export interface RewardItem {
   tierLabel?: string
   kind: 'outfit' | 'background'
   companionId?: string
+  /** Keep the artwork's painted outline without adding scene lighting or rim shadows. */
+  naturalOutline?: boolean
   season?: Season
   ready: boolean
+  /** Removed from storefront and public try-on choices; old ownership and backups remain valid. */
+  hiddenFromShop?: boolean
   free?: boolean
   special?: boolean
   /** Explicit price for items whose price must not follow the configurable tier. */
   price?: number
   pool?: GiftPool[]
+  /** Full-set gift; cannot be purchased or selected from an individual gift pool. */
+  unlockGate?: 'tax-all-passed' | 'cpa-all-passed'
   recommended?: string
   description: string
   image?: string
   nightImage?: string
   imagePosition?: string
+  /** Lightweight ambient layer, independent of the painting and companion. */
+  sceneMotion?: string
   /** Rest poses in the main atlas, including the first pose when motion is off. */
   restFrames?: number[]
   /** Separate full-pose sheets where the source is not a regular four-state grid. */

@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "revision": "敦煌流彩四态预览V1",
+  "reference": "敦煌流彩-七位伙伴-服装设计V1.png",
+  "sourceDesignVersion": 1,
+  "defaultPet": "duck",
+  "previewFile": "动态预览.html",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "赤霞鼓韵",
+      "role": "赤霞击鼓",
+      "identity": "TOP LEFT GOLDEN YELLOW DUCK, orange bill, same small feather/gold/green forehead chain, NO hat or human hair. Original apricot-gold short shoulder shawl/jacket, ivory embroidered chest, vermilion loose dance trousers, broad peacock-blue/gold waist sash, blue/gold curled-toe soft boots. ONE small waist drum with visible cream drumhead and TWO short brown drumsticks, one in each wing in home. Clothing blue waist sash is NOT the removable drum attachment.",
+      "parking": "the SAME drum stands firmly on the tiny viewer-LEFT side table, TWO same short sticks lie securely across its drumhead. Removable drum ties stay attached to drum beside table; blue/gold CLOTHING waist sash remains worn and unchanged. Nothing covers the reading book",
+      "itemId": "dunhuang-flow-duck-v1",
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v2.png",
+      "stateDescriptions": {
+        "idle": "双翅握稳鼓槌，左右轻轻交替击鼓，停拍时眨眼微笑。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "飞弦绮梦",
+      "role": "飞弦琵琶",
+      "identity": "TOP SECOND ORANGE TABBY CAT, same round face/cream muzzle/forehead stripes, two triangular ears, delicate turquoise/pearl forehead chain, exactly ONE ORANGE TAIL on viewer-RIGHT. Same teal/green covering dance bodice, coral and apricot asymmetric embroidered skirt, gold/pearl shoulder and hip chains, AQUA fabric ribbons and green/gold embroidered slippers. ONE pear-shaped wooden PIPA with FRONT soundboard and strings visible; neck points to viewer-RIGHT. Aqua ribbons are NOT orange animal tails.",
+      "parking": "the SAME pipa rests securely at a slight angle in a small padded wooden cradle on the tiny LOW viewer-RIGHT side table, base seated in cradle and neck supported; FRONT strings remain visible and instrument not floating. It stays BESIDE animal, never across face or reading book",
+      "itemId": "dunhuang-flow-cat-v1",
+      "baseFile": "assets/cat-base-v2.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪扶稳琴颈，另一爪在琵琶正面的琴弦上轻拨，停弦后自然微笑。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "天籁箜篌",
+      "role": "箜篌清音",
+      "identity": "TOP THIRD CINNAMON BROWN BEAR, round ears/cream muzzle, turquoise-stone GOLD forehead band and no cap. Original deep plum-violet embroidered cross-front tunic, malachite-green diagonal shoulder drape with golden border, ivory loose trousers and jade/gold soft boots. ONE small curved wooden KONGHOU harp, same attached string set facing FRONT; held on viewer-RIGHT side, no new instrument.",
+      "parking": "the SAME small konghou harp stands securely in a low wooden cradle on tiny viewer-RIGHT side table, base and curved frame supported, FRONT strings visible, no loose or hovering harp. Remains beside body and below ear tips",
+      "itemId": "dunhuang-flow-bear-v1",
+      "baseFile": "assets/bear-base-v2.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪托稳箜篌底座，另一爪沿正面的琴弦轻轻拨奏，停一下再继续。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "月华莲舞",
+      "role": "月华赏莲",
+      "identity": "TOP RIGHT IVORY RABBIT, two COMPLETE upright pink-lined ears, small moon/pearl forehead chain, no hat/human hair. Same light lilac covering blouse, cream/gold lotus waist panels, sky-blue/rose-pink layered lotus-petal skirt, moon-white arm silk ribbons, gold/pearl waist jewelry and pink/gold embroidered shoes. ONE long-stemmed pink LOTUS flower held beside chest, not a fan or bouquet.",
+      "parking": "the SAME single lotus stands securely in ONE small narrow celadon vase on tiny viewer-LEFT side table, stem inserted inside vase and flower remains visibly attached. Vase is stationary, not floating, no added lotus flowers; white silk ribbons remain on sleeves",
+      "itemId": "dunhuang-flow-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v1.png",
+      "studyFile": "assets/rabbit-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪扶住莲梗，轻轻转动莲花，目光随花朵微移，再安静地微笑。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "丝路驼铃",
+      "role": "丝路铃声",
+      "identity": "BOTTOM LEFT GOLDEN FLOPPY-EARED DOG with cream muzzle, TWO long floppy brown ears outside SAME orange/blue wrapped cloth soft cap with jewel and short tassel. Same warm-orange embroidered Silk Road wrap jacket, jade/teal shoulder silk, azurite-blue gathered ankle trousers, golden beaded waist belt and caramel/gold soft boots. TWO small brass camel bells attached to ONE short leather loop, no third bell or ear.",
+      "parking": "the SAME short leather loop hangs securely over a small wooden hook-rest fixed on tiny viewer-LEFT side table, exactly TWO attached brass bells suspended beside table edge. Hook bears weight, bells not floating and stationary in learning/rest/end",
+      "itemId": "dunhuang-flow-dog-v1",
+      "baseFile": "assets/dog-base-v2.png",
+      "studyFile": "assets/dog-study-v2.png",
+      "stateDescriptions": {
+        "idle": "一爪握稳皮环，另一爪轻扶铜铃，小幅摇响后稳稳收回。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "丹青流彩",
+      "role": "丹青调色",
+      "identity": "BOTTOM CENTER PINK PIG, round snout and TWO same natural triangular pink pig ears. Same lotus/pearl/green jewel forehead ornament, CORAL short embroidered blouse, peach/apricot loose dance trousers, one AZURITE BLUE asymmetric side skirt-panel, gold/pearl hip chains and apricot-gold slippers. ONE small lacquer painting tray with exactly THREE inset paint wells turquoise/vermilion/gold, and ONE short brush. Tray surface faces UP and slightly toward viewer, not its back.",
+      "parking": "the SAME three-well lacquer tray lies securely on tiny viewer-LEFT side table with paint surfaces visible UP; SAME short brush rests securely in a shallow groove along tray edge, not over book or behind body",
+      "itemId": "dunhuang-flow-pig-v1",
+      "baseFile": "assets/pig-base-v2.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪托稳朝上的绘盘，另一爪在颜料格里轻轻调色，抬笔后再自然落回。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "青莲守光",
+      "role": "青莲守光",
+      "identity": "BOTTOM RIGHT WHITE/BLACK PANDA, TWO COMPLETE opaque dark black-brown oval FUR EYE PATCHES, black round ears and BLACK paws. Same green-stone/gold/pearl forehead chain, azurite-blue cross-front draped shoulder robe, golden shoulder silk, jade-green waist sash, moon-white wide silk trousers and blue/gold soft boots. ONE lotus-shaped covered lantern with celadon lotus-petal base and small brass/cream glass center, soft steady light INSIDE glass only. DARK EYE PATCHES are PERMANENT FUR, not eyelids: identical full dark ovals remain around OPEN eyes, BLINKS, SLEEPING closed lids and HAPPY closed crescents in EVERY frame. Never erase patches in clap-contact smiles. Same gently tilted round head direction as approved reference; no wobble.",
+      "parking": "the SAME lotus covered lantern stands securely with its lotus base flat on tiny viewer-LEFT side table, soft steady light contained INSIDE glass only, no halo, no shadow or glow on panda face; both eye patches stay complete",
+      "itemId": "dunhuang-flow-panda-v1",
+      "baseFile": "assets/panda-base-v1.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪托稳莲灯，轻轻提起赏光，再放回身前，带着温和笑意。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    }
+  ]
+}

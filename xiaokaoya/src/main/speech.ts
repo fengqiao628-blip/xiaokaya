@@ -44,6 +44,7 @@ try {
           $response = @{id=$request.id;ok=$true}
         }
         'stop' { $speaker.Speak('', 19) | Out-Null; $response = @{id=$request.id;ok=$true} }
+        'status' { $response = @{id=$request.id;ok=$true;busy=($speaker.Status.RunningState -eq 2)} }
         default { throw '不支持的语音操作' }
       }
       [Console]::WriteLine((ConvertTo-Json -InputObject $response -Depth 5 -Compress))
@@ -72,6 +73,7 @@ interface Reply {
   ok: boolean
   message?: string
   voices?: LocalVoice[]
+  busy?: boolean
 }
 export class WindowsSpeech {
   private child?: ChildProcessWithoutNullStreams
@@ -200,6 +202,10 @@ export class WindowsSpeech {
   async stop() {
     this.generation++
     if (this.child && !this.child.killed) await this.request('stop').catch(() => {})
+  }
+  async isSpeaking() {
+    if(!this.child||this.child.killed||!this.enabled)return false
+    return (await this.request('status')).busy===true
   }
   dispose() {
     this.disposed = true

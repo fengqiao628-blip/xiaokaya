@@ -1,0 +1,21 @@
+{
+  "mode": "内置 image_gen",
+  "version": 1,
+  "series": "校园好朋友",
+  "file": "校园好朋友-七位伙伴-服装设计V1.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-da621d5f-3381-4bbe-b22b-e5f8538e616e.png",
+  "sha256": "fdb45a3d0c0a802c2aaff6a7fd61da29844f947c5652f5d67234e7d649e87962",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewNotes": [
+    "七位角色与四上三下排版完整，标题和姓名正确",
+    "全身、双鞋、书包与各自道具完整可见，握持和支撑自然",
+    "奶糖单尾，桃桃双耳完整，竹竹双侧完整黑眼圈清晰",
+    "栗子最终绘制为卷边背带裤，服装配置已依最终图记录，执行提示词保留原文"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V1.json"
+}

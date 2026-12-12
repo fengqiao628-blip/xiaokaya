@@ -1,0 +1,220 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "tool": "built-in image_gen",
+  "scope": "20个已上架服装主题及4个原有四季场景；不含尚未设计的学者纪念占位",
+  "price": 80,
+  "gifts": "税务师及CPA全科通过后免费解锁",
+  "themes": [
+    {
+      "key": "classical-europe",
+      "series": "古典欧洲",
+      "name": "蔷薇宫廷花园",
+      "itemId": "theme-bg-classical-europe-v1",
+      "effect": "petals",
+      "image": "rewards/backgrounds/v1/classical-europe.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 古典欧洲. Scene: An elegant European palace rose garden, ivory balustrades, pastel-blue distant palace, a small fountain left, pink climbing roses and gold rococo details at the edges. Wide pale peach stone terrace. Sage, ivory, rose pink and sky blue."
+    },
+    {
+      "key": "wedding-flower",
+      "series": "婚礼花童",
+      "name": "花语婚礼庭院",
+      "itemId": "theme-bg-wedding-flower-v1",
+      "effect": "petals",
+      "image": "rewards/backgrounds/v1/wedding-flower.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 婚礼花童. Scene: A romantic outdoor wedding garden, an ivory floral arch with peach and lilac flowers in distant center, sheer ribbons at edges, white chairs only at far margins, warm morning light, broad pale stone aisle opening into a terrace. No wedding people or animals."
+    },
+    {
+      "key": "fairytale",
+      "series": "童话奇遇",
+      "name": "童话花园",
+      "itemId": "fairy-garden-v1",
+      "effect": "fireflies",
+      "image": "rewards/backgrounds/v1/fairytale.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 童话奇遇. Scene: A whimsical fairytale garden, little distant pastel castle, oversize bell flowers along borders, mushroom lanterns, a curved stone bridge far left, mint and lilac trees, soft sparkling afternoon light, broad cream garden path."
+    },
+    {
+      "key": "modern-newyear",
+      "series": "新岁暖绒",
+      "name": "橘暖新年街",
+      "itemId": "theme-bg-modern-newyear-v1",
+      "effect": "lanterns",
+      "image": "rewards/backgrounds/v1/modern-newyear.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 新岁暖绒. Scene: A cheerful contemporary Chinese New Year neighborhood street, red lanterns hanging along edges, little cream and terracotta shops far away, mandarin orange tree pots, cozy red and gold festive accents with turquoise details. No calligraphy, signs or letters anywhere. Broad pale paved plaza."
+    },
+    {
+      "key": "christmas",
+      "series": "圣诞暖愿",
+      "name": "暖灯圣诞小镇",
+      "itemId": "theme-bg-christmas-v1",
+      "effect": "snow",
+      "image": "rewards/backgrounds/v1/christmas.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 圣诞暖愿. Scene: A bright cozy Christmas village at early blue-hour, fir trees along edges decorated with warm fairy lights and red ribbons, small gingerbread-style houses with warmly lit windows, gentle fresh snow, large clear pale snowy plaza, mint sky and apricot window glow."
+    },
+    {
+      "key": "dragonboat",
+      "series": "端午安康",
+      "name": "河畔龙舟",
+      "itemId": "dragon-river-v1",
+      "effect": "ripples",
+      "image": "rewards/backgrounds/v1/dragonboat.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 端午安康. Scene: A serene Chinese Dragon Boat Festival riverbank, a small ornate empty dragon boat in the distant left river, mugwort and bamboo leaves framing edges, traditional white-wall rooftops far away, hanging five-color cords at far right, warm fresh jade and golden sunlight. Wide dry pale stone riverbank in foreground for seating, never water in seating area."
+    },
+    {
+      "key": "birthday-garden",
+      "series": "奶油花园生日会",
+      "name": "奶油生日花园",
+      "itemId": "theme-bg-birthday-garden-v1",
+      "effect": "balloons",
+      "image": "rewards/backgrounds/v1/birthday-garden.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 奶油花园生日会. Scene: An outdoor birthday party in a flowering garden, pastel bunting along upper margins, a small cake and neatly wrapped gifts on a table at far left, tied balloon bouquets along far edges, sunny peach pink butter yellow and powder blue. Large clear cream garden terrace with no table in right seating area."
+    },
+    {
+      "key": "music",
+      "series": "森林小小乐团",
+      "name": "林间音乐台",
+      "itemId": "theme-bg-music-v1",
+      "effect": "notes",
+      "image": "rewards/backgrounds/v1/music.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 森林小小乐团. Scene: A little forest concert clearing, a low empty timber bandstand in the distant center, unoccupied sheet-music stands far left, tiny colored festoon lights at margins, leafy canopy, wildflowers, sage green, honey wood and coral accents. Broad uncluttered pale wood foreground deck. No painted musical notes in sky."
+    },
+    {
+      "key": "chef",
+      "series": "缤纷小厨房",
+      "name": "阳光料理小屋",
+      "itemId": "theme-bg-chef-v1",
+      "effect": "steam",
+      "image": "rewards/backgrounds/v1/chef.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 缤纷小厨房. Scene: A cheerful little open cottage kitchen, coral and turquoise cabinets, a copper kettle and bread oven at far left, herbs and colorful dishes on edge shelves, broad window with warm sunshine and greenery, tiled backsplash only in distance. Broad uncluttered cream tiled foreground floor and empty right seating zone. No people and no animal portraits."
+    },
+    {
+      "key": "garden",
+      "series": "花间小园丁",
+      "name": "花蔬温室",
+      "itemId": "theme-bg-garden-v1",
+      "effect": "butterflies",
+      "image": "rewards/backgrounds/v1/garden.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 花间小园丁. Scene: A colorful cottage greenhouse garden, tomato vines, carrots and lettuces in raised beds at far edges, foxgloves and daisies, mint-frame glass greenhouse in distant center, watering can far left, fresh turquoise sunlight. Broad empty warm stone garden path in foreground."
+    },
+    {
+      "key": "graduation",
+      "series": "星光毕业季",
+      "name": "星光毕业礼堂",
+      "itemId": "theme-bg-graduation-v1",
+      "effect": "confetti",
+      "image": "rewards/backgrounds/v1/graduation.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 星光毕业季. Scene: A celebratory university graduation courtyard with a grand cream academic building far back, a simple blue and gold ceremonial arch, laurel wreath decoration on the arch without letters, small floral arrangements on edges, bright morning sky. Broad clear pale sandstone foreground terrace. No mortarboard hats floating, no certificates, no letters, no figures."
+    },
+    {
+      "key": "cpa-honor",
+      "series": "星曜荣誉殿堂",
+      "name": "星曜荣誉花厅",
+      "itemId": "theme-bg-cpa-honor-v1",
+      "effect": "starlight",
+      "image": "rewards/backgrounds/v1/cpa-honor.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 星曜荣誉殿堂. Scene: An elegant celestial honor hall, ivory columns and sapphire blue curtains along edges, gold laurel motifs and small star lamps, arched window looking into a luminous pale indigo evening sky, refined cream and gold marble terrace floor. Warm welcoming celebratory atmosphere, not dark. No trophies or furniture in right seating area. No emblems with words."
+    },
+    {
+      "key": "sunny-sports",
+      "series": "晴日运动会",
+      "name": "晴日校园操场",
+      "itemId": "theme-bg-sunny-sports-v1",
+      "effect": "pennants",
+      "image": "rewards/backgrounds/v1/sunny-sports.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 晴日运动会. Scene: A sunny school sports field, distant coral running track curving across middle ground, empty spectator benches far left, small brightly colored pennants at upper margins, green playing field and blue sky, white clouds. Broad clear pale sandy sideline foreground, no figures and no numbered lane text."
+    },
+    {
+      "key": "rainy-walk",
+      "series": "雨天散步日",
+      "name": "听雨绣球小径",
+      "itemId": "theme-bg-rainy-walk-v1",
+      "effect": "rain",
+      "image": "rewards/backgrounds/v1/rainy-walk.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 雨天散步日. Scene: A fresh gentle rainy garden walk, blue and violet hydrangeas at the margins, mint street lamp and closed umbrella basket far left under a small awning, wet cobblestone path leading to a tiny pastel neighborhood, soft pale cyan overcast sky. Broad dry pale stone porch foreground for seating, do not draw rain streaks; real rain animation will be added in code. Cheerful watery greens and pink accents, not gloomy."
+    },
+    {
+      "key": "campus-friends",
+      "series": "校园好朋友",
+      "name": "铃响校园庭院",
+      "itemId": "theme-bg-campus-friends-v1",
+      "effect": "leaves",
+      "image": "rewards/backgrounds/v1/campus-friends.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 校园好朋友. Scene: A sunny friendly school courtyard, pastel apricot school building and blue-framed windows in the distance, flower beds, chalkboard at far left with absolutely no writing, tree canopy at margins, a low red brick wall. Broad pale courtyard pavement in foreground. Bright sky blue, coral and fresh green."
+    },
+    {
+      "key": "city-shopkeepers",
+      "series": "城市小店员",
+      "name": "彩虹街角小店",
+      "itemId": "theme-bg-city-shopkeepers-v1",
+      "effect": "bubbles",
+      "image": "rewards/backgrounds/v1/city-shopkeepers.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 城市小店员. Scene: A whimsical friendly city shopping street, small flower shop, bakery and bookshop in the distance with coral, mint and lilac striped awnings, potted flowers and parcel boxes at far margins, large quiet pale sky. Broad clear cream pedestrian plaza in foreground. No signs, no shop names, no labels or letters."
+    },
+    {
+      "key": "weekend-picnic",
+      "series": "周末野餐团",
+      "name": "风吹野餐草坡",
+      "itemId": "theme-bg-weekend-picnic-v1",
+      "effect": "dandelions",
+      "image": "rewards/backgrounds/v1/weekend-picnic.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 周末野餐团. Scene: A cheerful weekend picnic meadow, distant sparkling lake, rolling mint hills and peach trees at far edges, a little checked picnic blanket with basket and fruit at far left, soft spring clouds. Broad clear short pale-green lawn in foreground for seating; keep the right foreground empty. Coral flowers, sunny butter yellow and blue accents."
+    },
+    {
+      "key": "halloween",
+      "series": "万圣奇妙夜",
+      "name": "南瓜灯奇妙庭院",
+      "itemId": "theme-bg-halloween-v1",
+      "effect": "lanterns",
+      "image": "rewards/backgrounds/v1/halloween.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: 万圣奇妙夜. Scene: A charming Halloween pumpkin lantern courtyard at blue-violet twilight, warm carved pumpkin lamps clustered far left and far right, tiny whimsical cottages, curled vines, purple and golden autumn foliage, low candy-colored fence, distant crescent moon. Friendly and cute, never scary. Large clear pale peach stone courtyard foreground. Luminous lilac, apricot, plum and golden orange."
+    },
+    {
+      "key": "cozy-pajamas",
+      "series": "晚安软梦",
+      "name": "月光卧室",
+      "itemId": "moon-bedroom-v1",
+      "effect": "dreams",
+      "image": "rewards/tryon/moon-bedroom-tryon-v1.png",
+      "existing": true
+    },
+    {
+      "key": "midautumn",
+      "series": "中秋赏月",
+      "name": "桂月流光庭院",
+      "itemId": "theme-bg-midautumn-v1",
+      "effect": "osmanthus",
+      "image": "rewards/backgrounds/v1/midautumn.png",
+      "prompt": "Use case: illustration-story. Asset type: full-bleed landscape background illustration for an existing cozy Chinese study companion app. Create ONE 3:2 panoramic landscape image, 1536x1024 or larger. Style: luminous hand-painted watercolor and soft colored-pencil outlines on subtle cream paper, detailed storybook environment, bright lively colors, matching cute chibi animal clothing art. COMPOSITION FOR UI: eye-level wide establishing shot; upper-left and central-left 55% are calm pale sky or softly lit wall suitable for UI text; bottom 35% is a large uncluttered ground plane for a seated animated animal on the RIGHT at x=75%, y=78%. Important recognizable set dressing sits along the margins and distant middle ground, clear grounded perspective and cozy depth. Keep the right seating zone clear. No characters, animals, silhouettes, hands, text, lettering, logos, watermarks, frames, panels, UI, motion blur. Paint a real coherent environment, not a collage. Theme: Chinese Mid-Autumn Moon Festival. Scene: a luminous traditional garden under an enormous soft golden full moon, osmanthus branches at edges, small rabbit-shaped paper lantern on far left stone railing (inanimate lantern, not an animal), distant pavilion and lotus pond, jade blue and golden apricot evening palette, wide empty warm ivory stone terrace foreground. Bright and gentle, not dark."
+    }
+  ],
+  "seasons": [
+    {
+      "key": "spring",
+      "series": "春日",
+      "itemId": "free-bg:spring",
+      "existing": true,
+      "effect": "petals"
+    },
+    {
+      "key": "summer",
+      "series": "夏日",
+      "itemId": "free-bg:summer",
+      "existing": true,
+      "effect": "ripples"
+    },
+    {
+      "key": "autumn",
+      "series": "秋日",
+      "itemId": "free-bg:autumn",
+      "existing": true,
+      "effect": "leaves"
+    },
+    {
+      "key": "winter",
+      "series": "新岁汉服",
+      "itemId": "free-bg:winter",
+      "existing": true,
+      "effect": "snow"
+    }
+  ]
+}

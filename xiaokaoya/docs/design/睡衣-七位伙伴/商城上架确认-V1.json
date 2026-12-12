@@ -1,0 +1,22 @@
+{
+  "sourceVersion": 1,
+  "seriesName": "晚安软梦",
+  "titles": {
+    "duck": "云朵晚安",
+    "cat": "月牙软梦",
+    "bear": "抱抱小熊",
+    "rabbit": "星光绒裙",
+    "dog": "星夜读本",
+    "pig": "莓莓暖毯",
+    "panda": "竹叶酣梦"
+  },
+  "approvedAt": "2026-11-24T09:27:31.264Z",
+  "artApproved": true,
+  "price": 100,
+  "userInstruction": "预览确认，将这个睡衣主题套装取名并上架商城，价格为100一套",
+  "sourceManifestSha256": "9d6713218618a8d7bce7229d3544e37850a345e4e445c8e8be8f05c6c371ae0a",
+  "preserveApprovedTimings": true,
+  "preservePandaEyePatches": true,
+  "pandaSleepMaskPosition": "forehead",
+  "preserveOriginalPajamasItem": true
+}

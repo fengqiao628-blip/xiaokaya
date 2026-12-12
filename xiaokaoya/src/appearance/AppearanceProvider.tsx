@@ -6,6 +6,9 @@ import './summer.css'
 import './autumn.css'
 import './winter.css'
 import './seasons.css'
+import { useLiveQuery } from 'dexie-react-hooks'
+import { db } from '../data/database'
+import { rewardItem } from '../rewards/catalog'
 
 type ColorMode = 'day' | 'night'
 type Appearance = {
@@ -15,6 +18,7 @@ type Appearance = {
   waves: boolean
   leaves: boolean
   snow: boolean
+  backgroundMotion: boolean
 }
 const key = 'xiaokaoya.appearance.spring.v1'
 const defaults: Appearance = {
@@ -24,6 +28,7 @@ const defaults: Appearance = {
   waves: true,
   leaves: true,
   snow: true,
+  backgroundMotion: true,
 }
 function readAppearance(): Appearance {
   try {
@@ -42,6 +47,7 @@ function readAppearance(): Appearance {
       waves: typeof saved?.waves === 'boolean' ? saved.waves : true,
       leaves: typeof saved?.leaves === 'boolean' ? saved.leaves : true,
       snow: typeof saved?.snow === 'boolean' ? saved.snow : true,
+      backgroundMotion: typeof saved?.backgroundMotion === 'boolean' ? saved.backgroundMotion : true,
     }
   } catch {
     return defaults
@@ -80,11 +86,13 @@ export function AppearanceProvider({ children }: { children: ReactNode }) {
 }
 
 export function AppearanceControls() {
-  const { colorMode, season, petals, waves, leaves, snow, update, error } = useAppearance()
+  const { colorMode, season, petals, waves, leaves, snow, backgroundMotion, update, error } = useAppearance()
+  const wardrobe = useLiveQuery(() => db.rewardWardrobe.get('wardrobe'), [])
+  const customMotion = Boolean(rewardItem(wardrobe?.backgroundId)?.sceneMotion)
   const effectsEnabled =
-    season === 'winter' ? snow : season === 'summer' ? waves : season === 'autumn' ? leaves : petals
+    customMotion ? backgroundMotion : season === 'winter' ? snow : season === 'summer' ? waves : season === 'autumn' ? leaves : petals
   const effectLabel =
-    season === 'winter'
+    customMotion ? '背景动态' : season === 'winter'
       ? '新岁飘雪与夜间烟花'
       : season === 'summer'
         ? '海浪动效'
@@ -145,7 +153,7 @@ export function AppearanceControls() {
         title={`${effectsEnabled ? '关闭' : '开启'}${effectLabel}`}
         onClick={() =>
           update(
-            season === 'winter'
+            customMotion ? { backgroundMotion: !backgroundMotion } : season === 'winter'
               ? { snow: !snow }
               : season === 'summer'
                 ? { waves: !waves }
@@ -157,7 +165,7 @@ export function AppearanceControls() {
       >
         <EffectIcon size={15} />
         <span>
-          {season === 'winter'
+          {customMotion ? '背景动态' : season === 'winter'
             ? '飘雪'
             : season === 'summer'
               ? '海浪'

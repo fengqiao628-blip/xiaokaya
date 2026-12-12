@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "series": "缤纷小厨房",
+  "reference": "缤纷小厨房-七位伙伴-服装设计V1.png",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "introFrames": 8,
+  "studyRows": 5,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "role": "面包师",
+      "title": "金麦晨香",
+      "colors": [
+        "钴蓝",
+        "奶油白",
+        "橘黄"
+      ],
+      "prop": "木烤盘、可颂和圆面包",
+      "fullName": "小鸭阿鸭",
+      "instrument": "面包师",
+      "home": "双翅在小面板上连续轻压、回收并揉拢面团，面包烤盘稳稳放在身侧。",
+      "homeEn": "A tiny stable wooden prep stand sits on VIEWER-LEFT, bread tray with TWO croissants and one round bread roll at its rear. In front is ONE small soft dough ball on a wooden board. BOTH yellow wings do real gentle KNEADING: 1 rest on dough, 2 lean wrists slightly forward pressing dough, 3 press a little farther, 4 relax pressure, 5 draw the same dough back slightly, 6 fold it gently with wings, 7 settle palms again, 8 exact start. Dough deforms slightly but never grows, vanishes or flies. Wings remain attached to sleeves, board is supported by stand, head steady and softly smiling. Bread and tray stay constant, no rolling pin in wings.",
+      "entry": "Both wings stop pressing dough on the LEFT prep stand; lift wings just above dough; move wings toward a small ivory cloth on SAME stand; gently wipe wing tips on cloth; leave cloth and dough safely on stand; withdraw empty wings toward lap; touch the closed blue book on lap; open it.",
+      "parking": "the SAME tiny wooden prep stand on VIEWER-LEFT with bread tray, dough board and folded ivory cloth, all food and utensils stationary",
+      "identity": "TOP LEFT round fluffy YELLOW DUCK, orange bill and two orange webfeet. Exact IVORY double-breasted chef jacket with COBALT buttons and piping, ORANGE neckerchief, COBALT apron with croissant badge and narrow blue-white striped short trousers. Soft ivory chef toque with blue band. Two yellow wings only.",
+      "itemId": "chef-duck-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "role": "草莓甜点师",
+      "title": "莓莓奶油",
+      "colors": [
+        "草莓粉",
+        "薄荷绿",
+        "奶油白"
+      ],
+      "prop": "白瓷盘上的草莓奶油小蛋糕",
+      "fullName": "小猫奶糖",
+      "instrument": "草莓甜点师",
+      "home": "一爪稳住蛋糕盘，另一爪握裱花袋，沿同一朵奶油花连续挤出、绕圈并轻轻收口。",
+      "homeEn": "One petite strawberry cream cake on its white plate rests on a tiny sturdy wooden pastry stand on VIEWER-LEFT. Left paw gently steadies plate edge; right paw grips ONE small pink piping bag near its broad end, tip touching frosting. Eight successive poses: 1 tip at cream rosette edge, 2 squeeze gently, 3 guide tip a little clockwise, 4 curve around same rosette, 5 finish small circle, 6 ease pressure, 7 tip returns near rosette edge, 8 exact first pose. Work on SAME small cream rosette, no multiplying cakes, disappearing frosting or hovering piping bag. Head calm, expression attentive, mostly both eyes open, no wink. The single tail remains on VIEWER-RIGHT in all poses; no second appendage behind left sleeve.",
+      "entry": "Stop squeezing piping bag, left paw steadies plate on LEFT pastry stand; raise bag tip gently from cake; lower bag toward a small ceramic utensil rest on SAME LEFT stand; bag touches rest; right paw releases bag only when supported; lift left paw from stationary plate and bring both empty paws toward lap; both paws touch closed blue book; open book.",
+      "parking": "the SAME tiny wooden pastry stand on VIEWER-LEFT, the SAME white plate with strawberry cake and pink piping bag supported in its small utensil rest, one tail only on VIEWER-RIGHT",
+      "identity": "TOP SECOND ORANGE TABBY CAT, three forehead stripes, pink nose and cream muzzle. EXACTLY ONE orange tail at VIEWER-RIGHT hip, no orange tail-shaped tuft behind the OTHER arm. Exact STRAWBERRY-PINK chef top with IVORY lace puff sleeves/collar, MINT neck bow and waist bow, cream scalloped apron with small piping-bag motif, PINK gingham skirt, cream frill socks, brown Mary Jane shoes. Small cream/pink strawberry pastry cap with pink bow, both ears visible.",
+      "itemId": "chef-cat-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/cat-base-v1.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "role": "川菜师傅",
+      "title": "椒香小厨",
+      "colors": [
+        "椒红",
+        "黑红格纹",
+        "深青绿"
+      ],
+      "prop": "小炒锅和木炒勺",
+      "fullName": "小熊栗子",
+      "instrument": "川菜师傅",
+      "home": "一爪扶稳锅柄，另一爪握木勺贴着锅内连续翻拌，食材始终留在锅中。",
+      "homeEn": "A compact black wok rests securely on a tiny stable wooden cooking stand at VIEWER-LEFT, with constant small stir-fry vegetables and red chili pieces. Left brown paw continuously grips wok handle; right paw holds ONE wooden stir-fry spoon. Eight successive real stirring poses: spoon near center, sweep toward far rim, sweep right, draw vegetables gently toward center, sweep toward near rim, sweep left, return to center, exact start. Spoon stays contacting inside wok; handle remains supported, food stays in wok. No flames or airborne ingredients, no hand swapping or flying spoon. Calm pleased face, fixed head direction.",
+      "entry": "Stop stirring while left paw holds supported wok handle; raise wooden spoon slightly inside wok; lay spoon into a small utensil holder on SAME LEFT cooking stand; spoon makes contact; right paw releases spoon, wok stays supported; left paw releases wok handle and both empty paws move toward lap; touch closed blue book; open it.",
+      "parking": "the SAME little cooking stand on VIEWER-LEFT with supported black wok, vegetables and wooden spoon safely resting, no flame",
+      "identity": "TOP THIRD honey-brown TEDDY BEAR, round ears, cream muzzle. Exact PAPRIKA RED mandarin chef jacket with gold frog buttons and cream rolled cuffs, BLACK-RED gingham apron with red chili embroidery, TEAL trousers, brown work shoes, small BLACK chef cap with RED band leaving both ears visible.",
+      "itemId": "chef-bear-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/bear-base-v1.png",
+      "studyFile": "assets/bear-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "role": "冰淇淋师",
+      "title": "冰甜小铺",
+      "colors": [
+        "浅紫蓝",
+        "柠檬黄",
+        "绿松石"
+      ],
+      "prop": "双球冰淇淋甜筒和冰淇淋勺",
+      "fullName": "小兔糯糯",
+      "instrument": "冰淇淋师",
+      "home": "一爪握稳双球甜筒，另一爪用冰淇淋勺沿小桶内壁连贯地挖拌。",
+      "homeEn": "A tiny stable ice-cream prep stand sits on VIEWER-LEFT with one small open tub of pale pistachio gelato and an empty cone holder. Left paw holds ONE waffle cone with the SAME TWO neat pink/green scoops throughout all8 poses. Right paw grips ONE short silver ice-cream scoop. Eight successive poses make a gentle real scooping/working stroke INSIDE tub: bowl touches gelato near front, pushes slightly forward, traces short curved path, curves along tub side, eases back toward center, slides toward front rim, relaxes to start, exact first pose. Scoop bowl remains near gelato surface, do not add or remove balls on cone, no flying ice cream or licking. Two connected arms only. Head stays steady, softly attentive expression, both eyes coordinated, no wink.",
+      "entry": "Stop scoop stroke while left paw holds cone; lower silver scoop onto utensil rest on SAME LEFT stand; scoop touches rest and right paw releases; right paw gently steadies cone holder; left paw sets cone into holder until supported; both empty paws withdraw toward lap, cone stays upright; touch closed blue book; open book.",
+      "parking": "the SAME little ice-cream stand on VIEWER-LEFT, gelato tub, silver scoop resting safely and the unchanged two-scoop cone standing upright in cone holder",
+      "identity": "TOP RIGHT IVORY WHITE RABBIT with two long upright pink-inner ears. Exact LAVENDER/PERIWINKLE short puff-sleeved uniform dress with ivory collar/cuffs, LEMON YELLOW bow and cream scalloped ice-cream apron, cream ballet shoes. Small lavender striped cap with TURQUOISE bow fitted between complete ears.",
+      "itemId": "chef-rabbit-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/rabbit-base-v1.png",
+      "studyFile": "assets/rabbit-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "role": "披萨师",
+      "title": "番茄披萨",
+      "colors": [
+        "番茄珊瑚红",
+        "松石蓝",
+        "靛蓝"
+      ],
+      "prop": "木披萨铲和小披萨",
+      "fullName": "小狗布丁",
+      "instrument": "披萨师",
+      "home": "双爪握住擀面杖，在小面板上前后擀开饼皮，披萨铲与成品稳放身侧。",
+      "homeEn": "One tiny stable wooden pizza prep stand on VIEWER-LEFT supports a round raw dough disk on a board. Original wooden pizza peel with ONE finished tomato/mozzarella/basil pizza rests at rear/side of SAME stand. Both golden paws grip opposite ends of ONE small wooden rolling pin on raw dough. Eight successive real rolling poses: rolling pin near front, push forward a little, halfway forward, far edge, ease pressure, draw backward halfway, near front, exact start. Pin stays in contact with dough and supported board; dough changes shape only slightly, no flying flour or multiplying pizzas. Short forearms remain connected, head quiet, natural small smile.",
+      "entry": "Both paws stop rolling pin on dough board at LEFT prep stand; ease grip; guide rolling pin onto side support on SAME stand; rolling pin makes contact; release one paw then the other while pin stays supported; both empty paws withdraw toward lap; touch closed blue book; open it.",
+      "parking": "the SAME tiny pizza prep stand on VIEWER-LEFT with dough board, rolling pin resting, wooden peel and ONE finished pizza all stationary",
+      "identity": "BOTTOM LEFT GOLDEN floppy-eared DOG with cream muzzle, both long soft ears visible. Exact TOMATO CORAL short chef jacket with cream cuffs, TURQUOISE apron straps and tomato patch, indigo cropped trousers, coral-cream sneakers, red chef bandana cap.",
+      "itemId": "chef-dog-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "role": "中式点心师",
+      "title": "桃香蒸笼",
+      "colors": [
+        "金盏橘",
+        "翡翠绿",
+        "奶油白"
+      ],
+      "prop": "竹蒸笼和三枚寿桃包",
+      "fullName": "小猪桃桃",
+      "instrument": "中式点心师",
+      "home": "一爪扶稳蒸笼，另一爪轻轻扶正寿桃包，再自然松手、收回。",
+      "homeEn": "A shallow bamboo steamer holding the SAME TWO visible peach-shaped buns rests on tiny stable wooden dim-sum stand at VIEWER-LEFT. Left pink paw steadies steamer rim; right paw gently arranges ONE of the same buns. Eight successive poses: right paw near bun, touches bun lightly, tilts SAME bun very slightly, straightens it back into its spot, settles bun, releases gently, withdraws toward rim, exact start. Exactly TWO buns throughout, never duplicate or disappear. Both paws and bun physically touch during adjustment. Head steady, proud soft smile, no tilting/winking.",
+      "entry": "Stop adjusting bun while left paw steadies bamboo steamer on LEFT stand; right paw lowers bun fully into place; ease right grip; both paws briefly touch rim confirming steamer is stable; release rim once steamer is supported; withdraw both empty paws toward lap; touch closed blue book; open book.",
+      "parking": "the SAME tiny wooden dim-sum stand on VIEWER-LEFT with bamboo steamer and the same TWO peach-shaped buns, all food stationary",
+      "identity": "BOTTOM CENTER pale PINK PIG with triangular ears, round pink snout and rosy cheeks. Exact MARIGOLD ORANGE mandarin chef blouse with cream piping, mint/JADE frog buttons and neck bow, mint-jade apron over ivory pleated skirt, brown Mary Jane shoes. Ivory chef cap with jade band and a peach-bun motif.",
+      "itemId": "chef-pig-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "quietRest": true
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "role": "咖啡师",
+      "title": "竹间拿铁",
+      "colors": [
+        "鲜翠绿",
+        "肉桂棕",
+        "橘黄"
+      ],
+      "prop": "咖啡杯、杯碟和拉花奶缸",
+      "fullName": "熊猫竹竹",
+      "instrument": "咖啡师",
+      "home": "一爪稳住杯碟，另一爪握奶缸，缓缓倾斜并小幅移动，连贯完成咖啡拉花。",
+      "homeEn": "A tiny stable coffee prep stand sits on VIEWER-LEFT, small white coffee cup on saucer rests securely there. Left black paw continuously steadies cup/saucer; right black paw grips handle of ONE small silver milk pitcher. Eight successive latte-art motions: pitcher just above cup rim, tilt slightly so a tiny thin milk stream enters cup, guide spout slightly left, gently back right, center spout, return toward upright ending short stream, lower spout near initial point, exact first pose. Milk ONLY flows into cup, never through paws; same little heart foam remains, coffee never overflows. Cup, saucer and pitcher always supported or gripped. Both pupils within complete solid dark eye patches, head quiet, friendly focused expression.",
+      "entry": "Finish pouring while left paw steadies cup on LEFT coffee stand; slowly bring milk pitcher upright so stream ends; lower pitcher onto SAME stand; pitcher base touches stand; right black paw releases handle only when supported; left paw releases stationary cup and both empty paws withdraw toward lap; touch closed blue book; open it. Full dark eye patches stay complete.",
+      "parking": "the SAME tiny coffee prep stand on VIEWER-LEFT with white cup and saucer, silver milk pitcher standing securely, no pouring stream",
+      "identity": "BOTTOM RIGHT PANDA with ivory-white fluffy head, TWO dark round ears, BLACK paws, TWO COMPLETE SOLID DARK BLACK-BROWN EYE PATCHES fully enclosing both eyes. Exact EMERALD GREEN shirt with cream rolled cuffs, warm CINNAMON-COGNAC apron with brass buckles, bright ORANGE neckerchief, cream trousers, brown shoes, small EMERALD beret leaving both ears visible.",
+      "itemId": "chef-panda-v1",
+      "ready": false,
+      "price": null,
+      "baseFile": "assets/panda-base-v1.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "idle": [
+          0,
+          1,
+          2,
+          3,
+          6,
+          3,
+          1,
+          0
+        ]
+      },
+      "quietRest": true,
+      "homeEyePolicy": "主页双眼始终睁开，保留两侧完整黑眼圈；跳过第5、6个单眼闭合源姿势。"
+    }
+  ],
+  "revision": "竹竹主页双眼修正 V2"
+}

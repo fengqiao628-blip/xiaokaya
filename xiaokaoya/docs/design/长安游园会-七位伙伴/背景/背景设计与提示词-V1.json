@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "title": "长安春游园",
+  "series": "长安游园会",
+  "effect": "changan",
+  "status": "published",
+  "published": true,
+  "price": 80,
+  "outfitPriceEach": 100,
+  "mode": "built-in imagegen",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-fc205281-dc27-454e-b27d-7cda20199c47.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\长安游园会-七位伙伴\\背景\\长安春游园-背景V1.png",
+  "prompt": "Use case: illustration-story\nAsset type: an opaque wide landscape background for seven cute Tang-costumed animal study companions, collection \"长安游园会\".\nPrimary request: Paint a beautiful, unmistakably Tang-inspired Chinese spring pleasure garden named \"长安春游园\". Architectural garden outing atmosphere, lively elegant colors matching vermilion, lake blue, jade, apricot, lilac and golden trims of the companions.\nScene: a spacious pale warm stone-paved garden terrace in the foreground. Behind it, a clear jade pond with a small gently arched pale stone bridge toward the middle-left. On the BACK RIGHT is an elegant open Tang-inspired timber pavilion with slender cinnabar-red columns, balanced broad blue-green tiled roof and warm cream stone base. A curved cream garden wall with simple lattice openings recedes at far left. A few graceful spring branches at the outer edges, one small willow in the distant left corner, restrained pink/peach blossoms only as accents. Small stone lanterns at the distant path margins. No large foreground plants or flower beds. Blue spring sky, distant soft greenery and light clouds. The recognizable pavilion, bridge, water and stone terrace are the main subjects.\nComposition/framing: wide landscape 16:9, 1536x864 or 2048x1152, eye-level coherent roomless garden perspective. Keep the LOWEST 35 PERCENT a clean broad warm cream STONE TERRACE, continuous foreground ground plane with no pond, railings, flower beds, baskets or tables intruding into the companion standing zone at x=70-90%, y=75-90%. Left-center stays calm and pale for a quotation overlay, no busy branches or red pillars across the left-center text area. Keep the pavilion and bridge readable in the MIDDLE horizontal band of the image so they remain recognizable when cropped into a wide app hero banner. Pavilion roof should not touch top border. Leave some open pale-blue sky at upper-right for two tiny animated paper-kite overlays; do not paint static kites into this base image.\nStyle/medium: polished warm watercolor and fine colored-pencil children's-book illustration, very subtle cream paper grain, delicate warm-brown painted outlines, soft handcrafted detail, rounded inviting architecture rather than photorealism. Full-bleed painted garden scene, no decorative frame.\nLighting/mood: luminous gentle late-morning spring sunshine, warm cream stone, fresh jade water, airy clear colors, softly readable gentle shadows, inviting and cheerful.\nConstraints: no people, animals, silhouettes, characters or human hands. No text, signs, names, labels, logos, watermark or UI. No Western gazebo, European castle, garden greenhouse, modern objects or Qing imperial dragon decorations. No dense floral wallpaper or huge foreground bouquets. No dark muddy brown palette or highly saturated harsh neon. No painted snow, confetti, floating paper or kites in the base image. The foreground must remain usable as a clear animal stage; water stays BEHIND the terrace.",
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userApproval": "做一个合适的主题背景上架吧，100一套，背景80",
+  "userPreviewApproval": false,
+  "animation": {
+    "effects": [
+      "两只小纸鸢轻轻摆动",
+      "六片小花瓣缓慢飘落"
+    ],
+    "backgroundMotionToggle": true,
+    "reducedMotion": true,
+    "hiddenWindowPause": true
+  },
+  "outfitSource": "../manifest.json",
+  "outfitSourceModified": false,
+  "sha256": "7c23c85d720e06264121197a4e8e95a31f4002a9fdb5aae294e512cfd678875a",
+  "width": 1672,
+  "height": 941,
+  "sourceManifestSha256": "eba6b1c10dee9996de0af38890a8525b7241f576eab58a19dd5fcae84f74359a",
+  "agentVisualReviewPassed": true,
+  "installedVersion": "0.10.32.0",
+  "publicationApproval": "../商城上架确认-V1.json"
+}

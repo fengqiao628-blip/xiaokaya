@@ -1,0 +1,88 @@
+{
+  "version": 3,
+  "seriesName": "周末野餐团",
+  "purpose": "七位伙伴明亮日常野餐服装概念",
+  "status": "concept",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "generatedWith": "built-in image_gen",
+  "createdAt": "2026-12-04",
+  "referenceImage": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/周末野餐团-七位伙伴/周末野餐团-七位伙伴-服装设计V1.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴风野餐篮",
+      "role": "野餐篮小伙伴",
+      "outfit": "珊瑚红大叶纹开领度假衬衫、薄荷绿抽绳短裤、蓝带平顶草帽、蓝白包头编织凉鞋",
+      "prop": "双翅托稳一只带盖小藤编野餐篮，篮沿露出少量珊瑚红格纹衬布",
+      "style": "海岛度假风"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓莓晴野",
+      "role": "草莓分享小伙伴",
+      "outfit": "雾蓝白波点短袖茶歇裙、奶油色细腰结与发带、莓红玛丽珍鞋",
+      "prop": "双爪托稳一盒有透明卡扣盖的草莓盒，保持一条橘色尾巴",
+      "style": "法式甜美风"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "檬檬补给",
+      "role": "柠檬水小伙伴",
+      "outfit": "明亮湖蓝轻机能背心、柠檬黄T恤、炭灰束脚徒步裤、橘白徒步鞋，双耳露出",
+      "prop": "一爪握壶把、一爪托底，拿稳一只浅蓝盖透明柠檬水壶",
+      "style": "轻机能户外风"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花影餐垫",
+      "role": "餐垫小伙伴",
+      "outfit": "奶油白与淡紫拼色POLO领百褶运动裙、柠檬黄包边、薄荷色空顶帽、条纹运动袜、黄白运动鞋",
+      "prop": "双爪托住一卷奶油黄格纹野餐垫，薄荷色绑带固定",
+      "style": "元气网球风"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "晴野快门",
+      "role": "拍照小伙伴",
+      "outfit": "奶油白卷袖衬衫、焦糖色细格纹马甲、珊瑚小领结、海军蓝高腰及膝短裤、燕麦色报童帽、棕色圆头鞋",
+      "prop": "双爪在腹前拿稳一台奶油黄小相机，只有一条松垂的短腕带",
+      "style": "英伦复古摄影风"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃香便当",
+      "role": "便当小伙伴",
+      "outfit": "杏橘色钩花短开衫、奶油色T恤、鼠尾草绿碎花层叠长裙、编织小花发带、棕绿凉鞋",
+      "prop": "双爪托稳一只薄荷绿透明盖小便当盒，里面有两块三角三明治；双耳自然协调",
+      "style": "田园波西米亚风"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹风纳凉",
+      "role": "微风小伙伴",
+      "outfit": "鲜紫色宽松短袖连帽卫衣、柠檬黄宽松短裤、橘色反戴鸭舌帽、薄荷白厚底运动鞋",
+      "prop": "一只带竹叶纹的奶油色小团扇，一爪握竹柄、一爪轻托扇面下沿；双侧完整黑眼圈",
+      "style": "明快街头风"
+    }
+  ],
+  "prompt": "Use case: identity-preserve.\nAsset type: seven-character WEEKEND PICNIC FRIENDS clothing board V3, ECLECTIC INDIVIDUAL STYLES.\nPrimary request: The seven friends are going to the same picnic but each dresses according to a DIFFERENT PERSONAL FASHION STYLE. User explicitly says picnic outfits need NOT share a unified clothing style. Make this visible immediately: seven different wardrobes and silhouettes. Shared occasion comes ONLY from picnic props and the illustration style, NOT matching outfits.\nInput Image1 is reference ONLY for the SAME seven animal identities/faces/proportions, SAME picnic props and natural supported poses, SAME board layout/background/nameplates. REPLACE ALL clothing, footwear and headwear with exact independent styles below. Do not carry forward a coordinated botanical capsule, common petal collars, repeated bloomers, shared leaf appliques, common trim or common garment construction.\n\nKeep same warm finely painted watercolor/plush children's book rendering, same round gentle faces, seven complete full bodies in 4top/3bottom arrangement. Clothing is BRIGHT and individually recognizable, fresh colors with well-chosen contrast, not muddy or dark overall. Each is wearable casual day-out clothing in its own style, not stage costumes, fairy/food costumes, gowns, fantasy roles or work uniforms.\nEvery character BOTH eyes naturally OPEN together and gentle smile, quiet mostly-front-facing head, exactly TWO attached animal paws/wings and TWO legs. BOTH paws and short attached forearms visible supporting/gripping their existing prop BELOW face. Every shoe, ear, hat, tail and prop inside canvas. Cat EXACTLYONE orangetail. Pig both balanced ears. Panda BOTH complete DARK eye patches and black paws retained.\n\nTOP ROW LEFT TO RIGHT:\n1. 小鸭阿鸭 — TROPICAL RESORT STYLE. Same yellowduck/orangebill. Loose CORAL-RED camp-collar Hawaiian-style SHORT-SLEEVE SHIRT with a few bold IVORY TROPICAL LEAF PRINTS, MINT drawstring casual shorts, small straw PANAMA/BOATER HAT with plain BLUE ribbon, blue/ivory CLOSED-TOE WOVEN SUMMER SHOES naturally fitted to duckfeet. TWO shoes, no bare feet. No sunflowercollar, headscarf, blouse, gingham or bib. Both yellowwings keep holding SAME CLOSED WICKER PICNIC BASKET with little red ginghamlining; basket at lowerbelly.\n2. 小猫奶糖 — FRENCH SWEET DAYDRESS STYLE. Same orangetabby, foreheadstripes, cream muzzle, TWOears/ONEorangetail. PERIWINKLE/POWDER-BLUE modest high square-neck short-sleeve TEA DRESS with small WHITE POLKADOTS, simple gently gathered skirt below knees but ABOVE ankles, narrow CREAM waist tie, delicate CREAM knotted hairband at one earbase, BERRY-RED rounded MaryJane shoes/ivory socks. Different from sportsdress and bohoskirt: neat French picnic dress, no petalcollar, gingham, pinafore straps or romper. Both paws support SAME CLOSED CLEAR STRAWBERRY BOX at belly.\n3. 小熊栗子 — LIGHT TECHNICAL OUTDOOR STYLE. Same cinnamonears/creammuzzle, nohat, both ears exposed. BRIGHT LAKE-BLUE sleeveless NYLON UTILITY VEST with one horizontal zip chestpocket and fine reflective piping over LEMON-YELLOW crewneck TEE. CHARCOAL-GRAY lightweight tapered HIKING TROUSERS with simple cuffed ankles, ORANGE/IVORY rounded hiking sneakers. Clearly functional outdoors, not a formal button vest, honey playsuit, shirt suit or mint zipjacket/cargoshorts. Bright upperbody remains vivid. SAME clear BLUE-LIDDED LEMONADE PITCHER with lemons: onepaw handle/other base, noextra cup.\n4. 小兔糯糯 — ENERGETIC TENNIS / SPORTY STYLE. Same ivoryrabbit/TWO complete longpinkinnerears. IVORY/LAVENDER colorblock POLO-COLLAR TENNIS DRESS with sharp neat sporty pleats at hem, LEMON-YELLOW piping, MINT open-top SPORTS VISOR fitted below earbases so both full ears unobstructed, ivory sport socks with two narrow lavender stripes, YELLOW/IVORY chunky rounded sneakers. Crisp sportsknit, NO lace/frills, peplumjacket, botanical dress or school bow. Same rolled YELLOW GINGHAM PICNIC MAT tied with mintstrap supported by BOTH whitepaws.\nBOTTOM ROW LEFT TO RIGHT:\n5. 小狗布丁 — BRITISH VINTAGE PHOTOGRAPHER STYLE. Same goldenfloppyeared dog/creammuzzle and TWO entire long ears. CREAM rolled-sleeve collared SHIRT, CARAMEL-BROWN tiny-houndstooth BUTTON WAISTCOAT, small CORAL bowtie, NAVY HIGH-WAIST KNEE-LENGTH TAILORED SHORTS, OATMEAL herringbone NEWSBOY CAP sitting between earbases, brown rounded lace-up shoes. Soft classic fabrics and tidy tailoring, no technical vest, kimono/wrapblouse, utilityvest, raglantee or cargo pockets. SAME one small BUTTER-YELLOW CAMERA at belly in BOTH paws, short wristloop dangling from camera ONLY, no neck strap.\n6. 小猪桃桃 — RELAXED COUNTRYSIDE BOHEMIAN STYLE. Same pinkpig/snout and TWO naturally balanced fully visible triangular ears. APRICOT/ORANGE lightweight CROCHET short OPEN CARDIGAN over simple CREAM tee, SAGE-GREEN tiny-wildflower print LONG TIERED SKIRT with loose flowing silhouette ending ABOVE ankles, thin braided CORAL fabric headband with ONE small cream fabric daisy BETWEEN ears, BROWN/GREEN rounded closed-toe woven sandals. Natural textured boho weekend look, different from cat's neat bluepolkadotdress: separate open crochet top and flowing green skirt. No petalcollar, overalls, large redbow or princessgown. SAME MINT CLOSED CLEAR-LID LUNCHBOX with TWO triangle sandwiches supported by bothpinkpaws belowchest.\n7. 熊猫竹竹 — BRIGHT STREETWEAR STYLE. Same ivory/blackpanda with TWO FULL BLACK EARS, BLACK PAWS and TWO COMPLETE DARK BLACK-BROWN EYE PATCHES enclosing BOTH OPEN eyes. VIVID LAVENDER/PURPLE OVERSIZED SHORT-SLEEVE HOODIE with roomy hood DOWN BEHIND neck, a tiny anonymous butteryellow geometric patch, LEMON-YELLOW loose bermuda SWEATSHORTS, small ORANGE BASEBALL CAP worn BACKWARD BETWEEN roundearbases, both blackears fullyvisible, MINT/IVORY chunky rounded sneakers. Relaxed modern street style, NO leaf-cut vest, petalcollar, ordinary greenovershirt or matching floral motif. SAME ONE CREAM bamboo-leaf round HANDFAN with bamboo handle BELOW chin/mouth; oneBLACKpaw handle, OTHERBLACKpaw bottomedge, nofloatingfan. The traditional littlefan with streetwear is intentional. NOglasses, wink or fading patches.\n\nProps must not cover wholeoutfits: keep original compact size and bellyposition. ALL7 styles visually independent: resort / French sweet / outdoor technical / sporty tennis / British vintage / bohemian / streetwear. Do not unify all collars, hats, colors, silhouettes, fabrics, patterns or shoes. ONE consistent watercolor drawing style only, faces/proportions remain the same friends.\nKeep warm ivorypaper backdrop, minimal ginghamcorner/grassdaisycorner decor fromreference. No extrascenery/animals. Topbanner EXACTLY “周末野餐团”; topnames EXACTLY “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”; bottomnames EXACTLY “小狗布丁”, “小猪桃桃”, “熊猫竹竹”. No other text/price/logo/brand/watermark/appUI/animationgrid. Landscape1536x1024 orlarger3:2, fullbody spaciouscomposition, allbodyparts complete.",
+  "file": "周末野餐团-七位伙伴-服装设计V3.png",
+  "userFeedback": "野餐完全可以风格各异哇，不用这么统一的风格",
+  "direction": "七位各穿自己喜欢的风格，用野餐道具串联共同场景"
+}

@@ -1,0 +1,25 @@
+{
+  "approvedAt": "2026-12-10",
+  "userApproval": "现在没问题了，可以一起上架了",
+  "seriesName": "复古侦探社",
+  "artApproved": true,
+  "backgroundApproved": true,
+  "sourceManifestSha256": "dbfe112fd280df8577ec46b80dfc36d820230b8c2439fa2957769320a853124d",
+  "outfitPriceEach": 100,
+  "backgroundPrice": 80,
+  "titles": {
+    "duck": "蜂蜜寻迹",
+    "cat": "紫笺密语",
+    "bear": "街角寻踪",
+    "rabbit": "玫瑰快门",
+    "dog": "蓝调追迹",
+    "pig": "薄荷档案",
+    "panda": "夜灯寻钥"
+  },
+  "backgroundName": "暖灯侦探事务所",
+  "backgroundSha256": "32d7127b22ab185119f9fa75410a73b561c9335b2ef00e14e4a5077cb57566d1",
+  "sourcePixelsModified": false,
+  "published": true,
+  "installedVersion": "0.10.31.0",
+  "publicationVerification": ".runtime/update-0.10.31/release-complete.json"
+}

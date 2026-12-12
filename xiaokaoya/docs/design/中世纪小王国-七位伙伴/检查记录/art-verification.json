@@ -1,0 +1,2029 @@
+{
+  "passed": true,
+  "states": 28,
+  "approvedPreviewExact": true,
+  "sourceAtlases": 14,
+  "loops": [
+    {
+      "pet": "duck",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "256 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "256 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 256 257"
+        }
+      ]
+    },
+    {
+      "pet": "duck",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 283 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "283 0 277 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "560 0 278 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "838 0 284 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 276 283 281"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "283 276 277 281"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "560 276 278 282"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "838 276 284 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 557 283 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "283 557 277 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "560 558 278 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "838 557 284 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 836 283 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "283 836 277 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "560 836 278 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "838 836 284 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1116 283 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "283 1116 277 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "560 1117 278 285"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "838 1116 284 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 557 283 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 557 283 279"
+        }
+      ]
+    },
+    {
+      "pet": "duck",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 512 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "256 512 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 512 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 512 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 768 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "256 768 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 768 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 768 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 512 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 512 256 256"
+        }
+      ]
+    },
+    {
+      "pet": "duck",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1023 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "256 1024 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 1024 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 1023 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1279 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "256 1279 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 1279 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 1279 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1023 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1023 256 256"
+        }
+      ]
+    },
+    {
+      "pet": "cat",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 257 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "257 0 249 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "506 0 249 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "755 0 269 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 257 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "257 257 249 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "506 257 249 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "755 257 269 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 257 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 257 257"
+        }
+      ]
+    },
+    {
+      "pet": "cat",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 286 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "286 0 269 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "555 0 268 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "823 0 299 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 276 286 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "286 276 269 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "555 277 268 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "823 277 299 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 559 286 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "286 559 269 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "555 560 268 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "823 559 299 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 838 286 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "286 838 269 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "555 838 268 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "823 838 299 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1116 286 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "286 1116 269 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "555 1117 268 285"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "823 1117 299 285"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 559 286 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 559 286 279"
+        }
+      ]
+    },
+    {
+      "pet": "cat",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 512 257 252"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "257 512 249 252"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "506 511 249 253"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "755 511 269 253"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 764 257 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "257 764 249 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "506 764 249 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "755 764 269 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 512 257 252"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 512 257 252"
+        }
+      ]
+    },
+    {
+      "pet": "cat",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1020 257 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "257 1021 249 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "506 1021 249 253"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "755 1020 269 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1274 257 262"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "257 1275 249 261"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "506 1274 249 262"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "755 1275 269 261"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1020 257 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1020 257 254"
+        }
+      ]
+    },
+    {
+      "pet": "bear",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 255 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "255 0 257 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 0 256 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 0 256 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 260 255 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "255 260 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 260 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 260 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 255 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 255 260"
+        }
+      ]
+    },
+    {
+      "pet": "bear",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 282 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "282 0 281 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "563 0 282 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "845 0 277 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 277 282 279"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "282 277 281 279"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "563 277 282 279"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "845 277 277 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 556 282 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "282 556 281 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "563 556 282 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "845 556 277 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 835 282 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "282 835 281 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "563 836 282 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "845 835 277 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1116 282 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "282 1116 281 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "563 1116 282 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "845 1116 277 286"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 556 282 279"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 556 282 279"
+        }
+      ]
+    },
+    {
+      "pet": "bear",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 515 255 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "255 515 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 515 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 515 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 769 255 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "255 770 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 770 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 770 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 515 255 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 515 255 254"
+        }
+      ]
+    },
+    {
+      "pet": "bear",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1025 255 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "255 1025 257 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 1025 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 1025 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1281 255 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "255 1281 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 1281 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 1281 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1025 255 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1025 255 256"
+        }
+      ]
+    },
+    {
+      "pet": "rabbit",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 257 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "257 0 256 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "513 0 256 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "769 0 255 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 259 257 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "257 259 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "513 259 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "769 259 255 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 257 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 257 259"
+        }
+      ]
+    },
+    {
+      "pet": "rabbit",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 279 278"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "279 0 266 278"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "545 0 266 278"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "811 0 311 278"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 278 279 280"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "279 278 266 280"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "545 278 266 280"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "811 278 311 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 558 279 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "279 558 266 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "545 558 266 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "811 558 311 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 839 279 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "279 839 266 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "545 838 266 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "811 839 311 280"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1119 279 283"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "279 1119 266 283"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "545 1119 266 283"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "811 1119 311 283"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 558 279 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 558 279 281"
+        }
+      ]
+    },
+    {
+      "pet": "rabbit",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 513 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "257 513 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "513 513 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "769 513 255 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 768 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "257 768 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "513 768 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "769 768 255 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 513 257 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 513 257 255"
+        }
+      ]
+    },
+    {
+      "pet": "rabbit",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1023 257 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "257 1023 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "513 1023 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "769 1023 255 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1280 257 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "257 1280 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "513 1280 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "769 1279 255 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1023 257 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1023 257 257"
+        }
+      ]
+    },
+    {
+      "pet": "dog",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 250 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "250 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "506 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "762 0 262 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 257 250 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "250 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "506 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "762 257 262 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 250 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 250 257"
+        }
+      ]
+    },
+    {
+      "pet": "dog",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 275 276"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "275 0 282 275"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "557 0 281 275"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "838 0 284 275"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 276 275 282"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "275 275 282 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "557 275 281 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "838 275 284 283"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 558 275 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "275 558 282 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "557 558 281 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "838 558 284 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 839 275 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "275 839 282 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "557 839 281 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "838 839 284 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1120 275 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "275 1120 282 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "557 1120 281 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "838 1120 284 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 558 275 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 558 275 281"
+        }
+      ]
+    },
+    {
+      "pet": "dog",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 512 250 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "250 512 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "506 512 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "762 511 262 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 767 250 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "250 767 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "506 767 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "762 767 262 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 512 250 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 512 250 255"
+        }
+      ]
+    },
+    {
+      "pet": "dog",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1023 250 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "250 1023 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "506 1023 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "762 1023 262 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1279 250 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "250 1279 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "506 1279 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "762 1279 262 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1023 250 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1023 250 256"
+        }
+      ]
+    },
+    {
+      "pet": "pig",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 258 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "258 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "514 0 256 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "770 0 254 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 257 258 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "258 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "514 257 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "770 258 254 253"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 258 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 258 257"
+        }
+      ]
+    },
+    {
+      "pet": "pig",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 284 279"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "284 0 266 280"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "550 0 266 280"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "816 0 306 280"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 279 284 278"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "284 280 266 277"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "550 280 266 278"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "816 280 306 277"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 557 284 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "284 557 266 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "550 558 266 277"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "816 557 306 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 835 284 277"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "284 835 266 277"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "550 835 266 277"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "816 835 306 277"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1112 284 290"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "284 1112 266 290"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "550 1112 266 290"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "816 1112 306 290"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 557 284 278"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 557 284 278"
+        }
+      ]
+    },
+    {
+      "pet": "pig",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 513 258 250"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "258 512 256 253"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "514 512 256 253"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "770 511 254 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 763 258 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "258 765 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "514 765 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "770 765 254 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 513 258 250"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 513 258 250"
+        }
+      ]
+    },
+    {
+      "pet": "pig",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1020 258 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "258 1020 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "514 1020 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "770 1020 254 257"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1276 258 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "258 1276 256 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "514 1276 256 260"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "770 1277 254 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1020 258 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1020 258 256"
+        }
+      ]
+    },
+    {
+      "pet": "panda",
+      "state": "idle",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 256 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "256 0 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 0 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 0 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 259 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "256 258 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 258 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 258 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 0 256 259"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 0 256 259"
+        }
+      ]
+    },
+    {
+      "pet": "panda",
+      "state": "study",
+      "loopPositions": 13,
+      "observed": [
+        {
+          "phase": "intro",
+          "frame": 0,
+          "clip": "0 0 280 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 1,
+          "clip": "280 0 278 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 2,
+          "clip": "558 0 278 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 3,
+          "clip": "836 0 286 283"
+        },
+        {
+          "phase": "intro",
+          "frame": 4,
+          "clip": "0 283 280 281"
+        },
+        {
+          "phase": "intro",
+          "frame": 5,
+          "clip": "280 283 278 281"
+        },
+        {
+          "phase": "intro",
+          "frame": 6,
+          "clip": "558 283 278 282"
+        },
+        {
+          "phase": "intro",
+          "frame": 7,
+          "clip": "836 283 286 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 564 280 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "280 564 278 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "558 565 278 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "836 565 286 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 846 280 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "280 846 278 281"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "558 846 278 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "836 846 286 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1128 280 274"
+        },
+        {
+          "phase": "loop",
+          "frame": 9,
+          "clip": "280 1127 278 275"
+        },
+        {
+          "phase": "loop",
+          "frame": 10,
+          "clip": "558 1128 278 274"
+        },
+        {
+          "phase": "loop",
+          "frame": 11,
+          "clip": "836 1128 286 274"
+        },
+        {
+          "phase": "loop",
+          "frame": 12,
+          "clip": "0 564 280 282"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 564 280 282"
+        }
+      ]
+    },
+    {
+      "pet": "panda",
+      "state": "rest",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 513 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "256 513 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 512 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 513 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 767 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "256 767 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 767 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 767 256 255"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 513 256 254"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 513 256 254"
+        }
+      ]
+    },
+    {
+      "pet": "panda",
+      "state": "celebrate",
+      "loopPositions": 9,
+      "observed": [
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1022 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 1,
+          "clip": "256 1022 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 2,
+          "clip": "512 1022 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 3,
+          "clip": "768 1022 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 4,
+          "clip": "0 1278 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 5,
+          "clip": "256 1278 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 6,
+          "clip": "512 1278 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 7,
+          "clip": "768 1278 256 258"
+        },
+        {
+          "phase": "loop",
+          "frame": 8,
+          "clip": "0 1022 256 256"
+        },
+        {
+          "phase": "loop",
+          "frame": 0,
+          "clip": "0 1022 256 256"
+        }
+      ]
+    }
+  ],
+  "motionControls": true,
+  "reducedMotion": true,
+  "visibilityPause": true,
+  "mobileNight": true,
+  "errors": []
+}

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "outfits": 7,
+  "outfitPrice": 150,
+  "backgroundPrice": 80,
+  "totalCost": 1130,
+  "balance": 70,
+  "deduplicated": true,
+  "timerPreserved": true,
+  "completeEnding": true,
+  "reopened": true,
+  "backupRestored": true,
+  "formalDataUsed": false,
+  "errors": []
+}

@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "title": "暖灯侦探事务所",
+  "series": "复古侦探社",
+  "status": "published",
+  "published": true,
+  "price": 80,
+  "outfitPriceEach": 100,
+  "userCorrection": "背景必须体现侦探事务所，去除花卉装饰；暂停上架，先预览新版",
+  "mode": "built-in imagegen",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-246de485-0bd3-45fa-a250-709c7abeece7.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\复古侦探社-七位伙伴\\背景\\暖灯侦探事务所-无花版V2.png",
+  "prompt": "Use case: illustration-story\nAsset type: a single opaque 1536x1024 landscape background painting for the \"复古侦探社\" companions in a cozy study app.\nPrimary request: Make an unmistakable WARM-LAMP VINTAGE DETECTIVE OFFICE interior. The user rejected a floral-looking scene. This must read as an indoor detective agency through its furniture, case files, street map and investigation tools.\nStyle/medium: polished charming children's-book watercolor and colored-pencil illustration, delicate warm brown outlines, gentle cream paper grain, rounded handmade furniture, same visual family as small storybook animal detective costumes. Full-bleed scenery, no poster border.\nScene: cozy compact old-fashioned private detective office at blue hour. A cream plaster wall with honey-oak lower paneling and a clear pale honey wooden floor. A substantial cork investigation board on the UPPER RIGHT wall, with a recognizable simple street plan, a few small paper notes, red pins and thin connecting red strings. Under the board, pushed against the back right wall, a small wooden investigator's desk with a glowing brass lamp with an amber cream shade, a magnifying glass on a closed case notebook, a wax-sealed cream envelope and a few tied document folders. A narrow vintage bookcase at the FAR RIGHT EDGE holds case files and a small round brass clock. A tall arched window toward the left side of the back wall has plain curtains and shows indistinct vintage rooftops against a dusty blue dusk sky. One modest wall sconce gives warm light. Enough concrete detective-office detail to recognize the theme immediately.\nComposition/framing: eye-level wide room view, coherent simple room perspective. Furniture belongs against the back wall, never in the foreground. Keep the left-center wall calm and light for an app quotation, and keep the lowest 35 percent as clear open wood floor. Reserve a clean floor area around x=75%, y=80% for a companion to stand in front of the room. The investigation board must remain legible as a MAP-and-CLUES board at small scale; its notes have no writing. The lamp, files and detective tools must be plainly visible.\nLighting/mood: warmly illuminated, inviting and gently mysterious, luminous amber pools from the two lamps balanced with soft blue window light, readable bright cream walls and floor, no dark noir gloom.\nColor palette: cream, honey wood, warm amber and brass, restrained navy/teal and burgundy accents.\nConstraints: No flowers whatsoever, no bouquets, no flower pots, no plants, no vines, no leaves, no petals, no floral wallpaper, no botanical motifs or decorative garlands. No garden, no patio, no conservatory. No animals or people or silhouettes, no hands, no animal pictures. No readable text, labels, logos or watermark. No crime horror, weapons, skulls or ominous imagery. No foreground table, chair or large props obstructing the open floor. A whole room background, not an object collage, not a costume sheet.",
+  "animation": {
+    "effects": [
+      "暖灯轻微明暗变化",
+      "少量金色微尘缓慢漂移"
+    ],
+    "floralParticles": false,
+    "reducedMotion": true,
+    "pause": true
+  },
+  "approvedOutfitSource": "../manifest.json",
+  "outfitSourceModified": false,
+  "sha256": "32d7127b22ab185119f9fa75410a73b561c9335b2ef00e14e4a5077cb57566d1",
+  "previewPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\复古侦探社-七位伙伴\\背景\\暖灯侦探事务所-动态预览-V2.html",
+  "previewSelfContained": true,
+  "sourceManifestSha256": "dbfe112fd280df8577ec46b80dfc36d820230b8c2439fa2957769320a853124d",
+  "formalCatalogSha256": "f2eb67f1ef5228d15b1d7db658c695786206a3997c1dd81d622b97191663eb07",
+  "approvedStates": 28,
+  "approvedSourceAtlases": 15,
+  "userApprovedBackground": true,
+  "installedVersion": "0.10.31.0",
+  "publicationApproval": "../商城上架确认-V2.json"
+}

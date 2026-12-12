@@ -8,199 +8,18 @@ import { rewards } from './service'
 import type { RewardMemory } from './models'
 import { STAGES, type RewardStage } from './milestones'
 import { todayKey } from '../domain/dates'
-export function Memories({ result, run, busy }: RewardProps & { result: RewardsData }) {
-  const [system, setSystem] = useState('all'),
-    [year, setYear] = useState('all'),
-    [editing, setEditing] = useState<string | null>(null)
-  const memory = result.memories.find((m) => m.id === editing),
-    rows = result.memories
-      .filter(
-        (m) =>
-          (system === 'all' || m.system === system) && (year === 'all' || String(m.year) === year),
-      )
-      .sort((a, b) => b.date.localeCompare(a.date) || b.createdAt.localeCompare(a.createdAt))
-  return (
-    <>
-      <div className="reward-filters">
-        <label className="field">
-          考试类别
-          <select
-            aria-label="纪念册考试类别"
-            value={system}
-            onChange={(e) => setSystem(e.target.value)}
-          >
-            <option value="all">全部考试与周记</option>
-            <option value="cpa">CPA</option>
-            <option value="tax">税务师</option>
-          </select>
-        </label>
-        <label className="field">
-          备考年度
-          <select aria-label="纪念册年度" value={year} onChange={(e) => setYear(e.target.value)}>
-            <option value="all">全部年度</option>
-            {[...new Set(result.memories.map((m) => m.year))]
-              .sort((a, b) => b - a)
-              .map((y) => (
-                <option key={y}>{y}</option>
-              ))}
-          </select>
-        </label>
-      </div>
-      {memory && (
-        <MemoryEditor
-          key={memory.id + memory.revision}
-          memory={memory}
-          result={result}
-          run={run}
-          busy={busy}
-          done={() => setEditing(null)}
-        />
-      )}
-      <div className="reward-memory-grid">
-        {rows.map((m) => (
-          <article key={m.id} className="reward-memory">
-            <RewardScene
-              item={rewardItem(m.backgroundId)}
-              pet={m.companionId}
-              outfitId={m.outfitId}
-              still
-            />
-            <div>
-              <small>
-                {m.date} · {m.system === 'cpa' ? 'CPA' : m.system === 'tax' ? '税务师' : '学习周记'}{' '}
-                · {m.year}年
-              </small>
-              <h2>{m.title}</h2>
-              {!result.milestones.find((x) => x.id === m.sourceId)?.active && (
-                <p className="reward-note">成绩或来源已更正，保留纪念与奖励历史供核对。</p>
-              )}
-              <p>{m.text || '给这段经历留下一句话吧。'}</p>
-              <small>
-                {m.outfitName} · {m.backgroundName}
-              </small>
-              <button className="text-button" onClick={() => setEditing(m.id)}>
-                编辑这张纪念卡
-              </button>
-            </div>
-          </article>
-        ))}
-      </div>
-      {!rows.length && (
-        <p className="reward-empty">
-          首轮学习、整套模考复盘和正式考试都会留下纪念；完成周复盘后也能创建本周小记。
-        </p>
-      )}
-    </>
-  )
-}
-function MemoryEditor({
-  memory,
+import { isGraduationReceipt } from './graduation'
+import { TaxGraduationGift } from './TaxGraduationGift'
+import { CpaHonorGift } from './CpaHonorGift'
+import { isCpaHonorReceipt } from './cpa-honor'
+export { MemoryAlbum as Memories } from './MemoryAlbum'
+export function Gifts({
   result,
+  data,
   run,
   busy,
-  done,
-}: {
-  memory: RewardMemory
-  result: RewardsData
-  run: RewardProps['run']
-  busy: boolean
-  done: () => void
-}) {
-  const [pet, setPet] = useState(memory.companionId),
-    [outfit, setOutfit] = useState(memory.outfitId),
-    [background, setBackground] = useState(memory.backgroundId ?? 'free-bg:spring'),
-    [text, setText] = useState(memory.text)
-  return (
-    <form
-      className="reward-memory-editor"
-      aria-label="编辑纪念卡"
-      onSubmit={async (e) => {
-        e.preventDefault()
-        if (
-          await run(
-            () => rewards.saveMemory(memory.sourceId, pet, outfit, background, text),
-            '纪念卡已保存，首页换装不会改写这张卡',
-          )
-        )
-          done()
-      }}
-    >
-      <h2>{memory.title}</h2>
-      <div className="reward-config-grid">
-        <label className="field">
-          纪念伙伴
-          <select
-            aria-label="纪念伙伴"
-            value={pet}
-            onChange={(e) => {
-              setPet(e.target.value)
-              setOutfit(`free:${e.target.value}:spring`)
-            }}
-          >
-            {companions.map((a) => (
-              <option key={a.id} value={a.id}>
-                {a.name}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className="field">
-          纪念服装
-          <select aria-label="纪念服装" value={outfit} onChange={(e) => setOutfit(e.target.value)}>
-            {rewardCatalog
-              .filter(
-                (i) =>
-                  i.kind === 'outfit' &&
-                  i.companionId === pet &&
-                  i.ready &&
-                  ownsItem(i.id, result.owned),
-              )
-              .map((i) => (
-                <option key={i.id} value={i.id}>
-                  {i.name}
-                </option>
-              ))}
-          </select>
-        </label>
-        <label className="field">
-          纪念背景
-          <select
-            aria-label="纪念背景"
-            value={background}
-            onChange={(e) => setBackground(e.target.value)}
-          >
-            {rewardCatalog
-              .filter((i) => i.kind === 'background' && i.ready && ownsItem(i.id, result.owned))
-              .map((i) => (
-                <option key={i.id} value={i.id}>
-                  {i.name}
-                </option>
-              ))}
-          </select>
-        </label>
-      </div>
-      <RewardScene item={rewardItem(background)} pet={pet} outfitId={outfit} still />
-      <label className="field">
-        留一句感想
-        <textarea
-          aria-label="纪念卡感想"
-          value={text}
-          onChange={(e) => setText(e.target.value)}
-          maxLength={2000}
-        />
-      </label>
-      <div className="reward-actions">
-        <button className="button primary" disabled={busy}>
-          保存纪念卡
-        </button>
-        <button className="button outline" type="button" onClick={done}>
-          收起编辑
-        </button>
-      </div>
-    </form>
-  )
-}
-export function Gifts({ result, data, run, busy }: RewardProps & { result: RewardsData }) {
+  onWardrobe,
+}: RewardProps & { result: RewardsData; onWardrobe: () => void }) {
   const [stage, setStage] = useState<RewardStage>('professional'),
     [applicable, setApplicable] = useState<string[]>(
       data.subjects.filter((s) => s.stage === 'professional').map((s) => s.id),
@@ -215,11 +34,19 @@ export function Gifts({ result, data, run, busy }: RewardProps & { result: Rewar
   return (
     <div className="reward-gifts">
       <h2>我的通关礼资格</h2>
+      <CpaHonorGift result={result} data={data} run={run} busy={busy} onWardrobe={onWardrobe} />
+      <TaxGraduationGift
+        result={result}
+        data={data}
+        run={run}
+        busy={busy}
+        onWardrobe={onWardrobe}
+      />
       <p className="reward-note">
         正式通过每科只奖励一次。成绩更正保留历史，重新确认同一科不会重复发币；素材待上线时，资格一直保留。
       </p>
       {result.milestones
-        .filter((m) => m.pool)
+        .filter((m) => m.pool && !isGraduationReceipt(m.id) && !isCpaHonorReceipt(m.id))
         .map((m) => (
           <section className="reward-entitlement" key={m.id}>
             <h3>{m.title}</h3>
@@ -254,7 +81,7 @@ export function Gifts({ result, data, run, busy }: RewardProps & { result: Rewar
                       选择一件尚未拥有的礼物
                     </option>
                     {rewardCatalog
-                      .filter((i) => i.pool?.includes(m.pool!))
+                      .filter((i) => !i.unlockGate && i.pool?.includes(m.pool!))
                       .map((i) => (
                         <option
                           key={i.id}
@@ -272,7 +99,11 @@ export function Gifts({ result, data, run, busy }: RewardProps & { result: Rewar
                   disabled={
                     busy ||
                     !rewardCatalog.some(
-                      (i) => i.ready && i.pool?.includes(m.pool!) && !ownsItem(i.id, result.owned),
+                      (i) =>
+                        !i.unlockGate &&
+                        i.ready &&
+                        i.pool?.includes(m.pool!) &&
+                        !ownsItem(i.id, result.owned),
                     )
                   }
                 >

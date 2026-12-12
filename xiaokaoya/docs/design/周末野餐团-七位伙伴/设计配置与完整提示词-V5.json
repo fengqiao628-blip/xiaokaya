@@ -1,0 +1,95 @@
+{
+  "version": 5,
+  "seriesName": "周末野餐团",
+  "purpose": "七位伙伴明亮日常野餐服装概念",
+  "status": "concept",
+  "artApproved": true,
+  "published": false,
+  "price": null,
+  "generatedWith": "built-in image_gen",
+  "createdAt": "2026-12-04",
+  "referenceImage": "C:/Users/ADMIN/Documents/ChatGPT/小考鸭 · 双证学习助手/xiaokaoya/docs/design/周末野餐团-七位伙伴/周末野餐团-七位伙伴-服装设计V4.png",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴风野餐篮",
+      "role": "野餐篮小伙伴",
+      "outfit": "海盐蓝与奶油白条纹短袖POLO衫、奶油白小翻领、杏橘色打褶短裤、浅麦色渔夫帽配细蓝带、蓝白帆布便鞋",
+      "prop": "双翅托稳一只带盖小藤编野餐篮，篮沿露出少量珊瑚红格纹衬布",
+      "style": "清爽海边休闲风"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓莓晴野",
+      "role": "草莓分享小伙伴",
+      "outfit": "玫瑰粉细格纹方领泡泡短袖茶歇裙、奶油白窄刺绣领边、莓红玛丽珍鞋；奶油色平顶草帽配玫瑰粉长丝带，两只猫耳自然露出",
+      "prop": "双爪托稳一盒有透明卡扣盖的草莓盒，保持一条橘色尾巴",
+      "style": "法式田园甜美风"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "檬檬补给",
+      "role": "柠檬水小伙伴",
+      "outfit": "叶绿短袖工装衬衫、浅奶油色内搭、焦糖橙宽松及膝短裤、小号暖黄色领巾、浅卡其软檐露营帽、米白棕橙拼色户外鞋",
+      "prop": "一爪握壶把、一爪托底，拿稳一只浅蓝盖透明柠檬水壶",
+      "style": "自然休闲露营风"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花影餐垫",
+      "role": "餐垫小伙伴",
+      "outfit": "晴空蓝轻盈短袖连衣裙、白色小水手领、裙摆少量白色小花刺绣、蓝白平底鞋；浅麦色柔软宽檐草帽配淡紫丝带，完整长耳自然穿过帽顶耳孔",
+      "prop": "双爪托住一卷奶油黄格纹野餐垫，薄荷色绑带固定",
+      "style": "清新海风郊游风"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "晴野快门",
+      "role": "拍照小伙伴",
+      "outfit": "奶油白卷袖衬衫、焦糖色细格纹马甲、珊瑚小领结、海军蓝高腰及膝短裤、燕麦色报童帽、棕色圆头鞋",
+      "prop": "双爪在腹前拿稳一台奶油黄小相机，只有一条松垂的短腕带",
+      "style": "英伦复古摄影风"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃香便当",
+      "role": "便当小伙伴",
+      "outfit": "柠檬黄泡泡短袖衬衫、青草绿阔腿短背带裤、奶油色小贴袋、橘棕包头凉鞋；圆顶编织草帽配小雏菊与浅绿窄带，双耳自然露出",
+      "prop": "双爪托稳一只薄荷绿透明盖小便当盒，里面有两块三角三明治；双耳自然协调",
+      "style": "活泼乡野工装风"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹风纳凉",
+      "role": "微风小伙伴",
+      "outfit": "奶油白底竹青细竖条纹短袖立领亚麻衬衫、浅蓝宽松五分裤、浅麦色小圆顶草帽配墨绿窄带、青绿奶油白帆布便鞋",
+      "prop": "一只带竹叶纹的奶油色小团扇，一爪握竹柄、一爪轻托扇面下沿；双侧完整黑眼圈",
+      "style": "轻松日系夏日风"
+    }
+  ],
+  "prompt": "Use case: identity-preserve.\nAsset type: seven friends picnic clothing board V5.\nInput Image 1 is the EDIT TARGET. User APPROVED all THREE GIRLS and the DOG. Preserve cat, rabbit, pig and dog EXACTLY as in reference: their complete outfits, hats, accessories, animal models, faces, poses, proportions and props. Change ONLY the CLOTHING / HATS / SHOES of DUCK at top-left, BEAR at top-third, PANDA at bottom-right. All seven props, faces and two-paw holding poses stay unchanged. Retain warm watercolor children's-storybook rendering, title, paper background, layout and labels.\n\nStyling direction for the THREE BOYS: refined charming bright summer picnic clothes with clear individual silhouettes and fresh coordinated details. Light linen and cotton, clean deliberate shapes, small accents, readable at this scale. Their own independent wardrobes: duck breezy coastal POLO, bear softly tailored casual camp shirt and neckerchief, panda airy Japanese-casual linen stand-collar shirt. Ordinary lovely day-out clothes, no team uniform. Keep fresh lively colors without heavy dark mass or overly busy patterns.\n\nEDIT 1 — 小鸭阿鸭, TOP LEFT.\nReplace coral Hawaiian shirt, green drawstring shorts, boater and woven shoes.\nNEW LOOK: SEA-SALT BLUE and CREAM broad horizontal striped short-sleeve soft-knit POLO SHIRT with a small plain IVORY fold-down collar and two tiny blue buttons. APRICOT/CORAL-ORANGE pleated summer SHORTS with a neat waistband, not cargo shorts. PALE-WHEAT cotton BUCKET HAT with a soft curved brim and one narrow BLUE band, no straw boater. BLUE/IVORY rounded slip-on CANVAS SHOES fully fitted to both duckfeet, no bare feet. Clean coastal picnic feeling, not a sailor costume, no necktie or big anchor logo. Same yellow plush duckface/orangebill and BOTH yellow wings naturally holding the SAME closed WICKER PICNIC BASKET with gingham lining below chest. No new accessories/props.\n\nEDIT 2 — 小熊栗子, TOP THIRD.\nReplace blue utility vest, yellow tee, dark trousers and orange sneakers.\nNEW LOOK: LEAF-GREEN light SHORT-SLEEVE CAMP SHIRT with small soft collar, two neat square chest pockets and three little ivory buttons; a narrow glimpse of CREAM tee at open collar; one SMALL WARM-YELLOW neckerchief loosely tied at neckline, no large bow. CARAMEL/ORANGE roomy knee-length tailored summer shorts with rolled cuffs. PALE-KHAKI soft-brim camping cap fitted BETWEEN BOTH visible round bear ears, simple olive band. IVORY/BROWN-ORANGE rounded outdoor walking shoes. Clear approachable relaxed camp outfit, light fabric, no big vest or jacket and no dark full trousers. Same cinnamon teddy bear head/cream muzzle, both eyes naturally open. Same clear BLUE-LIDDED LEMONADE PITCHER: one paw holds handle, other supports base. Do not add backpack or extra items.\n\nEDIT 3 — 熊猫竹竹, BOTTOM RIGHT.\nReplace purple hoodie, yellow shorts, orange backward cap and chunky sneakers.\nNEW LOOK: breezy IVORY LINEN SHORT-SLEEVE SHIRT with fine BAMBOO-GREEN VERTICAL STRIPES, a small low STAND COLLAR, short four-button placket with small wood buttons, loose rounded hem and a tiny solid ivory chest pocket. LIGHT SKY-BLUE loose five-point/knee-length summer shorts, relaxed wide hem, not bloomers. A small PALE-WHEAT ROUND-CROWN STRAW HAT with narrow DARK GREEN ribbon, naturally seated BETWEEN BOTH FULL BLACK EARS with both ears clearly outside hat. GREEN/IVORY rounded canvas slip-on summer shoes. Gentle contemporary Japanese summer casual feel, bright and breathable, no kimono wrap, robe, hoodie or big logo. Same round panda face and BOTH COMPLETE DARK BLACK-BROWN EYE PATCHES fully surrounding BOTH naturally OPEN matching eyes, black paws. Same ONE cream BAMBOO-LEAF ROUND FAN below mouth, one black paw holding handle, other supporting bottom edge. Do not cover mouth, eyes or face.\n\nLOCKED APPROVED CHARACTERS — MUST NOT REDESIGN:\n小猫奶糖: same rose-pink gingham dress, ivory waist bow, berry-red Mary Janes, pink-ribbon straw boater, two ears, ONE orange tail and same closed strawberry box.\n小兔糯糯: same SKY-BLUE WHITE-SAILOR-COLLAR DAISY DRESS, blue/white shoes, broad straw sunhat with lavender bow, two FULL long ears and same rolled yellow picnic mat.\n小狗布丁: same vintage cream shirt/brown patterned waistcoat/coral bowtie/navy shorts/oatmeal newsboy cap/brown shoes, same small yellow camera and short wristloop.\n小猪桃桃: same yellow puff blouse/green short dungarees/ivory pockets/orange sandals/daisy strawhat, two natural ears and same mint closed sandwich lunchbox.\n\nALL7: preserve same faces and rounded plush body proportions, neutral front-facing heads and gentle smiles, two natural matching open eyes, TWO attached paws/forearms, TWO complete shoes. Props stay below face, small and supported. No extra/missing/merged hands, no floating objects, no duplicated tails or ears. FULL bodies with hats and shoes inside canvas, no overlaps. Preserve four-top/three-bottom composition and paper decorations. Keep exact Chinese text:\nTitle “周末野餐团”.\nTop labels left-to-right “小鸭阿鸭”, “小猫奶糖”, “小熊栗子”, “小兔糯糯”.\nBottom “小狗布丁”, “小猪桃桃”, “熊猫竹竹”.\nNo other text/price/brand/UI/watermark/extra character. Landscape1536x1024 or larger3:2.",
+  "file": "周末野餐团-七位伙伴-服装设计V5.png",
+  "userFeedback": "女孩子的衣服可以了，男孩子的衣服除了布丁可以优化下吗",
+  "direction": "保留奶糖、糯糯、桃桃与布丁，重新搭配阿鸭、栗子与竹竹",
+  "approvedCharactersFromV4": [
+    "cat",
+    "rabbit",
+    "pig",
+    "dog"
+  ],
+  "approvalNote": "用户确认V5服装，并要求制作主页、学习、休息、结束四状态动态动作"
+}

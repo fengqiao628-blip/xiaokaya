@@ -1,0 +1,27 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import crypto from 'node:crypto'
+import assert from 'node:assert/strict'
+const root=path.resolve(import.meta.dirname,'..'),dir=path.join(root,'.runtime/update-0.10.32'),design=path.join(root,'docs/design/长安游园会-七位伙伴')
+const read=f=>JSON.parse(fs.readFileSync(f,'utf8').replace(/^\uFEFF/,'')),save=(f,v)=>fs.writeFileSync(f,JSON.stringify(v,null,2)+'\n')
+const install=read(path.join(dir,'install-result.json')),before=read(path.join(dir,'before-summary.json')),after=read(path.join(dir,'after-summary.json')),music=read(path.join(dir,'music-after.json')),shortcuts=read(path.join(dir,'shortcuts.json')),verification=read(path.join(dir,'verification-summary.json')),metadata=read(path.join(dir,'package.json'))
+assert.equal(install.Version,'0.10.32.0');assert.equal(install.PackageMatches,true);assert.equal(install.AsarSha256.toLowerCase(),metadata.asarSha256)
+const digest=crypto.createHash('sha256');for await(const chunk of fs.createReadStream(path.join(root,'.runtime/installed/resources/app.asar')))digest.update(chunk);assert.equal(digest.digest('hex'),metadata.asarSha256)
+assert.equal(after.allTablesExactMatch,true);assert.equal(after.datasetId,before.datasetId);assert.equal(after.formalDatabaseWritten,false);assert.equal(after.readbackValidated,true);assert.equal(after.sourceUnchangedAfterRead,true)
+assert.equal(music.unchanged,true);assert.equal(music.sourceWritten,false);assert.equal(shortcuts.length,2);for(const s of shortcuts){assert.equal(s.Version,'0.10.32.0');assert.equal(s.TargetExists,true)}
+assert.equal(verification.unitChecks,308);assert.equal(verification.desktopFlowsPassed,2);assert.equal(verification.packagedFiles,839)
+const approvalPath=path.join(design,'商城上架确认-V1.json'),approval=read(approvalPath)
+Object.assign(approval,{published:true,installedVersion:install.Version,publicationVerification:'.runtime/update-0.10.32/release-complete.json'});save(approvalPath,approval)
+const bgFile=path.join(design,'背景/背景设计与提示词-V1.json'),background=read(bgFile)
+Object.assign(background,{status:'published',published:true,agentVisualReviewPassed:true,installedVersion:install.Version,publicationApproval:'../商城上架确认-V1.json'});save(bgFile,background)
+const previewFile=path.join(design,'动态预览.html')
+let preview=fs.readFileSync(previewFile,'utf8');preview=preview.replace('动作预览<small>待动作确认</small>','100币 / 套<small>已上架 0.10.32</small>').replaceAll('待预览确认','已上架 · 100币');fs.writeFileSync(previewFile,preview)
+const complete={completedAt:new Date().toISOString(),version:'0.10.32',installedVersion:install.Version,feature:'长安游园会七套服装与长安春游园动态背景',outfits:7,outfitPriceEach:100,backgroundName:'长安春游园',backgroundPrice:80,backgroundEffects:['两只轻摆纸鸢','六片缓慢飘落花瓣'],approvedOutfitSourceVersion:1,sourceAtlases:14,approvedStates:28,loopPositions:277,learningEntryPositions:56,sourcePixelsModified:false,unitChecks:308,desktopFlowsPassed:2,packagedFiles:839,installedPackageMatches:true,shortcutsVerified:2,backupReadbackValidated:true,toolVisibleStorage:{tableCount:after.tableCount,recordCount:after.recordCount,allTablesExactMatch:true,datasetIdPreserved:true,formalDatabaseWritten:false,desktopProfileIndependentlyVerified:false},musicFilesUnchanged:5,formalDataUsedInTests:false,programRollback:install.ProgramBackup,previousInstallerArchive:'D:\\小考鸭安装包归档',beforeBackup:before.output,afterBackup:after.output}
+save(path.join(dir,'release-complete.json'),complete);save(path.join(design,'检查记录/上架验收-0.10.32.json'),complete)
+const production=read(path.join(root,'src/rewards/changan-garden.manifest.json'))
+const names=production.characters.map(c=>`${c.name} · ${c.title}：100币`).join('\n')
+fs.writeFileSync(path.join(design,'商城上架说明-0.10.32.txt'),`长安游园会 · 0.10.32 / 数据库V9\n\n2026-12-10 用户授权制作背景并上架。\n${names}\n\n配套动态背景：长安春游园，80币，七位伙伴共用。\n保留确认V1的14张原始PNG、28种状态、277个循环播放位置和56个学习入场位置。学习先放稳道具，再扶书完整翻页、抚平并收手；竹竹所有表情保留黑眼圈，奶糖仅一条尾巴。\n背景以青瓦朱柱亭台、曲桥、池水和石铺空地为主体。动态为两只轻摆纸鸢和少量飘落花瓣，支持关闭动态、减少动态和窗口隐藏暂停。\n\n308项单元检查、2条隔离桌面完整流程及839个发行文件核验通过。\n原目录程序、桌面和开始菜单入口已更新到0.10.32.0。\n工具可见存档${after.tableCount}表${after.recordCount}条安装前后完全一致；未写入测试资料或恢复正式数据，未另行独立核对用户日常窗口的资料路径。\n四首私人音乐与登记文件共5个文件SHA256安装前后一致。\n更新前后完整备份位于项目根目录「私人备份」。旧安装包及当前程序回退副本均校验后归档在D盘既有目录。\n\n背景使用内置imagegen生成，原图及完整提示词位于「背景」目录。\n`)
+const entry=`2026-12-10当前 **0.10.32 / V9** 已上架「长安游园会」七套服装，每套100币，配套「长安春游园」动态背景80币。保留确认的14张PNG、28种动作及完整学习入场，背景增加轻摆纸鸢和少量落花。308项单元检查、2条隔离桌面完整流程及839个发行文件核验通过，原程序和两个快捷入口已更新。工具可见存档${after.tableCount}表${after.recordCount}条安装前后完全一致，四季私人音乐及登记文件SHA256一致；本轮未独立复核用户日常窗口资料路径。`
+for(const [file,prefix]of [[path.join(root,'README.md'),''],[path.join(root,'../README.md'),'xiaokaoya/']]){let text=fs.readFileSync(file,'utf8');if(!text.includes('2026-12-10当前 **0.10.32 / V9**')){const at=text.indexOf('\n\n');text=text.slice(0,at+2)+entry+`[上架说明](${prefix}docs/design/长安游园会-七位伙伴/商城上架说明-0.10.32.txt)。以下为历史记录。\n\n`+text.slice(at+2);fs.writeFileSync(file,text)}}
+const readmeFile=path.join(design,'README.txt');let readme=fs.readFileSync(readmeFile,'utf8');readme=readme.replace('等待动作预览确认，尚未定价或上架商城。','已随配套动态背景上架并安装到0.10.32；服装每套100币，背景80币。');readme+='\n2026-12-10 当前已上架：长安春游园动态背景80币，含轻摆纸鸢与少量落花。程序和原有快捷入口已更新；历史预览与生成素材保留。\n';fs.writeFileSync(readmeFile,readme)
+console.log(JSON.stringify({version:complete.version,installedVersion:complete.installedVersion,outfits:7,outfitPriceEach:100,backgroundPrice:80,unitChecks:308,desktopFlowsPassed:2,allTablesExactMatch:true,musicFilesUnchanged:5,shortcuts:2},null,2))

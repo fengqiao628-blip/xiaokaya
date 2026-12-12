@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "revision": "中世纪小王国四态预览V1",
+  "reference": "中世纪小王国-七位伙伴-服装设计V3.png",
+  "sourceDesignVersion": 3,
+  "defaultPet": "duck",
+  "previewFile": "动态预览.html",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "曙光小王冠",
+      "role": "小国王致意",
+      "identity": "TOP LEFT GOLDEN YELLOW DUCK KING, orange bill, original GOLD CROWN with blue gems. Exact V3 vivid sapphire/cornflower-blue fitted split-hem surcoat with small GOLD CROWN chest crest, ivory puff sleeves and gathered breeches, scarlet/coral short cape with apricot lining and gold vines, slim gold belt with blue gem, blue/gold round boots. ONE SHORT golden scepter with sapphire orb. No human hair or missing crown.",
+      "parking": "the SAME scepter lies securely in a shallow padded groove on ONE tiny viewer-LEFT side table, sapphire orb supported and visible, not upright floating. Crown and cape remain WORN",
+      "itemId": "medieval-kingdom-duck-v1",
+      "baseFile": "assets/duck-base-v1.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一翅握稳蓝宝石权杖，另一翅抬起小幅致意，眨眼微笑后自然收回。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "蔷薇鲁特曲",
+      "role": "宫廷鲁特琴",
+      "identity": "TOP SECOND ORANGE TABBY CAT lutenist, cream muzzle/forehead stripes, two triangular ears, exactly ONE ORANGE TAIL on viewer-RIGHT. APPROVED V3 SATURATED BERRY/PLUM-PURPLE lace-front bodice and scalloped overskirt, bright EMERALD GREEN short shoulder cape, IVORY/CREAM layered underskirt and puff sleeves, gold vine embroidery, pearl/gold circlet with GREEN forehead gem, GREEN/gold shoes. NOT V2 pink/mint/lilac clothes. ONE pear-shaped wooden LUTE with round sound hole and FRONT strings; neck angled viewer-RIGHT, not a pipa or guitar.",
+      "parking": "the SAME lute rests securely in a small padded wooden cradle on ONE LOW viewer-RIGHT side table, base and neck supported, round hole and FRONT strings visible; instrument beside body, never across book. ONE orange tail only",
+      "itemId": "medieval-kingdom-cat-v1",
+      "baseFile": "assets/cat-base-v2.png",
+      "studyFile": "assets/cat-study-v2.png",
+      "stateDescriptions": {
+        "idle": "一爪扶稳琴颈，另一爪在鲁特琴正面的琴弦上轻拨，停弦后自然微笑。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "银盾晨曦",
+      "role": "星盾骑士礼",
+      "identity": "TOP THIRD CINNAMON BROWN BEAR KNIGHT, round ears and cream muzzle. Exact V3 PEARL SILVER open headband/armor with YELLOW plume, turquoise surcoat with GOLD STAR/LEAF crest, silver shoulder/wrist guards, coral short cape, ivory breeches, blue/silver boots. ONE round turquoise/silver STAR shield at viewer-LEFT, ONE wooden practice sword safely SHEATHED at viewer-RIGHT hip ALL poses. Never draw sword, never remove sword or headband; face/ears exposed.",
+      "parking": "the SAME round turquoise/silver STAR shield stands securely in a low padded wooden shield cradle on ONE tiny viewer-LEFT table. ONE same wooden sword remains SHEATHED and worn at viewer-RIGHT hip, never put on table; armor/cape/headband worn",
+      "itemId": "medieval-kingdom-bear-v1",
+      "baseFile": "assets/bear-base-v1.png",
+      "studyFile": "assets/bear-study-v2.png",
+      "stateDescriptions": {
+        "idle": "一爪扶稳圆盾，另一爪从剑柄旁抬至胸前行礼，再沿原路放回，练习剑始终入鞘。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "铃兰小公主",
+      "role": "铃兰捧花礼",
+      "identity": "TOP RIGHT IVORY RABBIT PRINCESS, TWO COMPLETE upright pink-lined ears, blue-jewel GOLD/PEARL TIARA and translucent IVORY/PALE BLUE VEIL draping BEHIND both shoulders from APPROVED V3. Exact V1 princess garment SHAPE with V2 bright colors: SKY BLUE fitted bodice, PINK puff sleeves, tiered scalloped BLUE over-skirt, IVORY central panels with gold vines, wide LILAC under-skirt, blue/gold shoes. NOT free blue ribbon bows of rejected V2. ONE small lily-of-the-valley and pink-rose BOUQUET tied with ONE blue bow, both paws grip stems.",
+      "parking": "the SAME tied bouquet stands securely in ONE small narrow blue/ivory vase on ONE tiny viewer-LEFT side table, stem bundle inside vase, blue bouquet bow still attached and flowers remain connected. Veil stays behind body, crown/ears intact",
+      "itemId": "medieval-kingdom-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v1.png",
+      "studyFile": "assets/rabbit-study-v2.png",
+      "stateDescriptions": {
+        "idle": "双爪扶稳小花束，轻轻举起欣赏，再放回身前；头部保持平稳，眼神随花朵轻移。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "绿林寻路记",
+      "role": "绿林寻路",
+      "identity": "BOTTOM LEFT GOLDEN FLOPPY-EARED DOG ranger, TWO long floppy brown ears fully outside same mint-green soft HOOD, sky-blue lining. Exact V3 fresh mint/emerald short cloak with GOLD LEAVES, IVORY linen tunic with green lace-front panel, tan slim belt/map tube, cream breeches, GREEN/gold cuffed boots. ONE PARTLY UNFOLDED cream map in LEFT paw, ONE small BRASS COMPASS in RIGHT paw. Hood/cape remain worn, same ear shapes ALL poses.",
+      "parking": "the SAME partly unfolded map lies flat and securely supported on ONE tiny viewer-LEFT side table, SAME compass rests face-UP on top of map. Map tube remains on BELT; it is not another working map. Props stationary, hood/cape worn",
+      "itemId": "medieval-kingdom-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "stateDescriptions": {
+        "idle": "一爪扶住地图，另一爪轻转指南针，视线在地图和罗盘间小幅移动，再稳稳放回。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "蜜桃王国甜心",
+      "role": "宫廷甜点展示",
+      "identity": "BOTTOM CENTER PALE-PINK PIG pastry maker, round pink snout, SAME TWO natural pig-ear shapes from V3, stable shapes/angles in every pose. Exact V3 CORAL/PEACH lace-front medieval bodice and skirt, BUTTERCREAM puff sleeves, MINT scalloped side overskirt, IVORY scalloped apron with RED CHERRIES and GOLD WHEAT, ivory soft coif with PINK side bow, coral/cream Mary Jane shoes. BOTH pink paws support ONE round wooden tray carrying ONE same cherry tart. No modern chef hat or jacket, no new ear shape.",
+      "parking": "the SAME wooden tray with ONE same cherry tart lies flat securely on ONE tiny viewer-LEFT side table, cake stays centered on tray, not separate floating. Apron, coif, bow, shoes and ear shapes unchanged",
+      "itemId": "medieval-kingdom-pig-v1",
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v1.png",
+      "stateDescriptions": {
+        "idle": "双爪从盘底托稳樱桃挞，轻轻举起展示，再缓慢放回身前，带着自然笑意。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "金钥守城人",
+      "role": "金钥迎宾",
+      "identity": "BOTTOM RIGHT WHITE/BLACK PANDA castle key guardian. TWO COMPLETE DARK OVAL FUR EYE PATCHES PERMANENT in ALL open/blink/closed/smiling eyes, BLACK ears and BLACK paws. Exact V3 SKY/CORNFLOWER BLUE split-hem key-emblem tunic, IVORY quilted puff sleeves and trousers, MINT cuffs, BUTTER-YELLOW cape with GOLD VINES/blue gemstone shoulder clasps, blue/gold boots, SKY BLUE soft cap with IVORY feather between ears. NOT old burgundy/green clothes. ONE large decorative GOLD/BRASS key with same rounded multi-lobed ring and toothed shaft, LEFT paw on ring/upper shaft and RIGHT paw lower shaft. BOTH full DARK eye patches remain around ALL closed lids, including both clap-contact smiles.",
+      "parking": "the SAME ONE brass castle key lies securely DIAGONALLY in a shallow padded key groove on ONE tiny viewer-LEFT side table, ring and toothed shaft supported and visible. No floating key or second key. BOTH full DARK eye patches remain around ALL eyes; blue cap and yellow cape worn",
+      "itemId": "medieval-kingdom-panda-v1",
+      "baseFile": "assets/panda-base-v2.png",
+      "studyFile": "assets/panda-study-v2.png",
+      "stateDescriptions": {
+        "idle": "双爪握稳大铜钥匙，小幅抬起迎接来客，再缓慢放回，眨眼时保留完整黑眼圈。",
+        "study": "先将随身道具放稳在身侧小桌，再扶住同一本书，捏页、抬页、越过书脊、抚平并沿书边收手。",
+        "rest": "道具放稳在身侧，闭眼坐着小憩，双爪放在合起的书上，保留轻微呼吸与安静笑意。",
+        "celebrate": "道具保持放稳，双爪空出轻轻鼓掌庆祝，表情自然，再回到轻松姿态。"
+      }
+    }
+  ]
+}

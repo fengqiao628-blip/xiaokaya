@@ -30,6 +30,7 @@ export class SerenaPlayer {
     private createAudio: () => HTMLAudioElement = () => new Audio(),
     private canPlay: () => Promise<boolean> = async () => document.hasFocus(),
     private reportError: (message: string) => void = () => {},
+    private reportActivity: (busy: boolean) => void = () => {},
   ) {
     this.files = new Map(
       assets
@@ -47,6 +48,7 @@ export class SerenaPlayer {
     else if (this.audio) this.audio.volume = this.volume
   }
   private clearAudio() {
+    this.reportActivity(false)
     const audio = this.audio
     this.audio = undefined
     if (!audio) return
@@ -93,7 +95,7 @@ export class SerenaPlayer {
       audio.playbackRate = rate < 0 ? 0.9 : rate > 0 ? 1.1 : 1
       audio.preservesPitch = true
       audio.onended = () => {
-        if (this.audio === audio) this.audio = undefined
+        if (this.audio === audio) {this.audio = undefined;this.reportActivity(false)}
       }
       audio.onerror = () => {
         if (generation === this.generation) {
@@ -108,6 +110,7 @@ export class SerenaPlayer {
         return { started: false }
       }
       this.seen.add(key)
+      this.reportActivity(true)
       if (this.seen.size > 500) this.seen.delete(this.seen.values().next().value!)
       return { started: true }
     } catch {

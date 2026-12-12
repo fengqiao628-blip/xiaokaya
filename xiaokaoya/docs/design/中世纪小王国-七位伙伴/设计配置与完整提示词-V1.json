@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "theme": "中世纪小王国",
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "role": "小国王",
+      "title": "曙光小王冠",
+      "design": "宝蓝金边罩袍、奶油色内衫、短款红宝石色披风、小金冠与蓝金短靴；一翅握短权杖，另一翅自然放在腰前。"
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "role": "宫廷乐师",
+      "title": "蔷薇鲁特曲",
+      "design": "莓紫系带上衣、奶油色层叠裙与青碧短披肩、小珍珠额饰和金边软鞋；抱一把鲁特琴，琴弦与圆形音孔朝前；仅一条橙色尾巴。"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "role": "小骑士",
+      "title": "银盾晨曦",
+      "design": "圆润浅银护肩与护臂、宝蓝太阳纹罩袍、红色短披风、皮靴；左爪扶圆盾，右爪轻搭腰侧入鞘的木质训练剑柄，脸与双耳完整露出。"
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "role": "小公主",
+      "title": "铃兰小公主",
+      "design": "天蓝上身、浅紫与奶油色拼片长裙、细金边与小珍珠腰带、轻薄后纱和金色发冠；双爪捧一小束系蓝丝带的铃兰与粉玫瑰，双耳完整露出。"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "role": "绿林游侠",
+      "title": "绿林寻路记",
+      "design": "叶绿色短兜帽斗篷、暖棕系带皮马甲、象牙白内衫、赭色短裤与皮靴、侧挎地图筒；两只长垂耳完整露出，一爪展开半张地图，另一爪拿小铜指南针。"
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "role": "宫廷点心师",
+      "title": "蜜桃王国甜心",
+      "design": "杏桃与珊瑚红中世纪系带裙、奶油色刺绣围裙、青碧腰带、柔软褶边头巾与小皮鞋；双爪稳托圆木盘上的一枚樱桃挞，保留两只一致自然的猪耳朵。"
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "role": "城堡守护者",
+      "title": "金钥守城人",
+      "design": "姜黄绗缝短内衫、青碧无袖罩袍、酒红短斗篷、米色长袜裤和棕色圆头靴、小布帽；双爪握住一把大铜钥匙，黑耳、黑爪及两块完整黑眼圈始终保留。"
+    }
+  ],
+  "prompt": "Use case: illustration-story / identity-preserve costume concept board.\nPrimary request: Create a finished beautiful 7-character costume collection illustration for an existing cozy study-companion app, theme \"中世纪小王国\" (Little Medieval Kingdom). A playful fairytale medieval kingdom with seven DIFFERENT roles and garment silhouettes. This is costume concept art, NOT an animation atlas and NOT a scene screenshot.\nInput image1: CHARACTER IDENTITY AND ART-STYLE REFERENCE ONLY. Preserve EXACTLY the same seven animal models, species, warm friendly faces, chunky toddler proportions, rounded animal paws/wings, ear shapes, fur colors and watercolor treatment. REPLACE every modern New Year garment, scarf, hat and modern prop with the new medieval fantasy clothes below. Do NOT copy winter/New Year clothing.\nComposition: ONE wide landscape1536x1024 or equivalent3:2 concept board, exact4 FULL-BODY characters on top row and3 FULL-BODY characters centered on bottom row. Top order DUCK, CAT, BEAR, RABBIT. Bottom order DOG, PIG, PANDA. Exactly ONE of each, seven in total; no extra animals. Generous separation, balanced heights, all crowns/ears/hats, hands, props, legs, shoes and single cat tail completely visible with margin, never cropped or overlapping another character.\nBackdrop/graphic design: subtle warm IVORY parchment paper, airy clean pale background, tiny tasteful medieval pennant/castle line accents ONLY at far outer corners. No landscape scenery behind characters and no enclosing giant stone castle background. A single elegant illustrated parchment banner at top with exact clear dark-warm-brown simplified Chinese title \"中世纪小王国衣橱\". Under each animal ONE rounded cream nameplate with exact matching Chinese name: \"小鸭阿鸭\", \"小猫奶糖\", \"小熊栗子\", \"小兔糯糯\", \"小狗布丁\", \"小猪桃桃\", \"熊猫竹竹\". Names are beneath that animal only, no role subtitles, no extra text.\nStyle: match reference children's-book watercolor / fine colored-pencil illustration, thin warm painted outlines, fluffy soft fur, delightful handcrafted cloth detail, bright clear jewel hues and gentle cream/gold highlights, soft luminous warm light. Give each outfit a distinctive palette and silhouette, not identical uniforms or rainbow recolors. Cute elegant rich details, no muddy dull brown overall filter, no dark gloomy palette, no harsh neon, no glossy3D or photorealism.\nCharacter design:\n1 TOP LEFT GOLDEN-YELLOW DUCK king, orange bill, tiny gold crown with blue/green gem (no human hair), royal sapphire-blue short medieval SURCOAT with gold sun embroidery over ivory linen shirt, broad small gold belt, rich RUBY RED short royal cape with a neat ivory edging (no huge fur coat), cream short breeches, sapphire/gold soft round-toe boots. One attached wing grips a SHORT gold scepter with small round sapphire orb on viewer-left, other attached wing rests naturally in front of waist. Calm pleased smile. No human fingers.\n2 TOP SECOND ORANGE TABBY CAT court musician, reference forehead stripes, cream muzzle and exactly ONE orange tail, two triangular cat ears visible. BERRY-PLUM lace-front medieval bodice over cream blouse, soft cream layered skirt with plum scalloped overskirt, short JADE-TEAL shoulder capelet, delicate little pearl/gold circlet resting low between ears, jade/gold slippers. Hold ONE small wooden LUTE with the FRONT strings and round carved sound hole visible: viewer-right paw supports neck angled gently right, viewer-left paw rests naturally on FRONT strings. Not a pipa, guitar or violin. Cute gentle smile, eyes attend instrument slightly, head nearly straight. Flowing fabric stays distinct from the ONE orange tail. No human hair.\n3 TOP THIRD CINNAMON BROWN BEAR knight with same round ears/cream muzzle, soft MATTE LIGHT SILVER rounded shoulder armor and wrist guards over a vivid royal-blue sun-crest tabard, red short cape, caramel belt and small boots; a small open silver headband/helmet rim sits behind ears with a short modest red plume, NO visor or hidden face. A SMALL ROUND silver/blue sun shield held upright at viewer-left flank, other attached paw lightly rests on the rounded hilt of a WOODEN TRAINING SWORD safely SHEATHED at hip. Shield and sword do NOT cover chest or face. Warm brave smile, natural small stance. No sharp weapon posing.\n4 TOP RIGHT CREAM-WHITE RABBIT princess, same long upright pink-lined ears visible and natural paired smiling eyes, slim delicate gold/pearl tiara between ears, tiny translucent veil BEHIND ears/shoulders, SKY-BLUE fitted medieval bodice, gentle lilac/cream gores in a full long skirt, fine gold edging, tiny pearl waist belt, pale blue/gold little shoes visible. BOTH attached paws gently hold one SMALL bouquet of a few lily-of-the-valley blooms and two tiny pink roses tied with blue silk at waist, not a huge bunch hiding clothes. Sweet natural expression; no human hair or extra ears, no fairy wand, no wing shapes.\n5 BOTTOM LEFT HONEY BROWN FLOPPY-EARED DOG woodland ranger, same TWO LONG FLOPPY EARS fully visible outside small LEAF GREEN soft hood (hood sits back off face), short green hooded cloak, warm brown lace-front leather vest, ivory linen sleeves, russet knee breeches and sturdy brown/gold short boots, slim belt and small leather map tube at side. Viewer-left paw holds a PARTLY UNROLLED small parchment MAP across low waist; viewer-right paw cradles ONE little brass compass, clearly held not floating. Map and compass readable in silhouette, paws connected to cuffs, gentle curious smile. No pointed Peter Pan feather cap and no modern goggles.\n6 BOTTOM CENTER PALE-PINK PIG palace pastry maker, same pink snout and TWO matching natural PIG EARS visible (not cat ears), a soft ivory pleated linen coif behind ears tied simply at back, CORAL/PEACH lace-front medieval kirtle with short soft puffed sleeve and cream inner blouse, ivory embroidered APRON with a tiny cherry motif and scalloped hem, JADE-TEAL simple waist ribbon, warm coral underskirt, brown small leather Mary Jane shoes. BOTH attached rounded pink paws steadily support a small ROUND WOODEN TRAY with ONE pretty CHERRY TART, kept low enough to reveal bodice. Warm happy smile. No modern tall chef toque, no frosting gown, no huge bow blocking ears.\n7 BOTTOM RIGHT BLACK/WHITE PANDA castle guardian, same black ears and black paws, TWO COMPLETE DARK OVAL FUR EYEPATCHES always around BOTH eyes including closed/smiling/blinking eyes. Bright MUSTARD quilted medieval gambeson under JADE-TEAL sleeveless short surcoat with simple gold key emblem, short BURGUNDY cape tied neatly at shoulders, ivory hose and sturdy brown round-toe boots. Small soft burgundy cloth cap rests between ears, both ears fully visible, NO helmet and no human hair. BOTH BLACK attached paws hold ONE large decorative BRASS CASTLE KEY (one paw on ring, other near shaft), short enough not to hide face, warm friendly paired eyes. Clearly different soft-cloth silhouette from bear's silver knight armor. No lantern.\nNatural anatomy and continuity constraints: exactly two visible attached paws/wings and two legs per animal, relaxed coherent shoulders/elbows/wrists, hands visibly touching the prop they hold, no floating props or detached hands, no human fingers, no duplicate arms/legs or cat tails. Don't combine props through hands. All eyes paired and consistent, expressive subtle smiles. Clothes must look wearable on round animals, not human-shaped models pasted with animal heads. Keep ears/crown/shoes complete.\nAvoid: Renaissance powdered wigs, Victorian top hats, baroque ball gowns, musketeer uniforms, Chinese hanfu, modern chef jackets, modern gadgets, heavy gritty armor, scenery crowds, extra words, watermarks, pricing, UI.",
+  "mode": "built-in imagegen",
+  "reference": "参考-现代新年.png",
+  "artApproved": false,
+  "published": false,
+  "price": null,
+  "status": "concept-preview",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-266fb556-7675-43a3-915b-776f0f7c64f3.png",
+  "savedImage": "中世纪小王国-七位伙伴-服装设计V1.png",
+  "sha256": "ae5d46b6bb7da14a6261402ad64c0bbce2498e982493ec51a3b4ed59d345a772",
+  "width": 1536,
+  "height": 1024,
+  "referenceSha256": "00ec4a8c74a00e7d7f9e3d7f4a2523bdae57573bc838676802207d1cbe956cb3",
+  "sourcePixelsModified": false,
+  "visualReview": {
+    "passed": true,
+    "characters": 7,
+    "fullFigures": true,
+    "propsPresent": true,
+    "catSingleTail": true,
+    "pandaCompleteEyePatches": true,
+    "correctNamesAndOrder": true
+  }
+}

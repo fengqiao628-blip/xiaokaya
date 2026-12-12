@@ -1,0 +1,10 @@
+{
+  "approvedAt": "2026-12-03",
+  "userInstruction": "还是用第一个版本吧，根据图片的形象和服装为7位小伙伴设计主页，学习，休息，结束的动态动作；主页各自运动，注意翻书与完整熊猫黑眼圈。",
+  "reference": "晴日运动会-七位伙伴-服装设计V1.png",
+  "sourceDesignVersion": 1,
+  "sourceSha256": "747cbf0f7639f90fdcb2e32a5bd71448855ec453560ea0e5cdada87b5ff46ed2",
+  "costumeApproved": true,
+  "pigEarRevisionApplied": false,
+  "scope": "以最初V1制作独立动作预览"
+}

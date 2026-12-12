@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "reviewer": "当前主代理视觉检查",
+  "independent": false,
+  "backgroundName": "长安春游园",
+  "backgroundSha256": "7c23c85d720e06264121197a4e8e95a31f4002a9fdb5aae294e512cfd678875a",
+  "observations": [
+    "青瓦朱柱亭台、曲桥、池水和石铺空地体现古典游园主题",
+    "花卉仅在画面边缘少量点缀，建筑与水景为主体",
+    "前景保留连续石铺地面，伙伴和小桌均有展示空间",
+    "桌面首页文字对比清晰，手机宽度无水平溢出",
+    "原始服装图集和已确认的翻书、收手、休息、结束动作保持一致"
+  ],
+  "animation": {
+    "kites": 2,
+    "petals": 6,
+    "backgroundToggleVerified": true,
+    "reducedMotionVerified": true,
+    "hiddenWindowPauseVerified": true
+  },
+  "evidence": [
+    ".runtime/changan-garden-release/cat-idle.png",
+    ".runtime/changan-garden-release/rabbit-study.png",
+    ".runtime/changan-garden-release/home-idle.png",
+    ".runtime/changan-garden-release/home-mobile.png",
+    ".runtime/changan-garden-release/mobile-night.png"
+  ],
+  "outfitSourcePixelsModified": false,
+  "backgroundMode": "built-in imagegen",
+  "userBackgroundCreationAndPublicationAuthorized": true,
+  "userBackgroundPreviewApprovalClaimed": false
+}

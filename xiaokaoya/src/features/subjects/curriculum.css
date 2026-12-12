@@ -41,10 +41,10 @@
   font-size: 12px;
   line-height: 1.8;
   margin: 15px 0;
-  color: #7b8e78;
+  color: var(--muted);
 }
 .archive-toggle input {
-  accent-color: #5b846b;
+  accent-color: var(--green);
   width: 15px;
   height: 15px;
   flex-shrink: 0;
@@ -53,7 +53,7 @@
   display: grid;
   grid-template-columns: 210px minmax(0, 1fr);
   gap: 25px;
-  border-top: 1px solid #e5eadd;
+  border-top: 1px solid var(--line);
   padding-top: 20px;
 }
 .cycle-navigation {
@@ -72,10 +72,10 @@
   gap: 7px;
   padding: 15px;
   text-align: left;
-  border: 1px solid #e6eade;
-  background: #fffefa;
+  border: 1px solid var(--line);
+  background: var(--cream);
   border-radius: 13px;
-  color: #72836f;
+  color: var(--text);
 }
 .cycle-choice .system-pill {
   justify-self: start;
@@ -89,7 +89,7 @@
 }
 .cycle-choice strong {
   font-size: 15px;
-  color: #475e4c;
+  color: var(--text-strong);
 }
 .cycle-choice > span:not(.system-pill) {
   font-size: 11px;
@@ -100,8 +100,8 @@
   align-self: center;
 }
 .cycle-choice.selected {
-  border-color: #99b394;
-  background: #eef4e8;
+  border-color: var(--focus);
+  background: var(--accent-soft);
 }
 .cycle-detail {
   min-width: 0;
@@ -119,15 +119,15 @@
 .cycle-heading h3 span {
   display: inline-block;
   font-size: 12px;
-  color: #89987d;
+  color: var(--text-strong);
   font-weight: 400;
   margin-left: 12px;
 }
 .cycle-status-form {
   padding: 20px;
   border-radius: 15px;
-  border: 1px solid #e3e8d9;
-  background: #f8faf4;
+  border: 1px solid var(--line);
+  background: var(--surface-soft);
 }
 .cycle-status-form h4 {
   font-size: 14px;
@@ -141,7 +141,7 @@
 .curriculum-workspace .section-note {
   display: block;
   font-size: 11px;
-  color: #8b987e;
+  color: var(--muted);
   line-height: 1.9;
   margin: 10px 0;
 }
@@ -151,7 +151,7 @@
 }
 .cycle-archive-area {
   margin-top: 15px;
-  border-top: 1px solid #e5eadd;
+  border-top: 1px solid var(--line);
   padding-top: 4px;
 }
 .cycle-archive-area .archive-toggle {
@@ -168,7 +168,7 @@
   padding: 0 0 6px;
 }
 .material-list {
-  border: 1px solid #e7eadf;
+  border: 1px solid var(--line);
   border-radius: 12px;
   overflow: hidden;
 }
@@ -177,14 +177,14 @@
   gap: 12px;
   align-items: center;
   padding: 13px;
-  border-bottom: 1px solid #edf0e7;
+  border-bottom: 1px solid var(--line);
 }
 .material-row:last-child {
   border-bottom: 0;
 }
 .material-row > svg {
   flex-shrink: 0;
-  color: #89a17c;
+  color: var(--muted);
 }
 .material-row > div:first-of-type {
   flex: 1;
@@ -201,7 +201,7 @@
 }
 .material-row small {
   font-size: 10px;
-  color: #94a088;
+  color: var(--muted);
   line-height: 1.9;
 }
 .row-actions {
@@ -218,8 +218,8 @@
   gap: 5px;
 }
 .curriculum-editor {
-  background: #f5f8f0;
-  border: 1px solid #cddfc2;
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
   border-radius: 15px;
   padding: 20px;
   margin: 18px 0;
@@ -241,10 +241,10 @@
 }
 .chapter-card {
   padding: 17px;
-  border: 1px solid #e3e8dc;
+  border: 1px solid var(--line);
   border-radius: 14px;
   margin-top: 12px;
-  background: #fffefa;
+  background: var(--cream);
 }
 .chapter-heading {
   display: flex;
@@ -261,7 +261,7 @@
 }
 .chapter-heading small {
   font-size: 11px;
-  color: #94a088;
+  color: var(--muted);
 }
 .chapter-independent {
   display: flex;
@@ -270,10 +270,10 @@
   font-size: 11px;
   line-height: 1.8;
   margin: 12px 0;
-  color: #899780;
+  color: var(--muted);
 }
 .chapter-independent b {
-  color: #63765a;
+  color: var(--text);
   font-weight: 500;
 }
 .chapter-independent .mastery-stars {
@@ -283,7 +283,7 @@
 .chapter-progress-list {
   margin: 14px 0;
   font-size: 11px;
-  color: #94a088;
+  color: var(--muted);
 }
 .resource-progress {
   display: grid;
@@ -298,7 +298,7 @@
 }
 .resource-progress progress {
   width: 100%;
-  accent-color: #8eae7b;
+  accent-color: var(--green);
   height: 9px;
   appearance: none;
   border: 0;
@@ -306,28 +306,28 @@
   overflow: hidden;
 }
 .resource-progress progress::-webkit-progress-bar {
-  background: #e9efdf;
+  background: var(--surface-soft);
   border-radius: 8px;
 }
 .resource-progress progress::-webkit-progress-value {
-  background: #8eae7b;
+  background: var(--primary);
   border-radius: 8px;
 }
 .resource-progress > b {
   text-align: right;
-  color: #728b65;
+  color: var(--green);
 }
 .chapter-notes {
   white-space: pre-wrap;
   font-size: 11px;
   line-height: 1.8;
-  color: #8a967f;
+  color: var(--muted);
   overflow-wrap: anywhere;
 }
 .progress-editor {
   padding-top: 15px;
   margin-top: 13px;
-  border-top: 1px dashed #dbe3cf;
+  border-top: 1px dashed var(--line);
 }
 .progress-editor .field {
   margin-bottom: 12px;
@@ -335,13 +335,13 @@
 .workspace-empty {
   padding: 30px 15px;
   text-align: center;
-  color: #95a08a;
+  color: var(--muted);
   font-size: 12px;
   line-height: 1.9;
 }
 .workspace-empty h3 {
   font-size: 17px;
-  color: #748a68;
+  color: var(--text-strong);
   margin: 15px 0 8px;
 }
 .workspace-empty.compact {
@@ -350,7 +350,7 @@
   font-size: 11px;
 }
 .curriculum-workspace .archived {
-  background: #f5f5ee;
+  background: var(--surface-soft);
   border-style: dashed;
 }
 .curriculum-workspace button:disabled {

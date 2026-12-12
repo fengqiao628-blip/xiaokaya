@@ -1,0 +1,510 @@
+{
+  "version": 1,
+  "series": "周末野餐团",
+  "reference": "周末野餐团-七位伙伴-服装设计V5.png",
+  "sourceDesignVersion": 5,
+  "revision": "野餐四态预览 V1",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "introFrames": 8,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "晴风野餐篮",
+      "role": "野餐篮小伙伴",
+      "outfit": "海盐蓝与奶油白条纹短袖POLO衫、奶油白小翻领、杏橘色打褶短裤、浅麦色渔夫帽配细蓝带、蓝白帆布便鞋",
+      "prop": "双翅托稳一只带盖小藤编野餐篮，篮沿露出少量珊瑚红格纹衬布",
+      "style": "清爽海边休闲风",
+      "identity": "TOP LEFT YELLOW DUCK/orangebill, EXACT sea-blue/ivory horizontal STRIPED short-sleeve POLO with small ivory collar, coral-orange pleated shorts, pale-wheat soft BUCKET HAT/blue band, TWOblue/ivorycanvas shoes fitted toduckfeet. SameONEclosed WICKER PICNIC BASKET with red gingham lining and HINGED lid.",
+      "instrument": "野餐篮小伙伴",
+      "home": "一翅托稳野餐篮，另一翅轻轻掀开篮盖查看，再沿原路合好。",
+      "homeEn": "Standingquietly. VIEWER-LEFTwing supports basketBASE continuously. VIEWER-RIGHTwing staysvisible andattached, holdingFRONTEDGE ofsamehingedlid.1 lidclosed/wingonedge;2 liftlid15degrees;3 lift30;4 lift45withhingeattachedatback;5 gentlylower30;6 lower15;7 closewithoutslamming;8 EXACTfirst. Basketbodynevertiltsorchangeshands. LidNOTdetached; rightwingmovestogetherwithlid; no newbread/food. BotheyesOPEN,pupilgazejustslightlydownatbasket,quiethead.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seatedBOTHpawssecurelyholdSAME ONEsame wicker picnic basket with attached hingedlid CLOSED/rolledasoriginal, ONECLOSEDBLUEbookaloneHORIZONTALonlap, SAMEEMPTYlefttablevisible;2 BOTHpawskeepgripandmovethesameproptotable;3 lowerbaseclosetotabletop;4 baseCONTACTS table;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbluebook. Nochanginghands, duplicateprop, floatingobject orsecondbook.",
+      "parking": "ONEsame ONEsame wicker picnic basket with attached hingedlid CLOSED/rolledasoriginal, secureonONEtinyLOWwoodentableatVIEWER-LEFT, stationarybelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-duck-v1",
+      "baseFile": "assets/duck-base-v2.png",
+      "studyFile": "assets/duck-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450,
+        450
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "一翅托稳野餐篮，另一翅轻轻掀开篮盖查看，再沿原路合好。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓莓晴野",
+      "role": "草莓分享小伙伴",
+      "outfit": "玫瑰粉细格纹方领泡泡短袖茶歇裙、奶油白窄刺绣领边、莓红玛丽珍鞋；奶油色平顶草帽配玫瑰粉长丝带，两只猫耳自然露出",
+      "prop": "双爪托稳一盒有透明卡扣盖的草莓盒，保持一条橘色尾巴",
+      "style": "法式田园甜美风",
+      "identity": "TOP SECOND ORANGE TABBY CAT/creammuzzle/foreheadstripes,TWOears,EXACTLYONEorangetail VIEWER-RIGHT. EXACTrose-pink/whiteGINGHAM square-neck puff-sleeve dress, tinyivoryembroideredneckline, ivorywaistbow, berryredMaryJanes/ivorysocks. STRAW BOATER with pinkribbon/sidebowandtwotails, earsvisible. ONEsameCLOSEDclearstrawberrybox withpinkrim/latch.",
+      "instrument": "草莓分享小伙伴",
+      "home": "双爪托住草莓盒，轻轻向前分享，再平稳收回身前。",
+      "homeEn": "BOTHorange paws support SAMECLOSEDstrawberrybox atbelly ALL8.1 neutralhold;2 extend1cmforward;3 extend2cm;4 present3cmforwardbelowchest;5 pause;6 easeback2cm;7 easeback1cm;8 EXACTfirst. SameberriesremainINSIDEclosedbox; noextractedberry, hand-switch or floatingfruit. AttachedshortforearmsvisibleALL8, headquiet,bothOPENeyeslooktowardboxslightly, exactlyONEtail.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seatedBOTHpawssecurelyholdSAME ONEsame CLOSED clear strawberry box with pinkrim/latch and strawberries inside CLOSED/rolledasoriginal, ONECLOSEDBLUEbookaloneHORIZONTALonlap, SAMEEMPTYlefttablevisible;2 BOTHpawskeepgripandmovethesameproptotable;3 lowerbaseclosetotabletop;4 baseCONTACTS table;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbluebook. Nochanginghands, duplicateprop, floatingobject orsecondbook.",
+      "parking": "ONEsame ONEsame CLOSED clear strawberry box with pinkrim/latch and strawberries inside CLOSED/rolledasoriginal, secureonONEtinyLOWwoodentableatVIEWER-LEFT, stationarybelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-cat-v1",
+      "baseFile": "assets/cat-base-v1.png",
+      "studyFile": "assets/cat-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470,
+        470
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "双爪托住草莓盒，轻轻向前分享，再平稳收回身前。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "檬檬补给",
+      "role": "柠檬水小伙伴",
+      "outfit": "叶绿短袖工装衬衫、浅奶油色内搭、焦糖橙宽松及膝短裤、小号暖黄色领巾、浅卡其软檐露营帽、米白棕橙拼色户外鞋",
+      "prop": "一爪握壶把、一爪托底，拿稳一只浅蓝盖透明柠檬水壶",
+      "style": "自然休闲露营风",
+      "identity": "TOP THIRD CINNAMON BEAR/roundears/creammuzzle. EXACTLEAF-GREENshortsleeve CAMP SHIRT/twopockets/ivorybuttons, smallYELLOWneckerscarf, caramelORANGEcuffedkneeSHORTS, paleKHAKIsoftbrimCAMP HAT/greenbandBETWEENbothears, orange/ivorywalking shoes. ONEsameclearBLUE-LIDLEMONADEPITCHER withlemon slices. Bothbrownpaws holdpitcherhandleandbase.",
+      "instrument": "柠檬水小伙伴",
+      "home": "双爪拿稳柠檬水壶，慢慢倾向杯口添水，再扶正收回。",
+      "homeEn": "StandingquietlybesideONEtinyLOWwoodentable atVIEWER-LEFT supporting ONEclearshortdrinkingcup ALL8. Keepcupbelowsnoutandbelowspout. OriginalhandlepawKEEPSgripandotherpawKEEPSsupportingpitcherbase.1 pitcheruprightatbelly;2 moveSAMEpitchertowardcup;3 tilt10degreeswithspoutabovecup;4 tilt25degreesandONEthinwaterstreamFROMspoutINTOcup;5 holdpourbriefly;6 tiltback10degrees,streamends;7 uprightreturntowardbelly;8 EXACTfirst. Tinyamountofwater,no splash/shards/float, no cupheldbythirdhand. Twoforearmsvisible,headquiet,bothOPENeyeslookslightlyatcup. PitcherlidATTACHEDandstayon.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seatedBOTHpawssecurelyholdSAME ONEsame clear BLUE-LIDDED lemonade pitcher with lemon slices CLOSED/rolledasoriginal, ONECLOSEDBLUEbookaloneHORIZONTALonlap, SAMEEMPTYlefttablevisible;2 BOTHpawskeepgripandmovethesameproptotable;3 lowerbaseclosetotabletop;4 baseCONTACTS table;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbluebook. Nochanginghands, duplicateprop, floatingobject orsecondbook.",
+      "parking": "ONEsame pitcher upright and ONEsame clearshortcup supported on ONEtinyLOWwoodentable atVIEWER-LEFT, stationarybelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-bear-v1",
+      "baseFile": "assets/bear-base-v1.png",
+      "studyFile": "assets/bear-study-v2.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "双爪拿稳柠檬水壶，慢慢倾向杯口添水，再扶正收回。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "花影餐垫",
+      "role": "餐垫小伙伴",
+      "outfit": "晴空蓝轻盈短袖连衣裙、白色小水手领、裙摆少量白色小花刺绣、蓝白平底鞋；浅麦色柔软宽檐草帽配淡紫丝带，完整长耳自然穿过帽顶耳孔",
+      "prop": "双爪托住一卷奶油黄格纹野餐垫，薄荷色绑带固定",
+      "style": "清新海风郊游风",
+      "identity": "TOP RIGHT IVORY RABBIT/TWOcompletelongpinkinnerears. EXACTSKYBLUEshortsleevedress/WHITEsmallSAILORCOLLAR/daisyembroideryathem,blueivoryMaryJane flats. Widecurvedbrim STRAW SUNHAT with LAVENDER sidebow, bothearsrisenaturallythroughcrown. ONEsame rolledYELLOWGINGHAMpicnicMATwithMINTstrap.",
+      "instrument": "餐垫小伙伴",
+      "home": "跪坐在餐垫旁，双爪缓缓展开一小段垫边，铺平后再轻轻卷回。",
+      "homeEn": "ALL8HOMEposes SAMEstablefront-facingKNEELING-ON-HEELSposture, shoesanddresshemvisible, headquietnearlyupright. SameyellowginghammatrollalreadyONground directlybeforeknees, MINTstrapliesattachedatrollside. BOTHWHITEpawsandshortforearms visibleONnearoutermatEDGE.1 compactrollwithshortedgeunfurled;2 twopawsrollmatforward2cm;3 forward4cm;4 forward6cmexposingONESMALLflatrectangularsection;5 gentlysmoothflatsectionwithBOTHpaws;6 bothpawsrollSAMEedgeback4cm;7 back2cm;8 EXACTfirst. Onlylittlematmotion, handsfollowmatedgecontinuously, no giant unfurl/extra cloth/vanishingreturningpaw. No torsofold/deepbow/headrotation. BothOPENeyes gentlylookdownatmat.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seatedBOTHpawssecurelyholdSAME ONEsame YELLOW GINGHAM picnic mat rolled neatly with MINT strap CLOSED/rolledasoriginal, ONECLOSEDBLUEbookaloneHORIZONTALonlap, SAMEEMPTYlefttablevisible;2 BOTHpawskeepgripandmovethesameproptotable;3 lowerbaseclosetotabletop;4 baseCONTACTS table;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbluebook. Nochanginghands, duplicateprop, floatingobject orsecondbook.",
+      "parking": "ONEsame ONEsame YELLOW GINGHAM picnic mat rolled neatly with MINT strap CLOSED/rolledasoriginal, secureonONEtinyLOWwoodentableatVIEWER-LEFT, stationarybelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-rabbit-v1",
+      "baseFile": "assets/rabbit-base-v2.png",
+      "studyFile": "assets/rabbit-study-v2.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "跪坐在餐垫旁，双爪缓缓展开一小段垫边，铺平后再轻轻卷回。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "晴野快门",
+      "role": "拍照小伙伴",
+      "outfit": "奶油白卷袖衬衫、焦糖色细格纹马甲、珊瑚小领结、海军蓝高腰及膝短裤、燕麦色报童帽、棕色圆头鞋",
+      "prop": "双爪在腹前拿稳一台奶油黄小相机，只有一条松垂的短腕带",
+      "style": "英伦复古摄影风",
+      "identity": "BOTTOM LEFT GOLDEN FLOPPY-EARED DOG/creammuzzle/TWOlongears. EXACTcreamrolledsleevecollaredshirt, caramelbrownpatternedwaistcoat, CORALsmallbowtie, NAVYtailoredshorts, oatMEALNEWSBOYCAPbetweenearebases, brownlaceupshoes. ONEsmallBUTTER-YELLOWCAMERA with ONE shortdanglingwristloop, NO neckstrap.",
+      "instrument": "拍照小伙伴",
+      "home": "双爪举稳相机，轻轻按下快门，再缓缓放回身前。",
+      "homeEn": "BOTHpaws hold SAMEcamera ALL8, camerafront/lensfacesviewer.1 bellyhold;2 raise1cm;3 raise2cmstillBELOWchin;4 rightpawpressesTOPshutterbuttonwhileLEFTpawsupportsbody;5 releasebuttonwithoutlettinggo;6 lower1cm;7 easebellyhold;8 EXACTfirst. No flash/particles/newcamera, no liftingtoface/coveringmuzzle, wristloopshortslackneveraroundneck. BOTHforearmsattachedvisible. BothOPENeyesfirstgentlyglanceatcontrols, thenforwardforsnapshot, headquiet.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seatedBOTHpawssecurelyholdSAME ONEsame small BUTTER-YELLOW camera with ONEshortwristloop CLOSED/rolledasoriginal, ONECLOSEDBLUEbookaloneHORIZONTALonlap, SAMEEMPTYlefttablevisible;2 BOTHpawskeepgripandmovethesameproptotable;3 lowerbaseclosetotabletop;4 baseCONTACTS table;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbluebook. Nochanginghands, duplicateprop, floatingobject orsecondbook.",
+      "parking": "ONEsame ONEsame small BUTTER-YELLOW camera with ONEshortwristloop CLOSED/rolledasoriginal, secureonONEtinyLOWwoodentableatVIEWER-LEFT, stationarybelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-dog-v1",
+      "baseFile": "assets/dog-base-v1.png",
+      "studyFile": "assets/dog-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        440,
+        440,
+        440,
+        440,
+        440,
+        440,
+        440,
+        440
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "双爪举稳相机，轻轻按下快门，再缓缓放回身前。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "桃香便当",
+      "role": "便当小伙伴",
+      "outfit": "柠檬黄泡泡短袖衬衫、青草绿阔腿短背带裤、奶油色小贴袋、橘棕包头凉鞋；圆顶编织草帽配小雏菊与浅绿窄带，双耳自然露出",
+      "prop": "双爪托稳一只薄荷绿透明盖小便当盒，里面有两块三角三明治；双耳自然协调",
+      "style": "活泼乡野工装风",
+      "identity": "BOTTOM CENTER PINK PIG/originalsnout/TWObalancedears. EXACTlemonYELLOWpuffshortsleeveblouse, freshGREENshortDUNGAREES/ivorypatchpockets/apricotbuttons,orangebrownclosedtoesandals. ROUND-CROWN STRAWHAT with tinywhiteDAISIES/greenribbon, bothearsvisible. ONEsameMINTclear-lidLUNCHBOX with TWOtrianglesandwiches, lidhingedatback.",
+      "instrument": "便当小伙伴",
+      "home": "一爪托稳便当盒，另一爪掀开透明盖展示三明治，再轻轻合盖。",
+      "homeEn": "VIEWER-LEFTpinkpaw continuouslySUPPORTSlunchboxBASE atbelly,VIEWER-RIGHTpinkpawholdslidFRONTtab.1 lidclosed;2 lift15degrees;3 lift30;4 lift55,twosandwichesclearlyINbase;5 pause;6 lower30;7 lower15;8 EXACTfirstclosedlid. LidstaysHINGEDtoBACKofboxALL8,no detachedglass, flyingfood or eating. DrawBOTHpawsandattachedforearmsALL8includingreturn. SameTWO sandwiches/count. BothOPENeyesglanceslightlydownatbox,headquiet.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seatedBOTHpawssecurelyholdSAME ONEsame MINT lunchbox with attached clearhingedlid and TWOtrianglesandwiches CLOSED/rolledasoriginal, ONECLOSEDBLUEbookaloneHORIZONTALonlap, SAMEEMPTYlefttablevisible;2 BOTHpawskeepgripandmovethesameproptotable;3 lowerbaseclosetotabletop;4 baseCONTACTS table;5 tableFULLYsupportsprop,BOTHpawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYpaws;7 BOTHpaws touchSAMEONEclosedbluebook;8 openSAMEbluebook. Nochanginghands, duplicateprop, floatingobject orsecondbook.",
+      "parking": "ONEsame ONEsame MINT lunchbox with attached clearhingedlid and TWOtrianglesandwiches CLOSED/rolledasoriginal, secureonONEtinyLOWwoodentableatVIEWER-LEFT, stationarybelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-pig-v1",
+      "baseFile": "assets/pig-base-v1.png",
+      "studyFile": "assets/pig-study-v2.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480,
+        480
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "一爪托稳便当盒，另一爪掀开透明盖展示三明治，再轻轻合盖。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "竹风纳凉",
+      "role": "微风小伙伴",
+      "outfit": "奶油白底竹青细竖条纹短袖立领亚麻衬衫、浅蓝宽松五分裤、浅麦色小圆顶草帽配墨绿窄带、青绿奶油白帆布便鞋",
+      "prop": "一只带竹叶纹的奶油色小团扇，一爪握竹柄、一爪轻托扇面下沿；双侧完整黑眼圈",
+      "style": "轻松日系夏日风",
+      "identity": "BOTTOM RIGHT IVORY/BLACK PANDA/TWOfullblackears/BLACKpaws. TWO COMPLETE DARKBLACK-BROWN EYE PATCHES enclose BOTH eyes in EVERYposeOPENorCLOSED. EXACTIVORYLINENshortsleeveSTAND-COLLARSHIRT withfineBAMBOOGREENverticalstripes/woodbuttons, SKYBLUEloosekneeSHORTS, paleWHEATsmallROUNDSTRAWHAT/DARKGREENbandbetweenblackears,greenivorycanvasslipons. ONEsameCREAMroundFAN withGREENbambooleafdesignandBAMBOOhandle.",
+      "instrument": "微风小伙伴",
+      "home": "一爪握住扇柄轻轻纳凉，另一爪自然放在身前，团扇始终低于脸部。",
+      "homeEn": "VIEWER-LEFTBLACKpaw keepsGRIPonSAMEfanHANDLE ALL8, handandwristnaturallyrotateSAMEfanbelowchin; OTHERBLACKpawrestsonlowerbellyvisiblyattachedALL8.1 fanfrontneutral;2 tilt4degreesleft;3 tilt7left;4 easefront;5 tilt4right;6 tilt7right;7 easefront;8 EXACTfirst. Smallwrist-onlyfanning, no switchinghands/float, nofanobscuringmouth/eyes. KeepBOTHeyesnaturallyOPENtogetherinsideTWOfullDARKpatches, headuprightquiet. Hatandblackearsstayunchanged.",
+      "book": "ONE BLUE side-bound reading textbook",
+      "entry": "1 seated originalLEFTblackpawholdsfanhandle, OTHERblackpawsteadiesfanedge, ONECLOSEDBLUEbookaloneonlap, sameEMPTYslottedholder/lefttablealreadyvisible;2 BOTHpaws guidesamefanto holder;3 handleentersslot;4 lowerhandleintowideslot;5 holderfullysupportsfanshape,pawsstilltouch;6 releaseandVISIBLYwithdrawBOTHEMPTYblackpaws;7 BOTHpaws touchSAMEONEbluebook;8 openSAMEbook. No fan-changinghands, duplicatefan/book orfloatingfan.",
+      "parking": "ONEsame roundfan upright in ONEsecurewideSLOTTEDholder on ONEtinyLOWwoodentable atVIEWER-LEFT, holderfirmlysupportshandle andfanbelowface ALLstudy/rest/endposes",
+      "itemId": "weekend-picnic-panda-v1",
+      "baseFile": "assets/panda-base-v2.png",
+      "studyFile": "assets/panda-study-v1.png",
+      "quietRest": true,
+      "frameSelection": {
+        "rest": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "idleFrameDurationsMs": [
+        430,
+        430,
+        430,
+        430,
+        430,
+        430,
+        430,
+        430
+      ],
+      "introFrameDurationsMs": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "introLabels": [
+        "拿稳原有野餐道具",
+        "双爪保持握持移近",
+        "慢慢放向支撑处",
+        "道具接触稳固支撑",
+        "确认放稳仍扶住",
+        "松手并沿原路收回",
+        "双爪移向同一本课本",
+        "翻开课本开始阅读"
+      ],
+      "stateDescriptions": {
+        "idle": "一爪握住扇柄轻轻纳凉，另一爪自然放在身前，团扇始终低于脸部。",
+        "study": "先放稳野餐道具，松手收回后打开膝上的课本；一爪扶书，一爪捏页、抬页、越过书脊、压平后收回。",
+        "rest": "道具安放在身侧，合好课本，双爪放松，全程闭眼小憩。双侧完整黑眼圈保留。",
+        "celebrate": "道具安放稳妥，空出双爪在身前轻轻合掌、分开并鼓掌。"
+      },
+      "ready": false,
+      "price": null
+    }
+  ]
+}

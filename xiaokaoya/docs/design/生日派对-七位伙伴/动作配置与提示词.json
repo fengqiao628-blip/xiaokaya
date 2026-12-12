@@ -1,0 +1,152 @@
+{
+  "version": 1,
+  "series": "奶油花园生日会",
+  "revision": "四态动作 V1",
+  "reference": "生日派对-七位伙伴-服装设计V3-道具版.png",
+  "draft": true,
+  "published": false,
+  "price": null,
+  "characters": [
+    {
+      "id": "duck",
+      "name": "阿鸭",
+      "fullName": "小鸭阿鸭",
+      "title": "奶油烛光",
+      "identity": "TOP LEFT yellow fluffy duck, orange bill and webbed feet. Exact accepted clothes: dusty-blue sailor short jacket, ivory broad scalloped sailor collar with gold embroidery, berry bow, gold double-breasted buttons, ivory pleated shorts with blue hem. Tilted ivory cake beret with berry bow and embroidered candle motif. Two yellow wing-arms emerge from matching blue cuffs. Prop: ONE small berry-and-cream cupcake with a single candle on ONE ivory saucer.",
+      "idle": "Both wings continuously support opposite edges of the SAME small saucer below neck bow. 1 neutral; 2 gently lift saucer a little; 3 look down at cupcake; 4 small affectionate nod; 5 both eyes close in a happy smile; 6 open eyes and lower saucer a little; 7 gently return; 8 exact pose1. Cake never tilts off saucer.",
+      "sideProp": "the same cupcake on its ivory saucer resting on the floor beside viewer-left hip; candle is unlit while studying/resting",
+      "home": "双翅托稳小蛋糕，轻轻捧起、低头看看，再放回腰前。",
+      "itemId": "birthday-garden-duck-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          7,
+          0
+        ]
+      }
+    },
+    {
+      "id": "cat",
+      "name": "奶糖",
+      "fullName": "小猫奶糖",
+      "title": "莓语花笺",
+      "identity": "TOP ROW SECOND orange tabby kitten, forehead stripes, cream muzzle, pointed ears, pink nose, whiskers, curled orange tail. Exact accepted clothes: ivory short puff sleeve blouse with small lace collar, berry-rose square-neck pinafore bodice with gold buttons, scalloped berry overdress with fine gold leaf embroidery, ivory lace underskirt, berry Mary Jane shoes. Ivory floral hair ribbon beside viewer-right ear. Prop: ONE petite cream/pink bouquet wrapped in blue paper with berry ribbon, held by viewer-right paw.",
+      "idle": "Viewer-right paw always grips narrow bouquet handle; viewer-left paw stays relaxed at side. 1 bouquet at side; 2 bend elbow slightly; 3 bring flowers gently toward nose; 4 tiny head incline as if smelling flowers; 5 both eyes close in happy smile; 6 open eyes and lower bouquet; 7 return arm; 8 exact pose1. No detached paw in former position.",
+      "sideProp": "the same blue-wrapped flower bouquet lying securely beside viewer-left hip, blooms angled outward and never over the book",
+      "home": "握稳小花束，靠近闻闻花香，再顺着原来的手臂路线放低。",
+      "itemId": "birthday-garden-cat-v1",
+      "ready": false,
+      "price": null,
+      "studyFile": "assets/cat-study-v2.png"
+    },
+    {
+      "id": "bear",
+      "name": "栗子",
+      "fullName": "小熊栗子",
+      "title": "星冠小绅士",
+      "identity": "TOP ROW THIRD warm caramel teddy bear, round ears and cream muzzle. Exact accepted clothes: small champagne crown, dusty-blue short velvet jacket with gold leaf embroidery and ivory lapel piping, ivory diamond-jacquard waistcoat, ivory shirt, berry bow tie, blue shorts and brown strap shoes. Two brown furry paws from blue cuffs. Prop: ONE small round cream-and-berry birthday cake with a single candle on ONE thin blue tray.",
+      "idle": "Both brown paws continuously support opposite underside edges of SAME blue tray. 1 low waist hold; 2 lift cake slightly; 3 look down at cake; 4 tiny proud nod; 5 both eyes close in happy smile; 6 open eyes and lower tray; 7 return; 8 exact pose1. Tray stays horizontal and cake securely on it throughout.",
+      "sideProp": "the same small cake on its blue tray resting safely beside viewer-left hip; its candle is unlit while studying/resting",
+      "home": "双爪托稳蛋糕盘，轻轻展示并点头，始终保持托盘水平。",
+      "itemId": "birthday-garden-bear-v1",
+      "ready": false,
+      "price": null
+    },
+    {
+      "id": "rabbit",
+      "name": "糯糯",
+      "fullName": "小兔糯糯",
+      "title": "蓝纱星愿",
+      "identity": "TOP RIGHT cream-white rabbit, long pink-lined upright ears and small coral nose. Exact accepted clothes: ivory sweetheart bodice, transparent short puff sleeves, powder-blue organza skirt with small gold stars, ivory underskirt, berry ribbon at waist with side bow, blue ballet-style shoes. Pearl floral berry ribbon at viewer-right ear base. Prop: ONE small berry-pink HEART BALLOON with gold string held in viewer-right paw.",
+      "idle": "Viewer-right paw always grips SAME continuous gold balloon string low at hip. Balloon gently bobs by a few pixels with string remaining taut. Viewer-left paw rises slightly in a small hello, gently bends back down; BOTH shoulders and wrists stay attached. 1 relaxed; 2 slight left-paw lift; 3 tiny wave; 4 happy closed eyes; 5 little nod; 6 open eyes; 7 lower left paw; 8 exact pose1. Balloon does not cross ears or face.",
+      "sideProp": "the same heart balloon floats at viewer-left side, its gold string securely tied to ONE tiny blue balloon weight on floor, not held by either paw; balloon stays inside each cell",
+      "home": "一爪握着爱心气球绳，另一爪轻轻招手，气球随动作小幅摇晃。",
+      "itemId": "birthday-garden-rabbit-v1",
+      "ready": false,
+      "price": null,
+      "studyFile": "assets/rabbit-study-v2.png"
+    },
+    {
+      "id": "dog",
+      "name": "布丁",
+      "fullName": "小狗布丁",
+      "title": "庆生小礼宾",
+      "identity": "BOTTOM LEFT honey-gold dog with long brown floppy ears, cream muzzle and brown nose, no hat. Exact accepted clothes: ivory short double-breasted jacket with blue rounded lapels and berry piping, small cake embroidery at viewer-right breast pocket, berry cravat, blue cuffed shorts and blue-cream lace shoes. Two tan paws from ivory cuffs. Prop: ONE small cream-and-berry striped confetti cone in viewer-left paw.",
+      "idle": "Viewer-left paw continuously grips narrow base of SAME confetti cone. 1 low hold; 2 gently lift cone outward; 3 slight friendly head tilt; 4 both eyes close happily; 5 a few tiny cream/blue confetti pieces appear just above cone; 6 open eyes and lower cone; 7 confetti has settled out of scene; 8 exact pose1. Viewer-right paw remains relaxed. No repeated huge confetti explosion.",
+      "sideProp": "the same short striped confetti cone resting on floor beside viewer-left hip, empty and inactive with no floating confetti",
+      "home": "握稳小礼花筒，轻轻举起庆祝，再自然放低，手腕不跳位。",
+      "itemId": "birthday-garden-dog-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          0
+        ]
+      }
+    },
+    {
+      "id": "pig",
+      "name": "桃桃",
+      "fullName": "小猪桃桃",
+      "title": "莓莓奶油花",
+      "identity": "BOTTOM CENTER soft pink pig with triangular ears and round pink snout with two nostrils. Exact accepted clothes: strawberry/pearl/floral headband, ivory round collar and short petal sleeves, cream three-tier scalloped birthday dress with small flower embroidery and berry piping, berry bow at back with side ends, berry strap shoes. Prop: ONE small ivory gift box with berry vertical ribbon and neat blue bow.",
+      "idle": "Both pink paws continuously support opposite lower corners of SAME small gift box. 1 gift low at waist; 2 gently draw it a little closer; 3 glance down at blue bow; 4 tiny happy head inclination; 5 both eyes close in matching smile; 6 open eyes and relax arms; 7 lower gift gently; 8 exact pose1. Gift never floats or changes box/bow shape.",
+      "sideProp": "the same ivory gift with berry ribbon and blue bow resting beside viewer-left hip, closed and not held by any paw",
+      "home": "双爪抱稳小礼盒，看看蝴蝶结，轻轻抱近后再放松。",
+      "itemId": "birthday-garden-pig-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          4,
+          5,
+          6,
+          7,
+          6,
+          5,
+          0
+        ]
+      }
+    },
+    {
+      "id": "panda",
+      "name": "竹竹",
+      "fullName": "熊猫竹竹",
+      "title": "星光小披肩",
+      "identity": "BOTTOM RIGHT cream-white PANDA with dark brown ears, dark brown nose and TWO COMPLETE LARGE SOLID DARK BROWN OVAL EYE PATCHES, permanent fur markings around BOTH real eyes. Keep BOTH patches FULL and DARK in EVERY SINGLE pose, open eyes, closed eyes, smiling and sleeping. Real eyes or eyelid arcs are drawn INSIDE the two filled patches. Never replace patches by bare eyelid curves on white face, never shrink patches into eyebrows. Exact accepted clothes: ivory rounded-collar shirt, dusty-blue textured waistcoat with small gold star buttons, ivory short capelet with gold star embroidery and blue scalloped edging attached at shoulders, berry bow tie, ivory shorts and brown shoes. No hat, no eye mask. Two DARK BROWN paws attached through ivory sleeves, never spare paws under cape. Prop: ONE small golden star wand on a short blue handle with berry ribbon, held in viewer-left paw.",
+      "idle": "Viewer-left DARK paw continuously grips SAME wand handle. 1 wand beside hip; 2 slowly raise a little; 3 trace a tiny outward arc; 4 small happy head nod; 5 both eyes close in matching smile INSIDE FULL DARK PATCHES; 6 open both real eyes inside patches and lower wand; 7 return; 8 exact pose1. Viewer-right paw stays relaxed; wand never floats or duplicates.",
+      "sideProp": "the same small gold star wand on its blue handle resting diagonally beside viewer-left hip, not held by any paw; both complete dark eye patches remain visible at all times",
+      "home": "一爪握稳星星棒画出小弧线，微笑后收回；所有表情保留黑眼圈。",
+      "itemId": "birthday-garden-panda-v1",
+      "ready": false,
+      "price": null,
+      "frameSelection": {
+        "rest": [
+          0,
+          1,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "mode": "内置 image_gen",
+  "version": 1,
+  "series": "周末野餐团",
+  "file": "周末野餐团-七位伙伴-服装设计V1.png",
+  "source": "C:/Users/ADMIN/.codex/generated_images/01a207d3-4b96-7380-9091-0f11231c44b0/exec-0088c4c1-b94f-48b7-9972-baa362df7945.png",
+  "sourcePixelsModified": false,
+  "characters": 7,
+  "reviewer": "主代理",
+  "reviewed": true,
+  "reviewedAt": "2026-12-04",
+  "reviewNotes": [
+    "七位伙伴与四上三下排版完整，标题与七个姓名正确",
+    "格纹、轻便裙裤、草帽及出游搭配明亮，各自野餐道具完整",
+    "双爪与前臂相连，物品有握持支撑，七位鞋子完整可见",
+    "奶糖单尾、桃桃双耳自然协调、竹竹双侧完整黑眼圈保留",
+    "竹竹最终绘制为草绿短衬衫和奶油白内搭，服装配置依最终图记录，原始执行提示词保留"
+  ],
+  "artApproved": false,
+  "published": false,
+  "promptFile": "设计配置与完整提示词-V1.json",
+  "sha256": "f69815243f34637f02a904f9b11b0fb02476d2b0aef70a06bfad2eb7d8b9151c",
+  "width": 1536,
+  "height": 1024
+}

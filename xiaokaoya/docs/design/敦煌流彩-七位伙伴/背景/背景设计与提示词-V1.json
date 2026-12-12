@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "title": "流彩月泉台",
+  "series": "敦煌流彩",
+  "effect": "dunhuang",
+  "status": "published",
+  "published": true,
+  "price": 80,
+  "outfitPriceEach": 150,
+  "mode": "built-in imagegen",
+  "sourcePath": "C:\\Users\\ADMIN\\.codex\\generated_images\\01a207d3-4b96-7380-9091-0f11231c44b0\\exec-243b132d-52d0-4248-ba78-e1e13e9a131e.png",
+  "savedPath": "C:\\Users\\ADMIN\\Documents\\ChatGPT\\小考鸭 · 双证学习助手\\xiaokaoya\\docs\\design\\敦煌流彩-七位伙伴\\背景\\流彩月泉台-背景V1.png",
+  "prompt": "Use case: illustration-story.\nAsset type: full-bleed opaque landscape painted game background for seven cute animal companions in approved Dunhuang dance costumes, collection 敦煌流彩, scene 流彩月泉台.\nPrimary request: a luminous colorful fantasy Dunhuang Silk Road moon-spring music terrace, with recognizable ochre sandstone, desert dunes, a distant crescent-shaped turquoise oasis and elegant hand-painted mineral-blue/vermillion/gold cloud-scroll murals. Cheerful serene jewel colors, warm cream stone. The companion clothes are turquoise, cobalt, coral, apricot, lilac and gold; keep background harmonious and slightly quieter.\nScene and composition: a broad smooth WARM CREAM STONE PERFORMANCE TERRACE across the entire LOWEST35percent, absolutely clear and dry for full-body animal characters to stand on; no tables, plants, pools, railings, stairs or lamps intrude into this foreground. On the back-left and back-right, short graceful ochre sandstone piers support a broad open shallow vault/arch decorated in restrained azurite blue, malachite green, coral red and gold lotus/cloud borders. NO religious figures, faces or animal mural characters. The open middle arch reveals rolling pale golden DESERT DUNES and a small distant blue-green CRESCENT SPRING with two tiny palms far behind the terrace. Airy light turquoise dawn sky, soft white high clouds and a delicate pale crescent moon high toward center. The arch opening and distant dunes are the main silhouette; architecture stays in middle horizontal band so a wide app hero-banner crop remains readable. Left-center remains calm and light for a short quotation overlay. Right-center x70-90percent/y60-90percent has uninterrupted usable pale stone for the animal. Not a lush floral garden. Restrained gold ornament at outer edges. Keep upper left and right arch corners uncluttered for TWO separate animated silk-ribbon overlays added later; do NOT paint any ribbon, confetti or floating particles in base image.\nComposition/framing: wide landscape16:9, e.g.1536x864 or2048x1152. Coherent eye-level perspective, comfortable broad floor, no dramatic tilt, no closeup.\nStyle/medium: polished warm watercolor and fine colored-pencil children's-book painting, extremely subtle paper texture, thin warm painted outlines, soft rounded architecture, inviting handcrafted details, gentle depth. Rich clear colors with soft warm shadows, no muddy dark brown filter, no harsh neon. Paint a complete opaque full-bleed scene with no border.\nConstraints: NO people, animals, human hands, companions or silhouettes. NO text, signs, logos, labels, watermark or UI. No European castle, modern buildings, Chinese garden gazebo or paper kites. No large flowers or foreground foliage; lotus shapes only as small wall ornaments. No black outlines or strong dark foreground shadow. Do not include costume board; produce only the environment.",
+  "backgroundCreationAndPublicationAuthorized": true,
+  "userApproval": "费用为150一套，再配一个搭配的背景上架程序商城",
+  "userPreviewApproval": false,
+  "animation": {
+    "effects": [
+      "两条丝带轻轻摆动",
+      "六枚金色微光缓慢明灭"
+    ],
+    "backgroundMotionToggle": true,
+    "reducedMotion": true,
+    "hiddenWindowPause": true
+  },
+  "outfitSource": "../manifest.json",
+  "outfitSourceModified": false,
+  "sha256": "86031a715cbe185c93085406b06efc709a8dfb216c3339ae1241f026242e82f4",
+  "width": 1672,
+  "height": 941,
+  "sourceManifestSha256": "99593b924272ff97ac96c01d3d107e0eadafcce5d481e52d095265797dcc1403",
+  "agentVisualReviewPassed": true,
+  "installedVersion": "0.10.33.0",
+  "publicationApproval": "../商城上架确认-V1.json"
+}
